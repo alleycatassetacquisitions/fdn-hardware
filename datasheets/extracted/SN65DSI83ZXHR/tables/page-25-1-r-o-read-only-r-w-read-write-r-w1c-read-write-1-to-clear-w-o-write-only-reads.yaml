@@ -1,0 +1,100 @@
+source: SN65DSI83ZXHR.pdf
+page: 25
+title: (1)R/O = Read Only; R/W = Read/write; R/W1C = Read/write 1 to Clear; W/O =
+  Write only (reads return undetermined values) Table 7-6. CSR Bit Field Definitions
+  – DSI Registers
+header:
+- ADDRESS
+- BIT
+- DESCRIPTION
+- DEFAULT
+- ACCESS (1)
+rows:
+- - '0x10'
+  - '7'
+  - Reserved. Do not write to this field. Must remain at default.
+  - '0'
+  - R/W
+- - ''
+  - '6:5'
+  - Reserved. Do not write to this field. Must remain at default.
+  - '01'
+  - R/W
+- - ''
+  - '4:3'
+  - 'CHA_DSI_LANESThis field controls the number of lanes that are enabled for DSI
+    channel A. 00 – Four lanes are enabled01 – Three lanes are enabled10 – Two lanes
+    are enabled11 – One lane is enabled (default) Note: Unused DSI input pins on the
+    SN65DSI83 must be left unconnected.'
+  - '11'
+  - R/W
+- - ''
+  - '0'
+  - SOT_ERR_TOL_DIS0 – Single bit errors are tolerated for the start of transaction
+    SoT leadersequence (default) 1 – No SoT bit errors are tolerated
+  - '0'
+  - R/W
+- - '0x11'
+  - '7:6'
+  - CHA_DSI_DATA_EQThis field controls the equalization for the DSI channel A data
+    lanes00 – No equalization (default) 01 – 1 dB equalization10 – Reserved11 – 2
+    dB equalization
+  - '00'
+  - R/W
+- - ''
+  - '3:2'
+  - CHA_DSI_CLK_EQThis field controls the equalization for the DSI channel A clock00
+    – No equalization (default) 01 – 1-dB equalization10 – Reserved11 – 2-dB equalization
+  - '00'
+  - R/W
+- - '0x12'
+  - '7:0'
+  - CHA_DSI_CLK_RANGEThis field specifies the DSI clock frequency range in 5-MHz increments
+    forthe DSI channel A clock0x00 through 0x07 – Reserved0x08 – 40 ≤ frequency <
+    45 MHz0x09 – 45 ≤ frequency < 50 MHz … 0x63 – 495 ≤ frequency < 500 MHz0x64 –
+    500 MHz0x65 through 0xFF – Reserved
+  - '0'
+  - R/W
+records:
+- address: '0x10'
+  bit: '7'
+  description: Reserved. Do not write to this field. Must remain at default.
+  default: '0'
+  access_(1): R/W
+- bit: '6:5'
+  description: Reserved. Do not write to this field. Must remain at default.
+  default: '01'
+  access_(1): R/W
+- bit: '4:3'
+  description: 'CHA_DSI_LANESThis field controls the number of lanes that are enabled
+    for DSI channel A. 00 – Four lanes are enabled01 – Three lanes are enabled10 –
+    Two lanes are enabled11 – One lane is enabled (default) Note: Unused DSI input
+    pins on the SN65DSI83 must be left unconnected.'
+  default: '11'
+  access_(1): R/W
+- bit: '0'
+  description: SOT_ERR_TOL_DIS0 – Single bit errors are tolerated for the start of
+    transaction SoT leadersequence (default) 1 – No SoT bit errors are tolerated
+  default: '0'
+  access_(1): R/W
+- address: '0x11'
+  bit: '7:6'
+  description: CHA_DSI_DATA_EQThis field controls the equalization for the DSI channel
+    A data lanes00 – No equalization (default) 01 – 1 dB equalization10 – Reserved11
+    – 2 dB equalization
+  default: '00'
+  access_(1): R/W
+- bit: '3:2'
+  description: CHA_DSI_CLK_EQThis field controls the equalization for the DSI channel
+    A clock00 – No equalization (default) 01 – 1-dB equalization10 – Reserved11 –
+    2-dB equalization
+  default: '00'
+  access_(1): R/W
+- address: '0x12'
+  bit: '7:0'
+  description: CHA_DSI_CLK_RANGEThis field specifies the DSI clock frequency range
+    in 5-MHz increments forthe DSI channel A clock0x00 through 0x07 – Reserved0x08
+    – 40 ≤ frequency < 45 MHz0x09 – 45 ≤ frequency < 50 MHz … 0x63 – 495 ≤ frequency
+    < 500 MHz0x64 – 500 MHz0x65 through 0xFF – Reserved
+  default: '0'
+  access_(1): R/W

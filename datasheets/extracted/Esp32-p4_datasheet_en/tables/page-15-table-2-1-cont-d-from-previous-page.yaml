@@ -1,0 +1,751 @@
+source: Esp32-p4_datasheet_en.pdf
+page: 15
+title: Table 2-1 – cont’d from previous page
+header:
+- Pin
+- Pin
+- Pin
+- Pin Providing
+- 4 Pin Settings
+- ''
+- 1 Pin Function Sets
+- ''
+- ''
+rows:
+- - No.
+  - Name
+  - Type
+  - 2, 3 Power
+  - At Reset
+  - After Reset
+  - IO MUX
+  - LP IO MUX
+  - Analog
+- - '16'
+  - GPIO15
+  - IO
+  - VDD_LP
+  - –
+  - –
+  - IO MUX
+  - LP IO MUX
+  - Analog
+- - '17'
+  - GPIO16
+  - IO
+  - VDD_IO_0
+  - –
+  - –
+  - IO MUX
+  - –
+  - Analog
+- - '18'
+  - GPIO17
+  - IO
+  - VDD_IO_0
+  - –
+  - –
+  - IO MUX
+  - –
+  - Analog
+- - '19'
+  - GPIO18
+  - IO
+  - VDD_IO_0
+  - –
+  - –
+  - IO MUX
+  - –
+  - Analog
+- - '20'
+  - GPIO19
+  - IO
+  - VDD_IO_0
+  - –
+  - –
+  - IO MUX
+  - –
+  - Analog
+- - 21 PRELIMINARY
+  - VDD_IO_0 PRELIMINARY
+  - PowerPRELIMINARY
+  - – PRELIMINARY
+  - – PRELIMINARY
+  - – PRELIMINARY
+  - – PRELIMINARY
+  - – PRELIMINARY
+  - – PRELIMINARY
+- - PRELIMINARY22
+  - PRELIMINARYGPIO20
+  - PRELIMINARYIO
+  - PRELIMINARYVDD_IO_0
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARYIO MUX
+  - PRELIMINARY –
+  - PRELIMINARYAnalog
+- - PRELIMINARY23
+  - PRELIMINARYGPIO21
+  - PRELIMINARYIO
+  - PRELIMINARYVDD_IO_0
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARYIO MUX
+  - PRELIMINARY –
+  - PRELIMINARYAnalog
+- - PRELIMINARY24
+  - PRELIMINARYGPIO22
+  - PRELIMINARYIO
+  - PRELIMINARYVDD_IO_0
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARYIO MUX
+  - PRELIMINARY –
+  - PRELIMINARYAnalog
+- - PRELIMINARY25
+  - PRELIMINARYGPIO23
+  - PRELIMINARYIO
+  - PRELIMINARYVDD_IO_0
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARYIO MUX
+  - PRELIMINARY –
+  - PRELIMINARYAnalog
+- - PRELIMINARY26
+  - PRELIMINARYVDD_HP_0
+  - PRELIMINARYPower
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY27
+  - PRELIMINARYFLASH_CS
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_FLASHIO
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY28
+  - PRELIMINARYFLASH_Q
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_FLASHIO
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY29
+  - PRELIMINARYFLASH_WP
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_FLASHIO
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY30
+  - PRELIMINARYVDD_FLASHIO
+  - PRELIMINARYPower
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY31
+  - PRELIMINARYFLASH_HOLD
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_FLASHIO
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY32
+  - PRELIMINARYFLASH_CK
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_FLASHIO
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY33
+  - PRELIMINARYFLASH_D
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_FLASHIO
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY34
+  - PRELIMINARYDSI_REXT
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY35
+  - PRELIMINARYDSI_DATAP1
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY36
+  - PRELIMINARYDSI_DATAN1
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY37
+  - PRELIMINARYDSI_CLKN
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY38
+  - PRELIMINARYDSI_CLKP
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY39
+  - PRELIMINARYDSI_DATAP0
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY40
+  - PRELIMINARYDSI_DATAN0
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY41
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARYPower
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY42
+  - PRELIMINARYCSI_DATAN0
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY43
+  - PRELIMINARYCSI_DATAP0
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY44
+  - PRELIMINARYCSI_CLKP
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY45
+  - PRELIMINARYCSI_CLKN
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY46
+  - PRELIMINARYCSI_DATAN1
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY47
+  - PRELIMINARYCSI_DATAP1
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY48
+  - PRELIMINARYCSI_REXT
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY49
+  - PRELIMINARYUSB_DM
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_USBPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY50
+  - PRELIMINARYUSB_DP
+  - PRELIMINARYDedicated
+  - PRELIMINARYVDD_USBPHY
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY51
+  - PRELIMINARYVDD_USBPHY
+  - PRELIMINARYPower
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY52
+  - PRELIMINARYGPIO24
+  - PRELIMINARYIO
+  - PRELIMINARYVDD_IO_4
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARYIO MUX
+  - PRELIMINARY –
+  - PRELIMINARYAnalog
+- - PRELIMINARY53
+  - PRELIMINARYGPIO25
+  - PRELIMINARYIO
+  - PRELIMINARYVDD_IO_4
+  - PRELIMINARY –
+  - PRELIMINARYUSB_PU
+  - PRELIMINARYIO MUX
+  - PRELIMINARY –
+  - PRELIMINARYAnalog
+- - PRELIMINARY54
+  - PRELIMINARYNC
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARY –
+- - PRELIMINARY55
+  - PRELIMINARYGPIO26
+  - PRELIMINARYIO
+  - PRELIMINARYVDD_IO_4
+  - PRELIMINARY –
+  - PRELIMINARY –
+  - PRELIMINARYIO MUX
+  - PRELIMINARY –
+  - PRELIMINARYAnalog
+- - '56'
+  - GPIO27
+  - IO
+  - VDD_IO_4
+  - –
+  - –
+  - IO MUX
+  - –
+  - Analog
+- - '57'
+  - GPIO28
+  - IO
+  - VDD_IO_4
+  - –
+  - –
+  - IO MUX
+  - –
+  - –
+- - '58'
+  - GPIO29
+  - IO
+  - VDD_IO_4
+  - –
+  - –
+  - IO MUX
+  - –
+  - –
+- - '59'
+  - VDD_PSRAM_0
+  - Power
+  - –
+  - –
+  - –
+  - –
+  - –
+  - –
+- - '60'
+  - GPIO30
+  - IO
+  - VDD_IO_4
+  - –
+  - –
+  - IO MUX
+  - –
+  - –
+records:
+- pin: Type
+  pin_providing: 2, 3 Power
+  4_pin_settings: At Reset
+  col_5: After Reset
+  1_pin_function_sets: IO MUX
+  col_7: LP IO MUX
+  col_8: Analog
+- pin: IO
+  pin_providing: VDD_LP
+  4_pin_settings: –
+  col_5: –
+  1_pin_function_sets: IO MUX
+  col_7: LP IO MUX
+  col_8: Analog
+- pin: IO
+  pin_providing: VDD_IO_0
+  4_pin_settings: –
+  col_5: –
+  1_pin_function_sets: IO MUX
+  col_7: –
+  col_8: Analog
+- pin: IO
+  pin_providing: VDD_IO_0
+  4_pin_settings: –
+  col_5: –
+  1_pin_function_sets: IO MUX
+  col_7: –
+  col_8: Analog
+- pin: IO
+  pin_providing: VDD_IO_0
+  4_pin_settings: –
+  col_5: –
+  1_pin_function_sets: IO MUX
+  col_7: –
+  col_8: Analog
+- pin: IO
+  pin_providing: VDD_IO_0
+  4_pin_settings: –
+  col_5: –
+  1_pin_function_sets: IO MUX
+  col_7: –
+  col_8: Analog
+- pin: PowerPRELIMINARY
+  pin_providing: – PRELIMINARY
+  4_pin_settings: – PRELIMINARY
+  col_5: – PRELIMINARY
+  1_pin_function_sets: – PRELIMINARY
+  col_7: – PRELIMINARY
+  col_8: – PRELIMINARY
+- pin: PRELIMINARYIO
+  pin_providing: PRELIMINARYVDD_IO_0
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARYIO MUX
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARYAnalog
+- pin: PRELIMINARYIO
+  pin_providing: PRELIMINARYVDD_IO_0
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARYIO MUX
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARYAnalog
+- pin: PRELIMINARYIO
+  pin_providing: PRELIMINARYVDD_IO_0
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARYIO MUX
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARYAnalog
+- pin: PRELIMINARYIO
+  pin_providing: PRELIMINARYVDD_IO_0
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARYIO MUX
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARYAnalog
+- pin: PRELIMINARYPower
+  pin_providing: PRELIMINARY –
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_FLASHIO
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_FLASHIO
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_FLASHIO
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYPower
+  pin_providing: PRELIMINARY –
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_FLASHIO
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_FLASHIO
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_FLASHIO
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYPower
+  pin_providing: PRELIMINARY –
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_MIPI_DPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_USBPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYDedicated
+  pin_providing: PRELIMINARYVDD_USBPHY
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYPower
+  pin_providing: PRELIMINARY –
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYIO
+  pin_providing: PRELIMINARYVDD_IO_4
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARYIO MUX
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARYAnalog
+- pin: PRELIMINARYIO
+  pin_providing: PRELIMINARYVDD_IO_4
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARYUSB_PU
+  1_pin_function_sets: PRELIMINARYIO MUX
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARYAnalog
+- pin: PRELIMINARY –
+  pin_providing: PRELIMINARY –
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARY –
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARY –
+- pin: PRELIMINARYIO
+  pin_providing: PRELIMINARYVDD_IO_4
+  4_pin_settings: PRELIMINARY –
+  col_5: PRELIMINARY –
+  1_pin_function_sets: PRELIMINARYIO MUX
+  col_7: PRELIMINARY –
+  col_8: PRELIMINARYAnalog
+- pin: IO
+  pin_providing: VDD_IO_4
+  4_pin_settings: –
+  col_5: –
+  1_pin_function_sets: IO MUX
+  col_7: –
+  col_8: Analog
+- pin: IO
+  pin_providing: VDD_IO_4
+  4_pin_settings: –
+  col_5: –
+  1_pin_function_sets: IO MUX
+  col_7: –
+  col_8: –
+- pin: IO
+  pin_providing: VDD_IO_4
+  4_pin_settings: –
+  col_5: –
+  1_pin_function_sets: IO MUX
+  col_7: –
+  col_8: –
+- pin: Power
+  pin_providing: –
+  4_pin_settings: –
+  col_5: –
+  1_pin_function_sets: –
+  col_7: –
+  col_8: –
+- pin: IO
+  pin_providing: VDD_IO_4
+  4_pin_settings: –
+  col_5: –
+  1_pin_function_sets: IO MUX
+  col_7: –
+  col_8: –

@@ -1,0 +1,220 @@
+source: S14B-PH-K-S_LF_SN.pdf
+page: 3
+title: Low insertion force type〉
+header:
+- Circuits
+- Model No.
+- ''
+- Dimensions (mm)
+- ''
+- Q'ty / box
+- ''
+rows:
+- - ''
+  - Top entry type
+  - Side entry type
+  - A
+  - B
+  - Top entry typeSide entry type
+  - Side entry type
+- - '2'
+  - B2B-PH-KL
+  - S2B-PH-KL
+  - '2.0'
+  - '5.9'
+  - 1,000
+  - 1,000
+- - '3'
+  - B3B-PH-KL
+  - S3B-PH-KL
+  - '4.0'
+  - '7.9'
+  - 1,000
+  - 1,000
+- - '4'
+  - B4B-PH-KLB5B-PH-KL
+  - S4B-PH-KLS5B-PH-KL
+  - '6.0'
+  - '9.9'
+  - 1,000
+  - '500'
+- - '5'
+  - B5B-PH-KLB6B-PH-KL
+  - S5B-PH-KLS6B-PH-KL
+  - '8.0'
+  - '11.9'
+  - 1,000
+  - '500'
+- - '6'
+  - B6B-PH-KL
+  - S6B-PH-KL
+  - '10.0'
+  - '13.9'
+  - 1,000
+  - '500'
+- - '7'
+  - B7B-PH-KL
+  - S7B-PH-KL
+  - '12.0'
+  - '15.9'
+  - '500'
+  - '500'
+- - 8 9 10
+  - B8B-PH-KLB9B-PH-KL B10B-PH-KL
+  - S8B-PH-KLS9B-PH-KL S10B-PH-KL
+  - 14.0 16.0 18.0
+  - 17.9 19.9 21.9
+  - 500 500 500
+  - 250 250 250
+- - 10 11 12
+  - B10B-PH-KLB11B-PH-KL B12B-PH-KL
+  - S10B-PH-KLS11B-PH-KL S12B-PH-KL
+  - 18.0 20.0 22.0
+  - 21.9 23.9 25.9
+  - 500 500 400
+  - 250 250 250
+- - 12 13
+  - B12B-PH-KLB13B-PH-KL
+  - S12B-PH-KLS13B-PH-KL
+  - 22.0 24.0
+  - 25.9 27.9
+  - 400 250
+  - 250 250
+- - 13 14
+  - B13B-PH-KLB14B-PH-KL
+  - S13B-PH-KLS14B-PH-KL
+  - 24.0 26.0
+  - 27.9 29.9
+  - 250 250
+  - 250 200
+- - '15'
+  - B15B-PH-KL
+  - S15B-PH-KL
+  - '28.0'
+  - '31.9'
+  - '250'
+  - '200'
+- - '16'
+  - B16B-PH-KL
+  - S16B-PH-KL
+  - '30.0'
+  - '33.9'
+  - '250'
+  - '200'
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Material and Finish
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - 'Post: Copper alloy, copper-undercoated, tin-plated (reflow treatment) Wafer:
+    PA 66, UL94V-0, grayRoHS complianceThis product displays (LF)(SN) on a label.'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- model_no: Top entry type
+  col_2: Side entry type
+  dimensions_(mm): A
+  col_4: B
+  q'ty_/_box: Top entry typeSide entry type
+  col_6: Side entry type
+- circuits: '2'
+  model_no: B2B-PH-KL
+  col_2: S2B-PH-KL
+  dimensions_(mm): '2.0'
+  col_4: '5.9'
+  q'ty_/_box: 1,000
+  col_6: 1,000
+- circuits: '3'
+  model_no: B3B-PH-KL
+  col_2: S3B-PH-KL
+  dimensions_(mm): '4.0'
+  col_4: '7.9'
+  q'ty_/_box: 1,000
+  col_6: 1,000
+- circuits: '4'
+  model_no: B4B-PH-KLB5B-PH-KL
+  col_2: S4B-PH-KLS5B-PH-KL
+  dimensions_(mm): '6.0'
+  col_4: '9.9'
+  q'ty_/_box: 1,000
+  col_6: '500'
+- circuits: '5'
+  model_no: B5B-PH-KLB6B-PH-KL
+  col_2: S5B-PH-KLS6B-PH-KL
+  dimensions_(mm): '8.0'
+  col_4: '11.9'
+  q'ty_/_box: 1,000
+  col_6: '500'
+- circuits: '6'
+  model_no: B6B-PH-KL
+  col_2: S6B-PH-KL
+  dimensions_(mm): '10.0'
+  col_4: '13.9'
+  q'ty_/_box: 1,000
+  col_6: '500'
+- circuits: '7'
+  model_no: B7B-PH-KL
+  col_2: S7B-PH-KL
+  dimensions_(mm): '12.0'
+  col_4: '15.9'
+  q'ty_/_box: '500'
+  col_6: '500'
+- circuits: 8 9 10
+  model_no: B8B-PH-KLB9B-PH-KL B10B-PH-KL
+  col_2: S8B-PH-KLS9B-PH-KL S10B-PH-KL
+  dimensions_(mm): 14.0 16.0 18.0
+  col_4: 17.9 19.9 21.9
+  q'ty_/_box: 500 500 500
+  col_6: 250 250 250
+- circuits: 10 11 12
+  model_no: B10B-PH-KLB11B-PH-KL B12B-PH-KL
+  col_2: S10B-PH-KLS11B-PH-KL S12B-PH-KL
+  dimensions_(mm): 18.0 20.0 22.0
+  col_4: 21.9 23.9 25.9
+  q'ty_/_box: 500 500 400
+  col_6: 250 250 250
+- circuits: 12 13
+  model_no: B12B-PH-KLB13B-PH-KL
+  col_2: S12B-PH-KLS13B-PH-KL
+  dimensions_(mm): 22.0 24.0
+  col_4: 25.9 27.9
+  q'ty_/_box: 400 250
+  col_6: 250 250
+- circuits: 13 14
+  model_no: B13B-PH-KLB14B-PH-KL
+  col_2: S13B-PH-KLS14B-PH-KL
+  dimensions_(mm): 24.0 26.0
+  col_4: 27.9 29.9
+  q'ty_/_box: 250 250
+  col_6: 250 200
+- circuits: '15'
+  model_no: B15B-PH-KL
+  col_2: S15B-PH-KL
+  dimensions_(mm): '28.0'
+  col_4: '31.9'
+  q'ty_/_box: '250'
+  col_6: '200'
+- circuits: '16'
+  model_no: B16B-PH-KL
+  col_2: S16B-PH-KL
+  dimensions_(mm): '30.0'
+  col_4: '33.9'
+  q'ty_/_box: '250'
+  col_6: '200'
+- circuits: Material and Finish
+- circuits: 'Post: Copper alloy, copper-undercoated, tin-plated (reflow treatment)
+    Wafer: PA 66, UL94V-0, grayRoHS complianceThis product displays (LF)(SN) on a
+    label.'

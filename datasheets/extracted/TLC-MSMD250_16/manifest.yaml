@@ -1,0 +1,37 @@
+source: TLC-MSMD250_16.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/TLC-MSMD250_16.pdf
+sha256: 8729a95a7adfb8e6c9215f215cd41ea3262b27beeb56ecf5a31b119f45728020
+extractedAt: '2026-12-21T04:22:09.368851+00:00'
+pageCount: 4
+imageCount: 13
+tableCount: 3
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 1048
+- page: 2
+  file: pages/page-02.md
+  chars: 578
+- page: 3
+  file: pages/page-03.md
+  chars: 852
+- page: 4
+  file: pages/page-04.md
+  chars: 841
+tables:
+- page: 1
+  title: 电气特性
+  file: tables/page-01-table-1.yaml
+  rowCount: 26
+- page: 2
+  title: Manufacturer's TrademarkPart IdentificationD
+  file: tables/page-02-manufacturer-s-trademarkpart-identificationd.yaml
+  rowCount: 26
+- page: 3
+  title: '环境温度与工作电流关系特性曲线:'
+  file: tables/page-03-table-1.yaml
+  rowCount: 26
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

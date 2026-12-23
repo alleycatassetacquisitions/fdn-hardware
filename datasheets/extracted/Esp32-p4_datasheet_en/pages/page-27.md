@@ -1,0 +1,16 @@
+Table 2-9 – cont’d from previous page 
+
+|Pin<br>No.|Dedicated<br>Function <sup>1</sup><br>Interface Pin<br>F0<br>Type|
+|---|---|
+|40|DSI_DATAN0<br>MIPI DSI PHY DATAN0<br>I/O/T|
+|42|CSI_DATAN0<br>MIPI CSI PHY DATAN0<br>I/O/T|
+|43|CSI_DATAP0<br>MIPI CSI PHY DATAP0<br>I/O/T|
+|44|CSI_CLKP<br>MIPI CSI PHY CLKP<br>I/O/T|
+|45|CSI_CLKN<br>MIPI CSI PHY CLKN<br>I/O/T|
+|46|CSI_DATAN1<br>MIPI CSI PHY DATAN1<br>I/O/T|
+|47|CSI_DATAP1<br>MIPI CSI PHY DATAP1<br>I/O/T|
+|48|CSI_REXT<br>MIPI CSI PHY 4.02 kΩ EXTERNAL RESISTOR<br>I/O/T|
+|49|USB_DM<br>USB2 OTG PHY DM<br>I/O/T|
+|50|USB_DP<br>USB2 OTG PHY DP<br>I/O/T|
+|P|RELIMINAR|
+

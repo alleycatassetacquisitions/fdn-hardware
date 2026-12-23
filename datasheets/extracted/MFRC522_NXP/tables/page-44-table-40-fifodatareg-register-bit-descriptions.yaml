@@ -1,0 +1,18 @@
+source: MFRC522_NXP.pdf
+page: 44
+title: Table 40.FIFODataReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 0
+  - FIFOData[7:0]
+  - data input and output port for the internal 64-byte FIFO bufferFIFO buffer acts
+    as parallel in/parallel out converter for all serial data stream inputs and outputs
+records:
+- bit: 7 to 0
+  symbol: FIFOData[7:0]
+  description: data input and output port for the internal 64-byte FIFO bufferFIFO
+    buffer acts as parallel in/parallel out converter for all serial data stream inputs
+    and outputs

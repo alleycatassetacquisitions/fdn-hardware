@@ -1,0 +1,17 @@
+source: MFRC522_NXP.pdf
+page: 66
+title: Table 128. TestBusReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 0
+  - TestBus[7:0]
+  - shows the status of the internal test busthe test bus is selected using the TestSel2Reg
+    register; see Section 16.1 on page 82
+records:
+- bit: 7 to 0
+  symbol: TestBus[7:0]
+  description: shows the status of the internal test busthe test bus is selected using
+    the TestSel2Reg register; see Section 16.1 on page 82

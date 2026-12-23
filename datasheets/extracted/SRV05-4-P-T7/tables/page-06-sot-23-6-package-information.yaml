@@ -1,0 +1,137 @@
+source: SRV05-4-P-T7.pdf
+page: 6
+title: SOT-23-6 PACKAGE INFORMATION
+header:
+- OUTLINE DIMENSIONS
+- ''
+- ''
+- ''
+- ''
+rows:
+- - DIM
+  - MILLIMETERS
+  - ''
+  - INCHES
+  - ''
+- - ''
+  - MIN
+  - MAX
+  - MIN
+  - MAX
+- - A
+  - '2.80'
+  - '3.05'
+  - '0.110'
+  - '0.120'
+- - B
+  - '1.50'
+  - '1.75'
+  - '0.059'
+  - '0.070'
+- - C
+  - '0.90'
+  - '1.30'
+  - '0.036'
+  - '0.051'
+- - D
+  - '0.30'
+  - '0.40'
+  - '0.012'
+  - '0.016'
+- - E
+  - '0.85'
+  - '1.05'
+  - '0.033'
+  - '0.040'
+- - G
+  - '0.90'
+  - '1.45'
+  - '0.036'
+  - '0.057'
+- - J
+  - '0.09'
+  - '0.20'
+  - '0.003'
+  - '0.008'
+- - K
+  - '2.60'
+  - '3.00'
+  - '0.102'
+  - '0.118'
+- - L
+  - '0.0'
+  - '0.15'
+  - '0.0'
+  - '0.006'
+- - M
+  - '0.30'
+  - '0.60'
+  - '0.012'
+  - '0.024'
+- - 'NOTES1. Conrolling dimension: inches. 2. Dimensioning and olerances per ANSI
+    Y14.5M, 1985. 3. Dimensions are exclusive of mold ash and meal burrs.'
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- outline_dimensions: DIM
+  col_1: MILLIMETERS
+  col_3: INCHES
+  col_2: MAX
+  col_1_2: MIN
+  col_3_2: MIN
+  col_4_2: MAX
+- outline_dimensions: A
+  col_1: '2.80'
+  col_2: '3.05'
+  col_3: '0.110'
+  col_4: '0.120'
+- outline_dimensions: B
+  col_1: '1.50'
+  col_2: '1.75'
+  col_3: '0.059'
+  col_4: '0.070'
+- outline_dimensions: C
+  col_1: '0.90'
+  col_2: '1.30'
+  col_3: '0.036'
+  col_4: '0.051'
+- outline_dimensions: D
+  col_1: '0.30'
+  col_2: '0.40'
+  col_3: '0.012'
+  col_4: '0.016'
+- outline_dimensions: E
+  col_1: '0.85'
+  col_2: '1.05'
+  col_3: '0.033'
+  col_4: '0.040'
+- outline_dimensions: G
+  col_1: '0.90'
+  col_2: '1.45'
+  col_3: '0.036'
+  col_4: '0.057'
+- outline_dimensions: J
+  col_1: '0.09'
+  col_2: '0.20'
+  col_3: '0.003'
+  col_4: '0.008'
+- outline_dimensions: K
+  col_1: '2.60'
+  col_2: '3.00'
+  col_3: '0.102'
+  col_4: '0.118'
+- outline_dimensions: L
+  col_1: '0.0'
+  col_2: '0.15'
+  col_3: '0.0'
+  col_4: '0.006'
+- outline_dimensions: M
+  col_1: '0.30'
+  col_2: '0.60'
+  col_3: '0.012'
+  col_4: '0.024'
+- outline_dimensions: 'NOTES1. Conrolling dimension: inches. 2. Dimensioning and
+    olerances per ANSI Y14.5M, 1985. 3. Dimensions are exclusive of mold ash and
+    meal burrs.'

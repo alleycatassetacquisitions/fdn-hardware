@@ -1,0 +1,31 @@
+source: MFRC522_NXP.pdf
+page: 45
+title: Table 44.WaterLevelReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 6
+  - reserved
+  - reserved for future use
+- - 5 to 0
+  - WaterLevel [5:0]
+  - 'defines a warning level to indicate a FIFO buffer overflow or underflow: Status1Reg
+    register’s HiAlert bit is set to logic 1 if the remaining number of bytes in the
+    FIFO buffer space is equal to, or less than the defined number of WaterLevel bytesStatus1Reg
+    register’s LoAlert bit is set to logic 1 if equal to, or less than the WaterLevel
+    bytes in the FIFO bufferRemark: to calculate values for HiAlert and LoAlert see
+    Section 9.3.1.8 on page 42.'
+records:
+- bit: 7 to 6
+  symbol: reserved
+  description: reserved for future use
+- bit: 5 to 0
+  symbol: WaterLevel [5:0]
+  description: 'defines a warning level to indicate a FIFO buffer overflow or underflow:
+    Status1Reg register’s HiAlert bit is set to logic 1 if the remaining number of
+    bytes in the FIFO buffer space is equal to, or less than the defined number of
+    WaterLevel bytesStatus1Reg register’s LoAlert bit is set to logic 1 if equal to,
+    or less than the WaterLevel bytes in the FIFO bufferRemark: to calculate values
+    for HiAlert and LoAlert see Section 9.3.1.8 on page 42.'

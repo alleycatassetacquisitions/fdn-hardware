@@ -1,0 +1,58 @@
+source: TPS62933.pdf
+page: 22
+title: conditions. VIN must remain present for the PG pin to stay low. Table 9-2.
+  PG Status
+header:
+- Device State
+- ''
+- PG Logic Status
+- ''
+rows:
+- - Device State
+  - ''
+  - High Impedance
+  - Low
+- - Enable (EN = High)
+  - V does not trigger VFBPGTH
+  - √
+  - ''
+- - ''
+  - V triggers VFBPGTH
+  - ''
+  - √
+- - Shutdown (EN = Low)
+  - ''
+  - ''
+  - √
+- - UVLO
+  - 2.5 V < V < VINUVLO
+  - ''
+  - √
+- - Thermal shutdown
+  - T > TJSD
+  - ''
+  - √
+- - Power supply removal
+  - V < 2.5 VIN
+  - √
+  - ''
+records:
+- device_state: Device State
+  pg_logic_status: High Impedance
+  col_3: Low
+- device_state: Enable (EN = High)
+  col_1: V does not trigger VFBPGTH
+  pg_logic_status: √
+- col_1: V triggers VFBPGTH
+  col_3: √
+- device_state: Shutdown (EN = Low)
+  col_3: √
+- device_state: UVLO
+  col_1: 2.5 V < V < VINUVLO
+  col_3: √
+- device_state: Thermal shutdown
+  col_1: T > TJSD
+  col_3: √
+- device_state: Power supply removal
+  col_1: V < 2.5 VIN
+  pg_logic_status: √

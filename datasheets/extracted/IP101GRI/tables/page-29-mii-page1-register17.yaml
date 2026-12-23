@@ -1,0 +1,60 @@
+source: IP101GRI.pdf
+page: 29
+title: MII page1 register17
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - PHY Spec. Control Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '1'
+  - 17[15:9]
+  - ''
+  - R/W
+  - Reserved
+  - '0'
+- - ''
+  - 17[8]
+  - ''
+  - R/W
+  - FORCE_LINK_10
+  - '0'
+- - ''
+  - 17[7]
+  - ''
+  - R/W
+  - FORCE_LINK_100
+  - '0'
+- - ''
+  - 17[6:0]
+  - ''
+  - R/W
+  - Reserved
+  - '0'
+records:
+- page: PHY Spec. Control Register
+- page: '1'
+  mii: 17[15:9]
+  rom_r/w: R/W
+  description: Reserved
+  default: '0'
+- mii: 17[8]
+  rom_r/w: R/W
+  description: FORCE_LINK_10
+  default: '0'
+- mii: 17[7]
+  rom_r/w: R/W
+  description: FORCE_LINK_100
+  default: '0'
+- mii: 17[6:0]
+  rom_r/w: R/W
+  description: Reserved
+  default: '0'

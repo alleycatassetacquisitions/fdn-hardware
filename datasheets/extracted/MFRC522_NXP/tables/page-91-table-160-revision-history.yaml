@@ -1,0 +1,149 @@
+source: MFRC522_NXP.pdf
+page: 91
+title: Table 160. Revision history
+header:
+- Document ID
+- Release date
+- Data sheet status
+- Change notice
+- Supersedes
+rows:
+- - MFRC522 v.3.9
+  - 20160427 •
+  - Product data sheet
+  - '-'
+  - MFRC522 v.3.8
+- - 'Modifications:'
+  - '• Section 1 “Introduction” and Section 2 “General description”: updated and NTAG
+    functionality added • Descriptive title updated'
+  - ''
+  - ''
+  - ''
+- - MFRC522 v.3.8
+  - 20140917 •
+  - Product data sheet
+  - '-'
+  - MFRC522 v.3.7
+- - 'Modifications:'
+  - '• Table 150 “Limiting values”: updated'
+  - ''
+  - ''
+  - ''
+- - MFRC522 v.3.7
+  - 20140326 •
+  - Product data sheet
+  - '-'
+  - MFRC522 v.3.6
+- - 'Modifications:'
+  - • Change of descriptive title • Section 23.4 “Licenses” removed
+  - ''
+  - ''
+  - ''
+- - MFRC522 v.3.6
+  - 20111214 •
+  - Product data sheet
+  - '-'
+  - MFRC522_35
+- - 'Modifications:'
+  - '• Section 1.1 “Differences between version 1.0 and 2.0” on page 1: added • Table
+    2 “Ordering information” on page 3: updated • Section 9.3.2.10 “DemodReg register”
+    on page 53: register updated and add reference to Timer unit • Section 8.5 “Timer
+    unit” on page 31: Pre Scaler Information for version 2.0 added • Section 9.3.4.8
+    “VersionReg register” on page 66: version information structured in chip information
+    and version information updated, including version 1.0 and 2.0 • Section 16.1
+    “Test signals” on page 82: selftest result including values for version 1.0 and
+    2.0'
+  - ''
+  - ''
+  - ''
+- - MFRC522_35
+  - 20100621 •
+  - Product data sheet
+  - ''
+  - MFRC522_34
+- - 'Modifications:'
+  - '• Section 9.3.2.10 “DemodReg register” on page 53: register updated • Section
+    9.3.3.10 “TModeReg and TPrescalerReg registers” on page 60: register updated •
+    Section 8.5 “Timer unit” on page 31: timer calculation updated • Section 9.3.4.8
+    “VersionReg register” on page 66: version B2h updated • Section 16.1 “Test signals”
+    on page 82: selftest result updated'
+  - ''
+  - ''
+  - ''
+- - MFRC522_34
+  - 20100305 •
+  - Product data sheet
+  - ''
+  - MFRC522_33
+- - 'Modifications:'
+  - '• Section 8.5 “Timer unit”: information added • Table 106 “TModeReg register
+    bit descriptions”: bit 7 updated • Table 154 “SPI timing characteristics”: row
+    added'
+  - ''
+  - ''
+  - ''
+- - MFRC522_33
+  - '20091026'
+  - Product data sheet
+  - '-'
+  - '112132'
+records:
+- document_id: MFRC522 v.3.9
+  release_date: 20160427 •
+  data_sheet_status: Product data sheet
+  change_notice: '-'
+  supersedes: MFRC522 v.3.8
+- document_id: 'Modifications:'
+  release_date: '• Section 1 “Introduction” and Section 2 “General description”: updated
+    and NTAG functionality added • Descriptive title updated'
+- document_id: MFRC522 v.3.8
+  release_date: 20140917 •
+  data_sheet_status: Product data sheet
+  change_notice: '-'
+  supersedes: MFRC522 v.3.7
+- document_id: 'Modifications:'
+  release_date: '• Table 150 “Limiting values”: updated'
+- document_id: MFRC522 v.3.7
+  release_date: 20140326 •
+  data_sheet_status: Product data sheet
+  change_notice: '-'
+  supersedes: MFRC522 v.3.6
+- document_id: 'Modifications:'
+  release_date: • Change of descriptive title • Section 23.4 “Licenses” removed
+- document_id: MFRC522 v.3.6
+  release_date: 20111214 •
+  data_sheet_status: Product data sheet
+  change_notice: '-'
+  supersedes: MFRC522_35
+- document_id: 'Modifications:'
+  release_date: '• Section 1.1 “Differences between version 1.0 and 2.0” on page 1:
+    added • Table 2 “Ordering information” on page 3: updated • Section 9.3.2.10 “DemodReg
+    register” on page 53: register updated and add reference to Timer unit • Section
+    8.5 “Timer unit” on page 31: Pre Scaler Information for version 2.0 added • Section
+    9.3.4.8 “VersionReg register” on page 66: version information structured in chip
+    information and version information updated, including version 1.0 and 2.0 • Section
+    16.1 “Test signals” on page 82: selftest result including values for version 1.0
+    and 2.0'
+- document_id: MFRC522_35
+  release_date: 20100621 •
+  data_sheet_status: Product data sheet
+  supersedes: MFRC522_34
+- document_id: 'Modifications:'
+  release_date: '• Section 9.3.2.10 “DemodReg register” on page 53: register updated
+    • Section 9.3.3.10 “TModeReg and TPrescalerReg registers” on page 60: register
+    updated • Section 8.5 “Timer unit” on page 31: timer calculation updated • Section
+    9.3.4.8 “VersionReg register” on page 66: version B2h updated • Section 16.1 “Test
+    signals” on page 82: selftest result updated'
+- document_id: MFRC522_34
+  release_date: 20100305 •
+  data_sheet_status: Product data sheet
+  supersedes: MFRC522_33
+- document_id: 'Modifications:'
+  release_date: '• Section 8.5 “Timer unit”: information added • Table 106 “TModeReg
+    register bit descriptions”: bit 7 updated • Table 154 “SPI timing characteristics”:
+    row added'
+- document_id: MFRC522_33
+  release_date: '20091026'
+  data_sheet_status: Product data sheet
+  change_notice: '-'
+  supersedes: '112132'

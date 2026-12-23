@@ -1,0 +1,56 @@
+source: SN74AHCT1G125DBVR.pdf
+page: 1
+title: resistor; the minimum value of the resistor is determined by the current-sinking
+  capability of the driver. ORDERING INFORMATION
+header:
+- TA
+- PACKAGE†
+- ''
+- ORDERABLEPART NUMBER
+- TOP-SIDEMARKING‡
+rows:
+- - −400° C to 85C to 85° CC † Package drawings, standard packing quantities, thermal
+    data, symbolization, and PCB design guidelines are
+  - Reel of 3000 SOT (SOT 23)SOT (SOT-23) − DBVDBVReel of 250
+  - Reel of 3000
+  - SN74AHCT1G125DBVR
+  - B25B25_
+- - ''
+  - ''
+  - Reel of 250
+  - SN74AHCT1G125DBVT
+  - ''
+- - ''
+  - Reel of 3000 SOT (SCSOT (SC-70) − DCK 70)DCKReel of 250
+  - Reel of 3000
+  - SN74AHCT1G125DCKR
+  - BMBM_
+- - ''
+  - ''
+  - Reel of 250
+  - SN74AHCT1G125DCKT
+  - ''
+- - ''
+  - SOT (SOT-553) − DRLReel of 4000 † Package drawings, standard packing quantities,
+    thermal data, symbolization, and PCB design guidelines are
+  - Reel of 4000 † Package drawings, standard packing quantities, thermal data, symbolization,
+    and PCB design guidelines are
+  - SN74AHCT1G125DRLR † Package drawings, standard packing quantities, thermal data,
+    symbolization, and PCB design guidelines are
+  - BM_ † Package drawings, standard packing quantities, thermal data, symbolization,
+    and PCB design guidelines are
+records:
+- ta: −400° C to 85C to 85° CC † Package drawings, standard packing quantities, thermal
+    data, symbolization, and PCB design guidelines are
+  package†: Reel of 3000 SOT (SOT 23)SOT (SOT-23) − DBVDBVReel of 250
+  col_2: Reel of 3000; Reel of 250; Reel of 3000; Reel of 250; Reel of 4000 † Package
+    drawings, standard packing quantities, thermal data, symbolization, and PCB design
+    guidelines are
+  orderablepart_number: SN74AHCT1G125DBVR
+  top-sidemarking‡: B25B25_
+  orderablepart_number_2: SN74AHCT1G125DRLR † Package drawings, standard packing quantities,
+    thermal data, symbolization, and PCB design guidelines are
+  package†_2: SOT (SOT-553) − DRLReel of 4000 † Package drawings, standard packing
+    quantities, thermal data, symbolization, and PCB design guidelines are
+  top-sidemarking‡_2: BM_ † Package drawings, standard packing quantities, thermal
+    data, symbolization, and PCB design guidelines are

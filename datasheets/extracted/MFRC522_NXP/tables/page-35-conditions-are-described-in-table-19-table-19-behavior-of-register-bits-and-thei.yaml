@@ -1,0 +1,66 @@
+source: MFRC522_NXP.pdf
+page: 35
+title: conditions are described in Table 19. Table 19.Behavior of register bits and
+  their designation
+header:
+- Abbreviation
+- Behavior
+- Description
+rows:
+- - R/W
+  - read and write
+  - These bits can be written and read by the microcontroller. Since they are used
+    only for control purposes, their content is not influenced by internal state machines,
+    for example the ComIEnReg register can be written and read by the microcontroller.
+    It will also be read by internal state machines but never changed by them.
+- - D
+  - dynamic
+  - These bits can be written and read by the microcontroller. Nevertheless, they
+    can also be written automatically by internal state machines, for example the
+    CommandReg register changes its value automatically after the execution of the
+    command.
+- - R
+  - read only
+  - These register bits hold values which are determined by internal states only,
+    for example the CRCReady bit cannot be written externally but shows internal states.
+- - W
+  - write only
+  - Reading these register bits always returns zero.
+- - reserved
+  - '-'
+  - These registers are reserved for future use and must not be changed. In case of
+    a write access, it is recommended to always write the value “0”.
+- - RFT
+  - '-'
+  - These register bits are reserved for future use or are for production tests and
+    must not be changed.
+records:
+- abbreviation: R/W
+  behavior: read and write
+  description: These bits can be written and read by the microcontroller. Since they
+    are used only for control purposes, their content is not influenced by internal
+    state machines, for example the ComIEnReg register can be written and read by
+    the microcontroller. It will also be read by internal state machines but never
+    changed by them.
+- abbreviation: D
+  behavior: dynamic
+  description: These bits can be written and read by the microcontroller. Nevertheless,
+    they can also be written automatically by internal state machines, for example
+    the CommandReg register changes its value automatically after the execution of
+    the command.
+- abbreviation: R
+  behavior: read only
+  description: These register bits hold values which are determined by internal states
+    only, for example the CRCReady bit cannot be written externally but shows internal
+    states.
+- abbreviation: W
+  behavior: write only
+  description: Reading these register bits always returns zero.
+- abbreviation: reserved
+  behavior: '-'
+  description: These registers are reserved for future use and must not be changed.
+    In case of a write access, it is recommended to always write the value “0”.
+- abbreviation: RFT
+  behavior: '-'
+  description: These register bits are reserved for future use or are for production
+    tests and must not be changed.

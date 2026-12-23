@@ -1,0 +1,87 @@
+source: B2P-VH_LF_SN.pdf
+page: 3
+title: O…orange Y…yellow PK…pink H…gray
+header:
+- Circuits
+- Model No.
+- ''
+- Dimensions (mm)
+- ''
+- Q'ty/box
+- ''
+rows:
+- - ''
+  - Top entrytype ofPBT
+  - Side entrytype withPCB stabilizer
+  - A
+  - B
+  - Top entrytype
+  - Side entrytype
+- - ''
+  - B2P-VH-BB3P-VH-B B4P-VH-B
+  - S2P-VHS3P-VH S4P-VH
+  - 3.96 7.92 11.88
+  - 7.86 11.82 15.78
+  - 1,000 1,000 500
+  - ''
+- - ''
+  - B4P-VH-BB5P-VH-B
+  - S4P-VH S5P-VH
+  - 11.88 15.84
+  - 15.78 19.74
+  - 500 500
+  - ''
+- - ''
+  - B6P-VH-B
+  - S6P-VH
+  - '19.80'
+  - '23.70'
+  - '250'
+  - ''
+- - ''
+  - B7P-VH-B
+  - S7P-VH
+  - '23.76'
+  - '27.66'
+  - '250'
+  - ''
+- - ''
+  - B8P-VH-B
+  - ―
+  - '27.72'
+  - '31.62'
+  - '200'
+  - ''
+- - ''
+  - B9P-VH-B
+  - ―
+  - '31.68'
+  - '35.58'
+  - '200'
+  - ''
+- - ''
+  - B10P-VH-B
+  - ―
+  - '35.64'
+  - '39.54'
+  - '200'
+  - ''
+- - ''
+  - B11P-VH-B
+  - ―
+  - '39.60'
+  - '43.50'
+  - '200'
+  - ''
+records:
+- model_no: Top entrytype ofPBT
+  col_2: Side entrytype withPCB stabilizer; S2P-VHS3P-VH S4P-VH; S4P-VH S5P-VH; S6P-VH;
+    S7P-VH; ―; ―; ―; ―
+  dimensions_(mm): A
+  col_4: B
+  q'ty/box: Top entrytype
+  col_6: Side entrytype
+  model_no_2: B11P-VH-B
+  dimensions_(mm)_2: '39.60'
+  col_4_2: '43.50'
+  q'ty/box_2: '200'

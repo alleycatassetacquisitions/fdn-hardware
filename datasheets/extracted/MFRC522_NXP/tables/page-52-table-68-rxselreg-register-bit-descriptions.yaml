@@ -1,0 +1,54 @@
+source: MFRC522_NXP.pdf
+page: 52
+title: Table 68.RxSelReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - 7 to 6
+  - UARTSel [1:0]
+  - '00'
+  - selects the input of the contactless UARTconstant LOW
+- - ''
+  - ''
+  - '01'
+  - Manchester with subcarrier from pin MFIN
+- - ''
+  - ''
+  - '10'
+  - modulated signal from the internal analog module, default
+- - ''
+  - ''
+  - '11'
+  - NRZ coding without subcarrier from pin MFIN which is only valid for transfer speeds
+    above 106 kBd
+- - 5 to 0
+  - RxWait [5:0]
+  - '-'
+  - after data transmission the activation of the receiver is delayed for RxWait bit-clocks,
+    during this ‘frame guard time’ any signal on pin RX is ignoredthis parameter is
+    ignored by the Receive commandall other commands, such as Transceive, MFAuthent
+    use this parameterthe counter starts immediately after the external RF field is
+    switched on
+records:
+- bit: 7 to 6
+  symbol: UARTSel [1:0]
+  value: '00'
+  description: selects the input of the contactless UARTconstant LOW
+- value: '01'
+  description: Manchester with subcarrier from pin MFIN
+- value: '10'
+  description: modulated signal from the internal analog module, default
+- value: '11'
+  description: NRZ coding without subcarrier from pin MFIN which is only valid for
+    transfer speeds above 106 kBd
+- bit: 5 to 0
+  symbol: RxWait [5:0]
+  value: '-'
+  description: after data transmission the activation of the receiver is delayed for
+    RxWait bit-clocks, during this ‘frame guard time’ any signal on pin RX is ignoredthis
+    parameter is ignored by the Receive commandall other commands, such as Transceive,
+    MFAuthent use this parameterthe counter starts immediately after the external
+    RF field is switched on

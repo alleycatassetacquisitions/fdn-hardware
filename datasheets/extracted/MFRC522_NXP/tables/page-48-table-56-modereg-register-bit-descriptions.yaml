@@ -1,0 +1,110 @@
+source: MFRC522_NXP.pdf
+page: 48
+title: Table 56.ModeReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - MSBFirst
+  - '1'
+  - 'CRC coprocessor calculates the CRC with MSB firstin the CRCResultReg register
+    the values for the CRCResultMSB[7:0] bits and the CRCResultLSB[7:0] bits are bit
+    reversedRemark: during RF communication this bit is ignored'
+- - '6'
+  - reserved
+  - '-'
+  - reserved for future use
+- - '5'
+  - TxWaitRF
+  - '1'
+  - transmitter can only be started if an RF field is generated
+- - '4'
+  - reserved
+  - '-'
+  - reserved for future use
+- - '3'
+  - PolMFin
+  - ''
+  - 'defines the polarity of pin MFINRemark: the internal envelope signal is encoded
+    active LOW, changing this bit generates a MFinActIRq event'
+- - ''
+  - ''
+  - '1'
+  - polarity of pin MFIN is active HIGH
+- - ''
+  - ''
+  - '0'
+  - polarity of pin MFIN is active LOW
+- - '2'
+  - reserved
+  - '-'
+  - reserved for future use
+- - 1 to 0
+  - CRCPreset [1:0]
+  - ''
+  - 'defines the preset value for the CRC coprocessor for the CalcCRC commandRemark:
+    during any communication, the preset values are selected automatically according
+    to the definition of bits in the RxModeReg and TxModeReg registers'
+- - ''
+  - ''
+  - '00'
+  - 0000h
+- - ''
+  - ''
+  - '01'
+  - 6363h
+- - ''
+  - ''
+  - '10'
+  - A671h
+- - ''
+  - ''
+  - '11'
+  - FFFFh
+records:
+- bit: '7'
+  symbol: MSBFirst
+  value: '1'
+  description: 'CRC coprocessor calculates the CRC with MSB firstin the CRCResultReg
+    register the values for the CRCResultMSB[7:0] bits and the CRCResultLSB[7:0] bits
+    are bit reversedRemark: during RF communication this bit is ignored'
+- bit: '6'
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: '5'
+  symbol: TxWaitRF
+  value: '1'
+  description: transmitter can only be started if an RF field is generated
+- bit: '4'
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: '3'
+  symbol: PolMFin
+  description: 'defines the polarity of pin MFINRemark: the internal envelope signal
+    is encoded active LOW, changing this bit generates a MFinActIRq event'
+- value: '1'
+  description: polarity of pin MFIN is active HIGH
+- value: '0'
+  description: polarity of pin MFIN is active LOW
+- bit: '2'
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: 1 to 0
+  symbol: CRCPreset [1:0]
+  description: 'defines the preset value for the CRC coprocessor for the CalcCRC commandRemark:
+    during any communication, the preset values are selected automatically according
+    to the definition of bits in the RxModeReg and TxModeReg registers'
+- value: '00'
+  description: 0000h
+- value: '01'
+  description: 6363h
+- value: '10'
+  description: A671h
+- value: '11'
+  description: FFFFh

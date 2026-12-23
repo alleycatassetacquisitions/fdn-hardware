@@ -1,0 +1,52 @@
+source: MFRC522_NXP.pdf
+page: 64
+title: Table 122. TestSel2Reg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - TstBusFlip
+  - '1'
+  - 'test bus is mapped to the parallel port in the following order: TstBusBit4,TstBusBit3,
+    TstBusBit2, TstBusBit6, TstBusBit5, TstBusBit0; see Section 16.1 on page 82'
+- - '6'
+  - PRBS9
+  - '-'
+  - 'starts and enables the PRBS9 sequence according to ITU-TO150 Remark: all relevant
+    registers to transmit data must be configured before entering PRBS9 modethe data
+    transmission of the defined sequence is started by the Transmit command'
+- - '5'
+  - PRBS15
+  - '-'
+  - 'starts and enables the PRBS15 sequence according to ITU-TO150 Remark: all relevant
+    registers to transmit data must be configured before entering PRBS15 modethe data
+    transmission of the defined sequence is started by the Transmit command'
+- - 4 to 0
+  - TestBusSel[4:0]
+  - '-'
+  - selects the test bus; see Section 16.1 “Test signals”
+records:
+- bit: '7'
+  symbol: TstBusFlip
+  value: '1'
+  description: 'test bus is mapped to the parallel port in the following order: TstBusBit4,TstBusBit3,
+    TstBusBit2, TstBusBit6, TstBusBit5, TstBusBit0; see Section 16.1 on page 82'
+- bit: '6'
+  symbol: PRBS9
+  value: '-'
+  description: 'starts and enables the PRBS9 sequence according to ITU-TO150 Remark:
+    all relevant registers to transmit data must be configured before entering PRBS9
+    modethe data transmission of the defined sequence is started by the Transmit command'
+- bit: '5'
+  symbol: PRBS15
+  value: '-'
+  description: 'starts and enables the PRBS15 sequence according to ITU-TO150 Remark:
+    all relevant registers to transmit data must be configured before entering PRBS15
+    modethe data transmission of the defined sequence is started by the Transmit command'
+- bit: 4 to 0
+  symbol: TestBusSel[4:0]
+  value: '-'
+  description: selects the test bus; see Section 16.1 “Test signals”

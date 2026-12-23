@@ -1,0 +1,67 @@
+source: MFRC522_NXP.pdf
+page: 40
+title: Table 32.DivIrqReg register bit descriptionsAll bits in the DivIrqReg register
+  are cleared by software.
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - Set2
+  - '1'
+  - indicates that the marked bits in the DivIrqReg register are set
+- - ''
+  - ''
+  - '0'
+  - indicates that the marked bits in the DivIrqReg register are cleared
+- - 6 to 5
+  - reserved
+  - '-'
+  - reserved for future use
+- - '4'
+  - MfinActIRq
+  - '1'
+  - MFIN is activethis interrupt is set when either a rising or falling signal edge
+    is detected
+- - '3'
+  - reserved
+  - '-'
+  - reserved for future use
+- - '2'
+  - CRCIRq
+  - '1'
+  - the CalcCRC command is active and all data is processed
+- - 1 to 0
+  - reserved
+  - '-'
+  - reserved for future use
+records:
+- bit: '7'
+  symbol: Set2
+  value: '1'
+  description: indicates that the marked bits in the DivIrqReg register are set
+- value: '0'
+  description: indicates that the marked bits in the DivIrqReg register are cleared
+- bit: 6 to 5
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: '4'
+  symbol: MfinActIRq
+  value: '1'
+  description: MFIN is activethis interrupt is set when either a rising or falling
+    signal edge is detected
+- bit: '3'
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: '2'
+  symbol: CRCIRq
+  value: '1'
+  description: the CalcCRC command is active and all data is processed
+- bit: 1 to 0
+  symbol: reserved
+  value: '-'
+  description: reserved for future use

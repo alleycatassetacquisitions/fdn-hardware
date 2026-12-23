@@ -1,0 +1,52 @@
+source: IP101GRI.pdf
+page: 39
+title: MII page4 Register22
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - Digital IO Pin Driving Control Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '4'
+  - 22[15:13]
+  - ''
+  - R/W
+  - 'RXC_DRIVERXC PAD Driving Current3’b000: 1.62mA3’b001: 3.24mA3’b010: 4.86mA3’b011:
+    6.48mA3’b100: 8.10mA3’b101: 12.96mA3’b110: 17.82mA3’b111: 22.68mA'
+  - 3’b010 (e-fuse)
+- - ''
+  - 22[12:11]
+  - ''
+  - RO
+  - Reserved
+  - 2’b00
+- - ''
+  - 22[10:0]
+  - ''
+  - R/W
+  - Reserved
+  - '0x000'
+records:
+- page: Digital IO Pin Driving Control Register
+- page: '4'
+  mii: 22[15:13]
+  rom_r/w: R/W
+  description: 'RXC_DRIVERXC PAD Driving Current3’b000: 1.62mA3’b001: 3.24mA3’b010:
+    4.86mA3’b011: 6.48mA3’b100: 8.10mA3’b101: 12.96mA3’b110: 17.82mA3’b111: 22.68mA'
+  default: 3’b010 (e-fuse)
+- mii: 22[12:11]
+  rom_r/w: RO
+  description: Reserved
+  default: 2’b00
+- mii: 22[10:0]
+  rom_r/w: R/W
+  description: Reserved
+  default: '0x000'

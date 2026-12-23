@@ -1,0 +1,152 @@
+source: IP101GRI.pdf
+page: 23
+title: This register contains the advertised abilities of the Link Partner as received
+  during Auto-negotiation. Thecontent changes after the successful Auto-negotiation
+  if Next-pages are supported.
+header:
+- ''
+- ''
+- ''
+- Default value
+rows:
+- - Bit
+  - Name
+  - Description/Usage
+  - ''
+- - ''
+  - ''
+  - ''
+  - '(h): 0000'
+- - ''
+  - ''
+  - ''
+  - ''
+- - 'Register 5 : Auto-Negotiation Link Partner Ability Register (ANLPAR)'
+  - ''
+  - ''
+  - ''
+- - '15'
+  - Next Page
+  - Next Page bit. 0 = transmitting the primary capability data page1 = transmitting
+    the protocol specific data page
+  - 0, RO
+- - '14'
+  - Acknowledge
+  - 1 = link partner acknowledges reception of local node’scapability data word0 =
+    no acknowledgement
+  - 0, RO
+- - '13'
+  - Remote Fault
+  - 1 = link partner is indicating a remote fault0 = link partner does not indicate
+    a remote fault
+  - 0, RO
+- - '12'
+  - Reserved
+  - ''
+  - 0, RO
+- - '11'
+  - Asymmetric. Pause
+  - 1 = asymmetric flow control is supported link partner0 = asymmetric flow control
+    is NOT supported by link partner
+  - 0, RO
+- - '10'
+  - Pause
+  - 1 = flow control is supported by Link partner0 = flow control is NOT supported
+    by Link partner
+  - 0, RO
+- - '9'
+  - T4
+  - 1 = 100Base-T4 is supported by link partner0 = 100Base-T4 not supported by link
+    partner
+  - 0, RO
+- - '8'
+  - TXFD
+  - 1 = 100Base-TX full duplex is supported by link partner0 = 100Base-TX full duplex
+    not supported by link partner
+  - 0, RO
+- - '7'
+  - 100BASE-TX
+  - 1 = 100Base-TX is supported by link partner0 = 100Base-TX not supported by link
+    partnerThis bit will also be set after the link in 100Base-TX isestablished by
+    parallel detection.
+  - 0, RO
+- - '6'
+  - 10FD
+  - 1 = 10Base-T full duplex is supported by link partner0 = 10Base-T full duplex
+    not supported by link partner
+  - 0, RO
+- - '5'
+  - 10Base-T
+  - 1 = 10Base-T is supported by link partner0 = 10Base-T not supported by link partnerThis
+    bit will also be set after the link in 10Base-T is establishedby parallel detection.
+  - 0, RO
+- - '4:0'
+  - Selector
+  - Link Partner’s binary encoded node selector Currently onlyCSMA/CD <00001> is specified
+  - <00000>, RO
+records:
+- col_0: Bit
+  col_1: Name
+  col_2: Description/Usage
+- default_value: '(h): 0000'
+- col_0: 'Register 5 : Auto-Negotiation Link Partner Ability Register (ANLPAR)'
+- col_0: '15'
+  col_1: Next Page
+  col_2: Next Page bit. 0 = transmitting the primary capability data page1 = transmitting
+    the protocol specific data page
+  default_value: 0, RO
+- col_0: '14'
+  col_1: Acknowledge
+  col_2: 1 = link partner acknowledges reception of local node’scapability data word0
+    = no acknowledgement
+  default_value: 0, RO
+- col_0: '13'
+  col_1: Remote Fault
+  col_2: 1 = link partner is indicating a remote fault0 = link partner does not indicate
+    a remote fault
+  default_value: 0, RO
+- col_0: '12'
+  col_1: Reserved
+  default_value: 0, RO
+- col_0: '11'
+  col_1: Asymmetric. Pause
+  col_2: 1 = asymmetric flow control is supported link partner0 = asymmetric flow
+    control is NOT supported by link partner
+  default_value: 0, RO
+- col_0: '10'
+  col_1: Pause
+  col_2: 1 = flow control is supported by Link partner0 = flow control is NOT supported
+    by Link partner
+  default_value: 0, RO
+- col_0: '9'
+  col_1: T4
+  col_2: 1 = 100Base-T4 is supported by link partner0 = 100Base-T4 not supported by
+    link partner
+  default_value: 0, RO
+- col_0: '8'
+  col_1: TXFD
+  col_2: 1 = 100Base-TX full duplex is supported by link partner0 = 100Base-TX full
+    duplex not supported by link partner
+  default_value: 0, RO
+- col_0: '7'
+  col_1: 100BASE-TX
+  col_2: 1 = 100Base-TX is supported by link partner0 = 100Base-TX not supported by
+    link partnerThis bit will also be set after the link in 100Base-TX isestablished
+    by parallel detection.
+  default_value: 0, RO
+- col_0: '6'
+  col_1: 10FD
+  col_2: 1 = 10Base-T full duplex is supported by link partner0 = 10Base-T full duplex
+    not supported by link partner
+  default_value: 0, RO
+- col_0: '5'
+  col_1: 10Base-T
+  col_2: 1 = 10Base-T is supported by link partner0 = 10Base-T not supported by link
+    partnerThis bit will also be set after the link in 10Base-T is establishedby parallel
+    detection.
+  default_value: 0, RO
+- col_0: '4:0'
+  col_1: Selector
+  col_2: Link Partner’s binary encoded node selector Currently onlyCSMA/CD <00001>
+    is specified
+  default_value: <00000>, RO

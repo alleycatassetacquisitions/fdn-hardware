@@ -1,0 +1,135 @@
+source: IP101GRI.pdf
+page: 27
+title: MII page16 register18
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - UTP PHY Interrupt Control/Status Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '16'
+  - 18[15]
+  - ''
+  - RO
+  - Reserved
+  - '0'
+- - ''
+  - 18[14]
+  - ''
+  - RO
+  - 'Resolved SpeedThe resolved speed selection after auto negotiation or forcedmode,
+    1: Auto negotiation mode0: Forced mode'
+  - '0'
+- - ''
+  - 18[13]
+  - ''
+  - RO
+  - 'Resolved DuplexThe resolved duplex selection after auto negotiation or forcedmode
+    1: Auto negotiation mode0: Forced mode'
+  - '0'
+- - ''
+  - 18[12]
+  - ''
+  - RO
+  - Reserved
+  - '0'
+- - ''
+  - 18[11]
+  - ''
+  - RO
+  - 'Resolved Auto negotiation completedTo indicate if auto negotiation is finished1:
+    Auto negotiation is finished0: Auto negotiation is not finished'
+  - '0'
+- - ''
+  - 18[10]
+  - ''
+  - RO
+  - 'LINK_UPTo indicate the link status is OK or FAIL1: Link status is OK. 0: Link
+    status is FAIL'
+  - '0'
+- - ''
+  - 18[9]
+  - ''
+  - RO
+  - 'MDI/MDIXTo indicate which channel is selected by auto-MDIX. 1: MDIX is selected0:
+    MDI is selected'
+  - '1'
+- - ''
+  - 18[8]
+  - ''
+  - RO
+  - 'POLARITYTo indicate the polarity of twist pair N/P is reversed1: The polarity
+    of twist pair N/P is reversed0: The polarity of twist pair N/P is not reversed'
+  - '0'
+- - ''
+  - 18[7]
+  - ''
+  - RO
+  - 'JABBERTo indicate if jabber packet is received or not, when bit 16:<9> is set
+    high1: Jabber packet is received0: Jabber packet is not received'
+  - '0'
+- - ''
+  - 18[6:4]
+  - ''
+  - RO
+  - Reserved
+  - '0'
+records:
+- page: UTP PHY Interrupt Control/Status Register
+- page: '16'
+  mii: 18[15]
+  rom_r/w: RO
+  description: Reserved
+  default: '0'
+- mii: 18[14]
+  rom_r/w: RO
+  description: 'Resolved SpeedThe resolved speed selection after auto negotiation
+    or forcedmode, 1: Auto negotiation mode0: Forced mode'
+  default: '0'
+- mii: 18[13]
+  rom_r/w: RO
+  description: 'Resolved DuplexThe resolved duplex selection after auto negotiation
+    or forcedmode 1: Auto negotiation mode0: Forced mode'
+  default: '0'
+- mii: 18[12]
+  rom_r/w: RO
+  description: Reserved
+  default: '0'
+- mii: 18[11]
+  rom_r/w: RO
+  description: 'Resolved Auto negotiation completedTo indicate if auto negotiation
+    is finished1: Auto negotiation is finished0: Auto negotiation is not finished'
+  default: '0'
+- mii: 18[10]
+  rom_r/w: RO
+  description: 'LINK_UPTo indicate the link status is OK or FAIL1: Link status is
+    OK. 0: Link status is FAIL'
+  default: '0'
+- mii: 18[9]
+  rom_r/w: RO
+  description: 'MDI/MDIXTo indicate which channel is selected by auto-MDIX. 1: MDIX
+    is selected0: MDI is selected'
+  default: '1'
+- mii: 18[8]
+  rom_r/w: RO
+  description: 'POLARITYTo indicate the polarity of twist pair N/P is reversed1: The
+    polarity of twist pair N/P is reversed0: The polarity of twist pair N/P is not
+    reversed'
+  default: '0'
+- mii: 18[7]
+  rom_r/w: RO
+  description: 'JABBERTo indicate if jabber packet is received or not, when bit 16:<9>
+    is set high1: Jabber packet is received0: Jabber packet is not received'
+  default: '0'
+- mii: 18[6:4]
+  rom_r/w: RO
+  description: Reserved
+  default: '0'

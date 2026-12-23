@@ -1,0 +1,30 @@
+source: IP101GRI.pdf
+page: 28
+title: MII page16 register30
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - PHY MDI/MDIX Control and Specific Status Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '16'
+  - 30[15:9]
+  - ''
+  - RO
+  - Reserved
+  - '0'
+records:
+- page: PHY MDI/MDIX Control and Specific Status Register
+- page: '16'
+  mii: 30[15:9]
+  rom_r/w: RO
+  description: Reserved
+  default: '0'

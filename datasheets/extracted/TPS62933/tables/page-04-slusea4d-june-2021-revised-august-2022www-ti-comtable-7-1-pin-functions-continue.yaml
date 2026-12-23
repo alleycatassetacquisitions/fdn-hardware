@@ -1,0 +1,54 @@
+source: TPS62933.pdf
+page: 4
+title: SLUSEA4D – JUNE 2021 – REVISED AUGUST 2022www.ti.comTable 7-1. Pin Functions
+  (continued)
+header:
+- Pin
+- ''
+- Type(1)
+- Description
+rows:
+- - Name
+  - NO.
+  - Type(1)
+  - Description
+- - SS/PG
+  - '7'
+  - A
+  - TPS62932, TPS62933, and TPS62933F soft-start control pin. An external capacitor
+    connected to this pin sets the internal voltage reference rising time. See Section
+    9.3.7 for details. A minimum 6.8-nF ceramic capacitor must be connected at this
+    pin, which sets the minimum soft-start time to approximately 1 ms. Do not float.
+- - ''
+  - ''
+  - A
+  - TPS62933P and TPS62933O open-drain power good indicator, which is asserted low
+    if output voltage is out of PG threshold, overvoltage, or if the device is under
+    thermal shutdown, EN shutdown, or during soft start.
+- - FB
+  - '8'
+  - A
+  - Output feedback input. Connect FB to the tap of an external resistor divider from
+    the output to GND to set output voltage.
+records:
+- pin: Name
+  col_1: NO.
+  type(1): Type(1)
+  description: Description
+- pin: SS/PG
+  col_1: '7'
+  type(1): A
+  description: TPS62932, TPS62933, and TPS62933F soft-start control pin. An external
+    capacitor connected to this pin sets the internal voltage reference rising time.
+    See Section 9.3.7 for details. A minimum 6.8-nF ceramic capacitor must be connected
+    at this pin, which sets the minimum soft-start time to approximately 1 ms. Do
+    not float.
+- type(1): A
+  description: TPS62933P and TPS62933O open-drain power good indicator, which is asserted
+    low if output voltage is out of PG threshold, overvoltage, or if the device is
+    under thermal shutdown, EN shutdown, or during soft start.
+- pin: FB
+  col_1: '8'
+  type(1): A
+  description: Output feedback input. Connect FB to the tap of an external resistor
+    divider from the output to GND to set output voltage.

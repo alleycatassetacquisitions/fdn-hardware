@@ -1,0 +1,90 @@
+# Rewritten 2026-12-20 (consultant session 4). History: carried over 2026-12-18 from fdn-v2-hardware; 2026-12-19 the
+# NeoPixel DIN / 74AHCT1G125 went away (LEDs are an IS31FL3236A on the shared I²C bus); 2026-12-20 the NFC reader moved
+# from UART to SPI, so the cable is now JST PH 14-pin (S14B-PH-K-S). Pinout: design.yaml ic-pdn-1/2.
+id: central.pdn-io
+board: central
+description: >
+  Two interchangeable JST PH 14-pin cables (15–25 cm) to the PDN interface boards. Each PDN has a replaceable 5-pole
+  3.5 mm jack breakout (3.3 V UART + 2 GPIO), an MFRC522B NFC reader in SPI mode, and a 4 RGB LED backlight on an
+  IS31FL3236A (I²C). Central board: series R on the SPI/UART/GPIO outputs, ESD on exposed lines, V5V/V3V3/GND.
+status: consultation-complete
+
+rails: [V5V, V3V3, GND]
+
+# No ICs here: no level shifters (the NeoPixels are gone) and nothing active for the NFC; the MFRC522B and the LED
+# driver live on the pdn-interface board.
+electromechanical:
+  - refIntent: J_PDN1
+    mpn: S14B-PH-K-S(LF)(SN)
+    role: JST PH 14P RA to PDN interface #1 (pinout twin of J_PDN2)
+    pins: [V5V, V3V3, GND, JACK_TX, JACK_RX, JACK_GPIO1, JACK_GPIO2, GND, SPI_SCK, SPI_MOSI, SPI_MISO, NFC_CS, I2C_SDA, I2C_SCL]
+  - refIntent: J_PDN2
+    mpn: S14B-PH-K-S(LF)(SN)
+    role: JST PH 14P RA to PDN interface #2
+    pins: [V5V, V3V3, GND, JACK_TX, JACK_RX, JACK_GPIO1, JACK_GPIO2, GND, SPI_SCK, SPI_MOSI, SPI_MISO, NFC_CS, I2C_SDA, I2C_SCL]
+
+passives:
+  - refIntent: TVS_PDN_BANK
+    role: ESD on the jack UART/GPIO lines at each central connector (PDN part SRV05-4-P-T7 candidate; q-protection-scope)
+    critical: true
+  - refIntent: R_SER_PDN
+    value: 100ohm
+    role: series R on JACK_TX, SPI_SCK, SPI_MOSI, NFC_CS per port (cable 15–25 cm); MISO is series-terminated at the satellite
+    critical: false
+  - refIntent: C_PDN_BULK
+    value: 47uF
+    role: no V5V bulk needed at the PDN connectors since 2026-12-20 (LEDs run on V3V3); keep only if q-pdn-v5v keeps V5V
+    critical: false
+
+# One shared SPI bus; the I²C bus is shared with every other cable (q-i2c-bus-load).
+shared_nets: [SPI_SCK, SPI_MOSI, SPI_MISO, I2C_SDA, I2C_SCL]
+nets_per_port:
+  - V5V
+  - V3V3
+  - GND
+  - JACK_TX      # 3.3 V UART to the jack breakout (mapping on the PDN board)
+  - JACK_RX
+  - JACK_GPIO1
+  - JACK_GPIO2
+  - NFC_CS       # SPI chip select for this port's MFRC522B
+
+gpio_budget:
+  perPort: [JACK_TX, JACK_RX, JACK_GPIO1, JACK_GPIO2, NFC_CS]
+  shared: [SPI_SCK, SPI_MOSI, SPI_MISO, I2C_SDA, I2C_SCL]
+  totalGpios: 15   # 5 per port × 2 + 3 SPI + 2 I²C (the I²C pair is counted again in central.sensors-io)
+  gpios: "PDN1: jack 20/21/22/23, CS 7. PDN2: jack 26/27/32/33, CS 11. SPI2: MOSI 8, SCK 9, MISO 10. I²C 12/13. See research/ESP32-P4-Module/pins.md."
+  note: >
+    JACK_DETECT is retired. SPI_SCK/MOSI/MISO are shared by both ports and CS selects the reader (q-nfc-spi). The
+    function of JACK_GPIO1/2 is undecided (q-link-protocol).
+
+satellite:
+  id: pdn-interface
+  qty: 2
+  cableLengthCm: [15, 25]
+  jack:
+    form: 3.5mm 5-pole on replaceable breakout (jack-breakout, provisional)
+    protocol: 3.3V UART + 2 GPIO
+    connectsTo: PDN board (not directly to central board)
+  nfc:
+    location: on PDN board
+    link: SPI slave on the shared bus (SCK/MOSI/MISO + one CS per port)
+    mpn: MFRC522B
+    lcsc: C41361613
+    antenna: diy-pcb-loop  # matching network on PDN layout; no ready module
+    notMapped: [IRQ, NRSTPD]   # no spare cable pins; poll the IRQ status register, reset by RC / soft reset
+  leds:
+    driver: IS31FL3236A-QFLS2-TR
+    channels: 12 of 36 (4 RGB common-anode)
+    ad: "solder jumper GND (0x3C, PDN1) / VCC (0x3F, PDN2)"
+  identicalPinout: true
+
+openQuestions:
+  - "q-nfc-spi — MFRC522B SPI interface-select straps, MISO tri-state with CS high, 5 MHz over 25 cm (datasheet is image-only: q-mfrc522b-extract)"
+  - "q-protection-scope — ESD at central vs satellite"
+  - "q-link-protocol — JACK_GPIO1/2 function"
+  - "PDN antenna geometry / matching — layout on the pdn-interface board"
+
+consultationComplete: 2026-11-24
+reconfirmed: 2026-12-20
+drawnAt: null
+reviewedAt: null

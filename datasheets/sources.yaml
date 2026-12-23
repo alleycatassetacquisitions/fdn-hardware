@@ -1,0 +1,57 @@
+# Written by fetch-datasheet. Where each PDF came from, and parts still to download by hand.
+fetched:
+  AP2112K-1.8TRG1.pdf:
+    mpn: AP2112K-1.8TRG1
+    url: https://www.diodes.com/assets/Datasheets/AP2112.pdf
+    source: diodes.com
+    fetched: '2026-12-20'
+  SN65DSI83ZXHR.pdf:
+    mpn: SN65DSI83ZXHR
+    url: https://www.ti.com/lit/ds/symlink/sn65dsi83.pdf
+    source: ti.com
+    fetched: '2026-12-20'
+failed:
+  DC-005-5A-2.0 https://www.lcsc.com/datasheet/lcsc_datasheet_2110151630_XKB-Connection-DC-005-5A-2-0_C381116.pdf:
+    lcsc: null
+    manufacturer: null
+    boards: []
+    productPage: null
+    saveAs: datasheets/DC-005-5A-2.0_https_www.lcsc.com_datasheet_lcsc_datasheet_2110151630_XKB-Connection-DC-005-5A-2-0_C381116.pdf.pdf
+    tried: '2026-12-20'
+    attempts: []
+  B2B-XH-A(LF)(SN):
+    lcsc: C158012
+    manufacturer: JST
+    boards:
+    - noodles
+    productPage: https://lcsc.com/product-detail/wire-to-board-connector_jst-b2b-xh-a-lf-sn_C158012.html
+    saveAs: datasheets/B2B-XH-A_LF_SN.pdf
+    tried: '2026-12-20'
+    attempts:
+    - url: https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B2B-XH-A-LF-SN_C158012.pdf
+      source: jlcpcb/lcsc
+      result: HTTP 403
+  DC-005-5A-2.0:
+    lcsc: C381116
+    manufacturer: XKB Connection
+    boards:
+    - power-jack
+    productPage: https://www.lcsc.com/product-detail/dc-power-connectors_xkb-connection-dc-005-5a-2-0_C381116.html
+    saveAs: datasheets/DC-005-5A-2.0.pdf
+    tried: '2026-12-20'
+    attempts:
+    - url: https://www.lcsc.com/datasheet/lcsc_datasheet_2110151630_XKB-Connection-DC-005-5A-2-0_C381116.pdf
+      source: jlcpcb/lcsc
+      result: HTTP 403
+  XHP-2:
+    lcsc: C144401
+    manufacturer: JST
+    boards:
+    - noodles
+    productPage: https://www.lcsc.com/product-detail/housings-wire-to-board-wire-to-wire_jst-xhp-2_C144401.html
+    saveAs: datasheets/XHP-2.pdf
+    tried: '2026-12-20'
+    attempts:
+    - url: https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_JST-XHP-2_C144401.pdf
+      source: jlcpcb/lcsc
+      result: HTTP 403

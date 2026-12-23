@@ -1,0 +1,15 @@
+source: MFRC522_NXP.pdf
+page: 47
+title: Table 54. Reserved register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 0
+  - reserved
+  - reserved for future use
+records:
+- bit: 7 to 0
+  symbol: reserved
+  description: reserved for future use

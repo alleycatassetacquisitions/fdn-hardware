@@ -1,0 +1,7 @@
+### **TYPICAL ELECTRICAL AND THERMAL CHARACTERISTICS** 
+
+![](../images/AO4407A.pdf-0003-02.png)
+
+<!-- Start of picture text -->
+80 80<br>-10V VDS= -5V<br>-6V<br>60 -5V 60<br>-4.5V<br>40 40<br>-4V 125°C<br>20 20<br>25°C<br>VGS= -3.5V<br>0 0<br>0 1 2 3 4 5 0 0.5 1 1.5 2 2.5 3 3.5 4 4.5 5<br>-VDS (Volts) -VGS(Volts)<br>Figure 1: On-Region Characteristics Figure 2: Transfer Characteristics<br>40 1.6<br>VGS=-20V<br>VGS=-5V ID=-12A<br>30 1.4<br>VGS=-10V<br>ID=-12A<br>20 1.2<br>VGS=-10V<br>VGS=-5V<br>10 1.0 I D =-10A<br>VGS=-20V<br>0 0.8<br>0 4 8 I12F=-6.5A, dI/dt=100A/16 20 µs 0 25 50 75 100 125 150 175<br>-ID (A) Temperature (°C)<br>Figure 3: On-Resistance vs. Drain Current and  Figure 4: On-Resistance vs. Junction<br>Gate Voltage Temperature<br>30 1E+01<br>ID=-12A<br>1E+00<br>25<br>1E-01 125°C<br>20 1E-02<br>125°C<br>1E-03<br>THIS PROD15 UCT HAS BEEN DESIGNED AND QUALIFIED FOR T HE CONSUMER MARKET. APPLICATIONS OR USES AS CRITICAL 25°C<br>COMPONENTS IN LIFE SUPPORT DEVICES OR SYSTEMS ARE NOT AUTHORI25°C 1E-04 ZED. AOS DOES NOT ASSUME ANY LIABILITY AR ISING<br>OUT OF SU10 CH APPLICATIONS OR USES OF ITS PRODUCTS.  AOS RESERVES THE RIGHT TO IMPROVE PRODUCT DESIGN,<br>1E-05<br>FUNCTIONS AND RELIABILITY WITHOUT NOTICE.<br>5 1E-06<br>3 4 5 6 7 8 9 10 0.0 0.2 0.4 0.6 0.8 1.0 1.2<br>-VGS (Volts) -VSD (Volts)<br>Figure 5: On-Resistance vs. Gate-Source Voltage Figure 6: Body-Diode Characteristics<br> (A)-ID (A)-ID<br>) Ω<br> (m<br>DS(ON)<br>R<br>Normalized On-Resistance<br>) Ω<br> (m  (A)S<br>DS(ON) -I<br>R<br><!-- End of picture text -->
+

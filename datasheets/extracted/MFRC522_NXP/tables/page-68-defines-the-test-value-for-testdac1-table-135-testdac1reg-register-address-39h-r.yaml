@@ -1,0 +1,37 @@
+source: MFRC522_NXP.pdf
+page: 68
+title: 'Defines the test value for TestDAC1. Table 135. TestDAC1Reg register (address
+  39h); reset value: xxh bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - reserved
+  - ''
+  - TestDAC1[5:0]
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Access
+  - '-'
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': '-'
+  '5': R/W

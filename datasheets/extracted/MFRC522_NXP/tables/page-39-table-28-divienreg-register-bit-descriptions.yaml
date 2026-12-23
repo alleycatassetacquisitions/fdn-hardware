@@ -1,0 +1,66 @@
+source: MFRC522_NXP.pdf
+page: 39
+title: Table 28. DivIEnReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - IRQPushPull
+  - '1'
+  - pin IRQ is a standard CMOS output pin
+- - ''
+  - ''
+  - '0'
+  - pin IRQ is an open-drain output pin
+- - 6 to 5
+  - reserved
+  - '-'
+  - reserved for future use
+- - '4'
+  - MfinActIEn
+  - '-'
+  - allows the MFIN active interrupt request to be propagated to pin IRQ
+- - '3'
+  - reserved
+  - '-'
+  - reserved for future use
+- - '2'
+  - CRCIEn
+  - '-'
+  - allows the CRC interrupt request, indicated by the DivIrqReg register’s CRCIRq
+    bit, to be propagated to pin IRQ
+- - 1 to 0
+  - reserved
+  - '-'
+  - reserved for future use
+records:
+- bit: '7'
+  symbol: IRQPushPull
+  value: '1'
+  description: pin IRQ is a standard CMOS output pin
+- value: '0'
+  description: pin IRQ is an open-drain output pin
+- bit: 6 to 5
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: '4'
+  symbol: MfinActIEn
+  value: '-'
+  description: allows the MFIN active interrupt request to be propagated to pin IRQ
+- bit: '3'
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: '2'
+  symbol: CRCIEn
+  value: '-'
+  description: allows the CRC interrupt request, indicated by the DivIrqReg register’s
+    CRCIRq bit, to be propagated to pin IRQ
+- bit: 1 to 0
+  symbol: reserved
+  value: '-'
+  description: reserved for future use

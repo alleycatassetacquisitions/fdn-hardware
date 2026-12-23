@@ -1,0 +1,42 @@
+source: MFRC522_NXP.pdf
+page: 48
+title: 'Defines general mode settings for transmitting and receiving. Table 55.ModeReg
+  register (address 11h); reset value: 3Fh bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - MSBFirst
+  - reserved
+  - TxWaitRF
+  - reserved
+  - PolMFin
+  - reserved
+  - CRCPreset[1:0]
+  - ''
+- - Access
+  - R/W
+  - '-'
+  - R/W
+  - '-'
+  - R/W
+  - '-'
+  - R/W
+  - ''
+records:
+- bit: Access
+  '7': R/W
+  '6': '-'
+  '5': R/W
+  '4': '-'
+  '3': R/W
+  '2': '-'
+  '1': R/W

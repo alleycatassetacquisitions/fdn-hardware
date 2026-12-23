@@ -1,0 +1,42 @@
+source: MFRC522_NXP.pdf
+page: 51
+title: 'Selects the internal sources for the analog module. Table 65.TxSelReg register
+  (address 16h); reset value: 10h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - 'Symbol:'
+  - reserved
+  - ''
+  - DriverSel[1:0]
+  - ''
+  - MFOutSel[3:0]
+  - ''
+  - ''
+  - ''
+- - 'Access:'
+  - '-'
+  - ''
+  - R/W
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ''
+records:
+- bit: 'Symbol:'
+  '7': reserved
+  '5': DriverSel[1:0]
+  '3': MFOutSel[3:0]
+- bit: 'Access:'
+  '7': '-'
+  '5': R/W
+  '3': R/W

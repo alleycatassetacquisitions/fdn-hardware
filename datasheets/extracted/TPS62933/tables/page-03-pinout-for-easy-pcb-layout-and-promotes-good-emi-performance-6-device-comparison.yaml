@@ -1,0 +1,51 @@
+source: TPS62933.pdf
+page: 3
+title: pinout for easy PCB layout and promotes good EMI performance. 6 Device Comparison
+  Table
+header:
+- Part Number
+- Output Current
+- PFM or FCCM or OOA
+- SS or PG Pin
+rows:
+- - TPS62932
+  - 2 A
+  - PFM
+  - SS
+- - TPS62933
+  - 3 A
+  - PFM
+  - SS
+- - TPS62933F
+  - 3 A
+  - FCCM
+  - SS
+- - TPS62933P
+  - 3 A
+  - PFM
+  - PG
+- - TPS62933O
+  - 3 A
+  - OOA
+  - PG
+records:
+- part_number: TPS62932
+  output_current: 2 A
+  pfm_or_fccm_or_ooa: PFM
+  ss_or_pg_pin: SS
+- part_number: TPS62933
+  output_current: 3 A
+  pfm_or_fccm_or_ooa: PFM
+  ss_or_pg_pin: SS
+- part_number: TPS62933F
+  output_current: 3 A
+  pfm_or_fccm_or_ooa: FCCM
+  ss_or_pg_pin: SS
+- part_number: TPS62933P
+  output_current: 3 A
+  pfm_or_fccm_or_ooa: PFM
+  ss_or_pg_pin: PG
+- part_number: TPS62933O
+  output_current: 3 A
+  pfm_or_fccm_or_ooa: OOA
+  ss_or_pg_pin: PG

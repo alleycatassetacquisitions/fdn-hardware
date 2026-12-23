@@ -1,0 +1,39 @@
+source: MFRC522_NXP.pdf
+page: 48
+title: 'Defines the data rate during transmission. Table 57.TxModeReg register (address
+  12h); reset value: 00h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - TxCRCEn
+  - TxSpeed[2:0]
+  - ''
+  - ''
+  - InvMod
+  - reserved
+  - ''
+  - ''
+- - Access
+  - R/W
+  - D
+  - ''
+  - ''
+  - R/W
+  - '-'
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': R/W
+  '6': D
+  '3': R/W
+  '2': '-'

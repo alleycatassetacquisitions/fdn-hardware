@@ -1,0 +1,51 @@
+source: SS14.pdf
+page: 3
+title: Reel packing
+header:
+- PACKAGE
+- REELSIZE
+- REEL (pcs)
+- COMPONENT SPACING (m/m)
+- INNER COMPONENT BOX BOX (m/m) (pcs)
+- REEL DIA, (m/m)
+- CARTON SIZE (m/m)
+- CARTON (pcs)
+- APPROX. GROSS WEIGHT (kg)
+rows:
+- - SMA
+  - 13"
+  - 5,000
+  - '4.0'
+  - 10,000340*350*40
+  - '330'
+  - 370*370*370
+  - 80,000
+  - '11.0'
+- - SMA
+  - 13"
+  - 7,500
+  - '4.0'
+  - 15,000340*350*40
+  - '330'
+  - 370*370*370
+  - 120,000
+  - '14.5'
+records:
+- package: SMA
+  reelsize: 13"
+  reel_(pcs): 5,000
+  component_spacing_(m/m): '4.0'
+  inner_component_box_box_(m/m)_(pcs): 10,000340*350*40
+  reel_dia,_(m/m): '330'
+  carton_size_(m/m): 370*370*370
+  carton_(pcs): 80,000
+  approx_gross_weight_(kg): '11.0'
+- package: SMA
+  reelsize: 13"
+  reel_(pcs): 7,500
+  component_spacing_(m/m): '4.0'
+  inner_component_box_box_(m/m)_(pcs): 15,000340*350*40
+  reel_dia,_(m/m): '330'
+  carton_size_(m/m): 370*370*370
+  carton_(pcs): 120,000
+  approx_gross_weight_(kg): '14.5'

@@ -1,0 +1,176 @@
+source: PHR-14.pdf
+page: 2
+title: Table 2
+header:
+- Circuits
+- CircuitsModel No.
+- Dimensions (mm)
+- ''
+- Q'ty / box
+rows:
+- - ''
+  - ''
+  - A
+  - B
+  - ''
+- - '2'
+  - PHR-2
+  - '2.0'
+  - '5.8'
+  - 1,000
+- - 2 3 4
+  - PHR-3 PHR-4
+  - 2.0 4.0 6.0
+  - 5.8 7.8 9.8
+  - 1,000 1,000 1,000
+- - 4 5
+  - PHR-5
+  - 6.0 8.0
+  - 9.8 11.8
+  - 1,000 1,000
+- - '6'
+  - PHR-6
+  - '10.0'
+  - '13.8'
+  - 1,000
+- - '7'
+  - PHR-7
+  - '12.0'
+  - '15.8'
+  - 1,000
+- - '8'
+  - PHR-8
+  - '14.0'
+  - '17.8'
+  - 1,000
+- - '9'
+  - PHR-9
+  - '16.0'
+  - '19.8'
+  - 1,000
+- - '10'
+  - PHR-10
+  - '18.0'
+  - '21.8'
+  - 1,000
+- - 10 11
+  - PHR-11
+  - 18.0 20.0
+  - 21.8 23.8
+  - 1,000 1,000
+- - '12'
+  - PHR-12
+  - '22.0'
+  - '25.8'
+  - 1,000
+- - '13'
+  - PHR-13
+  - '24.0'
+  - '27.8'
+  - 1,000
+- - '14'
+  - PHR-14
+  - '26.0'
+  - '29.8'
+  - 1,000
+- - '15'
+  - PHR-15
+  - '28.0'
+  - '31.8'
+  - 1,000
+- - '16'
+  - PHR-16
+  - '30.0'
+  - '33.8'
+  - 1,000
+- - Material
+  - ''
+  - ''
+  - ''
+  - ''
+- - PA 66, UL94V-0, natural (white)
+  - ''
+  - ''
+  - ''
+  - ''
+- - RoHS compliance
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- dimensions_(mm): A
+  col_3: B
+- circuits: '2'
+  circuitsmodel_no: PHR-2
+  dimensions_(mm): '2.0'
+  col_3: '5.8'
+  q'ty_/_box: 1,000
+- circuits: 2 3 4
+  circuitsmodel_no: PHR-3 PHR-4
+  dimensions_(mm): 2.0 4.0 6.0
+  col_3: 5.8 7.8 9.8
+  q'ty_/_box: 1,000 1,000 1,000
+- circuits: 4 5
+  circuitsmodel_no: PHR-5
+  dimensions_(mm): 6.0 8.0
+  col_3: 9.8 11.8
+  q'ty_/_box: 1,000 1,000
+- circuits: '6'
+  circuitsmodel_no: PHR-6
+  dimensions_(mm): '10.0'
+  col_3: '13.8'
+  q'ty_/_box: 1,000
+- circuits: '7'
+  circuitsmodel_no: PHR-7
+  dimensions_(mm): '12.0'
+  col_3: '15.8'
+  q'ty_/_box: 1,000
+- circuits: '8'
+  circuitsmodel_no: PHR-8
+  dimensions_(mm): '14.0'
+  col_3: '17.8'
+  q'ty_/_box: 1,000
+- circuits: '9'
+  circuitsmodel_no: PHR-9
+  dimensions_(mm): '16.0'
+  col_3: '19.8'
+  q'ty_/_box: 1,000
+- circuits: '10'
+  circuitsmodel_no: PHR-10
+  dimensions_(mm): '18.0'
+  col_3: '21.8'
+  q'ty_/_box: 1,000
+- circuits: 10 11
+  circuitsmodel_no: PHR-11
+  dimensions_(mm): 18.0 20.0
+  col_3: 21.8 23.8
+  q'ty_/_box: 1,000 1,000
+- circuits: '12'
+  circuitsmodel_no: PHR-12
+  dimensions_(mm): '22.0'
+  col_3: '25.8'
+  q'ty_/_box: 1,000
+- circuits: '13'
+  circuitsmodel_no: PHR-13
+  dimensions_(mm): '24.0'
+  col_3: '27.8'
+  q'ty_/_box: 1,000
+- circuits: '14'
+  circuitsmodel_no: PHR-14
+  dimensions_(mm): '26.0'
+  col_3: '29.8'
+  q'ty_/_box: 1,000
+- circuits: '15'
+  circuitsmodel_no: PHR-15
+  dimensions_(mm): '28.0'
+  col_3: '31.8'
+  q'ty_/_box: 1,000
+- circuits: '16'
+  circuitsmodel_no: PHR-16
+  dimensions_(mm): '30.0'
+  col_3: '33.8'
+  q'ty_/_box: 1,000
+- circuits: Material
+- circuits: PA 66, UL94V-0, natural (white)
+- circuits: RoHS compliance

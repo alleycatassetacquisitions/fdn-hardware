@@ -1,0 +1,34 @@
+source: TMP102AIDRLR.pdf
+page: 17
+title: T register format and byte order, see the High- and Low-Limit Registers section.
+  LOWTable 12. TMP102 Fault Settings
+header:
+- F1
+- F0
+- CONSECUTIVE FAULTS
+rows:
+- - '0'
+  - '0'
+  - '1'
+- - '0'
+  - '1'
+  - '2'
+- - '1'
+  - '0'
+  - '4'
+- - '1'
+  - '1'
+  - '6'
+records:
+- f1: '0'
+  f0: '0'
+  consecutive_faults: '1'
+- f1: '0'
+  f0: '1'
+  consecutive_faults: '2'
+- f1: '1'
+  f0: '0'
+  consecutive_faults: '4'
+- f1: '1'
+  f0: '1'
+  consecutive_faults: '6'

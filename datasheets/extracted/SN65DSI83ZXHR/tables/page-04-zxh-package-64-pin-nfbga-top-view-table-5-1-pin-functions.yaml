@@ -1,0 +1,114 @@
+source: SN65DSI83ZXHR.pdf
+page: 4
+title: ZXH Package 64-Pin nFBGA (Top View) Table 5-1. Pin Functions
+header:
+- PIN
+- ''
+- I/O
+- DESCRIPTION
+rows:
+- - NAME
+  - NO.
+  - I/O
+  - DESCRIPTION
+- - A_CLKN
+  - F9
+  - LVDS output
+  - FlatLink Channel A LVDS clock
+- - A_CLKP
+  - F8
+  - ''
+  - ''
+- - ADDR
+  - A1
+  - CMOS I/O
+  - Local I2C Interface Target Address Select. See Table 7-3. In normal operation,
+    this pin isan input. When the ADDR pin is programmed high, it must be tied to
+    the same 1.8-Vpower rails where the SN65DSI83 VCC 1.8-V power rail is connected.
+- - A_Y0N
+  - C9
+  - LVDS output
+  - FlatLink Channel A LVDS data output 0
+- - A_Y0P
+  - C8
+  - ''
+  - ''
+- - A_Y1N
+  - D9
+  - ''
+  - FlatLink Channel A LVDS data output 1
+- - A_Y1P
+  - D8
+  - ''
+  - ''
+- - A_Y2N
+  - E9
+  - ''
+  - FlatLink Channel A LVDS data output 2
+- - A_Y2P
+  - E8
+  - ''
+  - ''
+- - A_Y3N
+  - G9
+  - ''
+  - FlatLink Channel A LVDS data output 3. A_Y3P and A_Y3N shall be left NC for 18
+    bpppanels
+- - A_Y3P
+  - G8
+  - ''
+  - ''
+- - DA0N
+  - J3
+  - LVDS Input (HS) CMOS Input (LS)
+  - MIPI D-PHY Channel A Data Lane 0; data rate up to 1 Gbps
+- - DA0P
+  - H3
+  - ''
+  - ''
+records:
+- pin: NAME
+  col_1: NO.
+  i/o: I/O
+  description: DESCRIPTION
+- pin: A_CLKN
+  col_1: F9
+  i/o: LVDS output
+  description: FlatLink Channel A LVDS clock
+- pin: A_CLKP
+  col_1: F8
+- pin: ADDR
+  col_1: A1
+  i/o: CMOS I/O
+  description: Local I2C Interface Target Address Select. See Table 7-3. In normal
+    operation, this pin isan input. When the ADDR pin is programmed high, it must
+    be tied to the same 1.8-Vpower rails where the SN65DSI83 VCC 1.8-V power rail
+    is connected.
+- pin: A_Y0N
+  col_1: C9
+  i/o: LVDS output
+  description: FlatLink Channel A LVDS data output 0
+- pin: A_Y0P
+  col_1: C8
+- pin: A_Y1N
+  col_1: D9
+  description: FlatLink Channel A LVDS data output 1
+- pin: A_Y1P
+  col_1: D8
+- pin: A_Y2N
+  col_1: E9
+  description: FlatLink Channel A LVDS data output 2
+- pin: A_Y2P
+  col_1: E8
+- pin: A_Y3N
+  col_1: G9
+  description: FlatLink Channel A LVDS data output 3. A_Y3P and A_Y3N shall be left
+    NC for 18 bpppanels
+- pin: A_Y3P
+  col_1: G8
+- pin: DA0N
+  col_1: J3
+  i/o: LVDS Input (HS) CMOS Input (LS)
+  description: MIPI D-PHY Channel A Data Lane 0; data rate up to 1 Gbps
+- pin: DA0P
+  col_1: H3

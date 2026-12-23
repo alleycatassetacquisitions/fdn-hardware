@@ -1,0 +1,27 @@
+source: MFRC522_NXP.pdf
+page: 13
+title: UART framing Table 11.UART framing
+header:
+- Bit
+- Length
+- Value
+rows:
+- - Start
+  - 1-bit
+  - '0'
+- - Data
+  - 8 bits
+  - data
+- - Stop
+  - 1-bit
+  - '1'
+records:
+- bit: Start
+  length: 1-bit
+  value: '0'
+- bit: Data
+  length: 8 bits
+  value: data
+- bit: Stop
+  length: 1-bit
+  value: '1'

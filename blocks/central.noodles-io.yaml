@@ -1,0 +1,29 @@
+id: central.noodles-io
+board: central
+description: >
+  PWM outputs for the three LED noodles. NOODLE_PWM1/2/3 go to the noodles board on one keyed 7-pin cable that also
+  carries V12V_OUT. The gate FETs are on the noodles board. Duty capped in firmware if the noodle is rated above the target brightness.
+status: consultation-open   # blocked on q-noodle-connector (three 600 mm 12 V noodles, ≈ 0.10 A each, estimated 2026-12-20)
+
+rails: [V12V_OUT, GND]
+
+signals:
+  - {net: NOODLE_PWM1, gpio: 40, note: ESP_LDO_VO4 domain, output with pull-down only (q-vo4-domain)}
+  - {net: NOODLE_PWM2, gpio: 41}
+  - {net: NOODLE_PWM3, gpio: 42}
+  # LEDC PWM >= 1 kHz. Gate pull-downs on the noodle boards keep the noodles off while the module boots.
+
+electromechanical:
+  - refIntent: J_NOODLES
+    family: keyed, 7-pin, >=1 A/pin, not JST PH, different family from J1 (q-v12-connector)
+    pins: [V12V_OUT, V12V_OUT, GND, GND, NOODLE_PWM1, NOODLE_PWM2, NOODLE_PWM3]
+
+passives:
+  - refIntent: R_PWM_SER
+    value: 100ohm
+    role: series on each PWM line at the connector
+    critical: false
+
+consultationComplete: null
+drawnAt: null
+reviewedAt: null

@@ -1,0 +1,19 @@
+source: IP101GRI.pdf
+page: 34
+title: MII page11 register18
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - UTP PHY Interrupt Control/Status Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- page: UTP PHY Interrupt Control/Status Register

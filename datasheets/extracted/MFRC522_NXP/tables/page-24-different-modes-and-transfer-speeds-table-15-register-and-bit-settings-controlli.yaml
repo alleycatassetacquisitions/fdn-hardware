@@ -1,0 +1,123 @@
+source: MFRC522_NXP.pdf
+page: 24
+title: different modes and transfer speeds. Table 15.Register and bit settings controlling
+  the signal on pin TX1
+header:
+- Bit Tx1RFEn
+- Bit Force100ASK
+- Bit InvTx1RFOn
+- Bit InvTx1RFOff
+- Envelope
+- PinTX1
+- GSPMos
+- GSNMos
+- Remarks
+rows:
+- - '0'
+  - X[1]
+  - X[1]
+  - X[1]
+  - X[1]
+  - X[1]
+  - X[1]
+  - X[1]
+  - not specified if RF is switched off
+- - '1'
+  - '0'
+  - '0'
+  - X[1]
+  - '0'
+  - RF
+  - pMod
+  - nMod
+  - '100 % ASK: pin TX1 pulled to logic 0, independent of the InvTx1RFOff bit'
+- - ''
+  - ''
+  - ''
+  - ''
+  - '1'
+  - RF
+  - pCW
+  - nCW
+  - ''
+- - ''
+  - '0'
+  - '1'
+  - X[1]
+  - '0'
+  - RF
+  - pMod
+  - nMod
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - '1'
+  - RF
+  - pCW
+  - nCW
+  - ''
+- - ''
+  - '1'
+  - '1'
+  - X[1]
+  - '0'
+  - '0'
+  - pMod
+  - nMod
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - '1'
+  - RF_n
+  - pCW
+  - nCW
+  - ''
+records:
+- bit_tx1rfen: '0'
+  bit_force100ask: X[1]
+  bit_invtx1rfon: X[1]
+  bit_invtx1rfoff: X[1]
+  envelope: X[1]
+  pintx1: X[1]
+  gspmos: X[1]
+  gsnmos: X[1]
+  remarks: not specified if RF is switched off
+- bit_tx1rfen: '1'
+  bit_force100ask: '0'
+  bit_invtx1rfon: '0'
+  bit_invtx1rfoff: X[1]
+  envelope: '0'
+  pintx1: RF
+  gspmos: pMod
+  gsnmos: nMod
+  remarks: '100 % ASK: pin TX1 pulled to logic 0, independent of the InvTx1RFOff bit'
+- envelope: '1'
+  pintx1: RF
+  gspmos: pCW
+  gsnmos: nCW
+- bit_force100ask: '0'
+  bit_invtx1rfon: '1'
+  bit_invtx1rfoff: X[1]
+  envelope: '0'
+  pintx1: RF
+  gspmos: pMod
+  gsnmos: nMod
+- envelope: '1'
+  pintx1: RF
+  gspmos: pCW
+  gsnmos: nCW
+- bit_force100ask: '1'
+  bit_invtx1rfon: '1'
+  bit_invtx1rfoff: X[1]
+  envelope: '0'
+  pintx1: '0'
+  gspmos: pMod
+  gsnmos: nMod
+- envelope: '1'
+  pintx1: RF_n
+  gspmos: pCW
+  gsnmos: nCW

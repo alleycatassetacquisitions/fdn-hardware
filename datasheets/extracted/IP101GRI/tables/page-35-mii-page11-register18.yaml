@@ -1,0 +1,26 @@
+source: IP101GRI.pdf
+page: 35
+title: MII page11 register18
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - '11'
+  - 18[15:0]
+  - ''
+  - RO
+  - SYMB_ERR_CNTRX symbol error counterEach symbol error of idle will add the counter
+    by 1. Severalsymbol errors of one data frame will add the counter by 1.
+  - '0x0000'
+records:
+- page: '11'
+  mii: 18[15:0]
+  rom_r/w: RO
+  description: SYMB_ERR_CNTRX symbol error counterEach symbol error of idle will add
+    the counter by 1. Severalsymbol errors of one data frame will add the counter
+    by 1.
+  default: '0x0000'

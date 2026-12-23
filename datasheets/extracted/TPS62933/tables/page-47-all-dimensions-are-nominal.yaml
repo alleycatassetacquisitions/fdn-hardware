@@ -1,0 +1,94 @@
+source: TPS62933.pdf
+page: 47
+title: '*All dimensions are nominal'
+header:
+- Device
+- Package Type
+- Package Drawing
+- Pins
+- SPQ
+- Length (mm)
+- Width (mm)
+- Height (mm)
+rows:
+- - TPS62932DRLR
+  - SOT-5X3
+  - DRL
+  - '8'
+  - '4000'
+  - '210.0'
+  - '185.0'
+  - '35.0'
+- - TPS62933DRLR
+  - SOT-5X3
+  - DRL
+  - '8'
+  - '4000'
+  - '210.0'
+  - '185.0'
+  - '35.0'
+- - TPS62933FDRLR
+  - SOT-5X3
+  - DRL
+  - '8'
+  - '4000'
+  - '210.0'
+  - '185.0'
+  - '35.0'
+- - TPS62933ODRLR
+  - SOT-5X3
+  - DRL
+  - '8'
+  - '4000'
+  - '210.0'
+  - '185.0'
+  - '35.0'
+- - TPS62933PDRLR
+  - SOT-5X3
+  - DRL
+  - '8'
+  - '4000'
+  - '210.0'
+  - '185.0'
+  - '35.0'
+records:
+- device: TPS62932DRLR
+  package_type: SOT-5X3
+  package_drawing: DRL
+  pins: '8'
+  spq: '4000'
+  length_(mm): '210.0'
+  width_(mm): '185.0'
+  height_(mm): '35.0'
+- device: TPS62933DRLR
+  package_type: SOT-5X3
+  package_drawing: DRL
+  pins: '8'
+  spq: '4000'
+  length_(mm): '210.0'
+  width_(mm): '185.0'
+  height_(mm): '35.0'
+- device: TPS62933FDRLR
+  package_type: SOT-5X3
+  package_drawing: DRL
+  pins: '8'
+  spq: '4000'
+  length_(mm): '210.0'
+  width_(mm): '185.0'
+  height_(mm): '35.0'
+- device: TPS62933ODRLR
+  package_type: SOT-5X3
+  package_drawing: DRL
+  pins: '8'
+  spq: '4000'
+  length_(mm): '210.0'
+  width_(mm): '185.0'
+  height_(mm): '35.0'
+- device: TPS62933PDRLR
+  package_type: SOT-5X3
+  package_drawing: DRL
+  pins: '8'
+  spq: '4000'
+  length_(mm): '210.0'
+  width_(mm): '185.0'
+  height_(mm): '35.0'

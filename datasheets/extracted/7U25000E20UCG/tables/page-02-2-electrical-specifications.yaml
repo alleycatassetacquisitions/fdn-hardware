@@ -1,0 +1,60 @@
+source: 7U25000E20UCG.pdf
+page: 2
+title: 2. ELECTRICAL SPECIFICATIONS/ 产品技术指标
+header:
+- 2. ELECTRICAL SPECIFICATIONS/ Output Frequency Range/ 中心频率
+- 25.000000MHz
+rows:
+- - Mode/振动模式
+  - AT/Fundamental
+- - Frequency Tolerance/ 频率稳定度
+  - ±10 ppm max (at 25°C)
+- - Load Capacitance(C)/ 负载电容 L
+  - 20.0 PF
+- - Frequency Stability Over Operating Temperature Characteristics 温度频率稳定度
+  - ±10ppm max / -20 °C to +70 °C
+- - ''
+  - ±30ppm max/ -40 °C to +85 °C
+- - Operating Temperature Range/ 工作温度
+  - -40 °C to +85 °C
+- - Storage Temperature Range/ 储存温度
+  - -40 °C to +125 °C
+- - Shunt Capacitance (C)/静电容 0
+  - 3.0 PF Max
+- - Driver Level (Typical) /激励功率
+  - 10µW
+- - Equivalent Series Resistance(ESR)/ 等效电阻
+  - 40Ω Max
+- - Aging @25°C 1st year (Max) / 年老化
+  - ±3ppm/year
+records:
+- 2_electrical_specifications/_output_frequency_range/_中心频率: Mode/振动模式
+  25000000mhz: AT/Fundamental
+- 2_electrical_specifications/_output_frequency_range/_中心频率: Frequency Tolerance/
+    频率稳定度
+  25000000mhz: ±10 ppm max (at 25°C)
+- 2_electrical_specifications/_output_frequency_range/_中心频率: Load Capacitance(C)/
+    负载电容 L
+  25000000mhz: 20.0 PF
+- 2_electrical_specifications/_output_frequency_range/_中心频率: Frequency Stability Over
+    Operating Temperature Characteristics 温度频率稳定度
+  25000000mhz: ±10ppm max / -20 °C to +70 °C
+- 25000000mhz: ±30ppm max/ -40 °C to +85 °C
+- 2_electrical_specifications/_output_frequency_range/_中心频率: Operating Temperature
+    Range/ 工作温度
+  25000000mhz: -40 °C to +85 °C
+- 2_electrical_specifications/_output_frequency_range/_中心频率: Storage Temperature Range/
+    储存温度
+  25000000mhz: -40 °C to +125 °C
+- 2_electrical_specifications/_output_frequency_range/_中心频率: Shunt Capacitance (C)/静电容
+    0
+  25000000mhz: 3.0 PF Max
+- 2_electrical_specifications/_output_frequency_range/_中心频率: Driver Level (Typical)
+    /激励功率
+  25000000mhz: 10µW
+- 2_electrical_specifications/_output_frequency_range/_中心频率: Equivalent Series Resistance(ESR)/
+    等效电阻
+  25000000mhz: 40Ω Max
+- 2_electrical_specifications/_output_frequency_range/_中心频率: Aging @25°C 1st year
+    (Max) / 年老化
+  25000000mhz: ±3ppm/year

@@ -1,0 +1,39 @@
+source: MFRC522_NXP.pdf
+page: 45
+title: 'Miscellaneous control bits. Table 45.ControlReg register (address 0Ch); reset
+  value: 10h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - TStopNow
+  - TStartNow
+  - reserved
+  - ''
+  - ''
+  - RxLastBits[2:0]
+  - ''
+  - ''
+- - Access
+  - W
+  - W
+  - '-'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': W
+  '6': W
+  '5': '-'
+  '2': R

@@ -1,0 +1,474 @@
+status: draft
+promotionPolicy: Nothing in this file is an enforced design rule. Observations may
+  be wrong. Promote to Konnect add_design_rule or .konnect/project.json only after
+  datasheet review and explicit human approval.
+verifiedRules: []
+processRules:
+- id: prefer-global-lib
+  rule: 'Use global: library symbols and footprints for LCSC parts where possible.'
+  status: policy
+- id: dump-before-review
+  rule: Re-run dump-design-context after major schematic edits before system review.
+  status: policy
+observations:
+- id: ic-audio1
+  kind: component_selection
+  observed: Audio1 = PJ-603-6A (LCSC C145809)
+  source: /jack_breakout/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j1
+  kind: component_selection
+  observed: J1 = B2P-VH (LCSC C160315)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j2
+  kind: component_selection
+  observed: J2 = DC-005-5A-2.0 (LCSC C381116)
+  source: /power-jack/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j6
+  kind: component_selection
+  observed: J6 = PZ254V-11-04P_C2691448 (LCSC C2691448)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_12_out
+  kind: component_selection
+  observed: J_12_OUT = B2P-VH (LCSC C160315)
+  source: /power-jack/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_amb_in
+  kind: component_selection
+  observed: J_AMB_IN = S4B-PH-K-S- (LCSC C157926)
+  source: /ambient-temp/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_dsi
+  kind: component_selection
+  observed: J_DSI = AFA07-S15FCC-00 (LCSC C262349)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_dsp_ctrl
+  kind: component_selection
+  observed: J_DSP_CTRL = S7B-PH-K-S- (LCSC C157917)
+  source: /display-board/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_dsp_dsi
+  kind: component_selection
+  observed: J_DSP_DSI = AFA07-S15FCC-00 (LCSC C262349)
+  source: /display-board/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_dsp_pwr
+  kind: component_selection
+  observed: J_DSP_PWR = S4B-PH-K-S- (LCSC C157926)
+  source: /display-board/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_eth
+  kind: component_selection
+  observed: J_ETH = HR911105A_C12074 (LCSC C12074)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_fin_in
+  kind: component_selection
+  observed: J_FIN_IN = 6B-PH-K-S- (LCSC C157920)
+  source: /fin_leds/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_jb_in
+  kind: component_selection
+  observed: J_JB_IN = S5B-PH-K-S- (LCSC C157923)
+  source: /jack_breakout/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_nod_in
+  kind: component_selection
+  observed: J_NOD_IN = B7B-XH-A (LCSC C144398)
+  source: /noodles/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_noodle1
+  kind: component_selection
+  observed: J_NOODLE1 = B2B-XH-A (LCSC C158012)
+  source: /noodles/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_noodle2
+  kind: component_selection
+  observed: J_NOODLE2 = B2B-XH-A (LCSC C158012)
+  source: /noodles/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_noodle3
+  kind: component_selection
+  observed: J_NOODLE3 = B2B-XH-A (LCSC C158012)
+  source: /noodles/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_pdn_host
+  kind: component_selection
+  observed: J_PDN_HOST = S14B-PH-K-S- (LCSC C157938)
+  source: /pdn-interface/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_pdn_jack
+  kind: component_selection
+  observed: J_PDN_JACK = S5B-PH-K-S- (LCSC C157923)
+  source: /pdn-interface/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_uart
+  kind: component_selection
+  observed: J_UART = PZ254V-11-03P_C2937625 (LCSC C2937625)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_usb
+  kind: component_selection
+  observed: J_USB = TYPEC-304-ACP16 (LCSC C2982555)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-j_uv_in
+  kind: component_selection
+  observed: J_UV_IN = S4B-PH-K-S- (LCSC C157926)
+  source: /uv_sensor/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-sw1
+  kind: component_selection
+  observed: SW1 = EC11J1525402 (LCSC C209762)
+  source: /display-board/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-sw2
+  kind: component_selection
+  observed: SW2 = TS-1102S-C-M-B (LCSC C381050)
+  source: /display-board/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-sw3
+  kind: component_selection
+  observed: SW3 = TS-1102S-C-M-B (LCSC C381050)
+  source: /display-board/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-sw_boot
+  kind: component_selection
+  observed: SW_BOOT = TS-1187A-B-A-B (LCSC C318884)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-sw_en
+  kind: component_selection
+  observed: SW_EN = TS-1187A-B-A-B (LCSC C318884)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-tv1
+  kind: component_selection
+  observed: TV1 = SRV05-4-P-T7 (LCSC C85364)
+  source: /jack_breakout/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u1
+  kind: component_selection
+  observed: U1 = TPS62933DRLR (LCSC C3200405)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u11
+  kind: component_selection
+  observed: U11 = AP2112K-1.8TRG1 (LCSC C176944)
+  source: /display-board/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u2
+  kind: component_selection
+  observed: U2 = TPS62933DRLR (LCSC C3200405)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u3
+  kind: component_selection
+  observed: U3 = ESP32-P4-Module-32MB-U (LCSC —)
+  source: /central/
+  confidence: medium
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u4
+  kind: component_selection
+  observed: U4 = J_NOODLES (LCSC C144398)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u5
+  kind: component_selection
+  observed: U5 = MFRC522B (LCSC C41361613)
+  source: /pdn-interface/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u6
+  kind: component_selection
+  observed: U6 = IS31FL3236A-QFLS2-TR (LCSC C246443)
+  source: /pdn-interface/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u7
+  kind: component_selection
+  observed: U7 = LTR-390UV-01 (LCSC C492374)
+  source: /uv_sensor/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u8
+  kind: component_selection
+  observed: U8 = IS31FL3236A-QFLS2-TR (LCSC C246443)
+  source: /fin_leds/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u9
+  kind: component_selection
+  observed: U9 = SN65DSI83ZXHR (LCSC C2871688)
+  source: /display-board/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u_amb_temp
+  kind: component_selection
+  observed: U_AMB_TEMP = TMP102AIDRLR (LCSC C99269)
+  source: /ambient-temp/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u_esd
+  kind: component_selection
+  observed: U_ESD = SBLC6-2SC6_C2827654 (LCSC C2827654)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u_phy
+  kind: component_selection
+  observed: U_PHY = IP101GRI (LCSC C703537)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-y1
+  kind: component_selection
+  observed: Y1 = 7U25000E20UCG (LCSC C251615)
+  source: /central/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-y_pdn_nfc
+  kind: component_selection
+  observed: Y_PDN_NFC = 7U27120E10UCG (LCSC C251622)
+  source: /pdn-interface/
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: signal-gnd
+  kind: interface
+  observed: 'Signal GND connects sheets: pdn-interface, central, power-jack'
+  source: hierarchy
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - firmware pin map
+  - pull-ups and levels
+- id: signal-gnd_out
+  kind: interface
+  observed: 'Signal GND_OUT connects sheets: pdn-interface, pdn-interface'
+  source: hierarchy
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - firmware pin map
+  - pull-ups and levels
+- id: signal-v12v_in
+  kind: interface
+  observed: 'Signal V12V_IN connects sheets: central, power-jack'
+  source: hierarchy
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - firmware pin map
+  - pull-ups and levels
+openQuestionIds:
+- missing-lcsc-U3
+- placeholder-ANT_PDN
+- passive-bom-incomplete
+- auto-net-names
+- explicit-nc-pins
+- cross-sheet-interfaces
+- interconnect-ic-power-in-—
+- interconnect-ic-pdn-1-—
+- interconnect-ic-pdn-2-—
+- interconnect-ic-jack-breakout-J_PDN_JACK.1→J_JB_IN.1
+- interconnect-ic-jack-breakout-J_PDN_JACK.2→J_JB_IN.2
+- interconnect-ic-jack-breakout-J_PDN_JACK.3→J_JB_IN.3
+- interconnect-ic-jack-breakout-J_PDN_JACK.4→J_JB_IN.4
+- interconnect-ic-jack-breakout-J_PDN_JACK.5→J_JB_IN.5
+- interconnect-ic-dsi-J_DSI.1→J_DSP_DSI.1
+- interconnect-ic-dsi-J_DSI.2→J_DSP_DSI.2
+- interconnect-ic-dsi-J_DSI.3→J_DSP_DSI.3
+- interconnect-ic-dsi-J_DSI.4→J_DSP_DSI.4
+- interconnect-ic-dsi-J_DSI.5→J_DSP_DSI.5
+- interconnect-ic-dsi-J_DSI.6→J_DSP_DSI.6
+- interconnect-ic-dsi-J_DSI.7→J_DSP_DSI.7
+- interconnect-ic-dsi-J_DSI.8→J_DSP_DSI.8
+- interconnect-ic-dsi-J_DSI.9→J_DSP_DSI.9
+- interconnect-ic-dsi-J_DSI.10→J_DSP_DSI.10
+- interconnect-ic-dsi-J_DSI.11→J_DSP_DSI.11
+- interconnect-ic-dsi-J_DSI.12→J_DSP_DSI.12
+- interconnect-ic-dsi-J_DSI.13→J_DSP_DSI.13
+- interconnect-ic-dsi-J_DSI.14→J_DSP_DSI.14
+- interconnect-ic-dsi-J_DSI.15→J_DSP_DSI.15
+- interconnect-ic-screen-—
+- interconnect-ic-fin-leds-—
+- interconnect-ic-noodles-—
+- interconnect-ic-display-power-—
+- interconnect-ic-ambient-—
+- interconnect-ic-uv-—
+- cross-board-net-V12V_IN
+- kikit-global-brain.kicad_sch
+- kikit-global-display_controller.kicad_sch
+- kikit-global-fin_lights.kicad_sch
+- kikit-global-jack_breakout.kicad_sch
+- kikit-global-noodles.kicad_sch
+- kikit-global-pdn-interface.kicad_sch
+- kikit-global-power.kicad_sch
+- kikit-global-temperature_sensor.kicad_sch
+- kikit-global-uv_sensor.kicad_sch
+- components-without-board

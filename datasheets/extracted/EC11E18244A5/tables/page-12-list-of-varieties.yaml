@@ -1,0 +1,860 @@
+source: EC11E18244A5.pdf
+page: 12
+title: List of Varieties
+header:
+- Type
+- ''
+- ''
+- Metal shaft
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - ''
+  - ''
+  - 11mm size
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 20mm size
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Series
+  - ''
+  - ''
+  - EC111
+  - ''
+  - ''
+  - EC11K
+  - ''
+  - ''
+  - EC11J
+  - ''
+  - ''
+  - EM11B
+  - ''
+  - ''
+  - EC20A
+  - ''
+  - ''
+  - EM20B
+  - ''
+  - ''
+- - Photo
+  - ''
+  - ''
+  - EC111
+  - ''
+  - ''
+  - EC11K
+  - ''
+  - ''
+  - EC11J
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Output
+  - ''
+  - ''
+  - Self-return switch
+  - ''
+  - ''
+  - Incremental （Two phase A and B）
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Shaft types
+  - ''
+  - ''
+  - Single-shaft
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Operating direction
+  - ''
+  - ''
+  - Vertical
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Number of pulse / Number of detent
+  - ''
+  - ''
+  - —
+  - ''
+  - ''
+  - 9/18 15/30
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 16/16
+  - ''
+  - ''
+  - 18/18
+  - ''
+  - ''
+  - 40/40
+  - ''
+  - ''
+- - Features
+  - ''
+  - ''
+  - —
+  - ''
+  - ''
+  - —
+  - ''
+  - ''
+  - SurfaceMount type
+  - ''
+  - ''
+  - Magnetic type
+  - ''
+  - ''
+  - —
+  - ''
+  - ''
+  - Magnetic type
+  - ''
+  - ''
+- - Dimensions （mm）
+  - ''
+  - W
+  - '11.7'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '10.8'
+  - ''
+  - ''
+  - '20.2'
+  - ''
+  - ''
+  - '20'
+  - ''
+  - ''
+- - ''
+  - ''
+  - D
+  - '13'
+  - ''
+  - ''
+  - '12'
+  - ''
+  - ''
+  - '14.2'
+  - ''
+  - ''
+  - '11'
+  - ''
+  - ''
+  - '19.2'
+  - ''
+  - ''
+  - '22.25'
+  - ''
+  - ''
+- - ''
+  - ''
+  - H
+  - '5'
+  - ''
+  - ''
+  - '4.5'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '7.5'
+  - ''
+  - ''
+  - '10'
+  - ''
+  - ''
+  - '13'
+  - ''
+  - ''
+- - Operating temperature range
+  - ''
+  - ''
+  - −40℃ to +85℃
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - −30℃ to +85℃
+  - ''
+  - ''
+  - −30℃ to +80℃
+  - ''
+  - ''
+  - −10℃ to +70℃
+  - ''
+  - ''
+- - Operating life
+  - ''
+  - ''
+  - 15,000 cycles
+  - ''
+  - ''
+  - 100,000 cycles
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 1,000,000 cycles
+  - ''
+  - ''
+  - 30,000 cycles
+  - ''
+  - ''
+  - 500,000 cycles
+  - ''
+  - ''
+- - Automotive use
+  - ''
+  - ''
+  - ●
+  - ''
+  - ''
+  - ●
+  - ''
+  - ''
+  - ●
+  - ''
+  - ''
+  - ●
+  - ''
+  - ''
+  - ●
+  - ''
+  - ''
+  - —
+  - ''
+  - ''
+- - Life cycle (availability)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Electricalperformance
+  - Rating
+  - ''
+  - 10mA 5V DC
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 10mA 5V±5% DC
+  - ''
+  - ''
+  - 1mA 5V DC
+  - ''
+  - ''
+  - 10mA 5V±5% DC
+  - ''
+  - ''
+- - ''
+  - Max./min. operating current （Resistive load）
+  - ''
+  - 10mA / 1mA
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 15mA / －
+  - ''
+  - ''
+  - —
+  - ''
+  - ''
+  - 15mA / －
+  - ''
+  - ''
+- - ''
+  - Insulation resistance
+  - ''
+  - 100MΩ min. 250V DC
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 100MΩ min.100V DC
+  - ''
+  - ''
+  - 10MΩ min. 50V DC
+  - ''
+  - ''
+  - 100MΩ min. 250V DC
+  - ''
+  - ''
+- - ''
+  - Voltage proof
+  - ''
+  - 300V AC for 1 minute or 360V AC for 2s
+  - ''
+  - ''
+  - 300V AC for 1 minute or 360V AC for 1s
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 250V AC for 1 minute or 300V AC for 2s
+  - ''
+  - ''
+  - 50V AC for 1 minute or 60V AC for 2s
+  - ''
+  - ''
+  - 300V AC for 1 minute or 360V AC for 2s
+  - ''
+  - ''
+- - Mechanical performance
+  - Rotational torque （Without detent）
+  - ''
+  - 3 to 30mN･m
+  - ''
+  - ''
+  - —
+  - ''
+  - ''
+  - —
+  - ''
+  - ''
+  - —
+  - ''
+  - ''
+  - —
+  - ''
+  - ''
+  - 7mN･m max.
+  - ''
+  - ''
+- - ''
+  - Detent torque
+  - ''
+  - —
+  - ''
+  - ''
+  - 12±5mN･m10±4mN･m （After reflow）
+  - ''
+  - ''
+  - 12±5mN･m （Initial） 10±4mN･m （After reflow）
+  - ''
+  - ''
+  - 10±5mN･m10±4mN･m （After reflow）
+  - ''
+  - ''
+  - 40±20mN･m
+  - ''
+  - ''
+  - 8±5mN･m
+  - ''
+  - ''
+- - ''
+  - Push-pull strength
+  - ''
+  - 100N
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Shaft configuration
+  - ''
+  - ''
+  - Flat, Slotted, Serrated
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Flat
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Terminal type
+  - ''
+  - ''
+  - Insertion
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Reflow
+  - ''
+  - ''
+  - Insertion
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Switch Specifications
+  - Switch type
+  - ''
+  - Push-on switch
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - Contact arrangement
+  - ''
+  - Single pole and single throw （Push-on）
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - Travel （mm）
+  - ''
+  - 0.5±0.3
+  - 1.5±0.5
+  - ''
+  - 0.5±0.3
+  - 1.5±0.5
+  - ''
+  - 0.5±0.3
+  - 1.5±0.5 0.5
+  - ''
+  - 1.5±0.5 0.5＋ 0.3 − 0.2
+  - ''
+  - ''
+  - 1.5±0.5
+  - ''
+  - ''
+  - 0.5＋ 0.4 − 0.3
+  - ''
+  - ''
+- - ''
+  - Operating force （N）
+  - ''
+  - Operating force （N） 6 ＋ 2.5 − 2
+  - 4±2
+  - ''
+  - 5±2
+  - 4±2
+  - ''
+  - 5±2
+  - 4±2
+  - ''
+  - 5.5±3
+  - ''
+  - ''
+  - 4±2
+  - ''
+  - ''
+  - 6±3
+  - ''
+  - ''
+- - ''
+  - Rating
+  - ''
+  - 0.1A 5V DC （500μA 5V DC min. ratings）
+  - ''
+  - ''
+  - 0.1A 5V DC （0.1mA 5V DC min. ratings）
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 5mA 5V DC （50mA 12V DC max. ratings）
+  - ''
+  - ''
+  - 0.5A 16V DC （1mA 16V DC min. ratings）
+  - ''
+  - ''
+  - 3A 16V DC （10mA 16V DC min. ratings）
+  - ''
+  - ''
+- - ''
+  - Contact resistance
+  - ''
+  - 100mΩ max. for initial period, 200mΩ max. after operating life.
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 500mΩ max. for initial period, 5mΩ max. after operating life.
+  - ''
+  - ''
+  - 500mΩ max. for initial period, 100mΩ max. for initial period, 200mΩ max. after
+    operating life.
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - Operating life
+  - ''
+  - 20,000 times
+  - ''
+  - ''
+  - 1,000,000 times
+  - 1,000,000 100,000 times
+  - ''
+  - 1,000,000 times
+  - 1,000,000 100,000 times
+  - ''
+  - 1,000,000 times
+  - ''
+  - ''
+  - 20,000 times
+  - ''
+  - ''
+  - 25,000 times
+  - ''
+  - ''
+- - Page
+  - ''
+  - ''
+  - '276'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '286'
+  - ''
+  - ''
+  - '288'
+  - ''
+  - ''
+  - '291'
+  - ''
+  - ''
+records:
+- metal_shaft: 11mm size
+  col_15: 20mm size
+- type: Series
+  metal_shaft: EC111
+  col_6: EC11K
+  col_9: EC11J
+  col_12: EM11B
+  col_15: EC20A
+  col_18: EM20B
+- type: Photo
+  metal_shaft: EC111
+  col_6: EC11K
+  col_9: EC11J
+- type: Output
+  metal_shaft: Self-return switch
+  col_6: Incremental （Two phase A and B）
+- type: Shaft types
+  metal_shaft: Single-shaft
+- type: Operating direction
+  metal_shaft: Vertical
+- type: Number of pulse / Number of detent
+  metal_shaft: —
+  col_6: 9/18 15/30
+  col_12: 16/16
+  col_15: 18/18
+  col_18: 40/40
+- type: Features
+  metal_shaft: —
+  col_6: —
+  col_9: SurfaceMount type
+  col_12: Magnetic type
+  col_15: —
+  col_18: Magnetic type
+- type: Dimensions （mm）
+  col_2: W; D; H
+  metal_shaft: '11.7'
+  col_12: '10.8'
+  col_15: '20.2'
+  col_18: '20'
+  metal_shaft_2: '5'
+  col_6_2: '4.5'
+  col_9_2: '14.2'
+  col_12_2: '7.5'
+  col_15_2: '10'
+  col_18_2: '13'
+- type: Operating temperature range
+  metal_shaft: −40℃ to +85℃
+  col_12: −30℃ to +85℃
+  col_15: −30℃ to +80℃
+  col_18: −10℃ to +70℃
+- type: Operating life
+  metal_shaft: 15,000 cycles
+  col_6: 100,000 cycles
+  col_12: 1,000,000 cycles
+  col_15: 30,000 cycles
+  col_18: 500,000 cycles
+- type: Automotive use
+  metal_shaft: ●
+  col_6: ●
+  col_9: ●
+  col_12: ●
+  col_15: ●
+  col_18: —
+- type: Life cycle (availability)
+- type: Electricalperformance
+  col_1: Rating
+  metal_shaft: 10mA 5V DC
+  col_12: 10mA 5V±5% DC
+  col_15: 1mA 5V DC
+  col_18: 10mA 5V±5% DC
+- col_1: Max./min. operating current （Resistive load）
+  metal_shaft: 10mA / 1mA
+  col_12: 15mA / －
+  col_15: —
+  col_18: 15mA / －
+- col_1: Insulation resistance
+  metal_shaft: 100MΩ min. 250V DC
+  col_12: 100MΩ min.100V DC
+  col_15: 10MΩ min. 50V DC
+  col_18: 100MΩ min. 250V DC
+- col_1: Voltage proof
+  metal_shaft: 300V AC for 1 minute or 360V AC for 2s
+  col_6: 300V AC for 1 minute or 360V AC for 1s
+  col_12: 250V AC for 1 minute or 300V AC for 2s
+  col_15: 50V AC for 1 minute or 60V AC for 2s
+  col_18: 300V AC for 1 minute or 360V AC for 2s
+- type: Mechanical performance
+  col_1: Rotational torque （Without detent）
+  metal_shaft: 3 to 30mN･m
+  col_6: —
+  col_9: —
+  col_12: —
+  col_15: —
+  col_18: 7mN･m max.
+- col_1: Detent torque
+  metal_shaft: —
+  col_6: 12±5mN･m10±4mN･m （After reflow）
+  col_9: 12±5mN･m （Initial） 10±4mN･m （After reflow）
+  col_12: 10±5mN･m10±4mN･m （After reflow）
+  col_15: 40±20mN･m
+  col_18: 8±5mN･m
+- col_1: Push-pull strength
+  metal_shaft: 100N
+- type: Shaft configuration
+  metal_shaft: Flat, Slotted, Serrated
+  col_12: Flat
+- type: Terminal type
+  metal_shaft: Insertion
+  col_9: Reflow
+  col_12: Insertion
+- type: Switch Specifications
+  col_1: Switch type
+  metal_shaft: Push-on switch
+- col_1: Contact arrangement
+  metal_shaft: Single pole and single throw （Push-on）
+- col_1: Travel （mm）
+  metal_shaft: 0.5±0.3
+  col_4: 1.5±0.5
+  col_6: 0.5±0.3
+  col_7: 1.5±0.5
+  col_9: 0.5±0.3
+  col_10: 1.5±0.5 0.5
+  col_12: 1.5±0.5 0.5＋ 0.3 − 0.2
+  col_15: 1.5±0.5
+  col_18: 0.5＋ 0.4 − 0.3
+- col_1: Operating force （N）
+  metal_shaft: Operating force （N） 6 ＋ 2.5 − 2
+  col_4: 4±2
+  col_6: 5±2
+  col_7: 4±2
+  col_9: 5±2
+  col_10: 4±2
+  col_12: 5.5±3
+  col_15: 4±2
+  col_18: 6±3
+- col_1: Rating
+  metal_shaft: 0.1A 5V DC （500μA 5V DC min. ratings）
+  col_6: 0.1A 5V DC （0.1mA 5V DC min. ratings）
+  col_12: 5mA 5V DC （50mA 12V DC max. ratings）
+  col_15: 0.5A 16V DC （1mA 16V DC min. ratings）
+  col_18: 3A 16V DC （10mA 16V DC min. ratings）
+- col_1: Contact resistance
+  metal_shaft: 100mΩ max. for initial period, 200mΩ max. after operating life.
+  col_12: 500mΩ max. for initial period, 5mΩ max. after operating life.
+  col_15: 500mΩ max. for initial period, 100mΩ max. for initial period, 200mΩ max.
+    after operating life.
+- col_1: Operating life
+  metal_shaft: 20,000 times
+  col_6: 1,000,000 times
+  col_7: 1,000,000 100,000 times
+  col_9: 1,000,000 times
+  col_10: 1,000,000 100,000 times
+  col_12: 1,000,000 times
+  col_15: 20,000 times
+  col_18: 25,000 times
+- type: Page
+  metal_shaft: '276'
+  col_12: '286'
+  col_15: '288'
+  col_18: '291'

@@ -1,0 +1,17 @@
+source: MFRC522_NXP.pdf
+page: 58
+title: Table 94.ModWidthReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 0
+  - ModWidth[7:0]
+  - defines the width of the Miller modulation as multiples of the carrier frequency
+    (ModWidth + 1 / f) clkthe maximum value is half the bit period
+records:
+- bit: 7 to 0
+  symbol: ModWidth[7:0]
+  description: defines the width of the Miller modulation as multiples of the carrier
+    frequency (ModWidth + 1 / f) clkthe maximum value is half the bit period

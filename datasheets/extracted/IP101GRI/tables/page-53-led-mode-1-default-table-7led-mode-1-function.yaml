@@ -1,0 +1,28 @@
+source: IP101GRI.pdf
+page: 53
+title: 'LED Mode 1 (default): Table 7LED Mode 1 Function'
+header:
+- LED
+- Function
+rows:
+- - LED0
+  - 'Link status: Active indicates the link has established'
+- - LED1
+  - 'Duplex operation: Active indicates full duplex'
+- - LED2
+  - '10BT/ACT: Active indicates 10Mbps connection has established, and blinking whileTX/RX
+    events occur.'
+- - LED3
+  - '100BT/ACT: Active indicates 100Mbps connection has established, and blinking
+    whileTX/RX events occur.'
+records:
+- led: LED0
+  function: 'Link status: Active indicates the link has established'
+- led: LED1
+  function: 'Duplex operation: Active indicates full duplex'
+- led: LED2
+  function: '10BT/ACT: Active indicates 10Mbps connection has established, and blinking
+    whileTX/RX events occur.'
+- led: LED3
+  function: '100BT/ACT: Active indicates 100Mbps connection has established, and blinking
+    whileTX/RX events occur.'

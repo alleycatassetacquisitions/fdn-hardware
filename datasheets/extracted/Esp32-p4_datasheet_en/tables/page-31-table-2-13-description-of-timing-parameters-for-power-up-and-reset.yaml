@@ -1,0 +1,27 @@
+source: Esp32-p4_datasheet_en.pdf
+page: 31
+title: Table 2-13. Description of Timing Parameters for Power-up and Reset
+header:
+- Parameter
+- Description
+- Min (µs)
+rows:
+- - tST BL
+  - Time reserved for the power rails of VDD_LP, VDD_IO_0, VDD_USBPHY,VDD_PSRAM_0/1,VDD_IO_4,VDD_LDO,
+    VDD_DCDCC, VDD_IO_5, VDD_IO_6 and VDD_ANA to stabi- lize before the CHIP_PU pin
+    is pulled high to activate the chip
+  - '50'
+- - tRST PRELIMINARY
+  - Time reserved for CHIP_PU to stay below V to reset theIL_nRSTPRELIMINARYchip (see
+    Table 5-4)
+  - 1000 PRELIMINARY
+records:
+- parameter: tST BL
+  description: Time reserved for the power rails of VDD_LP, VDD_IO_0, VDD_USBPHY,VDD_PSRAM_0/1,VDD_IO_4,VDD_LDO,
+    VDD_DCDCC, VDD_IO_5, VDD_IO_6 and VDD_ANA to stabi- lize before the CHIP_PU pin
+    is pulled high to activate the chip
+  min_(µs): '50'
+- parameter: tRST PRELIMINARY
+  description: Time reserved for CHIP_PU to stay below V to reset theIL_nRSTPRELIMINARYchip
+    (see Table 5-4)
+  min_(µs): 1000 PRELIMINARY

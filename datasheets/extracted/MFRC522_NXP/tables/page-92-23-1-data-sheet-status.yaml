@@ -1,0 +1,28 @@
+source: MFRC522_NXP.pdf
+page: 92
+title: 23.1 Data sheet status
+header:
+- Document status[1][2]
+- Product status[3]
+- Definition
+rows:
+- - Objective [short] data sheet
+  - Development
+  - This document contains data from the objective specification for product development.
+- - Preliminary [short] data sheet
+  - Qualification
+  - This document contains data from the preliminary specification.
+- - Product [short] data sheet
+  - Production
+  - This document contains the product specification.
+records:
+- document_status[1][2]: Objective [short] data sheet
+  product_status[3]: Development
+  definition: This document contains data from the objective specification for product
+    development.
+- document_status[1][2]: Preliminary [short] data sheet
+  product_status[3]: Qualification
+  definition: This document contains data from the preliminary specification.
+- document_status[1][2]: Product [short] data sheet
+  product_status[3]: Production
+  definition: This document contains the product specification.

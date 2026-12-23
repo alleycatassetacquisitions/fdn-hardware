@@ -1,0 +1,45 @@
+source: MFRC522_NXP.pdf
+page: 83
+title: 'Table 156. Test bus signals: TestBusSel[4:0] = 07h'
+header:
+- Pins
+- Internal signal name
+- Description
+rows:
+- - D6
+  - s_data
+  - received data stream
+- - D5
+  - s_coll
+  - bit-collision detected (106 kBd only)
+- - D4
+  - s_valid
+  - s_data and s_coll signals are valid
+- - D3
+  - s_over
+  - receiver has detected a stop condition
+- - D2
+  - RCV_reset
+  - receiver is reset
+- - D1
+  - '-'
+  - reserved
+records:
+- pins: D6
+  internal_signal_name: s_data
+  description: received data stream
+- pins: D5
+  internal_signal_name: s_coll
+  description: bit-collision detected (106 kBd only)
+- pins: D4
+  internal_signal_name: s_valid
+  description: s_data and s_coll signals are valid
+- pins: D3
+  internal_signal_name: s_over
+  description: receiver has detected a stop condition
+- pins: D2
+  internal_signal_name: RCV_reset
+  description: receiver is reset
+- pins: D1
+  internal_signal_name: '-'
+  description: reserved

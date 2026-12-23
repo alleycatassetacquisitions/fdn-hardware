@@ -1,0 +1,30 @@
+source: VHR-2N-BK.pdf
+page: 2
+title: Table 1
+header:
+- Model No.
+- Applicable wire
+- ''
+- Insulation O.D. (mm)
+- Q’ty/ reel
+rows:
+- - ''
+  - mm2
+  - 'AWG #'
+  - ''
+  - ''
+- - ''
+  - 0.33 to 0.83
+  - 22 to 18
+  - 1.7 to 3.0
+  - ''
+- - ''
+  - 0.5 to 1.25
+  - 20 to 16
+  - 1.7 to 3.0
+  - ''
+records:
+- applicable_wire: mm2
+  col_2: 'AWG #; 22 to 18; 20 to 16'
+  applicable_wire_2: 0.5 to 1.25
+  insulation_od_(mm)_2: 1.7 to 3.0

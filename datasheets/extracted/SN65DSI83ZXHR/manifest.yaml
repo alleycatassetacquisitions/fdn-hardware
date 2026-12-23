@@ -1,0 +1,283 @@
+source: SN65DSI83ZXHR.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/SN65DSI83ZXHR.pdf
+sha256: 683def90ed5406486482376f435896d3ff1a3ae2b00af0450079c612d97224a6
+extractedAt: '2026-12-21T03:49:34.214835+00:00'
+pageCount: 48
+imageCount: 37
+tableCount: 26
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 2999
+- page: 2
+  file: pages/page-02.md
+  chars: 6161
+- page: 3
+  file: pages/page-03.md
+  chars: 2968
+- page: 4
+  file: pages/page-04.md
+  chars: 787
+- page: 5
+  file: pages/page-05.md
+  chars: 293
+- page: 6
+  file: pages/page-06.md
+  chars: 1858
+- page: 7
+  file: pages/page-07.md
+  chars: 340
+- page: 8
+  file: pages/page-08.md
+  chars: 1128
+- page: 9
+  file: pages/page-09.md
+  chars: 330
+- page: 10
+  file: pages/page-10.md
+  chars: 789
+- page: 11
+  file: pages/page-11.md
+  chars: 719
+- page: 12
+  file: pages/page-12.md
+  chars: 840
+- page: 13
+  file: pages/page-13.md
+  chars: 1477
+- page: 14
+  file: pages/page-14.md
+  chars: 3184
+- page: 15
+  file: pages/page-15.md
+  chars: 1995
+- page: 16
+  file: pages/page-16.md
+  chars: 2107
+- page: 17
+  file: pages/page-17.md
+  chars: 1182
+- page: 18
+  file: pages/page-18.md
+  chars: 433
+- page: 19
+  file: pages/page-19.md
+  chars: 3722
+- page: 20
+  file: pages/page-20.md
+  chars: 3084
+- page: 21
+  file: pages/page-21.md
+  chars: 3511
+- page: 22
+  file: pages/page-22.md
+  chars: 2676
+- page: 23
+  file: pages/page-23.md
+  chars: 3580
+- page: 24
+  file: pages/page-24.md
+  chars: 1227
+- page: 25
+  file: pages/page-25.md
+  chars: 1316
+- page: 26
+  file: pages/page-26.md
+  chars: 474
+- page: 27
+  file: pages/page-27.md
+  chars: 563
+- page: 28
+  file: pages/page-28.md
+  chars: 476
+- page: 29
+  file: pages/page-29.md
+  chars: 426
+- page: 30
+  file: pages/page-30.md
+  chars: 2563
+- page: 31
+  file: pages/page-31.md
+  chars: 1171
+- page: 32
+  file: pages/page-32.md
+  chars: 1494
+- page: 33
+  file: pages/page-33.md
+  chars: 33
+- page: 34
+  file: pages/page-34.md
+  chars: 1219
+- page: 35
+  file: pages/page-35.md
+  chars: 3623
+- page: 36
+  file: pages/page-36.md
+  chars: 602
+- page: 37
+  file: pages/page-37.md
+  chars: 626
+- page: 38
+  file: pages/page-38.md
+  chars: 664
+- page: 39
+  file: pages/page-39.md
+  chars: 1702
+- page: 40
+  file: pages/page-40.md
+  chars: 1059
+- page: 41
+  file: pages/page-41.md
+  chars: 3028
+- page: 42
+  file: pages/page-42.md
+  chars: 176
+- page: 43
+  file: pages/page-43.md
+  chars: 1027
+- page: 44
+  file: pages/page-44.md
+  chars: 349
+- page: 45
+  file: pages/page-45.md
+  chars: 889
+- page: 46
+  file: pages/page-46.md
+  chars: 1010
+- page: 47
+  file: pages/page-47.md
+  chars: 654
+- page: 48
+  file: pages/page-48.md
+  chars: 2023
+tables:
+- page: 1
+  title: from –40°C to 85°C. Device Information (1)
+  file: tables/page-01-from-40-c-to-85-c-device-information-1.yaml
+  rowCount: 1
+- page: 4
+  title: ZXH Package 64-Pin nFBGA (Top View) Table 5-1. Pin Functions
+  file: tables/page-04-zxh-package-64-pin-nfbga-top-view-table-5-1-pin-functions.yaml
+  rowCount: 14
+- page: 5
+  title: www.ti.comSLLSEC1I – SEPTEMBER 2012 – REVISED OCTOBER 2020 Table 5-1. Pin
+    Functions (continued)
+  file: tables/page-05-www-ti-comsllsec1i-september-2012-revised-october-2020-table-5-1-pin-functions-c.yaml
+  rowCount: 20
+- page: 6
+  title: 6.1 Absolute Maximum Ratings (1) over operating free-air temperature (unless
+    otherwise noted)
+  file: tables/page-06-6-1-absolute-maximum-ratings-1-over-operating-free-air-temperature-unless-otherw.yaml
+  rowCount: 4
+- page: 6
+  title: Conditions is not implied. Exposure to absolute-maximum-rated conditions
+    for extended periods may affect device reliability. 6.2 ESD Ratings
+  file: tables/page-06-conditions-is-not-implied-exposure-to-absolute-maximum-rated-conditions-for-exte.yaml
+  rowCount: 2
+- page: 6
+  title: 6.3 Recommended Operating Conditionsover operating free-air temperature range
+    (unless otherwise noted)
+  file: tables/page-06-6-3-recommended-operating-conditionsover-operating-free-air-temperature-range-un.yaml
+  rowCount: 6
+- page: 6
+  title: 6.4 Thermal Information
+  file: tables/page-06-6-4-thermal-information.yaml
+  rowCount: 7
+- page: 7
+  title: 6.5 Electrical Characteristicsover operating free-air temperature range (unless
+    otherwise noted)
+  file: tables/page-07-6-5-electrical-characteristicsover-operating-free-air-temperature-range-unless-o.yaml
+  rowCount: 25
+- page: 8
+  title: SLLSEC1I – SEPTEMBER 2012 – REVISED OCTOBER 2020www.ti.comover operating
+    free-air temperature range (unless otherwise noted)
+  file: tables/page-08-sllsec1i-september-2012-revised-october-2020www-ti-comover-operating-free-air-te.yaml
+  rowCount: 22
+- page: 8
+  title: (3)Tested at V = 1.8 V , T = –40°C for MIN, T = 25°C for TYP, T = 85°C for
+    max. CCAAA6.6 Timing Requirements
+  file: tables/page-08-3-tested-at-v-1-8-v-t-40-c-for-min-t-25-c-for-typ-t-85-c-for-max-ccaaa6-6-timing.yaml
+  rowCount: 3
+- page: 10
+  title: 6.7 Switching Characteristicsover operating free-air temperature range (unless
+    otherwise noted)
+  file: tables/page-10-6-7-switching-characteristicsover-operating-free-air-temperature-range-unless-ot.yaml
+  rowCount: 26
+- page: 16
+  title: of the device. Steps 9 through 11 in the sequence are optional. Table 7-2.
+    Initialization Sequence
+  file: tables/page-16-of-the-device-steps-9-through-11-in-the-sequence-are-optional-table-7-2-initiali.yaml
+  rowCount: 17
+- page: 23
+  title: by the ADDR control input. Table 7-3 clarifies the SN65DSI83 device target
+    address. Table 7-3. SN65DSI83 I2C Target Address Description (1) (2)
+  file: tables/page-23-by-the-addr-control-input-table-7-3-clarifies-the-sn65dsi83-device-target-addres.yaml
+  rowCount: 1
+- page: 24
+  title: be modified. Otherwise, the device may operate incorrectly. Table 7-4. CSR
+    Bit Field Definitions – ID Registers
+  file: tables/page-24-be-modified-otherwise-the-device-may-operate-incorrectly-table-7-4-csr-bit-field.yaml
+  rowCount: 1
+- page: 24
+  title: (1)R/O = Read only; R/W = Read/write; R/W1C = Read/write 1 to clear; W/O
+    = Write only (reads return undetermined values) Table 7-5. CSR Bit Field Definitions
+    – Reset and Clock Registers
+  file: tables/page-24-1-r-o-read-only-r-w-read-write-r-w1c-read-write-1-to-clear-w-o-write-only-reads.yaml
+  rowCount: 6
+- page: 25
+  title: www.ti.comSLLSEC1I – SEPTEMBER 2012 – REVISED OCTOBER 2020 Table 7-5. CSR
+    Bit Field Definitions – Reset and Clock Registers (continued)
+  file: tables/page-25-www-ti-comsllsec1i-september-2012-revised-october-2020-table-7-5-csr-bit-field-d.yaml
+  rowCount: 1
+- page: 25
+  title: (1)R/O = Read Only; R/W = Read/write; R/W1C = Read/write 1 to Clear; W/O
+    = Write only (reads return undetermined values) Table 7-6. CSR Bit Field Definitions
+    – DSI Registers
+  file: tables/page-25-1-r-o-read-only-r-w-read-write-r-w1c-read-write-1-to-clear-w-o-write-only-reads.yaml
+  rowCount: 7
+- page: 25
+  title: (1)R/O = Read only; R/W = Read/write; R/W1C = Read/write 1 to clear; W/O
+    = Write only (reads return undetermined values) Table 7-7. CSR Bit Field Definitions
+    – LVDS Registers
+  file: tables/page-25-1-r-o-read-only-r-w-read-write-r-w1c-read-write-1-to-clear-w-o-write-only-reads-2.yaml
+  rowCount: 2
+- page: 26
+  title: SLLSEC1I – SEPTEMBER 2012 – REVISED OCTOBER 2020www.ti.comTable 7-7. CSR
+    Bit Field Definitions – LVDS Registers (continued)
+  file: tables/page-26-sllsec1i-september-2012-revised-october-2020www-ti-comtable-7-7-csr-bit-field-de.yaml
+  rowCount: 9
+- page: 27
+  title: Others are for normal operation unless the test pattern generation feature
+    is enabled. Table 7-8. CSR Bit Field Definitions – Video Registers
+  file: tables/page-27-others-are-for-normal-operation-unless-the-test-pattern-generation-feature-is-en.yaml
+  rowCount: 9
+- page: 28
+  title: SLLSEC1I – SEPTEMBER 2012 – REVISED OCTOBER 2020www.ti.comTable 7-8. CSR
+    Bit Field Definitions – Video Registers (continued)
+  file: tables/page-28-sllsec1i-september-2012-revised-october-2020www-ti-comtable-7-8-csr-bit-field-de.yaml
+  rowCount: 6
+- page: 29
+  title: www.ti.comSLLSEC1I – SEPTEMBER 2012 – REVISED OCTOBER 2020 Table 7-9. CSR
+    Bit Field Definitions – IRQ Registers
+  file: tables/page-29-www-ti-comsllsec1i-september-2012-revised-october-2020-table-7-9-csr-bit-field-d.yaml
+  rowCount: 15
+- page: 31
+  title: 8.2.1 Design RequirementsTable 8-1. Design Parameters
+  file: tables/page-31-8-2-1-design-requirementstable-8-1-design-parameters.yaml
+  rowCount: 14
+- page: 41
+  title: PACKAGING INFORMATION
+  file: tables/page-41-packaging-information.yaml
+  rowCount: 2
+- page: 43
+  title: '*All dimensions are nominal'
+  file: tables/page-43-all-dimensions-are-nominal.yaml
+  rowCount: 1
+- page: 44
+  title: '*All dimensions are nominal'
+  file: tables/page-44-all-dimensions-are-nominal.yaml
+  rowCount: 1
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

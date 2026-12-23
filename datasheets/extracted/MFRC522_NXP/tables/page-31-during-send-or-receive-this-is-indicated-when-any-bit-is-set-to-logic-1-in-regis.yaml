@@ -1,0 +1,58 @@
+source: MFRC522_NXP.pdf
+page: 31
+title: during send or receive. This is indicated when any bit is set to logic 1 in
+  register ErrorReg. Table 18.Interrupt sources
+header:
+- Interrupt flag
+- Interrupt source
+- Trigger action
+rows:
+- - IRq
+  - timer unit
+  - the timer counts from 1 to 0
+- - TxIRq
+  - transmitter
+  - a transmitted data stream ends
+- - CRCIRq
+  - CRC coprocessor
+  - all data from the FIFO buffer has been processed
+- - RxIRq
+  - receiver
+  - a received data stream ends
+- - IdleIRq
+  - ComIrqReg register
+  - command execution finishes
+- - HiAlertIRq
+  - FIFO buffer
+  - the FIFO buffer is almost full
+- - LoAlertIRq
+  - FIFO buffer
+  - the FIFO buffer is almost empty
+- - ErrIRq
+  - contactless UART
+  - an error is detected
+records:
+- interrupt_flag: IRq
+  interrupt_source: timer unit
+  trigger_action: the timer counts from 1 to 0
+- interrupt_flag: TxIRq
+  interrupt_source: transmitter
+  trigger_action: a transmitted data stream ends
+- interrupt_flag: CRCIRq
+  interrupt_source: CRC coprocessor
+  trigger_action: all data from the FIFO buffer has been processed
+- interrupt_flag: RxIRq
+  interrupt_source: receiver
+  trigger_action: a received data stream ends
+- interrupt_flag: IdleIRq
+  interrupt_source: ComIrqReg register
+  trigger_action: command execution finishes
+- interrupt_flag: HiAlertIRq
+  interrupt_source: FIFO buffer
+  trigger_action: the FIFO buffer is almost full
+- interrupt_flag: LoAlertIRq
+  interrupt_source: FIFO buffer
+  trigger_action: the FIFO buffer is almost empty
+- interrupt_flag: ErrIRq
+  interrupt_source: contactless UART
+  trigger_action: an error is detected

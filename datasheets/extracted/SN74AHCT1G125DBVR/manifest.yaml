@@ -1,0 +1,93 @@
+source: SN74AHCT1G125DBVR.pdf
+sourcePath: /Users/carbs/Development/alleycat/fdn-v2-hardware/datasheets/SN74AHCT1G125DBVR.pdf
+sha256: 16939df0841808d2a3bfbf8d7815e6bec7cbfb3d728da1314d442baf244ff164
+extractedAt: '2026-12-14T08:44:12.950171+00:00'
+pageCount: 15
+imageCount: 22
+tableCount: 8
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 2304
+- page: 2
+  file: pages/page-02.md
+  chars: 1570
+- page: 3
+  file: pages/page-03.md
+  chars: 598
+- page: 4
+  file: pages/page-04.md
+  chars: 1951
+- page: 5
+  file: pages/page-05.md
+  chars: 792
+- page: 6
+  file: pages/page-06.md
+  chars: 3332
+- page: 7
+  file: pages/page-07.md
+  chars: 275
+- page: 8
+  file: pages/page-08.md
+  chars: 248
+- page: 9
+  file: pages/page-09.md
+  chars: 101
+- page: 10
+  file: pages/page-10.md
+  chars: 51
+- page: 11
+  file: pages/page-11.md
+  chars: 101
+- page: 12
+  file: pages/page-12.md
+  chars: 51
+- page: 13
+  file: pages/page-13.md
+  chars: 51
+- page: 14
+  file: pages/page-14.md
+  chars: 201
+- page: 15
+  file: pages/page-15.md
+  chars: 5751
+tables:
+- page: 1
+  title: resistor; the minimum value of the resistor is determined by the current-sinking
+    capability of the driver. ORDERING INFORMATION
+  file: tables/page-01-resistor-the-minimum-value-of-the-resistor-is-determined-by-the-current-sinking.yaml
+  rowCount: 5
+- page: 2
+  title: recommended operating conditions (see Note 3)
+  file: tables/page-02-recommended-operating-conditions-see-note-3.yaml
+  rowCount: 9
+- page: 2
+  title: electrical characteristics over recommended operating free-air temperature
+    range (unlessotherwise noted)
+  file: tables/page-02-electrical-characteristics-over-recommended-operating-free-air-temperature-range.yaml
+  rowCount: 11
+- page: 3
+  title: switching characteristics over recommended operating free-air temperature
+    range, VCC = 5 V 0.5 V (unless otherwise noted) (see Figure 1) ±
+  file: tables/page-03-switching-characteristics-over-recommended-operating-free-air-temperature-range.yaml
+  rowCount: 13
+- page: 3
+  title: operating characteristics, VCC = 5 V, T = 25CA°
+  file: tables/page-03-operating-characteristics-vcc-5-v-t-25ca.yaml
+  rowCount: 1
+- page: 5
+  title: PACKAGING INFORMATION
+  file: tables/page-05-packaging-information.yaml
+  rowCount: 13
+- page: 7
+  title: '*All dimensions are nominal'
+  file: tables/page-07-all-dimensions-are-nominal.yaml
+  rowCount: 12
+- page: 8
+  title: '*All dimensions are nominal'
+  file: tables/page-08-all-dimensions-are-nominal.yaml
+  rowCount: 12
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

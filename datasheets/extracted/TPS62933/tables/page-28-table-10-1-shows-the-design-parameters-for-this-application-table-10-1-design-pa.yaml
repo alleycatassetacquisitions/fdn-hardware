@@ -1,0 +1,115 @@
+source: TPS62933.pdf
+page: 28
+title: Table 10-1 shows the design parameters for this application. Table 10-1. Design
+  Parameters
+header:
+- Parameter
+- Conditions
+- MIN
+- TYP
+- MAX
+- Unit
+rows:
+- - VInput voltageIN
+  - ''
+  - '5.52430'
+  - ''
+  - ''
+  - V
+- - VOutput voltageOUT
+  - ''
+  - '5'
+  - ''
+  - ''
+  - V
+- - IOutput current ratingOUT
+  - ''
+  - '3'
+  - ''
+  - ''
+  - A
+- - ΔVTransient responseOUT
+  - Load step from 0.5 A→2.5 A→0.5 A, 0.8-A/μS slew rate
+  - ±5% × VOUT
+  - ''
+  - ''
+  - V
+- - VInput ripple voltageIN(ripple)
+  - ''
+  - '400'
+  - ''
+  - ''
+  - mV
+- - VOutput ripple voltageOUT(ripple)
+  - ''
+  - '30'
+  - ''
+  - ''
+  - mV
+- - FSwitching frequencySW
+  - RT = floating
+  - '500'
+  - ''
+  - ''
+  - kHz
+- - tSoft-start timeSS
+  - C = 33 nFSS
+  - '5'
+  - ''
+  - ''
+  - mS
+- - VStart input voltage (Rising V) STARTIN
+  - ''
+  - '8'
+  - ''
+  - ''
+  - V
+- - VStop input voltage (Falling V) STOPIN
+  - ''
+  - '7'
+  - ''
+  - ''
+  - V
+- - TAmbient temperatureA
+  - ''
+  - '25'
+  - ''
+  - ''
+  - °C
+records:
+- parameter: VInput voltageIN
+  min: '5.52430'
+  unit: V
+- parameter: VOutput voltageOUT
+  min: '5'
+  unit: V
+- parameter: IOutput current ratingOUT
+  min: '3'
+  unit: A
+- parameter: ΔVTransient responseOUT
+  conditions: Load step from 0.5 A→2.5 A→0.5 A, 0.8-A/μS slew rate
+  min: ±5% × VOUT
+  unit: V
+- parameter: VInput ripple voltageIN(ripple)
+  min: '400'
+  unit: mV
+- parameter: VOutput ripple voltageOUT(ripple)
+  min: '30'
+  unit: mV
+- parameter: FSwitching frequencySW
+  conditions: RT = floating
+  min: '500'
+  unit: kHz
+- parameter: tSoft-start timeSS
+  conditions: C = 33 nFSS
+  min: '5'
+  unit: mS
+- parameter: VStart input voltage (Rising V) STARTIN
+  min: '8'
+  unit: V
+- parameter: VStop input voltage (Falling V) STOPIN
+  min: '7'
+  unit: V
+- parameter: TAmbient temperatureA
+  min: '25'
+  unit: °C

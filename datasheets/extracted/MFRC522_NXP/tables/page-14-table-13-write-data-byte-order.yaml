@@ -1,0 +1,21 @@
+source: MFRC522_NXP.pdf
+page: 14
+title: Table 13.Write data byte order
+header:
+- Pin
+- Byte 0
+- Byte 1
+rows:
+- - RX (pin 24)
+  - address 0
+  - data 0
+- - TX (pin 31)
+  - '-'
+  - address 0
+records:
+- pin: RX (pin 24)
+  byte_0: address 0
+  byte_1: data 0
+- pin: TX (pin 31)
+  byte_0: '-'
+  byte_1: address 0

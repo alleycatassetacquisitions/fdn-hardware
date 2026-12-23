@@ -1,0 +1,28 @@
+source: IP101GRI.pdf
+page: 28
+title: MII page16 register18
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - ''
+  - 18[3:0]
+  - ''
+  - RO
+  - 'AN_ARBIT_STATETo monitor the current value of N-WAY arbiter state machine8: AUTO
+    NEGOTIATION ENABLE0: TRANSMIT DISABLE1: ABILITY DETECT5: ACKNOWLEDGE DETECT4:
+    COMPLETE ACKNOWLEDGE12: NEXT PAGE WAIT3: LINK STATUS CHECK9: PARALLEL DETECTION
+    FAULT2: FLP LINK GOOD CHECK10: FLP LINK GOOD'
+  - '0x8'
+records:
+- mii: 18[3:0]
+  rom_r/w: RO
+  description: 'AN_ARBIT_STATETo monitor the current value of N-WAY arbiter state
+    machine8: AUTO NEGOTIATION ENABLE0: TRANSMIT DISABLE1: ABILITY DETECT5: ACKNOWLEDGE
+    DETECT4: COMPLETE ACKNOWLEDGE12: NEXT PAGE WAIT3: LINK STATUS CHECK9: PARALLEL
+    DETECTION FAULT2: FLP LINK GOOD CHECK10: FLP LINK GOOD'
+  default: '0x8'

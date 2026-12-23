@@ -1,0 +1,49 @@
+source: MFRC522_NXP.pdf
+page: 50
+title: Table 60.RxModeReg register bit descriptions …continued
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '2'
+  - RxMultiple
+  - '0'
+  - receiver is deactivated after receiving a data frame
+- - ''
+  - ''
+  - '1'
+  - able to receive more than one data frameonly valid for data rates above 106 kBd
+    in order to handle the polling commandafter setting this bit the Receive and Transceive
+    commands will not terminate automatically. Multiple reception can only be deactivated
+    by writing any command (except the Receive command) to the CommandReg register,
+    or by the host clearing the bitif set to logic 1, an error byte is added to the
+    FIFO buffer at the end of a received data stream which is a copy of the ErrorReg
+    register value. For the MFRC522 version 2.0 the CRC status is reflected in the
+    signal CRCOk, which indicates the actual status of the CRC coprocessor. For the
+    MFRC522 version 1.0 the CRC status is reflected in the signal CRCErr.
+- - 1 to 0
+  - reserved
+  - '-'
+  - reserved for future use
+records:
+- bit: '2'
+  symbol: RxMultiple
+  value: '0'
+  description: receiver is deactivated after receiving a data frame
+- value: '1'
+  description: able to receive more than one data frameonly valid for data rates above
+    106 kBd in order to handle the polling commandafter setting this bit the Receive
+    and Transceive commands will not terminate automatically. Multiple reception can
+    only be deactivated by writing any command (except the Receive command) to the
+    CommandReg register, or by the host clearing the bitif set to logic 1, an error
+    byte is added to the FIFO buffer at the end of a received data stream which is
+    a copy of the ErrorReg register value. For the MFRC522 version 2.0 the CRC status
+    is reflected in the signal CRCOk, which indicates the actual status of the CRC
+    coprocessor. For the MFRC522 version 1.0 the CRC status is reflected in the signal
+    CRCErr.
+- bit: 1 to 0
+  symbol: reserved
+  value: '-'
+  description: reserved for future use

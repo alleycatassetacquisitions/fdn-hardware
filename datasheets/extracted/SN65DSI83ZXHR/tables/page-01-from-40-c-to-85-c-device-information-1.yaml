@@ -1,0 +1,15 @@
+source: SN65DSI83ZXHR.pdf
+page: 1
+title: from –40°C to 85°C. Device Information (1)
+header:
+- PARTNUMBER
+- PACKAGE
+- BODY SIZE
+rows:
+- - SN65DSI83
+  - nFBGA (64)
+  - 5.00 mm × 5.00 mm
+records:
+- partnumber: SN65DSI83
+  package: nFBGA (64)
+  body_size: 5.00 mm × 5.00 mm

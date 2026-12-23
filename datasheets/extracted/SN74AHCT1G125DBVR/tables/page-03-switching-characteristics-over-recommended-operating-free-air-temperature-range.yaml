@@ -1,0 +1,166 @@
+source: SN74AHCT1G125DBVR.pdf
+page: 3
+title: switching characteristics over recommended operating free-air temperature range,
+  VCC = 5 V 0.5 V (unless otherwise noted) (see Figure 1) ±
+header:
+- PARAMETERPARAMETER
+- FROMFROM (INPUT)
+- TOTO (OUTPUT)
+- LOADLOADCAPACITANCE
+- TA = 25°C
+- MINMINMAXMAX
+- UNITUNIT
+rows:
+- - ''
+  - ''
+  - ''
+  - ''
+  - TA = 25 MINTYPMAX
+  - ''
+  - ''
+- - tPLH
+  - AA
+  - YY
+  - CCL = 15 pF15 pF
+  - 3.85.5
+  - '16.5'
+  - nsns
+- - tPLHtPHL
+  - ''
+  - ''
+  - ''
+  - 3.85.5
+  - '16.5'
+  - ''
+- - tPHLtPZH
+  - OEOE
+  - YY
+  - CCL = 15 pF15 pF
+  - 3.65.1
+  - '16'
+  - nsns
+- - tPZHtPZL
+  - ''
+  - ''
+  - ''
+  - 3.65.1
+  - '16'
+  - ''
+- - tPZLtPHZ
+  - OEOE
+  - YY
+  - CLCL = 15 pF15 pF
+  - 4.66.8
+  - '18'
+  - nsns
+- - tPHZtPLZ
+  - ''
+  - ''
+  - ''
+  - 4.66.8
+  - '18'
+  - ''
+- - tPLH
+  - AA
+  - YY
+  - CCL = 50 pF50 pF
+  - 5.37.5
+  - '18.5'
+  - nsns
+- - tPLHtPHL
+  - ''
+  - ''
+  - ''
+  - 5.37.5
+  - '18.5'
+  - ''
+- - tPHLtPZH
+  - OEOE
+  - YY
+  - CCL = 50 pF50 pF
+  - 5.17.1
+  - '18'
+  - nsns
+- - tPZHtPZL
+  - ''
+  - ''
+  - ''
+  - 5.17.1
+  - '18'
+  - ''
+- - tPZLtPHZ
+  - OEOE
+  - YY
+  - CLCL = 50 pF50 pF
+  - 6.18.8
+  - '110'
+  - nsns
+- - tPHZtPLZ
+  - ''
+  - ''
+  - ''
+  - 6.18.8
+  - '110'
+  - ''
+records:
+- ta_=_25°c: TA = 25 MINTYPMAX
+- parameterparameter: tPLH
+  fromfrom_(input): AA
+  toto_(output): YY
+  loadloadcapacitance: CCL = 15 pF15 pF
+  ta_=_25°c: 3.85.5
+  minminmaxmax: '16.5'
+  unitunit: nsns
+- parameterparameter: tPLHtPHL
+  ta_=_25°c: 3.85.5
+  minminmaxmax: '16.5'
+- parameterparameter: tPHLtPZH
+  fromfrom_(input): OEOE
+  toto_(output): YY
+  loadloadcapacitance: CCL = 15 pF15 pF
+  ta_=_25°c: 3.65.1
+  minminmaxmax: '16'
+  unitunit: nsns
+- parameterparameter: tPZHtPZL
+  ta_=_25°c: 3.65.1
+  minminmaxmax: '16'
+- parameterparameter: tPZLtPHZ
+  fromfrom_(input): OEOE
+  toto_(output): YY
+  loadloadcapacitance: CLCL = 15 pF15 pF
+  ta_=_25°c: 4.66.8
+  minminmaxmax: '18'
+  unitunit: nsns
+- parameterparameter: tPHZtPLZ
+  ta_=_25°c: 4.66.8
+  minminmaxmax: '18'
+- parameterparameter: tPLH
+  fromfrom_(input): AA
+  toto_(output): YY
+  loadloadcapacitance: CCL = 50 pF50 pF
+  ta_=_25°c: 5.37.5
+  minminmaxmax: '18.5'
+  unitunit: nsns
+- parameterparameter: tPLHtPHL
+  ta_=_25°c: 5.37.5
+  minminmaxmax: '18.5'
+- parameterparameter: tPHLtPZH
+  fromfrom_(input): OEOE
+  toto_(output): YY
+  loadloadcapacitance: CCL = 50 pF50 pF
+  ta_=_25°c: 5.17.1
+  minminmaxmax: '18'
+  unitunit: nsns
+- parameterparameter: tPZHtPZL
+  ta_=_25°c: 5.17.1
+  minminmaxmax: '18'
+- parameterparameter: tPZLtPHZ
+  fromfrom_(input): OEOE
+  toto_(output): YY
+  loadloadcapacitance: CLCL = 50 pF50 pF
+  ta_=_25°c: 6.18.8
+  minminmaxmax: '110'
+  unitunit: nsns
+- parameterparameter: tPHZtPLZ
+  ta_=_25°c: 6.18.8
+  minminmaxmax: '110'

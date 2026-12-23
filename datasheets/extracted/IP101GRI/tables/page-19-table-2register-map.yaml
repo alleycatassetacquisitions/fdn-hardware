@@ -1,0 +1,335 @@
+source: IP101GRI.pdf
+page: 19
+title: Table 2Register Map
+header:
+- Page
+- Register
+- Description
+- Default
+- Note
+rows:
+- - X
+  - '20'
+  - Page Control Register
+  - '0x0010'
+  - ''
+- - --
+  - '0'
+  - Control Register
+  - '0x3100'
+  - ''
+- - --
+  - '1'
+  - Status Register
+  - '0x7849'
+  - ''
+- - --
+  - '2'
+  - PHY Identifier 1 Register
+  - '0x0243'
+  - ''
+- - --
+  - '3'
+  - PHY Identifier 2 Register
+  - '0x0C54'
+  - ''
+- - --
+  - '4'
+  - Auto-Negotiation Advertisement Register
+  - '0x01E1'
+  - ''
+- - --
+  - '5'
+  - Auto-Negotiation Link Partner Ability Register
+  - '0x0000'
+  - ''
+- - --
+  - '6'
+  - Auto-Negotiation Expansion Register
+  - '0x0004'
+  - ''
+- - --
+  - '7'
+  - Auto-Negotiation Next Page Transmit Register
+  - '0x2001'
+  - ''
+- - --
+  - '8'
+  - Auto-Negotiation Link Partner Next Page Register
+  - '0x0000'
+  - ''
+- - --
+  - '13'
+  - MMD Access Control Register
+  - '0x0000'
+  - ''
+- - --
+  - '14'
+  - MMD Access Address Data Register
+  - '0x0000'
+  - ''
+- - '16'
+  - '16'
+  - PHY Specific Control Register
+  - '0x0002'
+  - ''
+- - '16'
+  - '17'
+  - PHY Interrupt Ctrl/Status Register
+  - '0x0F00'
+  - ''
+- - '16'
+  - '18'
+  - PHY Status Monitoring Register
+  - '0x0208'
+  - ''
+- - '16'
+  - '26'
+  - Digital IO Pin Driving Control Register
+  - '0x1249'
+  - ''
+- - '16'
+  - '27'
+  - Digital IO Pin Driving Control Register
+  - '0x0012'
+  - ''
+- - '16'
+  - '28'
+  - LED Pin Driving Control Register
+  - '0x0001'
+  - ''
+- - '16'
+  - '29'
+  - Digital I/O Specific Control Register
+  - '0x0082'
+  - ''
+- - '16'
+  - '30'
+  - PHY MDI/MDIX Control and Specific Status Register
+  - '0x0000'
+  - ''
+- - --
+  - MMD 3.0
+  - PCS Control 1 Register
+  - '0x0000'
+  - ''
+- - --
+  - MMD 3.1
+  - PCS Status 1 Register
+  - '0x0000'
+  - ''
+- - --
+  - MMD 3.20
+  - EEE Capability Register
+  - '0x0002'
+  - ''
+- - --
+  - MMD 3.22
+  - EEE Wake Error Count Register
+  - '0x0000'
+  - ''
+- - --
+  - MMD 7.60
+  - EEE Advertisement Register
+  - '0x0002'
+  - ''
+- - --
+  - MMD 7.61
+  - EEE Link Partner Ability Register
+  - '0x0000'
+  - ''
+- - '1'
+  - '17'
+  - PHY Specific Control Register
+  - '0x0000'
+  - ''
+- - '1'
+  - '18'
+  - RX CRC Error Counter Register
+  - '0x0000'
+  - ''
+- - '1'
+  - '22'
+  - Linear Regulator Output Control Register
+  - '0x2020'
+  - ''
+- - '1'
+  - '23'
+  - UTP PHY Specific Control Register
+  - '0x8000'
+  - ''
+- - '2'
+  - '18'
+  - RX Packet Counter Register
+  - '0x0000'
+  - ''
+- - '4'
+  - '16'
+  - WOL+ Control Register
+  - '0x5F40'
+  - ''
+- - '4'
+  - '22'
+  - Digital IO Pin Driving Control Register
+  - '0x4000'
+  - ''
+- - '5'
+  - '16'
+  - PHY WOL+ MAC Address Register
+  - '0x0000'
+  - ''
+- - '8'
+  - '17'
+  - RX Counter Control Register
+  - '0x7000'
+  - ''
+- - '11'
+  - '18'
+  - UTP PHY Interrupt Control/Status Register
+  - '0x0000'
+  - ''
+records:
+- page: X
+  register: '20'
+  description: Page Control Register
+  default: '0x0010'
+- page: --
+  register: '0'
+  description: Control Register
+  default: '0x3100'
+- page: --
+  register: '1'
+  description: Status Register
+  default: '0x7849'
+- page: --
+  register: '2'
+  description: PHY Identifier 1 Register
+  default: '0x0243'
+- page: --
+  register: '3'
+  description: PHY Identifier 2 Register
+  default: '0x0C54'
+- page: --
+  register: '4'
+  description: Auto-Negotiation Advertisement Register
+  default: '0x01E1'
+- page: --
+  register: '5'
+  description: Auto-Negotiation Link Partner Ability Register
+  default: '0x0000'
+- page: --
+  register: '6'
+  description: Auto-Negotiation Expansion Register
+  default: '0x0004'
+- page: --
+  register: '7'
+  description: Auto-Negotiation Next Page Transmit Register
+  default: '0x2001'
+- page: --
+  register: '8'
+  description: Auto-Negotiation Link Partner Next Page Register
+  default: '0x0000'
+- page: --
+  register: '13'
+  description: MMD Access Control Register
+  default: '0x0000'
+- page: --
+  register: '14'
+  description: MMD Access Address Data Register
+  default: '0x0000'
+- page: '16'
+  register: '16'
+  description: PHY Specific Control Register
+  default: '0x0002'
+- page: '16'
+  register: '17'
+  description: PHY Interrupt Ctrl/Status Register
+  default: '0x0F00'
+- page: '16'
+  register: '18'
+  description: PHY Status Monitoring Register
+  default: '0x0208'
+- page: '16'
+  register: '26'
+  description: Digital IO Pin Driving Control Register
+  default: '0x1249'
+- page: '16'
+  register: '27'
+  description: Digital IO Pin Driving Control Register
+  default: '0x0012'
+- page: '16'
+  register: '28'
+  description: LED Pin Driving Control Register
+  default: '0x0001'
+- page: '16'
+  register: '29'
+  description: Digital I/O Specific Control Register
+  default: '0x0082'
+- page: '16'
+  register: '30'
+  description: PHY MDI/MDIX Control and Specific Status Register
+  default: '0x0000'
+- page: --
+  register: MMD 3.0
+  description: PCS Control 1 Register
+  default: '0x0000'
+- page: --
+  register: MMD 3.1
+  description: PCS Status 1 Register
+  default: '0x0000'
+- page: --
+  register: MMD 3.20
+  description: EEE Capability Register
+  default: '0x0002'
+- page: --
+  register: MMD 3.22
+  description: EEE Wake Error Count Register
+  default: '0x0000'
+- page: --
+  register: MMD 7.60
+  description: EEE Advertisement Register
+  default: '0x0002'
+- page: --
+  register: MMD 7.61
+  description: EEE Link Partner Ability Register
+  default: '0x0000'
+- page: '1'
+  register: '17'
+  description: PHY Specific Control Register
+  default: '0x0000'
+- page: '1'
+  register: '18'
+  description: RX CRC Error Counter Register
+  default: '0x0000'
+- page: '1'
+  register: '22'
+  description: Linear Regulator Output Control Register
+  default: '0x2020'
+- page: '1'
+  register: '23'
+  description: UTP PHY Specific Control Register
+  default: '0x8000'
+- page: '2'
+  register: '18'
+  description: RX Packet Counter Register
+  default: '0x0000'
+- page: '4'
+  register: '16'
+  description: WOL+ Control Register
+  default: '0x5F40'
+- page: '4'
+  register: '22'
+  description: Digital IO Pin Driving Control Register
+  default: '0x4000'
+- page: '5'
+  register: '16'
+  description: PHY WOL+ MAC Address Register
+  default: '0x0000'
+- page: '8'
+  register: '17'
+  description: RX Counter Control Register
+  default: '0x7000'
+- page: '11'
+  register: '18'
+  description: UTP PHY Interrupt Control/Status Register
+  default: '0x0000'

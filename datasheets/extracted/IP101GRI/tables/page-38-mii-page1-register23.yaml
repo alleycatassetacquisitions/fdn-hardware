@@ -1,0 +1,30 @@
+source: IP101GRI.pdf
+page: 38
+title: MII page1 register23
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - UTP PHY Specific Control Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '1'
+  - 23[15:14]
+  - ''
+  - R/W
+  - Reserved
+  - 2’b10
+records:
+- page: UTP PHY Specific Control Register
+- page: '1'
+  mii: 23[15:14]
+  rom_r/w: R/W
+  description: Reserved
+  default: 2’b10

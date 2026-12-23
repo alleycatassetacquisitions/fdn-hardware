@@ -1,0 +1,81 @@
+source: MFRC522_NXP.pdf
+page: 59
+title: Table 98.RFCfgReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - reserved
+  - '-'
+  - reserved for future use
+- - 6 to 4
+  - RxGain [2:0]
+  - ''
+  - 'defines the receiver’s signal voltage gain factor:'
+- - ''
+  - ''
+  - '000'
+  - 18 dB
+- - ''
+  - ''
+  - '001'
+  - 23 dB
+- - ''
+  - ''
+  - '010'
+  - 18 dB
+- - ''
+  - ''
+  - '011'
+  - 23 dB
+- - ''
+  - ''
+  - '100'
+  - 33 dB
+- - ''
+  - ''
+  - '101'
+  - 38 dB
+- - ''
+  - ''
+  - '110'
+  - 43 dB
+- - ''
+  - ''
+  - '111'
+  - 48 dB
+- - 3 to 0
+  - reserved
+  - '-'
+  - reserved for future use
+records:
+- bit: '7'
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: 6 to 4
+  symbol: RxGain [2:0]
+  description: 'defines the receiver’s signal voltage gain factor:'
+- value: '000'
+  description: 18 dB
+- value: '001'
+  description: 23 dB
+- value: '010'
+  description: 18 dB
+- value: '011'
+  description: 23 dB
+- value: '100'
+  description: 33 dB
+- value: '101'
+  description: 38 dB
+- value: '110'
+  description: 43 dB
+- value: '111'
+  description: 48 dB
+- bit: 3 to 0
+  symbol: reserved
+  value: '-'
+  description: reserved for future use

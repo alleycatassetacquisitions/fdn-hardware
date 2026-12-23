@@ -1,0 +1,44 @@
+source: SRV05-4-P-T7.pdf
+page: 7
+title: Package ouline, pad layouand ape specicaons per documennumber 06013.R5
+  2/11
+header:
+- ORDERING INFORMATION
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - BASE PART NUMBER
+  - LEADFREE SUFFIX
+  - TAPE SUFFIX
+  - QTY/REEL
+  - REEL SIZE
+  - TUBE QTY
+- - SRV05-4
+  - -P
+  - -T7
+  - 3,000
+  - 7”
+  - n/a
+- - This device is only available in a Lead-Free conguraon.
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- ordering_information: BASE PART NUMBER
+  col_1: LEADFREE SUFFIX
+  col_2: TAPE SUFFIX
+  col_3: QTY/REEL
+  col_4: REEL SIZE
+  col_5: TUBE QTY
+- ordering_information: SRV05-4
+  col_1: -P
+  col_2: -T7
+  col_3: 3,000
+  col_4: 7”
+  col_5: n/a
+- ordering_information: This device is only available in a Lead-Free conguraon.

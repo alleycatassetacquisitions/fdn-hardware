@@ -1,0 +1,226 @@
+source: MFRC522_NXP.pdf
+page: 79
+title: Table 155. I2C-bus timing in Fast mode
+header:
+- Symbol
+- Parameter
+- Conditions
+- Fast mode
+- ''
+- High-speed mode
+- ''
+- Unit
+rows:
+- - ''
+  - ''
+  - ''
+  - Min
+  - Max
+  - Min
+  - Max
+  - ''
+- - fSCL
+  - SCL clock frequency
+  - ''
+  - '0'
+  - '400'
+  - '0'
+  - '3400'
+  - kHz
+- - tHD;STA
+  - hold time (repeated) START condition
+  - after this period, the first clock pulse is generated
+  - '600'
+  - '-'
+  - '160'
+  - '-'
+  - ns
+- - tSU;STA
+  - set-up time for a repeated START condition
+  - ''
+  - '600'
+  - '-'
+  - '160'
+  - '-'
+  - ns
+- - tSU;STO
+  - set-up time for STOP condition
+  - ''
+  - '600'
+  - '-'
+  - '160'
+  - '-'
+  - ns
+- - tLOW
+  - LOW period of the SCL clock
+  - ''
+  - '1300'
+  - '-'
+  - '160'
+  - '-'
+  - ns
+- - tHIGH
+  - HIGH period of the SCL clock
+  - ''
+  - '600'
+  - '-'
+  - '60'
+  - '-'
+  - ns
+- - tHD;DAT
+  - data hold time
+  - ''
+  - '0'
+  - '900'
+  - '0'
+  - '70'
+  - ns
+- - tSU;DAT
+  - data set-up time
+  - ''
+  - '100'
+  - '-'
+  - '10'
+  - '-'
+  - ns
+- - tr
+  - rise time
+  - SCL signal
+  - '20'
+  - '300'
+  - '10'
+  - '40'
+  - ns
+- - tf
+  - fall time
+  - SCL signal
+  - '20'
+  - '300'
+  - '10'
+  - '40'
+  - ns
+- - tr
+  - rise time
+  - SDA and SCL signals
+  - '20'
+  - '300'
+  - '10'
+  - '80'
+  - ns
+- - tf
+  - fall time
+  - SDA and SCL signals
+  - '20'
+  - '300'
+  - '10'
+  - '80'
+  - ns
+- - tBUF
+  - bus free time between a STOP and START condition
+  - ''
+  - '1.3'
+  - '-'
+  - '1.3'
+  - '-'
+  - μs
+records:
+- fast_mode: Min
+  col_4: Max
+  high-speed_mode: Min
+  col_6: Max
+- symbol: fSCL
+  parameter: SCL clock frequency
+  fast_mode: '0'
+  col_4: '400'
+  high-speed_mode: '0'
+  col_6: '3400'
+  unit: kHz
+- symbol: tHD;STA
+  parameter: hold time (repeated) START condition
+  conditions: after this period, the first clock pulse is generated
+  fast_mode: '600'
+  col_4: '-'
+  high-speed_mode: '160'
+  col_6: '-'
+  unit: ns
+- symbol: tSU;STA
+  parameter: set-up time for a repeated START condition
+  fast_mode: '600'
+  col_4: '-'
+  high-speed_mode: '160'
+  col_6: '-'
+  unit: ns
+- symbol: tSU;STO
+  parameter: set-up time for STOP condition
+  fast_mode: '600'
+  col_4: '-'
+  high-speed_mode: '160'
+  col_6: '-'
+  unit: ns
+- symbol: tLOW
+  parameter: LOW period of the SCL clock
+  fast_mode: '1300'
+  col_4: '-'
+  high-speed_mode: '160'
+  col_6: '-'
+  unit: ns
+- symbol: tHIGH
+  parameter: HIGH period of the SCL clock
+  fast_mode: '600'
+  col_4: '-'
+  high-speed_mode: '60'
+  col_6: '-'
+  unit: ns
+- symbol: tHD;DAT
+  parameter: data hold time
+  fast_mode: '0'
+  col_4: '900'
+  high-speed_mode: '0'
+  col_6: '70'
+  unit: ns
+- symbol: tSU;DAT
+  parameter: data set-up time
+  fast_mode: '100'
+  col_4: '-'
+  high-speed_mode: '10'
+  col_6: '-'
+  unit: ns
+- symbol: tr
+  parameter: rise time
+  conditions: SCL signal
+  fast_mode: '20'
+  col_4: '300'
+  high-speed_mode: '10'
+  col_6: '40'
+  unit: ns
+- symbol: tf
+  parameter: fall time
+  conditions: SCL signal
+  fast_mode: '20'
+  col_4: '300'
+  high-speed_mode: '10'
+  col_6: '40'
+  unit: ns
+- symbol: tr
+  parameter: rise time
+  conditions: SDA and SCL signals
+  fast_mode: '20'
+  col_4: '300'
+  high-speed_mode: '10'
+  col_6: '80'
+  unit: ns
+- symbol: tf
+  parameter: fall time
+  conditions: SDA and SCL signals
+  fast_mode: '20'
+  col_4: '300'
+  high-speed_mode: '10'
+  col_6: '80'
+  unit: ns
+- symbol: tBUF
+  parameter: bus free time between a STOP and START condition
+  fast_mode: '1.3'
+  col_4: '-'
+  high-speed_mode: '1.3'
+  col_6: '-'
+  unit: μs

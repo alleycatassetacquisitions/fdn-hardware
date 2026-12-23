@@ -1,0 +1,30 @@
+source: TMP102AIDRLR.pdf
+page: 27
+title: '*All dimensions are nominal'
+header:
+- Device
+- Package Type
+- Package Drawing
+- Pins
+- SPQ
+- Length (mm)
+- Width (mm)
+- Height (mm)
+rows:
+- - TMP102AIDRLR
+  - SOT-5X3
+  - DRL
+  - '6'
+  - '4000'
+  - '202.0'
+  - '201.0'
+  - '28.0'
+records:
+- device: TMP102AIDRLR
+  package_type: SOT-5X3
+  package_drawing: DRL
+  pins: '6'
+  spq: '4000'
+  length_(mm): '202.0'
+  width_(mm): '201.0'
+  height_(mm): '28.0'

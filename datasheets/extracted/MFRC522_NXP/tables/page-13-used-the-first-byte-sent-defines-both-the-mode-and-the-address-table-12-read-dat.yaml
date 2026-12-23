@@ -1,0 +1,22 @@
+source: MFRC522_NXP.pdf
+page: 13
+title: used. The first byte sent defines both the mode and the address. Table 12.Read
+  data byte order
+header:
+- Pin
+- Byte 0
+- Byte 1
+rows:
+- - RX (pin 24)
+  - address
+  - '-'
+- - TX (pin 31)
+  - '-'
+  - data 0
+records:
+- pin: RX (pin 24)
+  byte_0: address
+  byte_1: '-'
+- pin: TX (pin 31)
+  byte_0: '-'
+  byte_1: data 0

@@ -1,0 +1,40 @@
+source: IP101GRI.pdf
+page: 38
+title: MII page1 register22
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - Linear Regulator Output Control Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '1'
+  - 22[15]
+  - ''
+  - R/W
+  - 'LDO Output Disable1: LDO Output Disable0: LDO Output Enable'
+  - 0 (e-fuse)
+- - ''
+  - 22[14:0]
+  - ''
+  - R/W
+  - Reserved
+  - '0x2020'
+records:
+- page: Linear Regulator Output Control Register
+- page: '1'
+  mii: 22[15]
+  rom_r/w: R/W
+  description: 'LDO Output Disable1: LDO Output Disable0: LDO Output Enable'
+  default: 0 (e-fuse)
+- mii: 22[14:0]
+  rom_r/w: R/W
+  description: Reserved
+  default: '0x2020'

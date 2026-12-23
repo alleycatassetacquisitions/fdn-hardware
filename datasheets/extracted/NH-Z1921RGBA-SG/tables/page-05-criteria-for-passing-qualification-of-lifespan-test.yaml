@@ -1,0 +1,84 @@
+source: NH-Z1921RGBA-SG.pdf
+page: 5
+title: 寿命试验合格判断标准 Criteria For Passing Qualification Of Lifespan Test
+header:
+- ''
+- 测试项目
+- ''
+- ''
+- 符号
+- ''
+- ''
+- 测试条件
+- ''
+- ''
+- 判定标准
+- ''
+rows:
+- - ''
+  - Test Items
+  - ''
+  - ''
+  - Symbol
+  - ''
+  - ''
+  - Test Conditions
+  - ''
+  - ''
+  - Criteria For Judging Damage
+  - ''
+- - 正向电压 Forward Voltage
+  - ''
+  - ''
+  - VF
+  - ''
+  - ''
+  - I= I FFT
+  - ''
+  - ''
+  - 初始值±10% Initial Data±10%
+  - ''
+  - ''
+- - 反向电流 Reverse Current
+  - ''
+  - ''
+  - I R
+  - ''
+  - ''
+  - V= 5V R
+  - ''
+  - ''
+  - I≤10μA R
+  - ''
+  - ''
+- - 光强 Luminous Intensity
+  - ''
+  - ''
+  - I V
+  - ''
+  - ''
+  - I = I FFT
+  - ''
+  - ''
+  - 平均I 衰减≤30%单个I 衰减≤50% VVAverage Idegradation≤30%; V Single LED Idegradation≤50%
+    V
+  - ''
+  - ''
+records:
+- 测试项目: Test Items
+  符号: Symbol
+  测试条件: Test Conditions
+  判定标准: Criteria For Judging Damage
+- col_0: 正向电压 Forward Voltage
+  col_3: VF
+  col_6: I= I FFT
+  col_9: 初始值±10% Initial Data±10%
+- col_0: 反向电流 Reverse Current
+  col_3: I R
+  col_6: V= 5V R
+  col_9: I≤10μA R
+- col_0: 光强 Luminous Intensity
+  col_3: I V
+  col_6: I = I FFT
+  col_9: 平均I 衰减≤30%单个I 衰减≤50% VVAverage Idegradation≤30%; V Single LED Idegradation≤50%
+    V

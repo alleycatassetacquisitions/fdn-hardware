@@ -1,0 +1,30 @@
+source: EC11E18244A5.pdf
+page: 13
+title: Reference for Manual Soldering
+header:
+- Series
+- Tip temperature
+- Soldering time
+- No. of solders
+rows:
+- - EC05E, EC09E, EC10E, EC111, EC11B, EC11E, EC11G, EC11K, EC12D, EC12E, EC18A, EC21A,
+    EC28A, EC35A, EC35AH, EC35B, EC40A, EC45A, EC50A, EC60B, EM11B, EM20B, EC21C,
+    EC28C, EC35CH
+  - 350℃ max.
+  - 3s max.
+  - 1 time
+- - EC11J
+  - 350±10℃
+  - 3 s＋1 0
+  - 2 times
+records:
+- series: EC05E, EC09E, EC10E, EC111, EC11B, EC11E, EC11G, EC11K, EC12D, EC12E, EC18A,
+    EC21A, EC28A, EC35A, EC35AH, EC35B, EC40A, EC45A, EC50A, EC60B, EM11B, EM20B,
+    EC21C, EC28C, EC35CH
+  tip_temperature: 350℃ max.
+  soldering_time: 3s max.
+  no_of_solders: 1 time
+- series: EC11J
+  tip_temperature: 350±10℃
+  soldering_time: 3 s＋1 0
+  no_of_solders: 2 times

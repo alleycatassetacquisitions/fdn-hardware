@@ -1,0 +1,186 @@
+source: IP101GRI.pdf
+page: 37
+title: MII page17 register17
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- ''
+- ''
+- ''
+- Default
+rows:
+- - PHY WOL+ Status Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '17'
+  - 17[15]
+  - ''
+  - R/W
+  - WOL_PLUS_INTR_PIN_DISWOL+ interrupt pin disable. Interrupt pin INTR is served
+    to WOL+ event only, when this bitset to 0 and not only enable WOL_PLUS_EN (Page4
+    Reg16[15]=1) but also INTR pin used (Page16 Reg17[15]=1).
+  - ''
+  - ''
+  - ''
+  - '0'
+- - ''
+  - ''
+  - ''
+  - ''
+  - INTR pinused (P16R17 [15])
+  - WOL_PL
+  - WOL_PLUS_
+  - INTR pin function
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - US_EN
+  - INT_PIN_DI
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - (P4R16[
+  - S
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 15])
+  - (P17R17[15])
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - '0'
+  - X
+  - X
+  - Disable
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - '1'
+  - '0'
+  - '0'
+  - Not including WOL+ interrupt status
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - '1'
+  - X
+  - '1'
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - '1'
+  - '1'
+  - '0'
+  - Only for WOL+ interruptstatus
+  - ''
+- - '17'
+  - 17[14:4]
+  - ''
+  - RO
+  - Reserved
+  - ''
+  - ''
+  - ''
+  - '0x000'
+- - '17'
+  - 17[3]
+  - ''
+  - RO (SC)
+  - WOL_PLUS_INTR_STATUSWOL+ interrupt status. 1=Interrupt event. 0=Normal (no any
+    interrupt event).
+  - ''
+  - ''
+  - ''
+  - '0'
+- - '17'
+  - 17[2]
+  - ''
+  - RO
+  - WOL_PLUS_SLEEPINGWOL+ sleeping status. This bit is a real-time status in WOL+
+    sleep mode. 1=IP101G is in WOL+ sleeping mode.
+  - ''
+  - ''
+  - ''
+  - '0'
+records:
+- page: PHY WOL+ Status Register
+- page: '17'
+  mii: 17[15]
+  rom_r/w: R/W
+  description: WOL_PLUS_INTR_PIN_DISWOL+ interrupt pin disable. Interrupt pin INTR
+    is served to WOL+ event only, when this bitset to 0 and not only enable WOL_PLUS_EN
+    (Page4 Reg16[15]=1) but also INTR pin used (Page16 Reg17[15]=1).
+  default: '0'
+- description: INTR pinused (P16R17 [15])
+  col_5: WOL_PL
+  col_6: WOL_PLUS_
+  col_7: INTR pin function
+- col_5: US_EN
+  col_6: INT_PIN_DI
+- col_5: (P4R16[
+  col_6: S
+- col_5: 15])
+  col_6: (P17R17[15])
+- description: '0'
+  col_5: X
+  col_6: X
+  col_7: Disable
+- description: '1'
+  col_5: '0'
+  col_6: '0'
+  col_7: Not including WOL+ interrupt status
+- description: '1'
+  col_5: X
+  col_6: '1'
+- description: '1'
+  col_5: '1'
+  col_6: '0'
+  col_7: Only for WOL+ interruptstatus
+- page: '17'
+  mii: 17[14:4]
+  rom_r/w: RO
+  description: Reserved
+  default: '0x000'
+- page: '17'
+  mii: 17[3]
+  rom_r/w: RO (SC)
+  description: WOL_PLUS_INTR_STATUSWOL+ interrupt status. 1=Interrupt event. 0=Normal
+    (no any interrupt event).
+  default: '0'
+- page: '17'
+  mii: 17[2]
+  rom_r/w: RO
+  description: WOL_PLUS_SLEEPINGWOL+ sleeping status. This bit is a real-time status
+    in WOL+ sleep mode. 1=IP101G is in WOL+ sleeping mode.
+  default: '0'

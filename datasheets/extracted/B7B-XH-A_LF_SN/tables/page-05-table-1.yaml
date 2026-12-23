@@ -1,0 +1,75 @@
+source: B7B-XH-A_LF_SN.pdf
+page: 5
+title: Table 1
+header:
+- CircuitsTV4
+- Model No.Dimensions (mm)
+- Dimensions (mm)
+- ''
+- Q'ty/ box
+rows:
+- - ''
+  - 2-TV4
+  - A
+  - B
+  - ''
+- - ''
+  - B2B-XH-2-TV4
+  - ― 
+  - ― 
+  - ''
+- - ''
+  - B3B-XH-TV4B3B-XH-2-TV4
+  - '5.0'
+  - '9.9'
+  - ''
+- - ''
+  - B4B-XH-TV4B4B-XH-2-TV4
+  - '7.5'
+  - '12.4'
+  - ''
+- - ''
+  - ―B5B-XH-2-TV4
+  - '10.0'
+  - '14.9'
+  - ''
+- - ''
+  - ―B6B-XH-2-TV4
+  - '12.5'
+  - '17.4'
+  - ''
+- - ''
+  - ―B7B-XH-2-TV4
+  - '15.0'
+  - '19.9'
+  - ''
+- - ''
+  - B8B-XH-2-TV4
+  - '17.5'
+  - '22.4'
+  - ''
+records:
+- model_nodimensions_(mm): 2-TV4
+  dimensions_(mm): A
+  col_3: B
+- model_nodimensions_(mm): B2B-XH-2-TV4
+  dimensions_(mm): ― 
+  col_3: ― 
+- model_nodimensions_(mm): B3B-XH-TV4B3B-XH-2-TV4
+  dimensions_(mm): '5.0'
+  col_3: '9.9'
+- model_nodimensions_(mm): B4B-XH-TV4B4B-XH-2-TV4
+  dimensions_(mm): '7.5'
+  col_3: '12.4'
+- model_nodimensions_(mm): ―B5B-XH-2-TV4
+  dimensions_(mm): '10.0'
+  col_3: '14.9'
+- model_nodimensions_(mm): ―B6B-XH-2-TV4
+  dimensions_(mm): '12.5'
+  col_3: '17.4'
+- model_nodimensions_(mm): ―B7B-XH-2-TV4
+  dimensions_(mm): '15.0'
+  col_3: '19.9'
+- model_nodimensions_(mm): B8B-XH-2-TV4
+  dimensions_(mm): '17.5'
+  col_3: '22.4'

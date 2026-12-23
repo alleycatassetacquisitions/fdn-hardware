@@ -1,0 +1,52 @@
+source: TMP102AIDRLR.pdf
+page: 7
+title: micro-package, and is pin-to-pin compatible. Table 1. Advantages of TMP112
+  versus TMP102
+header:
+- DEVICE
+- COMPATIBLEINTERFACES
+- PACKAGE
+- SUPPLYCURRENT
+- SUPPLYVOLTAGE (MIN)
+- SUPPLYVOLTAGE (MAX)
+- RESOLUTION
+- LOCAL SENSOR ACCURACY (MAX)
+- SPECIFIEDCALIBRATION DRIFT SLOPE
+rows:
+- - TMP112
+  - I2CSMBus
+  - SOT563 1.2 × 1.6 × 0.6
+  - 10 µA
+  - 1.4 V
+  - 3.6 V
+  - 12 bit0.0625°C
+  - '0.5°C: (0°C to 65°C) 1°C: (-40°C to 125°C)'
+  - 'Yes'
+- - TMP102
+  - I2CSMBus
+  - SOT563 1.2 × 1.6 × 0.6
+  - 10 µA
+  - 1.4 V
+  - 3.6 V
+  - 12 bit0.0625°C
+  - '2°C: (25°C to 85°C) 3°C: (-40°C to 125°C)'
+  - 'No'
+records:
+- device: TMP112
+  compatibleinterfaces: I2CSMBus
+  package: SOT563 1.2 × 1.6 × 0.6
+  supplycurrent: 10 µA
+  supplyvoltage_(min): 1.4 V
+  supplyvoltage_(max): 3.6 V
+  resolution: 12 bit0.0625°C
+  local_sensor_accuracy_(max): '0.5°C: (0°C to 65°C) 1°C: (-40°C to 125°C)'
+  specifiedcalibration_drift_slope: 'Yes'
+- device: TMP102
+  compatibleinterfaces: I2CSMBus
+  package: SOT563 1.2 × 1.6 × 0.6
+  supplycurrent: 10 µA
+  supplyvoltage_(min): 1.4 V
+  supplyvoltage_(max): 3.6 V
+  resolution: 12 bit0.0625°C
+  local_sensor_accuracy_(max): '2°C: (25°C to 85°C) 3°C: (-40°C to 125°C)'
+  specifiedcalibration_drift_slope: 'No'

@@ -1,0 +1,168 @@
+source: AP2112K-1.8TRG1.pdf
+page: 12
+title: '2.6 : 2.6V3.3 : 3.3V'
+header:
+- Package
+- Temperature Range
+- Condition
+- Part Number
+- Marking ID
+- Packing
+rows:
+- - SOT25
+  - -40 to +85°C
+  - 1.2V
+  - AP2112K-1.2TRG1
+  - G3L
+  - 3000/7‖/Tape & Reel
+- - ''
+  - ''
+  - 1.8V
+  - AP2112K-1.8TRG1
+  - G3M
+  - 3000/7‖/Tape & Reel
+- - ''
+  - ''
+  - 2.5V
+  - AP2112K-2.5TRG1
+  - G3N
+  - 3000/7‖/Tape & Reel
+- - ''
+  - ''
+  - 2.6V
+  - AP2112K-2.6TRG1
+  - G5N
+  - 3000/7‖/Tape & Reel
+- - ''
+  - ''
+  - 3.3V
+  - AP2112K-3.3TRG1
+  - G3P
+  - 3000/7‖/Tape & Reel
+- - SO-8
+  - -40 to +85°C
+  - 1.2V
+  - AP2112M-1.2TRG1
+  - 2112M-1.2G1
+  - 4000/13‖/Tape & Reel
+- - ''
+  - ''
+  - 1.8V
+  - AP2112M-1.8TRG1
+  - 2112M-1.8G1
+  - 4000/13‖/Tape & Reel
+- - ''
+  - ''
+  - 2.5V
+  - AP2112M-2.5TRG1
+  - 2112M-2.5G1
+  - 4000/13‖/Tape & Reel
+- - ''
+  - ''
+  - 2.6V
+  - AP2112M-2.6TRG1
+  - 2112M-2.6G1
+  - 4000/13‖/Tape & Reel
+- - ''
+  - ''
+  - 3.3V
+  - AP2112M-3.3TRG1
+  - 2112M-3.3G1
+  - 4000/13‖/Tape & Reel
+- - SOT89-5
+  - -40 to +85°C
+  - 1.2V(R5)
+  - AP2112R5-1.2TRG1
+  - G37D
+  - 1000/7‖/Tape & Reel
+- - ''
+  - ''
+  - 1.8V(R5)
+  - AP2112R5-1.8TRG1
+  - G37E
+  - 1000/7‖/Tape & Reel
+- - ''
+  - ''
+  - 2.5V(R5)
+  - AP2112R5-2.5TRG1
+  - G37F
+  - 1000/7‖/Tape & Reel
+- - ''
+  - ''
+  - 2.6V(R5)
+  - AP2112R5-2.6TRG1
+  - G13F
+  - 1000/7‖/Tape & Reel
+- - ''
+  - ''
+  - 3.3V(R5)
+  - AP2112R5-3.3TRG1
+  - G37G
+  - 1000/7‖/Tape & Reel
+- - SOT89-5
+  - -40 to +85°C
+  - 1.2V(R5A)
+  - AP2112R5A-1.2TRG1
+  - G33C
+  - 1000/7‖/Tape & Reel
+- - ''
+  - ''
+  - 1.8V(R5A)
+  - AP2112R5A-1.8TRG1
+  - G33E
+  - 1000/7‖/Tape & Reel
+- - ''
+  - ''
+  - 2.5V(R5A)
+  - AP2112R5A-2.5TRG1
+  - G28G
+  - 1000/7‖/Tape & Reel
+- - ''
+  - ''
+  - 2.6V(R5A)
+  - AP2112R5A-2.6TRG1
+  - G13E
+  - 1000/7‖/Tape & Reel
+- - ''
+  - ''
+  - 3.3V(R5A)
+  - AP2112R5A-3.3TRG1
+  - G28H
+  - 1000/7‖/Tape & Reel
+records:
+- package: SOT25
+  temperature_range: -40 to +85°C
+  condition: 1.2V; 1.8V; 2.5V; 2.6V; 3.3V
+  part_number: AP2112K-1.2TRG1
+  marking_id: G3L
+  packing: 3000/7‖/Tape & Reel
+  part_number_2: AP2112K-3.3TRG1
+  marking_id_2: G3P
+  packing_2: 3000/7‖/Tape & Reel
+- package: SO-8
+  temperature_range: -40 to +85°C
+  condition: 1.2V; 1.8V; 2.5V; 2.6V; 3.3V
+  part_number: AP2112M-1.2TRG1
+  marking_id: 2112M-1.2G1
+  packing: 4000/13‖/Tape & Reel
+  part_number_2: AP2112M-3.3TRG1
+  marking_id_2: 2112M-3.3G1
+  packing_2: 4000/13‖/Tape & Reel
+- package: SOT89-5
+  temperature_range: -40 to +85°C
+  condition: 1.2V(R5); 1.8V(R5); 2.5V(R5); 2.6V(R5); 3.3V(R5)
+  part_number: AP2112R5-1.2TRG1
+  marking_id: G37D
+  packing: 1000/7‖/Tape & Reel
+  part_number_2: AP2112R5-3.3TRG1
+  marking_id_2: G37G
+  packing_2: 1000/7‖/Tape & Reel
+- package: SOT89-5
+  temperature_range: -40 to +85°C
+  condition: 1.2V(R5A); 1.8V(R5A); 2.5V(R5A); 2.6V(R5A); 3.3V(R5A)
+  part_number: AP2112R5A-1.2TRG1
+  marking_id: G33C
+  packing: 1000/7‖/Tape & Reel
+  part_number_2: AP2112R5A-3.3TRG1
+  marking_id_2: G28H
+  packing_2: 1000/7‖/Tape & Reel

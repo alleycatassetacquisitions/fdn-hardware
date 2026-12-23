@@ -1,0 +1,45 @@
+source: MFRC522_NXP.pdf
+page: 45
+title: Table 46. ControlReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - TStopNow
+  - '1'
+  - timer stops immediatelyreading this bit always returns it to logic0
+- - '6'
+  - TStartNow
+  - '1'
+  - timer starts immediatelyreading this bit always returns it to logic 0
+- - 5 to 3
+  - reserved
+  - '-'
+  - reserved for future use
+- - 2 to 0
+  - RxLastBits[2:0]
+  - '-'
+  - indicates the number of valid bits in the last received byteif this value is 000b,
+    the whole byte is valid
+records:
+- bit: '7'
+  symbol: TStopNow
+  value: '1'
+  description: timer stops immediatelyreading this bit always returns it to logic0
+- bit: '6'
+  symbol: TStartNow
+  value: '1'
+  description: timer starts immediatelyreading this bit always returns it to logic
+    0
+- bit: 5 to 3
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: 2 to 0
+  symbol: RxLastBits[2:0]
+  value: '-'
+  description: indicates the number of valid bits in the last received byteif this
+    value is 000b, the whole byte is valid

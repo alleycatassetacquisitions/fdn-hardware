@@ -1,0 +1,36 @@
+source: MFRC522_NXP.pdf
+page: 65
+title: 'Shows the status of the internal test bus. Table 127. TestBusReg register
+  (address 35h); reset value: xxh bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - TestBus[7:0]
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Access
+  - R
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': R

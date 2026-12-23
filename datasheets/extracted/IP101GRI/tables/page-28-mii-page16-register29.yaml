@@ -1,0 +1,91 @@
+source: IP101GRI.pdf
+page: 28
+title: MII page16 register29
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - Digital I/O Specific Control Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '16'
+  - 29[15:13]
+  - ''
+  - RO
+  - Reserved
+  - 3’b000
+- - ''
+  - 29[12:8]
+  - ''
+  - R/W
+  - PHY_ADDRESSThe initial PHY address [4:0] is determined via pin setting inTable
+    4 PHY Address Configuration. User can changes thePHY_ADDRESS by register, determined
+    via register setting inTable 5, If user changes the register of PHY_ADDRESS, theSMI(MDC/MDIO)
+    read/write command should change “PHYaddress” value at the same time.
+  - Pinsetting
+- - ''
+  - 29[7]
+  - ''
+  - R/W
+  - 'RMII_WITH_ER1: enable TXER/RXER function in RMII mode. 0: disable TXER/RXER function
+    in RMII mode.'
+  - '1'
+- - ''
+  - 29[6:3]
+  - ''
+  - R/W
+  - Reserved
+  - 4’b0000
+- - ''
+  - 29[2]
+  - ''
+  - R/W
+  - 'SEL_INTR32 The multiplex function is for 32pin package at pin21 RXER/INTR_32.
+    1: INTR function0: RXER function'
+  - '0'
+- - ''
+  - 29[1:0]
+  - ''
+  - R/W
+  - Reserved
+  - 2’b10
+records:
+- page: Digital I/O Specific Control Register
+- page: '16'
+  mii: 29[15:13]
+  rom_r/w: RO
+  description: Reserved
+  default: 3’b000
+- mii: 29[12:8]
+  rom_r/w: R/W
+  description: PHY_ADDRESSThe initial PHY address [4:0] is determined via pin setting
+    inTable 4 PHY Address Configuration. User can changes thePHY_ADDRESS by register,
+    determined via register setting inTable 5, If user changes the register of PHY_ADDRESS,
+    theSMI(MDC/MDIO) read/write command should change “PHYaddress” value at the same
+    time.
+  default: Pinsetting
+- mii: 29[7]
+  rom_r/w: R/W
+  description: 'RMII_WITH_ER1: enable TXER/RXER function in RMII mode. 0: disable
+    TXER/RXER function in RMII mode.'
+  default: '1'
+- mii: 29[6:3]
+  rom_r/w: R/W
+  description: Reserved
+  default: 4’b0000
+- mii: 29[2]
+  rom_r/w: R/W
+  description: 'SEL_INTR32 The multiplex function is for 32pin package at pin21 RXER/INTR_32.
+    1: INTR function0: RXER function'
+  default: '0'
+- mii: 29[1:0]
+  rom_r/w: R/W
+  description: Reserved
+  default: 2’b10

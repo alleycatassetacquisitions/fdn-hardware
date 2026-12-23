@@ -1,0 +1,23 @@
+source: MFRC522_NXP.pdf
+page: 68
+title: Table 138. TestDAC2Reg register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 6
+  - reserved
+  - reserved for future use
+- - 5 to 0
+  - TestDAC2[5:0]
+  - defines the test value for TestDAC2 output of DAC2 can be routed to AUX2 by setting
+    value AnalogSelAux2[3:0] to 0001b in the AnalogTestReg register
+records:
+- bit: 7 to 6
+  symbol: reserved
+  description: reserved for future use
+- bit: 5 to 0
+  symbol: TestDAC2[5:0]
+  description: defines the test value for TestDAC2 output of DAC2 can be routed to
+    AUX2 by setting value AnalogSelAux2[3:0] to 0001b in the AnalogTestReg register

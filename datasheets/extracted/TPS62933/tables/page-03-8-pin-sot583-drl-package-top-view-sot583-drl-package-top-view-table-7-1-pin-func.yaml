@@ -1,0 +1,83 @@
+source: TPS62933.pdf
+page: 3
+title: 8-Pin SOT583 DRL Package (Top View) SOT583 DRL Package (Top View) Table 7-1.
+  Pin Functions
+header:
+- Pin
+- ''
+- Type(1)
+- Description
+rows:
+- - Name
+  - NO.
+  - Type(1)
+  - Description
+- - RT
+  - '1'
+  - A
+  - Frequency programming input. Float for 500 kHz, tie to GND for 1.2 MHz, or connect
+    to an RT timing resistor. See Section 9.3.5 for details.
+- - EN
+  - '2'
+  - A
+  - Enable input to the converter. Driving EN high or leaving this pin floating enables
+    the converter. An external resistor divider can be used to implement an adjustable
+    V UVLO INfunction.
+- - VIN
+  - '3'
+  - P
+  - Supply input pin to internal LDO and high-side FET. Input bypass capacitors must
+    be directly connected to this pin and GND.
+- - GND
+  - '4'
+  - G
+  - Ground pin. Connected to the source of the low-side FET as well as the ground
+    pin for the controller circuit. Connect to system ground and the ground side of
+    C and C. The path INOUTto C must be as short as possible. IN
+- - SW
+  - '5'
+  - P
+  - Switching output of the convertor. Internally connected to the source of the high-side
+    FET and drain of the low-side FET. Connect to the power inductor.
+- - BST
+  - '6'
+  - P
+  - Bootstrap capacitor connection for high-side FET driver. Connect a high-quality,
+    100-nF ceramic capacitor from this pin to the SW pin.
+records:
+- pin: Name
+  col_1: NO.
+  type(1): Type(1)
+  description: Description
+- pin: RT
+  col_1: '1'
+  type(1): A
+  description: Frequency programming input. Float for 500 kHz, tie to GND for 1.2
+    MHz, or connect to an RT timing resistor. See Section 9.3.5 for details.
+- pin: EN
+  col_1: '2'
+  type(1): A
+  description: Enable input to the converter. Driving EN high or leaving this pin
+    floating enables the converter. An external resistor divider can be used to implement
+    an adjustable V UVLO INfunction.
+- pin: VIN
+  col_1: '3'
+  type(1): P
+  description: Supply input pin to internal LDO and high-side FET. Input bypass capacitors
+    must be directly connected to this pin and GND.
+- pin: GND
+  col_1: '4'
+  type(1): G
+  description: Ground pin. Connected to the source of the low-side FET as well as
+    the ground pin for the controller circuit. Connect to system ground and the ground
+    side of C and C. The path INOUTto C must be as short as possible. IN
+- pin: SW
+  col_1: '5'
+  type(1): P
+  description: Switching output of the convertor. Internally connected to the source
+    of the high-side FET and drain of the low-side FET. Connect to the power inductor.
+- pin: BST
+  col_1: '6'
+  type(1): P
+  description: Bootstrap capacitor connection for high-side FET driver. Connect a
+    high-quality, 100-nF ceramic capacitor from this pin to the SW pin.

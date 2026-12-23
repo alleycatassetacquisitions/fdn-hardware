@@ -1,0 +1,26 @@
+# Revised 2026-12-20: the system input is 12 V again (a short 24 V episode was reverted). Carried over 2026-12-18 from fdn-v2-hardware.
+id: central.power-input
+board: central
+status: consultation-open   # blocked on q-barrel-spec (jack board), q-v12-connector, q-fuse-ratings
+revised: 2026-12-20
+inputs: [V12V (keyed 2-pin J1 from power-jack board)]
+outputs: [V5V, V3V3 (via central.power-3v3), V12V_OUT (via central.v12-out)]
+chain:
+  - power-jack board: DC barrel jack -> keyed cable (<30 cm), no protection on that board (q-barrel-spec)
+  - J1 keyed 2-pin power input, >=3 A/pin, not JST PH (q-v12-connector)
+  - reverse-polarity P-FET Q1 (AO4407A), D1 TVS (SMBJ15A), input fuse F1 >=16 V rated, all at the cable entry
+  - bulk >=100uF on V12V
+  - V12V splits: (a) 12->5 V sync buck, 3 A; (b) 12->3.3 V buck (central.power-3v3); (c) V12V_OUT noodle branch, own PPTC, no converter (central.v12-out)
+  - V5V star -> MF-MSMF200L-2 PPTC -> satellites (the module is on V3V3)
+budget:   # max capacity, architecture.md 2026-12-20
+  v5v_peak_w: 7.5           # display 5, fans 2.5
+  v3v3_peak_a: 1.9
+  v12_out_peak_a: 0.31      # 3 x ~0.10 A noodles (estimate)
+  v12_total_peak_a: 1.6     # ~19 W; 1.85 A if the LED firmware cap fails
+  brick: ">=12 V / 2.5 A (30 W), regulated, <=13.2 V"
+  f1: ">=16 V rated, hold >=2.5 A at 23 C; must not be MF-MSMF200L-2 (8 V)"
+  jack_and_cable: ">=3 A"
+  q1_loss_w: 0.05            # 1.85 A^2 x 13 mOhm
+notes:
+  - 12 V leaves the central board only on V12V_OUT (block v12-out) for the noodles.
+  - Keep 12 V copper away from the module and signal connectors.

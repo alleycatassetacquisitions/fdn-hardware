@@ -1,0 +1,45 @@
+source: SN65DSI83ZXHR.pdf
+page: 6
+title: 6.1 Absolute Maximum Ratings (1) over operating free-air temperature (unless
+  otherwise noted)
+header:
+- ''
+- ''
+- MIN
+- MAX
+- UNIT
+rows:
+- - Supply voltage, VCC
+  - ''
+  - –0.32.175
+  - ''
+  - V
+- - Input voltage
+  - CMOS input pins
+  - –0.52.175
+  - ''
+  - V
+- - ''
+  - DSI input pins (DA × P/N, DB × P/N)
+  - –0.41.4
+  - ''
+  - V
+- - Storage temperature, Tstg
+  - ''
+  - –65105
+  - ''
+  - °C
+records:
+- col_0: Supply voltage, VCC
+  min: –0.32.175
+  unit: V
+- col_0: Input voltage
+  col_1: CMOS input pins
+  min: –0.52.175
+  unit: V
+- col_1: DSI input pins (DA × P/N, DB × P/N)
+  min: –0.41.4
+  unit: V
+- col_0: Storage temperature, Tstg
+  min: –65105
+  unit: °C

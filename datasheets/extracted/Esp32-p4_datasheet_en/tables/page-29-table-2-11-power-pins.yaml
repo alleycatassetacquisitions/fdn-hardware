@@ -1,0 +1,220 @@
+source: Esp32-p4_datasheet_en.pdf
+page: 29
+title: Table 2-11. Power Pins
+header:
+- Pin
+- Pin
+- ''
+- 1 Power Supply
+- ''
+rows:
+- - No. PRELIMINARY
+  - NamePRELIMINARY
+  - DirectionPRELIMINARY
+  - 3 Power Domain / OtherPRELIMINARY
+  - IO PinsPRELIMINARY
+- - PRELIMINARY9
+  - PRELIMINARYVDD_LP
+  - PRELIMINARYInput
+  - PRELIMINARYLP power domain
+  - PRELIMINARY 4 LP IO
+- - PRELIMINARY21
+  - PRELIMINARYVDD_IO_0
+  - PRELIMINARYInput
+  - PRELIMINARYDigital power domain
+  - PRELIMINARYHP IO
+- - PRELIMINARY26
+  - PRELIMINARYVDD_HP_0
+  - PRELIMINARYInput
+  - PRELIMINARYDigital power domain
+  - PRELIMINARY
+- - PRELIMINARY30
+  - PRELIMINARY2 VDD_FLASHIO
+  - PRELIMINARYInput
+  - PRELIMINARYFlash
+  - PRELIMINARYflash IO
+- - PRELIMINARY41
+  - PRELIMINARYVDD_MIPI_DPHY
+  - PRELIMINARYInput
+  - PRELIMINARYMIPI PHY
+  - PRELIMINARYMIPI IO
+- - PRELIMINARY51
+  - PRELIMINARYVDD_USBPHY
+  - PRELIMINARYInput
+  - PRELIMINARYUSB PHY
+  - PRELIMINARYHigh-speed USB IO
+- - PRELIMINARY59
+  - PRELIMINARYVDD_PSRAM_0
+  - PRELIMINARYInput
+  - PRELIMINARYPSRAM
+  - PRELIMINARYPSRAM IO
+- - PRELIMINARY62
+  - PRELIMINARYVDD_IO_4
+  - PRELIMINARYInput
+  - PRELIMINARYDigital power domain
+  - PRELIMINARYHP IO
+- - PRELIMINARY67
+  - PRELIMINARYVDD_PSRAM_1
+  - PRELIMINARYInput
+  - PRELIMINARYPSRAM
+  - PRELIMINARYPSRAM IO
+- - PRELIMINARY71
+  - PRELIMINARYVDDO_FLASH
+  - PRELIMINARYOutput
+  - PRELIMINARYOff-package flash, output 50 mA current at the maxi- mum
+  - PRELIMINARY
+- - PRELIMINARY72
+  - PRELIMINARYVDDO_PSRAM
+  - PRELIMINARYOutput
+  - PRELIMINARYIn-package and off-package PSRAM, output 50 mAcurrent at the maximum
+  - PRELIMINARY
+- - PRELIMINARY73
+  - PRELIMINARYVDDO_3
+  - PRELIMINARYOutput
+  - PRELIMINARYOutput 50 mA current at the maximum
+  - PRELIMINARY
+- - PRELIMINARY74
+  - PRELIMINARYVDDO_4
+  - PRELIMINARYOutput
+  - PRELIMINARYOutput 50 mA current at the maximum
+  - PRELIMINARY
+- - PRELIMINARY75
+  - PRELIMINARYVDD_LDO
+  - PRELIMINARYInput
+  - PRELIMINARYAnalog power domain, providing power for LDOs
+  - PRELIMINARY
+- - PRELIMINARY76
+  - PRELIMINARYVDD_HP_2
+  - PRELIMINARYInput
+  - PRELIMINARYDigital power domain
+  - PRELIMINARY
+- - PRELIMINARY77
+  - PRELIMINARYVDD_DCDCC
+  - PRELIMINARYInput
+  - PRELIMINARYAnalog power domain, providing power for DC/DC
+  - PRELIMINARY
+- - PRELIMINARY85
+  - PRELIMINARYVDD_IO_5
+  - PRELIMINARYInput
+  - PRELIMINARYDigital power domain
+  - PRELIMINARYHP IO
+- - PRELIMINARY91
+  - PRELIMINARYVDD_HP_3
+  - PRELIMINARYInput
+  - PRELIMINARYDigital power domain
+  - PRELIMINARY
+- - PRELIMINARY96
+  - PRELIMINARYVDD_IO_6
+  - PRELIMINARYInput
+  - PRELIMINARYDigital power domain
+  - PRELIMINARYHP IO
+- - PRELIMINARY101
+  - PRELIMINARYVDD_ANA
+  - PRELIMINARYInput
+  - PRELIMINARYAnalog power domain
+  - PRELIMINARY
+- - PRELIMINARY102
+  - PRELIMINARYVDD_BAT
+  - PRELIMINARYInput
+  - PRELIMINARYAnalog power domain, connecting to external batteriesoptionally
+  - PRELIMINARY
+- - PRELIMINARY105
+  - PRELIMINARYGND
+  - PRELIMINARY —
+  - PRELIMINARYExternal ground connection
+  - PRELIMINARY
+records:
+- pin: NamePRELIMINARY
+  col_2: DirectionPRELIMINARY
+  1_power_supply: 3 Power Domain / OtherPRELIMINARY
+  col_4: IO PinsPRELIMINARY
+- pin: PRELIMINARYVDD_LP
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYLP power domain
+  col_4: PRELIMINARY 4 LP IO
+- pin: PRELIMINARYVDD_IO_0
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYDigital power domain
+  col_4: PRELIMINARYHP IO
+- pin: PRELIMINARYVDD_HP_0
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYDigital power domain
+  col_4: PRELIMINARY
+- pin: PRELIMINARY2 VDD_FLASHIO
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYFlash
+  col_4: PRELIMINARYflash IO
+- pin: PRELIMINARYVDD_MIPI_DPHY
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYMIPI PHY
+  col_4: PRELIMINARYMIPI IO
+- pin: PRELIMINARYVDD_USBPHY
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYUSB PHY
+  col_4: PRELIMINARYHigh-speed USB IO
+- pin: PRELIMINARYVDD_PSRAM_0
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYPSRAM
+  col_4: PRELIMINARYPSRAM IO
+- pin: PRELIMINARYVDD_IO_4
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYDigital power domain
+  col_4: PRELIMINARYHP IO
+- pin: PRELIMINARYVDD_PSRAM_1
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYPSRAM
+  col_4: PRELIMINARYPSRAM IO
+- pin: PRELIMINARYVDDO_FLASH
+  col_2: PRELIMINARYOutput
+  1_power_supply: PRELIMINARYOff-package flash, output 50 mA current at the maxi-
+    mum
+  col_4: PRELIMINARY
+- pin: PRELIMINARYVDDO_PSRAM
+  col_2: PRELIMINARYOutput
+  1_power_supply: PRELIMINARYIn-package and off-package PSRAM, output 50 mAcurrent
+    at the maximum
+  col_4: PRELIMINARY
+- pin: PRELIMINARYVDDO_3
+  col_2: PRELIMINARYOutput
+  1_power_supply: PRELIMINARYOutput 50 mA current at the maximum
+  col_4: PRELIMINARY
+- pin: PRELIMINARYVDDO_4
+  col_2: PRELIMINARYOutput
+  1_power_supply: PRELIMINARYOutput 50 mA current at the maximum
+  col_4: PRELIMINARY
+- pin: PRELIMINARYVDD_LDO
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYAnalog power domain, providing power for LDOs
+  col_4: PRELIMINARY
+- pin: PRELIMINARYVDD_HP_2
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYDigital power domain
+  col_4: PRELIMINARY
+- pin: PRELIMINARYVDD_DCDCC
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYAnalog power domain, providing power for DC/DC
+  col_4: PRELIMINARY
+- pin: PRELIMINARYVDD_IO_5
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYDigital power domain
+  col_4: PRELIMINARYHP IO
+- pin: PRELIMINARYVDD_HP_3
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYDigital power domain
+  col_4: PRELIMINARY
+- pin: PRELIMINARYVDD_IO_6
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYDigital power domain
+  col_4: PRELIMINARYHP IO
+- pin: PRELIMINARYVDD_ANA
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYAnalog power domain
+  col_4: PRELIMINARY
+- pin: PRELIMINARYVDD_BAT
+  col_2: PRELIMINARYInput
+  1_power_supply: PRELIMINARYAnalog power domain, connecting to external batteriesoptionally
+  col_4: PRELIMINARY
+- pin: PRELIMINARYGND
+  col_2: PRELIMINARY —
+  1_power_supply: PRELIMINARYExternal ground connection
+  col_4: PRELIMINARY

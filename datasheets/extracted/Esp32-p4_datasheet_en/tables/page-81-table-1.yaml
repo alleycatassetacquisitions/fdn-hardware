@@ -1,0 +1,12 @@
+source: Esp32-p4_datasheet_en.pdf
+page: 81
+title: Table 1
+header:
+- VIL_nRST
+- Chip reset voltage (CHIP_PU shouldsatisfy the required voltage)
+- –0.3
+- —
+- 0.25 × VDD_BAT
+- V
+rows: []
+records: []

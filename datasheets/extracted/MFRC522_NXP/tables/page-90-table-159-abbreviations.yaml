@@ -1,0 +1,92 @@
+source: MFRC522_NXP.pdf
+page: 90
+title: Table 159. Abbreviations
+header:
+- Acronym
+- Description
+rows:
+- - ADC
+  - Analog-to-Digital Converter
+- - BPSK
+  - Binary Phase Shift Keying
+- - CRC
+  - Cyclic Redundancy Check
+- - CW
+  - Continuous Wave
+- - DAC
+  - Digital-to-Analog Converter
+- - HBM
+  - Human Body Model
+- - I2C
+  - Inter-integrated Circuit
+- - LSB
+  - Least Significant Bit
+- - MISO
+  - Master In Slave Out
+- - MM
+  - Machine Model
+- - MOSI
+  - Master Out Slave In
+- - MSB
+  - Most Significant Bit
+- - NRZ
+  - Not Return to Zero
+- - NSS
+  - Not Slave Select
+- - PLL
+  - Phase-Locked Loop
+- - PRBS
+  - Pseudo-Random Bit Sequence
+- - RX
+  - Receiver
+- - SOF
+  - Start Of Frame
+- - SPI
+  - Serial Peripheral Interface
+- - TX
+  - Transmitter
+- - UART
+  - Universal Asynchronous Receiver Transmitter
+records:
+- acronym: ADC
+  description: Analog-to-Digital Converter
+- acronym: BPSK
+  description: Binary Phase Shift Keying
+- acronym: CRC
+  description: Cyclic Redundancy Check
+- acronym: CW
+  description: Continuous Wave
+- acronym: DAC
+  description: Digital-to-Analog Converter
+- acronym: HBM
+  description: Human Body Model
+- acronym: I2C
+  description: Inter-integrated Circuit
+- acronym: LSB
+  description: Least Significant Bit
+- acronym: MISO
+  description: Master In Slave Out
+- acronym: MM
+  description: Machine Model
+- acronym: MOSI
+  description: Master Out Slave In
+- acronym: MSB
+  description: Most Significant Bit
+- acronym: NRZ
+  description: Not Return to Zero
+- acronym: NSS
+  description: Not Slave Select
+- acronym: PLL
+  description: Phase-Locked Loop
+- acronym: PRBS
+  description: Pseudo-Random Bit Sequence
+- acronym: RX
+  description: Receiver
+- acronym: SOF
+  description: Start Of Frame
+- acronym: SPI
+  description: Serial Peripheral Interface
+- acronym: TX
+  description: Transmitter
+- acronym: UART
+  description: Universal Asynchronous Receiver Transmitter

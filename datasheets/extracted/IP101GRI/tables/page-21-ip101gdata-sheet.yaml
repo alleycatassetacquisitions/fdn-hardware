@@ -1,0 +1,73 @@
+source: IP101GRI.pdf
+page: 21
+title: IP101GData Sheet
+header:
+- ''
+- ''
+- ''
+- Default value
+rows:
+- - Bit
+  - Name
+  - Description/Usage
+  - ''
+- - ''
+  - ''
+  - ''
+  - '(h): 3100'
+- - ''
+  - ''
+  - ''
+  - ''
+- - 'Register 0 : Control Register'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - 0=normal operation
+  - ''
+- - '9'
+  - Restart Auto- Negotiation
+  - This bit allows the auto-negotiation function to be reset. 1 = restart auto-negotiation0
+    = normal operation
+  - 0, RW/SC
+- - '8'
+  - Duplex Mode
+  - 'This bit sets the duplex mode if auto-negotiation is disabled (bit12=0) 1 = full
+    duplex0 = half duplexAfter completing auto-negotiation, this bit will reflect
+    the duplexstatus.(1: Full duplex, 0: Half duplex)'
+  - 1, RW
+- - '7'
+  - Collision Test
+  - 1=enable COL signal test0=disable COL signal test
+  - 0,RW
+- - '6:0'
+  - Reserved
+  - ''
+  - 0, RO
+records:
+- col_0: Bit
+  col_1: Name
+  col_2: Description/Usage
+- default_value: '(h): 3100'
+- col_0: 'Register 0 : Control Register'
+  col_2: 0=normal operation
+- col_0: '9'
+  col_1: Restart Auto- Negotiation
+  col_2: This bit allows the auto-negotiation function to be reset. 1 = restart auto-negotiation0
+    = normal operation
+  default_value: 0, RW/SC
+- col_0: '8'
+  col_1: Duplex Mode
+  col_2: 'This bit sets the duplex mode if auto-negotiation is disabled (bit12=0)
+    1 = full duplex0 = half duplexAfter completing auto-negotiation, this bit will
+    reflect the duplexstatus.(1: Full duplex, 0: Half duplex)'
+  default_value: 1, RW
+- col_0: '7'
+  col_1: Collision Test
+  col_2: 1=enable COL signal test0=disable COL signal test
+  default_value: 0,RW
+- col_0: '6:0'
+  col_1: Reserved
+  default_value: 0, RO

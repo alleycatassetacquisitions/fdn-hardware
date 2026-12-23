@@ -1,0 +1,19 @@
+source: MFRC522_NXP.pdf
+page: 62
+title: Table 112. TReloadReg register lower bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 0
+  - TReloadVal_Lo[7:0]
+  - defines the lower 8 bits of the 16-bit timer reload valueon a start event, the
+    timer loads the timer reload valuechanging this register affects the timer only
+    at the next start event
+records:
+- bit: 7 to 0
+  symbol: TReloadVal_Lo[7:0]
+  description: defines the lower 8 bits of the 16-bit timer reload valueon a start
+    event, the timer loads the timer reload valuechanging this register affects the
+    timer only at the next start event

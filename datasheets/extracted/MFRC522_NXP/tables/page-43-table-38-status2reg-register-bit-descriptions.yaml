@@ -1,0 +1,119 @@
+source: MFRC522_NXP.pdf
+page: 43
+title: Table 38.Status2Reg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - TempSensClear
+  - '1'
+  - clears the temperature error if the temperature is below the alarm limit of 125
+    °C
+- - '6'
+  - I2CForceHS
+  - ''
+  - 'I2C-bus input filter settings:'
+- - ''
+  - ''
+  - '1'
+  - the I2C-bus input filter is set to the High-speed mode independent of the I2C-bus
+    protocol
+- - ''
+  - ''
+  - '0'
+  - the I2C-bus input filter is set to the I2C-bus protocol used
+- - 5 to 4
+  - reserved
+  - '-'
+  - reserved
+- - '3'
+  - MFCrypto1On
+  - '-'
+  - indicates that the MIFARE Crypto1 unit is switched on and therefore all data communication
+    with the card is encryptedcan only be set to logic 1 by a successful execution
+    of the MFAuthent commandonly valid in Read/Write mode for MIFARE standard cardsthis
+    bit is cleared by software
+- - 2 to 0
+  - ModemState[2:0]
+  - '-'
+  - 'shows the state of the transmitter and receiver state machines:'
+- - ''
+  - ''
+  - '000'
+  - idle
+- - ''
+  - ''
+  - '001'
+  - wait for the BitFramingReg register’s StartSend bit
+- - ''
+  - ''
+  - '010'
+  - 'TxWait: wait until RF field is present if the TModeReg register’s TxWaitRF bit
+    is set to logic 1 the minimum time for TxWait is defined by the TxWaitReg register'
+- - ''
+  - ''
+  - '011'
+  - transmitting
+- - ''
+  - ''
+  - '100'
+  - 'RxWait: wait until RF field is present if the TModeReg register’s TxWaitRF bit
+    is set to logic 1 the minimum time for RxWait is defined by the RxWaitReg register'
+- - ''
+  - ''
+  - '101'
+  - wait for data
+- - ''
+  - ''
+  - '110'
+  - receiving
+records:
+- bit: '7'
+  symbol: TempSensClear
+  value: '1'
+  description: clears the temperature error if the temperature is below the alarm
+    limit of 125 °C
+- bit: '6'
+  symbol: I2CForceHS
+  description: 'I2C-bus input filter settings:'
+- value: '1'
+  description: the I2C-bus input filter is set to the High-speed mode independent
+    of the I2C-bus protocol
+- value: '0'
+  description: the I2C-bus input filter is set to the I2C-bus protocol used
+- bit: 5 to 4
+  symbol: reserved
+  value: '-'
+  description: reserved
+- bit: '3'
+  symbol: MFCrypto1On
+  value: '-'
+  description: indicates that the MIFARE Crypto1 unit is switched on and therefore
+    all data communication with the card is encryptedcan only be set to logic 1 by
+    a successful execution of the MFAuthent commandonly valid in Read/Write mode for
+    MIFARE standard cardsthis bit is cleared by software
+- bit: 2 to 0
+  symbol: ModemState[2:0]
+  value: '-'
+  description: 'shows the state of the transmitter and receiver state machines:'
+- value: '000'
+  description: idle
+- value: '001'
+  description: wait for the BitFramingReg register’s StartSend bit
+- value: '010'
+  description: 'TxWait: wait until RF field is present if the TModeReg register’s
+    TxWaitRF bit is set to logic 1 the minimum time for TxWait is defined by the TxWaitReg
+    register'
+- value: '011'
+  description: transmitting
+- value: '100'
+  description: 'RxWait: wait until RF field is present if the TModeReg register’s
+    TxWaitRF bit is set to logic 1 the minimum time for RxWait is defined by the RxWaitReg
+    register'
+- value: '101'
+  description: wait for data
+- value: '110'
+  description: receiving

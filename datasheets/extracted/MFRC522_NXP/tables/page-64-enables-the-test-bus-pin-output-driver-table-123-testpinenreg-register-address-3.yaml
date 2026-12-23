@@ -1,0 +1,38 @@
+source: MFRC522_NXP.pdf
+page: 64
+title: 'Enables the test bus pin output driver. Table 123. TestPinEnReg register (address
+  33h); reset value: 80h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - RS232LineEn
+  - TestPinEn[5:0]
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - reserved
+- - Access
+  - R/W
+  - R/W
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '-'
+records:
+- bit: Access
+  '7': R/W
+  '6': R/W
+  '0': '-'

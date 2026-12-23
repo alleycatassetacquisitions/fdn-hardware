@@ -1,0 +1,36 @@
+source: MFRC522_NXP.pdf
+page: 44
+title: 'Input and output of 64 byte FIFO buffer. Table 39.FIFODataReg register (address
+  09h); reset value: xxh bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - FIFOData[7:0]
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Access
+  - D
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': D

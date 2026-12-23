@@ -1,0 +1,340 @@
+source: TPS62933.pdf
+page: 7
+title: The electrical ratings specified in this section apply to all specifications
+  in this document, unless otherwise noted. These specifications are interpreted as
+  conditions that do not degrade the device parametric or functional specifications
+  for the life of the product containing it. T = –40°C to +150°C, V = 3.8 V to 30
+  V, unless otherwise noted. JIN
+header:
+- JPARAMETER
+- INTEST CONDITIONS
+- MIN
+- TYP
+- MAX
+- UNIT
+rows:
+- - ILow-side MOSFET current limitLS_LIMIT
+  - TPS62933 and TPS62933x
+  - 2.93.84.5
+  - ''
+  - ''
+  - A
+- - ''
+  - TPS62932
+  - '22.53'
+  - ''
+  - ''
+  - ''
+- - IReverse current limitLS_NOC
+  - TPS62933F
+  - 1.22.43.6
+  - ''
+  - ''
+  - A
+- - IMinimum peak inductor currentPEAK_MIN
+  - TPS62933, TPS62933P, and TPS62933O
+  - '0.75'
+  - ''
+  - ''
+  - A
+- - ''
+  - TPS62932
+  - '0.53'
+  - ''
+  - ''
+  - ''
+- - SOFT START (SS PIN)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ISoft-start charge currentSS
+  - TPS62932, TPS62933, and TPS62933F
+  - 4.55.56.5
+  - ''
+  - ''
+  - μA
+- - TFixed internal soft-start timeSS
+  - TPS62933P and TPS62933O
+  - '2'
+  - ''
+  - ''
+  - ms
+- - POWER GOOD (PG PIN)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - VPG threshold, V percentagePGTHFB
+  - V falling, PG high to lowFB
+  - 85%
+  - ''
+  - ''
+  - ''
+- - ''
+  - V rising, PG low to highFB
+  - 90%
+  - ''
+  - ''
+  - ''
+- - ''
+  - V falling, PG low to highFB
+  - 110%
+  - ''
+  - ''
+  - ''
+- - ''
+  - V rising, PG high to lowFB
+  - 115%
+  - ''
+  - ''
+  - ''
+- - TPG delay timePG_R
+  - PG from low to high
+  - '70'
+  - ''
+  - ''
+  - μs
+- - TPG delay timePG_F
+  - PG from high to low
+  - '18'
+  - ''
+  - ''
+  - μs
+- - VMinimum V for valid PG outputIN_PG_VALIDIN
+  - Measured when PG < 0.5 V with 100-kΩ pullup to external 5 V
+  - '22.5'
+  - ''
+  - ''
+  - V
+- - VPG output low-level voltagePG_OL
+  - I = 0.5 mAPG
+  - '0.3'
+  - ''
+  - ''
+  - V
+- - PG leakage current when open IPG_LKdrain is high
+  - V = 5.5 VPG
+  - –11
+  - ''
+  - ''
+  - μA
+- - OSCILLATOR FREQUENCY (RT PIN)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - fSwitching center frequencySW
+  - RT = floating
+  - '450500550'
+  - ''
+  - ''
+  - kHz
+- - ''
+  - RT = GND
+  - '100012001350'
+  - ''
+  - ''
+  - ''
+- - ''
+  - RT = 71.5 kΩ
+  - '310'
+  - ''
+  - ''
+  - ''
+- - ''
+  - RT = 9.09 kΩ
+  - '2100'
+  - ''
+  - ''
+  - ''
+- - fMinimum switching frequencySW_min
+  - TPS62933O
+  - '30'
+  - ''
+  - ''
+  - kHz
+- - t (1)Minimum ON pulse widthON_MIN
+  - ''
+  - '70'
+  - ''
+  - ''
+  - ns
+- - t (1)Minimum OFF pulse widthOFF_MIN
+  - ''
+  - '140'
+  - ''
+  - ''
+  - ns
+- - t (1)Maximum ON pulse widthON_MAX
+  - ''
+  - '7'
+  - ''
+  - ''
+  - μs
+- - OUTPUT OVERVOLTAGE AND UNDERVOLTAGE PROTECTION
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - VOutput OVP thresholdOVP
+  - OVP detect (L→H)
+  - 112%115%118%
+  - ''
+  - ''
+  - ''
+- - ''
+  - Hysteresis
+  - 5%
+  - ''
+  - ''
+  - ''
+- - VOutput UVP thresholdUVP
+  - UVP detect (H→L)
+  - 65%
+  - ''
+  - ''
+  - ''
+- - UV hiccup ON time before entering thiccup_ONhiccup mode after soft start ends
+  - ''
+  - '256'
+  - ''
+  - ''
+  - μs
+- - tUV hiccup OFF time before restarthiccup_OFF
+  - ''
+  - 10.5 × tSS
+  - ''
+  - ''
+  - s
+- - THERMAL SHUTDOWN
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - T (1)Thermal shutdown thresholdSHDN
+  - Shutdown temperature
+  - '165'
+  - ''
+  - ''
+  - °C
+- - T (1) HYS
+  - Hysteresis
+  - '30'
+  - ''
+  - ''
+  - °C
+- - SPREAD SPECTRUM FREQUENCY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - fModulation frequencym
+  - ''
+  - f / SW128
+  - ''
+  - ''
+  - kHz
+records:
+- jparameter: ILow-side MOSFET current limitLS_LIMIT
+  intest_conditions: TPS62933 and TPS62933x; TPS62932
+  min: 2.93.84.5
+  unit: A
+  min_2: '22.53'
+- jparameter: IReverse current limitLS_NOC
+  intest_conditions: TPS62933F
+  min: 1.22.43.6
+  unit: A
+- jparameter: IMinimum peak inductor currentPEAK_MIN
+  intest_conditions: TPS62933, TPS62933P, and TPS62933O; TPS62932
+  min: '0.75'
+  unit: A
+  min_2: '0.53'
+- jparameter: SOFT START (SS PIN)
+- jparameter: ISoft-start charge currentSS
+  intest_conditions: TPS62932, TPS62933, and TPS62933F
+  min: 4.55.56.5
+  unit: μA
+- jparameter: TFixed internal soft-start timeSS
+  intest_conditions: TPS62933P and TPS62933O
+  min: '2'
+  unit: ms
+- jparameter: POWER GOOD (PG PIN)
+- jparameter: VPG threshold, V percentagePGTHFB
+  intest_conditions: V falling, PG high to lowFB; V rising, PG low to highFB; V falling,
+    PG low to highFB; V rising, PG high to lowFB
+  min: 85%
+  min_2: 115%
+- jparameter: TPG delay timePG_R
+  intest_conditions: PG from low to high
+  min: '70'
+  unit: μs
+- jparameter: TPG delay timePG_F
+  intest_conditions: PG from high to low
+  min: '18'
+  unit: μs
+- jparameter: VMinimum V for valid PG outputIN_PG_VALIDIN
+  intest_conditions: Measured when PG < 0.5 V with 100-kΩ pullup to external 5 V
+  min: '22.5'
+  unit: V
+- jparameter: VPG output low-level voltagePG_OL
+  intest_conditions: I = 0.5 mAPG
+  min: '0.3'
+  unit: V
+- jparameter: PG leakage current when open IPG_LKdrain is high
+  intest_conditions: V = 5.5 VPG
+  min: –11
+  unit: μA
+- jparameter: OSCILLATOR FREQUENCY (RT PIN)
+- jparameter: fSwitching center frequencySW
+  intest_conditions: RT = floating; RT = GND; RT = 71.5 kΩ; RT = 9.09 kΩ
+  min: '450500550'
+  unit: kHz
+  min_2: '2100'
+- jparameter: fMinimum switching frequencySW_min
+  intest_conditions: TPS62933O
+  min: '30'
+  unit: kHz
+- jparameter: t (1)Minimum ON pulse widthON_MIN
+  min: '70'
+  unit: ns
+- jparameter: t (1)Minimum OFF pulse widthOFF_MIN
+  min: '140'
+  unit: ns
+- jparameter: t (1)Maximum ON pulse widthON_MAX
+  min: '7'
+  unit: μs
+- jparameter: OUTPUT OVERVOLTAGE AND UNDERVOLTAGE PROTECTION
+- jparameter: VOutput OVP thresholdOVP
+  intest_conditions: OVP detect (L→H); Hysteresis
+  min: 112%115%118%
+  min_2: 5%
+- jparameter: VOutput UVP thresholdUVP
+  intest_conditions: UVP detect (H→L)
+  min: 65%
+- jparameter: UV hiccup ON time before entering thiccup_ONhiccup mode after soft start
+    ends
+  min: '256'
+  unit: μs
+- jparameter: tUV hiccup OFF time before restarthiccup_OFF
+  min: 10.5 × tSS
+  unit: s
+- jparameter: THERMAL SHUTDOWN
+- jparameter: T (1)Thermal shutdown thresholdSHDN
+  intest_conditions: Shutdown temperature
+  min: '165'
+  unit: °C
+- jparameter: T (1) HYS
+  intest_conditions: Hysteresis
+  min: '30'
+  unit: °C
+- jparameter: SPREAD SPECTRUM FREQUENCY
+- jparameter: fModulation frequencym
+  min: f / SW128
+  unit: kHz

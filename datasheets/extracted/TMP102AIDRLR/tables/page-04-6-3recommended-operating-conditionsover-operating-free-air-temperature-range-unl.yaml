@@ -1,0 +1,31 @@
+source: TMP102AIDRLR.pdf
+page: 4
+title: 6.3Recommended Operating Conditionsover operating free-air temperature range
+  (unless otherwise noted)
+header:
+- ''
+- ''
+- MIN
+- NOM
+- MAX
+- MAXUNIT
+rows:
+- - V+Supply voltage
+  - ''
+  - 1.43.33.6
+  - ''
+  - ''
+  - 3.6V
+- - TOperating free-air temperatureA
+  - ''
+  - –40125
+  - ''
+  - ''
+  - 125°C
+records:
+- col_0: V+Supply voltage
+  min: 1.43.33.6
+  maxunit: 3.6V
+- col_0: TOperating free-air temperatureA
+  min: –40125
+  maxunit: 125°C

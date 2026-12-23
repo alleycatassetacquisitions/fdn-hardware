@@ -1,0 +1,44 @@
+source: MFRC522_NXP.pdf
+page: 38
+title: 'Starts and stops command execution. Table 23.CommandReg register (address
+  01h); reset value: 20h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - 'Symbol:'
+  - reserved
+  - ''
+  - RcvOff
+  - PowerDown
+  - Command[3:0]
+  - ''
+  - ''
+  - ''
+- - 'Access:'
+  - '-'
+  - ''
+  - R/W
+  - D
+  - D
+  - ''
+  - ''
+  - ''
+records:
+- bit: 'Symbol:'
+  '7': reserved
+  '5': RcvOff
+  '4': PowerDown
+  '3': Command[3:0]
+- bit: 'Access:'
+  '7': '-'
+  '5': R/W
+  '4': D
+  '3': D

@@ -1,0 +1,37 @@
+source: MFRC522_NXP.pdf
+page: 60
+title: 'Defines the conductance of the p-driver output during periods of no modulation.
+  Table 101. CWGsPReg register (address 28h); reset value: 20h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - reserved
+  - ''
+  - CWGsP[5:0]
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Access
+  - '-'
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': '-'
+  '5': R/W

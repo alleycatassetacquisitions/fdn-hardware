@@ -1,0 +1,24 @@
+source: SN65DSI83ZXHR.pdf
+page: 24
+title: be modified. Otherwise, the device may operate incorrectly. Table 7-4. CSR
+  Bit Field Definitions – ID Registers
+header:
+- ADDRESS
+- BIT
+- DESCRIPTION
+- DEFAULT
+- ACCESS(1)
+rows:
+- - 0x00 – 0x08
+  - '7:0'
+  - ReservedAddresses 0x08 – 0x00 = {0x01, 0x20, 0x20, 0x20, 0x44, 0x53, 0x49, 0x38,
+    0x35}
+  - Reserved
+  - R/O
+records:
+- address: 0x00 – 0x08
+  bit: '7:0'
+  description: ReservedAddresses 0x08 – 0x00 = {0x01, 0x20, 0x20, 0x20, 0x44, 0x53,
+    0x49, 0x38, 0x35}
+  default: Reserved
+  access(1): R/O

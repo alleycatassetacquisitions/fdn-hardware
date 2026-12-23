@@ -1,0 +1,126 @@
+source: LTR-390UV-01.pdf
+page: 20
+title: Table 2
+header:
+- ''
+- ''
+- ''
+- Address
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - Field
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Bits
+  - ''
+  - ''
+  - Default
+  - ''
+  - ''
+  - Description
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ALS_COMP_Data_0
+  - ''
+  - '0x16'
+  - ''
+  - ''
+  - '7:0'
+  - ''
+  - ''
+  - '00000000'
+  - ''
+  - ''
+  - ALS Comp Data lower byte data
+  - ''
+  - ''
+- - ALS_COMP_Data_1
+  - ''
+  - '0x17'
+  - ''
+  - ''
+  - '7:0'
+  - ''
+  - ''
+  - '00000000'
+  - ''
+  - ''
+  - ALS Comp Data Middle byte data
+  - ''
+  - ''
+- - ALS_COMP_Data_2
+  - ''
+  - '0x18'
+  - ''
+  - ''
+  - '7:4'
+  - ''
+  - ''
+  - '0000'
+  - ''
+  - ''
+  - Reserved
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '3:0'
+  - ''
+  - ''
+  - '0000'
+  - ''
+  - ''
+  - ALS Comp Data Higher byte data
+  - ''
+  - ''
+records:
+- col_0: Field
+  col_6: Bits
+  col_9: Default
+  col_12: Description
+- col_0: ALS_COMP_Data_0
+  col_2: '0x16'
+  col_5: '7:0'
+  col_8: '00000000'
+  col_11: ALS Comp Data lower byte data
+- col_0: ALS_COMP_Data_1
+  col_2: '0x17'
+  col_5: '7:0'
+  col_8: '00000000'
+  col_11: ALS Comp Data Middle byte data
+- col_0: ALS_COMP_Data_2
+  col_2: '0x18'
+  col_5: '7:4'
+  col_8: '0000'
+  col_11: Reserved
+- col_5: '3:0'
+  col_8: '0000'
+  col_11: ALS Comp Data Higher byte data

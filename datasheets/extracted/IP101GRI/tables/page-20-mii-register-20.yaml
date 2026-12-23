@@ -1,0 +1,31 @@
+source: IP101GRI.pdf
+page: 20
+title: MII register 20
+header:
+- PHY
+- MII
+- ROM
+- R/W
+- Description
+- Default
+rows:
+- - Page Control Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - --
+  - 20[4:0]
+  - --
+  - R/W
+  - Reg16~31_Page_Sel[4:0] Register Page Select
+  - '0x10'
+records:
+- phy: Page Control Register
+- phy: --
+  mii: 20[4:0]
+  rom: --
+  r/w: R/W
+  description: Reg16~31_Page_Sel[4:0] Register Page Select
+  default: '0x10'

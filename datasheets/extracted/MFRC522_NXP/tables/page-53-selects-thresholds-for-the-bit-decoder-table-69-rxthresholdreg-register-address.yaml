@@ -1,0 +1,38 @@
+source: MFRC522_NXP.pdf
+page: 53
+title: 'Selects thresholds for the bit decoder. Table 69.RxThresholdReg register (address
+  18h); reset value: 84h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - MinLevel[3:0]
+  - ''
+  - ''
+  - ''
+  - reserved
+  - CollLevel[2:0]
+  - ''
+  - ''
+- - Access
+  - R/W
+  - ''
+  - ''
+  - ''
+  - '-'
+  - R/W
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': R/W
+  '3': '-'
+  '2': R/W

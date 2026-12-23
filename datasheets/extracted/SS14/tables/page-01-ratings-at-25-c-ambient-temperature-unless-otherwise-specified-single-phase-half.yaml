@@ -1,0 +1,254 @@
+source: SS14.pdf
+page: 1
+title: Ratings at 25 C ambient temperature unless otherwise specified. Single phase
+  half-wave 60Hz,resistive or inductive load,for capacitive load current derate by
+  20%.
+header:
+- Parameter
+- SYMBOLS
+- MDD SS12
+- MDD SS13
+- MDD SS14
+- MDD SS15
+- MDD SS16
+- MDD SS18
+- MDD SS110
+- MDD SS1150
+- ''
+- MDD SS1200
+- UNITS
+rows:
+- - Marking Code
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Maximum repetitive peak reverse voltage
+  - VRRM
+  - '20'
+  - '30'
+  - '40'
+  - '50'
+  - '60'
+  - '80'
+  - '100'
+  - '150'
+  - ''
+  - '200'
+  - V
+- - Maximum RMS voltage
+  - VRMS
+  - '14'
+  - '21'
+  - '28'
+  - '35'
+  - '42'
+  - '56'
+  - '70'
+  - '105'
+  - ''
+  - '140'
+  - V
+- - Maximum DC blocking voltage
+  - VDC
+  - '20'
+  - '30'
+  - '40'
+  - '50'
+  - '60'
+  - '80'
+  - '100'
+  - '150'
+  - ''
+  - '200'
+  - V
+- - Maximum average forward rectified current
+  - I (AV)
+  - '1.0'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - A
+- - Peak forward surge current8.3ms single half sine-wavesuperimposed onrated load
+    (JEDEC Method)
+  - IFSM
+  - '25'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - A
+- - Maximum instantaneous forward voltage at 1.0A
+  - VF
+  - '0.55'
+  - ''
+  - ''
+  - '0.70'
+  - ''
+  - '0.85'
+  - ''
+  - ''
+  - '0.9'
+  - ''
+  - V
+- - Maximum DCreversecurrentTA=25℃ at rated DCblocking voltageT=100℃ A
+  - IR
+  - 0.3 10.0
+  - ''
+  - ''
+  - ''
+  - ''
+  - 0.2 5.0
+  - ''
+  - ''
+  - 0.1 2.0
+  - ''
+  - mA
+- - Typical junction capacitance (NOTE 1)
+  - CJ
+  - '110'
+  - ''
+  - ''
+  - 2.0 80
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - pF
+- - Typical thermal resistance (NOTE 2)
+  - Rθ JA
+  - '90.0'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ℃/W
+- - Operating junction temperature range
+  - TJ
+  - -55 to +150
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ℃
+- - Storage temperature range
+  - TSTG
+  - -55 to +150
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ℃
+records:
+- parameter: Marking Code
+- parameter: Maximum repetitive peak reverse voltage
+  symbols: VRRM
+  mdd_ss12: '20'
+  mdd_ss13: '30'
+  mdd_ss14: '40'
+  mdd_ss15: '50'
+  mdd_ss16: '60'
+  mdd_ss18: '80'
+  mdd_ss110: '100'
+  mdd_ss1150: '150'
+  mdd_ss1200: '200'
+  units: V
+- parameter: Maximum RMS voltage
+  symbols: VRMS
+  mdd_ss12: '14'
+  mdd_ss13: '21'
+  mdd_ss14: '28'
+  mdd_ss15: '35'
+  mdd_ss16: '42'
+  mdd_ss18: '56'
+  mdd_ss110: '70'
+  mdd_ss1150: '105'
+  mdd_ss1200: '140'
+  units: V
+- parameter: Maximum DC blocking voltage
+  symbols: VDC
+  mdd_ss12: '20'
+  mdd_ss13: '30'
+  mdd_ss14: '40'
+  mdd_ss15: '50'
+  mdd_ss16: '60'
+  mdd_ss18: '80'
+  mdd_ss110: '100'
+  mdd_ss1150: '150'
+  mdd_ss1200: '200'
+  units: V
+- parameter: Maximum average forward rectified current
+  symbols: I (AV)
+  mdd_ss12: '1.0'
+  units: A
+- parameter: Peak forward surge current8.3ms single half sine-wavesuperimposed onrated
+    load (JEDEC Method)
+  symbols: IFSM
+  mdd_ss12: '25'
+  units: A
+- parameter: Maximum instantaneous forward voltage at 1.0A
+  symbols: VF
+  mdd_ss12: '0.55'
+  mdd_ss15: '0.70'
+  mdd_ss18: '0.85'
+  col_10: '0.9'
+  units: V
+- parameter: Maximum DCreversecurrentTA=25℃ at rated DCblocking voltageT=100℃ A
+  symbols: IR
+  mdd_ss12: 0.3 10.0
+  mdd_ss18: 0.2 5.0
+  col_10: 0.1 2.0
+  units: mA
+- parameter: Typical junction capacitance (NOTE 1)
+  symbols: CJ
+  mdd_ss12: '110'
+  mdd_ss15: 2.0 80
+  units: pF
+- parameter: Typical thermal resistance (NOTE 2)
+  symbols: Rθ JA
+  mdd_ss12: '90.0'
+  units: ℃/W
+- parameter: Operating junction temperature range
+  symbols: TJ
+  mdd_ss12: -55 to +150
+  units: ℃
+- parameter: Storage temperature range
+  symbols: TSTG
+  mdd_ss12: -55 to +150
+  units: ℃

@@ -1,0 +1,28 @@
+source: EC11J1525402.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/EC11J1525402.pdf
+sha256: aba2c2aa109266319e85b20421ae4a02acf52023ea991a176cd7060e0dc0589d
+extractedAt: '2026-12-21T04:38:47.264033+00:00'
+pageCount: 5
+imageCount: 10
+tableCount: 0
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 943
+- page: 2
+  file: pages/page-02.md
+  chars: 229
+- page: 3
+  file: pages/page-03.md
+  chars: 221
+- page: 4
+  file: pages/page-04.md
+  chars: 1330
+- page: 5
+  file: pages/page-05.md
+  chars: 1151
+tables: []
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

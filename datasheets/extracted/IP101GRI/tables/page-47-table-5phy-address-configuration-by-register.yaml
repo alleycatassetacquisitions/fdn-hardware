@@ -1,0 +1,118 @@
+source: IP101GRI.pdf
+page: 47
+title: Table 5PHY Address Configuration by register
+header:
+- Package
+- Page16
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - Page16
+  - ''
+  - ''
+  - ''
+  - ''
+  - PHY Addresssetting
+- - Package
+  - Page16
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - Reg29.12
+  - Reg29.11
+  - Reg29.10
+  - Reg29.9
+  - Reg29.8
+  - settingReg29.8
+- - Package
+  - Reg29.12
+  - Reg29.11
+  - Reg29.10
+  - Reg29.9
+  - Reg29.8
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - 32 pinand 48 pin
+  - '0'
+  - '0'
+  - '0'
+  - '0'
+  - '0'
+  - 5’d0
+- - ''
+  - '0'
+  - '0'
+  - '0'
+  - '0'
+  - '1'
+  - 5’d1
+- - ''
+  - '0'
+  - '0'
+  - '0'
+  - '1'
+  - '0'
+  - 5’d2
+- - ''
+  - '0'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+  - 5’d3
+- - ''
+  - '~'
+  - '~'
+  - '~'
+  - '~'
+  - '~'
+  - '~'
+- - ''
+  - '1'
+  - '1'
+  - '1'
+  - '1'
+  - '1'
+  - 5’d31
+records:
+- page16: Page16
+  col_6: PHY Addresssetting
+- package: Package
+  page16: Page16
+  col_2: Reg29.11
+  page16_2: Reg29.12
+  col_3_2: Reg29.10
+  col_4_2: Reg29.9
+  col_5_2: Reg29.8
+  col_6_2: settingReg29.8
+- package: Package
+  page16: Reg29.12
+  col_2: Reg29.11
+  col_3: Reg29.10
+  col_4: Reg29.9
+  col_5: Reg29.8
+- package: 32 pinand 48 pin
+  page16: '0'
+  col_2: 0; 0; 0; 0; ~; 1
+  col_3: '0'
+  col_4: '0'
+  col_5: '0'
+  col_6: 5’d0
+  page16_2: '1'
+  col_3_2: '1'
+  col_4_2: '1'
+  col_5_2: '1'
+  col_6_2: 5’d31

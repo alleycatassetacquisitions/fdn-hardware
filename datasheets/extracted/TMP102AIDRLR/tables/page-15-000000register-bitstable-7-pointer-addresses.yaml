@@ -1,0 +1,33 @@
+source: TMP102AIDRLR.pdf
+page: 15
+title: 000000Register BitsTable 7. Pointer Addresses
+header:
+- P1
+- P0
+- REGISTER
+rows:
+- - '0'
+  - '0'
+  - Temperature Register (Read Only)
+- - '0'
+  - '1'
+  - Configuration Register (Read/Write)
+- - '1'
+  - '0'
+  - T Register (Read/Write) LOW
+- - '1'
+  - '1'
+  - T Register (Read/Write) HIGH
+records:
+- p1: '0'
+  p0: '0'
+  register: Temperature Register (Read Only)
+- p1: '0'
+  p0: '1'
+  register: Configuration Register (Read/Write)
+- p1: '1'
+  p0: '0'
+  register: T Register (Read/Write) LOW
+- p1: '1'
+  p0: '1'
+  register: T Register (Read/Write) HIGH

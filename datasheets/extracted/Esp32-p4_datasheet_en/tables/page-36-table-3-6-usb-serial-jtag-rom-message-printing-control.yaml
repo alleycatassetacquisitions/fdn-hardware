@@ -1,0 +1,16 @@
+source: Esp32-p4_datasheet_en.pdf
+page: 36
+title: Table 3-6. USB Serial/JTAG ROM Message Printing Control
+header:
+- USB Serial/JTAG ROM Code Printing
+- EFUSE_DIS_USB_SERIAL_JTAG_ROM_PRINT
+rows:
+- - Enabled
+  - '0'
+- - Disabled
+  - '1'
+records:
+- usb_serial/jtag_rom_code_printing: Enabled
+  efuse_dis_usb_serial_jtag_rom_print: '0'
+- usb_serial/jtag_rom_code_printing: Disabled
+  efuse_dis_usb_serial_jtag_rom_print: '1'

@@ -1,0 +1,32 @@
+source: VHR-2N-BK.pdf
+page: 3
+title: Table 2
+header:
+- No. of circuits
+- Model No.
+- Q’ty/box
+rows:
+- - ''
+  - With a boss
+  - ''
+- - '1'
+  - BH1P-VH-1
+  - '500'
+- - ''
+  - ''
+  - ''
+- - Material and Finish
+  - ''
+  - ''
+- - 'Post: Brass, copper-undercoated, tin-plated (reow treatment) Wafer: PA 66, UL-94V-0,
+    natural (white)'
+  - ''
+  - ''
+records:
+- model_no: With a boss
+- no_of_circuits: '1'
+  model_no: BH1P-VH-1
+  q’ty/box: '500'
+- no_of_circuits: Material and Finish
+- no_of_circuits: 'Post: Brass, copper-undercoated, tin-plated (reow treatment) Wafer:
+    PA 66, UL-94V-0, natural (white)'

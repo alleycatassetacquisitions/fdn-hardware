@@ -1,0 +1,26 @@
+source: MFRC522_NXP.pdf
+page: 75
+title: Table 152. Thermal characteristics
+header:
+- Symbol
+- Parameter
+- Conditions
+- ''
+- Package
+- Typ
+- Unit
+rows:
+- - Rth(j-a)
+  - thermal resistance from junction to ambient
+  - in still air with exposed pin soldered on a 4 layer JEDEC PCB
+  - ''
+  - HVQFN32
+  - '40'
+  - K/W
+records:
+- symbol: Rth(j-a)
+  parameter: thermal resistance from junction to ambient
+  conditions: in still air with exposed pin soldered on a 4 layer JEDEC PCB
+  package: HVQFN32
+  typ: '40'
+  unit: K/W

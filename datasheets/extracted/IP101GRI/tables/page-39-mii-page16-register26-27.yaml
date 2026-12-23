@@ -1,0 +1,30 @@
+source: IP101GRI.pdf
+page: 39
+title: MII page16 Register26~27
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - Digital IO Pin Driving Control Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '16'
+  - 26[15]
+  - ''
+  - RO
+  - Reserved
+  - '0'
+records:
+- page: Digital IO Pin Driving Control Register
+- page: '16'
+  mii: 26[15]
+  rom_r/w: RO
+  description: Reserved
+  default: '0'

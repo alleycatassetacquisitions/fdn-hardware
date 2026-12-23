@@ -1,0 +1,60 @@
+source: IP101GRI.pdf
+page: 61
+title: a.Transmit Timing RequirementsTable 18RMII Transmit Timing Requirements
+header:
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - Symbol
+  - Description
+  - Min.
+  - Typ.
+  - Max.
+  - Unit
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - TRMII_CLK_IN
+  - Period of RMII clock input
+  - '-'
+  - 20±50ppm -
+  - 50ppm -
+  - ns
+- - Ts
+  - TXEN, TXD to RMII_CLK_IN setup time
+  - '4'
+  - '-'
+  - '-'
+  - ns
+- - sT h
+  - TXEN, TXD to RMII_CLK_IN hold time
+  - '2'
+  - '-'
+  - '-'
+  - ns
+records:
+- col_0: TRMII_CLK_IN
+  col_1: Period of RMII clock input
+  col_2: '-'
+  col_3: 20±50ppm -
+  col_4: 50ppm -
+  col_5: ns
+- col_0: Ts
+  col_1: TXEN, TXD to RMII_CLK_IN setup time
+  col_2: '4'
+  col_3: '-'
+  col_4: '-'
+  col_5: ns
+- col_0: sT h
+  col_1: TXEN, TXD to RMII_CLK_IN hold time
+  col_2: '2'
+  col_3: '-'
+  col_4: '-'
+  col_5: ns

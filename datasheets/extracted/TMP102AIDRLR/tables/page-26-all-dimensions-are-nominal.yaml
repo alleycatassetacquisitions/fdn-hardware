@@ -1,0 +1,45 @@
+source: TMP102AIDRLR.pdf
+page: 26
+title: '*All dimensions are nominal'
+header:
+- Device
+- PackageType
+- PackageDrawing
+- Pins
+- SPQ
+- ReelDiameter (mm)
+- ReelWidth W1 (mm)
+- A0 (mm)
+- B0 (mm)
+- K0 (mm)
+- P1 (mm)
+- W (mm)
+- Pin1 Quadrant
+rows:
+- - TMP102AIDRLR
+  - SOT-5X3
+  - DRL
+  - '6'
+  - '4000'
+  - '180.0'
+  - '8.4'
+  - '1.98'
+  - '1.78'
+  - '0.69'
+  - '4.0'
+  - '8.0'
+  - Q3
+records:
+- device: TMP102AIDRLR
+  packagetype: SOT-5X3
+  packagedrawing: DRL
+  pins: '6'
+  spq: '4000'
+  reeldiameter_(mm): '180.0'
+  reelwidth_w1_(mm): '8.4'
+  a0_(mm): '1.98'
+  b0_(mm): '1.78'
+  k0_(mm): '0.69'
+  p1_(mm): '4.0'
+  w_(mm): '8.0'
+  pin1_quadrant: Q3

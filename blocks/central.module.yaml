@@ -1,0 +1,35 @@
+id: central.module
+board: central
+description: >
+  ESP32-P4-Module-32MB-U soldered to the central board on its 88 castellated pads (1 mm pitch, 25 x 25 mm).
+  Pin and GPIO plan: research/ESP32-P4-Module/pins.md. 3.3 V only.
+status: consultation-complete   # variant q-module-variant, pad checks q-c6-tie
+
+rails: [V3V3, GND]
+
+ics:
+  - refIntent: U_MOD
+    mpn: ESP32-P4-Module-32MB-U
+    role: host MCU + Wi-Fi 6/BLE (C6) + flash; IPEX antenna on the module
+    notes: >
+      Footprint from Waveshare's PCB land-pattern zip. Pads: 85/86 ESP_3V3, 84 VBAT (to V3V3), 87 ESP_EN, 66 ESP_LDO_VO4 (NC),
+      GPIO0/1 (32.768 kHz crystal on the module), GPIO6 and GPIO54 (tied to the C6 on the module) unused.
+
+passives:
+  - refIntent: C_MOD_BULK
+    value: 22uF
+    role: bulk on V3V3 at pads 85/86 (module datasheet gives no value; size at datasheet-research)
+    critical: false
+  - refIntent: C_MOD_HF
+    value: 100nF
+    role: HF decoupling at pads 84, 85, 86
+    critical: false
+
+nets: [V3V3, GND, I2C_SDA, I2C_SCL]
+
+openQuestions:
+  - "q-module-variant, q-c6-tie, q-vo4-domain (design-log/open-questions.md)"
+
+consultationComplete: 2026-12-20
+drawnAt: null
+reviewedAt: null

@@ -1,0 +1,33 @@
+source: MFRC522_NXP.pdf
+page: 53
+title: Table 70.RxThresholdReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 4
+  - MinLevel [3:0]
+  - defines the minimum signal strength at the decoder input that will be acceptedif
+    the signal strength is below this level it is not evaluated
+- - '3'
+  - reserved
+  - reserved for future use
+- - 2 to 0
+  - CollLevel [2:0]
+  - defines the minimum signal strength at the decoder input that must be reached
+    by the weaker half-bit of the Manchester encoded signal to generate a bit-collision
+    relative to the amplitude of the stronger half-bit
+records:
+- bit: 7 to 4
+  symbol: MinLevel [3:0]
+  description: defines the minimum signal strength at the decoder input that will
+    be acceptedif the signal strength is below this level it is not evaluated
+- bit: '3'
+  symbol: reserved
+  description: reserved for future use
+- bit: 2 to 0
+  symbol: CollLevel [2:0]
+  description: defines the minimum signal strength at the decoder input that must
+    be reached by the weaker half-bit of the Manchester encoded signal to generate
+    a bit-collision relative to the amplitude of the stronger half-bit

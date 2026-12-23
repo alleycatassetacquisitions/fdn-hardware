@@ -1,0 +1,28 @@
+source: SS14.pdf
+page: 3
+title: Table 2
+header:
+- Unit (mm)
+- Unit (inch)
+rows:
+- - '1.68'
+  - '0.066'
+- - '1.52'
+  - '0.060'
+- - '3.93'
+  - '0.154'
+- - '2.41'
+  - '0.095'
+- - '5.45'
+  - '0.215'
+records:
+- unit_(mm): '1.68'
+  unit_(inch): '0.066'
+- unit_(mm): '1.52'
+  unit_(inch): '0.060'
+- unit_(mm): '3.93'
+  unit_(inch): '0.154'
+- unit_(mm): '2.41'
+  unit_(inch): '0.095'
+- unit_(mm): '5.45'
+  unit_(inch): '0.215'

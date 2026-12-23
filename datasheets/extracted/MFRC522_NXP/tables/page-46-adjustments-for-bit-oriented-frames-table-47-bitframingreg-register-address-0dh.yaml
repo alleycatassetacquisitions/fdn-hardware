@@ -1,0 +1,39 @@
+source: MFRC522_NXP.pdf
+page: 46
+title: 'Adjustments for bit-oriented frames. Table 47.BitFramingReg register (address
+  0Dh); reset value: 00h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - StartSend
+  - RxAlign[2:0]
+  - ''
+  - ''
+  - reserved
+  - TxLastBits[2:0]
+  - ''
+  - ''
+- - Access
+  - W
+  - R/W
+  - ''
+  - ''
+  - '-'
+  - R/W
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': W
+  '6': R/W
+  '3': '-'
+  '2': R/W

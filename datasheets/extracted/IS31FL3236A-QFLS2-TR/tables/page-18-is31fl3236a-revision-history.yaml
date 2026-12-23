@@ -1,0 +1,74 @@
+source: IS31FL3236A-QFLS2-TR.pdf
+page: 18
+title: IS31FL3236A REVISION HISTORY
+header:
+- Revision
+- Detail Information
+- Date
+rows:
+- - 0A
+  - Initial release
+  - 2016.09.06
+- - A
+  - Release to mass product
+  - 2016.11.15
+- - B
+  - Update Figure 1 and function block
+  - 2017.12.07
+- - C
+  - 1. Add IS31FL3236A-QFLS4-TR (-40°C ~ +125°C) and IS31FL3236A-TQLS4 (eTQFP-48,
+    -40°C ~ +125°C) 2. V, V condition revise to V= 2.7V~5.5V IHILCC
+  - 2018.01.10
+- - D
+  - Add tape reel packing for eTQFP-48 package
+  - 2018.02.11
+- - E
+  - Update QFN-44 land pattern
+  - 2020.09.30
+- - F
+  - 1. Update I condition in EC OZ2. Update QFN-44 land pattern thermal pad size
+  - 2022.02.21
+- - G
+  - 1. Remove tmax. value HD,DAT 2. Add RoHS information in Features
+  - 2022.09.21
+- - H
+  - 1.Updated Lumissil Microsystem’s Logo 2.Correct description of example of equation
+    (1)
+  - 2024.04.10
+- - I
+  - Update CDM value to 1kV
+  - 2024.10.14
+records:
+- revision: 0A
+  detail_information: Initial release
+  date: 2016.09.06
+- revision: A
+  detail_information: Release to mass product
+  date: 2016.11.15
+- revision: B
+  detail_information: Update Figure 1 and function block
+  date: 2017.12.07
+- revision: C
+  detail_information: 1. Add IS31FL3236A-QFLS4-TR (-40°C ~ +125°C) and IS31FL3236A-TQLS4
+    (eTQFP-48, -40°C ~ +125°C) 2. V, V condition revise to V= 2.7V~5.5V IHILCC
+  date: 2018.01.10
+- revision: D
+  detail_information: Add tape reel packing for eTQFP-48 package
+  date: 2018.02.11
+- revision: E
+  detail_information: Update QFN-44 land pattern
+  date: 2020.09.30
+- revision: F
+  detail_information: 1. Update I condition in EC OZ2. Update QFN-44 land pattern
+    thermal pad size
+  date: 2022.02.21
+- revision: G
+  detail_information: 1. Remove tmax. value HD,DAT 2. Add RoHS information in Features
+  date: 2022.09.21
+- revision: H
+  detail_information: 1.Updated Lumissil Microsystem’s Logo 2.Correct description
+    of example of equation (1)
+  date: 2024.04.10
+- revision: I
+  detail_information: Update CDM value to 1kV
+  date: 2024.10.14

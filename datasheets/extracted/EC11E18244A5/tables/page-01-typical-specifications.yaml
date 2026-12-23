@@ -1,0 +1,24 @@
+source: EC11E18244A5.pdf
+page: 1
+title: ■Typical Specifications
+header:
+- Items
+- Specifications
+rows:
+- - Output signal
+  - Two phase of A, B Self-return switch (EC111 / EC11E0B)
+- - Rating
+  - 10mA 5V DC
+- - Operating life
+  - 15,000 cycles100,000 cycles （EC11K / EC11J）
+- - Operating temperature range
+  - −40℃ to ＋85℃
+records:
+- items: Output signal
+  specifications: Two phase of A, B Self-return switch (EC111 / EC11E0B)
+- items: Rating
+  specifications: 10mA 5V DC
+- items: Operating life
+  specifications: 15,000 cycles100,000 cycles （EC11K / EC11J）
+- items: Operating temperature range
+  specifications: −40℃ to ＋85℃

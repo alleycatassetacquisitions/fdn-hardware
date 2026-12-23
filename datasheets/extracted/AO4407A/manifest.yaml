@@ -1,0 +1,33 @@
+source: AO4407A.pdf
+sourcePath: /Users/carbs/Development/alleycat/fdn-v2-hardware/datasheets/AO4407A.pdf
+sha256: 747519e70105cd648686595995dc8cd25f218d8a0c76f56b1e5ee34755312e0d
+extractedAt: '2026-12-14T08:33:52.920729+00:00'
+pageCount: 4
+imageCount: 7
+tableCount: 2
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 1279
+- page: 2
+  file: pages/page-02.md
+  chars: 1540
+- page: 3
+  file: pages/page-03.md
+  chars: 1552
+- page: 4
+  file: pages/page-04.md
+  chars: 1638
+tables:
+- page: 1
+  title: AJunction and Storage Temperature RangeT, T-55 to 150°CJSTG
+  file: tables/page-01-ajunction-and-storage-temperature-ranget-t-55-to-150-cjstg.yaml
+  rowCount: 4
+- page: 2
+  title: Electrical Characteristics (T=25°C unless otherwise noted) J
+  file: tables/page-02-electrical-characteristics-t-25-c-unless-otherwise-noted-j.yaml
+  rowCount: 29
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

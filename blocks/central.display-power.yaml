@@ -1,0 +1,61 @@
+# Carried over 2026-12-18 from fdn-v2-hardware blocks/display-power.yaml (block id renamed to central.display-power).
+# Reflects the last state of the old project; /design-consultant reconfirms. Old block/satellite
+# names inside map to the new boards in design.yaml.
+# Shield block — display 5 V feed only. MIPI/LVDS/touch live on display-board.
+id: central.display-power
+board: central
+description: >
+  Star V5V (after central board PPTC) and V3V3 (from the central 12→3.3 V buck, 2026-12-22) to one 4P JST connector feeding the display-board.
+  No MIPI, LVDS, or touch on this sheet. Display-board does MIPI→LVDS and panel
+  rails only (touch unused).
+status: consultation-complete
+
+rails: [V5V, V3V3, GND]
+
+ics: []  # no active ICs on central board for this block; PPTC is electromechanical
+
+electromechanical:
+  - refIntent: F_DISPLAY  # or share F_V5V_STAR — see decisions 2026-11-24
+    role: branch or star PPTC on V5V (prefer one star fuse; see architecture)
+    notes: Prefer single central board-star PPTC shared with other satellite 5 V loads
+  - refIntent: J_DISP_5V
+    mpn: S4B-PH-K-S(LF)(SN)   # 4P PH (C157926), same part as ic-ambient/ic-uv; replaces PH-2AW 2026-12-22
+    lcsc: C157926
+    role: JST PH 4P RA power to display-board
+    pins: [V5V, V3V3, GND, GND]
+
+passives:
+  - refIntent: C_DISP_BULK
+    value: 47uF  # nominal; finalize at draw / review
+    role: bulk at display 5 V connector
+    critical: false
+  - refIntent: C_DISP_3V3_BULK
+    value: 10uF  # nominal; finalize at draw / review
+    role: bulk at display V3V3 connector pin
+    critical: false
+  - refIntent: C_DISP_3V3_HF
+    value: 100nF
+    role: HF bypass on V3V3 at connector
+    critical: false
+  - refIntent: C_DISP_HF
+    value: 100nF
+    role: HF bypass at connector
+    critical: false
+
+nets: [V5V, V3V3, GND]
+
+# Satellite intent (not drawn in this KiCad project)
+satellite:
+  id: display-board
+  powerBudgetW: [3, 5]  # planning band; backlight measure deferred
+  functions:
+    - Short MIPI-DSI flex from the central board's DSI connector (ic-dsi) → MIPI-to-LVDS bridge
+    - Panel 3.3 V and bridge from central V3V3 on the power cable (no local buck); LED-driver VIN from V5V
+    - Touch unused — do not route PCAP I²C / INT / RESET
+
+openQuestions:
+  - "q-display-backlight — deferred measure; planning 3–5 W"
+
+drawnAt: null
+consultationComplete: 2026-11-24
+reviewedAt: null

@@ -1,0 +1,151 @@
+source: IP101GRI.pdf
+page: 47
+title: Data SheetTable 4PHY Address Configuration
+header:
+- Package
+- Pin name
+- ''
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - PHY Addresssetting
+- - Package
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - LED3/PHY_AD3
+  - LED2/PHY_AD2
+  - LED1/PHY_AD1
+  - LED0/PHY_AD0
+  - setting
+- - Package
+  - LED3/PHY_AD3
+  - LED2/PHY_AD2
+  - LED1/PHY_AD1
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - 32 pin
+  - '0'
+  - X
+  - X
+  - '0'
+  - 5’d0
+- - ''
+  - X
+  - X
+  - X
+  - '1'
+  - 5’d1
+- - ''
+  - '1'
+  - X
+  - X
+  - '0'
+  - 5’d2 ~ 5’d31
+- - 48 pin
+  - '0'
+  - '0'
+  - '0'
+  - '0'
+  - 5’d0
+- - ''
+  - X
+  - '0'
+  - '0'
+  - '1'
+  - 5’d1
+- - ''
+  - X
+  - '0'
+  - '1'
+  - '0'
+  - 5’d2
+- - ''
+  - X
+  - '0'
+  - '1'
+  - '1'
+  - 5’d3
+- - ''
+  - X
+  - '1'
+  - '0'
+  - '0'
+  - 5’d4
+- - ''
+  - X
+  - '1'
+  - '0'
+  - '1'
+  - 5’d5
+- - ''
+  - X
+  - '1'
+  - '1'
+  - '0'
+  - 5’d6
+- - ''
+  - X
+  - '1'
+  - '1'
+  - '1'
+  - 5’d7
+- - ''
+  - '1'
+  - '0'
+  - '0'
+  - '0'
+  - 5’d8 ~ 5’d31
+records:
+- col_5: PHY Addresssetting
+- package: Package
+  col_2: LED2/PHY_AD2
+  pin_name_2: LED3/PHY_AD3
+  col_3_2: LED1/PHY_AD1
+  col_4_2: LED0/PHY_AD0
+  col_5_2: setting
+- package: Package
+  pin_name: LED3/PHY_AD3
+  col_2: LED2/PHY_AD2
+  col_3: LED1/PHY_AD1
+- package: 32 pin
+  pin_name: '0'
+  col_2: X; X; X
+  col_3: X
+  col_4: '0'
+  col_5: 5’d0
+  pin_name_2: '1'
+  col_3_2: X
+  col_4_2: '0'
+  col_5_2: 5’d2 ~ 5’d31
+- package: 48 pin
+  pin_name: '0'
+  col_2: 0; 0; 0; 0; 1; 1; 1; 1; 0
+  col_3: '0'
+  col_4: '0'
+  col_5: 5’d0
+  pin_name_2: '1'
+  col_3_2: '0'
+  col_4_2: '0'
+  col_5_2: 5’d8 ~ 5’d31

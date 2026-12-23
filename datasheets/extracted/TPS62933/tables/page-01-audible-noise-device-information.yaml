@@ -1,0 +1,15 @@
+source: TPS62933.pdf
+page: 1
+title: audible noise. Device Information
+header:
+- Part Number
+- Package(1)
+- Body Size (NOM)
+rows:
+- - TPS6293x
+  - SOT583 (8)
+  - 1.60 mm × 2.10 mm
+records:
+- part_number: TPS6293x
+  package(1): SOT583 (8)
+  body_size_(nom): 1.60 mm × 2.10 mm

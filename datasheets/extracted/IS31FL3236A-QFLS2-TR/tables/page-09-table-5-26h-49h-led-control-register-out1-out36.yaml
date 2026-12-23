@@ -1,0 +1,26 @@
+source: IS31FL3236A-QFLS2-TR.pdf
+page: 9
+title: Table 5 26h~49h LED Control Register (OUT1~OUT36)
+header:
+- Bit
+- D7:D3
+- D2:D1
+- D0
+rows:
+- - Name
+  - '-'
+  - SL
+  - OUT
+- - Default
+  - '00000'
+  - '00'
+  - '0'
+records:
+- bit: Name
+  d7:d3: '-'
+  d2:d1: SL
+  d0: OUT
+- bit: Default
+  d7:d3: '00000'
+  d2:d1: '00'
+  d0: '0'

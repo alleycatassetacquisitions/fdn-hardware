@@ -1,0 +1,107 @@
+source: EC11E18244A5.pdf
+sourcePath: /Users/carbs/Development/alleycat/fdn-v2-hardware/datasheets/EC11E18244A5.pdf
+sha256: 6507783a5baded85539168720055d0ed529b5a3ed799af363ce5188efb0168c9
+extractedAt: '2026-12-15T08:32:28.852798+00:00'
+pageCount: 13
+imageCount: 20
+tableCount: 13
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 611
+- page: 2
+  file: pages/page-02.md
+  chars: 327
+- page: 3
+  file: pages/page-03.md
+  chars: 1059
+- page: 4
+  file: pages/page-04.md
+  chars: 2170
+- page: 5
+  file: pages/page-05.md
+  chars: 1836
+- page: 6
+  file: pages/page-06.md
+  chars: 1343
+- page: 7
+  file: pages/page-07.md
+  chars: 1507
+- page: 8
+  file: pages/page-08.md
+  chars: 1406
+- page: 9
+  file: pages/page-09.md
+  chars: 1140
+- page: 10
+  file: pages/page-10.md
+  chars: 1004
+- page: 11
+  file: pages/page-11.md
+  chars: 395
+- page: 12
+  file: pages/page-12.md
+  chars: 327
+- page: 13
+  file: pages/page-13.md
+  chars: 925
+tables:
+- page: 1
+  title: ■Typical Specifications
+  file: tables/page-01-typical-specifications.yaml
+  rowCount: 4
+- page: 1
+  title: Product LineLength of
+  file: tables/page-01-product-linelength-of.yaml
+  rowCount: 26
+- page: 2
+  title: Product Line
+  file: tables/page-02-product-line.yaml
+  rowCount: 17
+- page: 2
+  title: Packing SpecificationsTray Number of packages （pcs.）
+  file: tables/page-02-packing-specificationstray-number-of-packages-pcs.yaml
+  rowCount: 8
+- page: 10
+  title: 1. EC11B SeriesSwitch type
+  file: tables/page-10-1-ec11b-seriesswitch-type.yaml
+  rowCount: 8
+- page: 10
+  title: Voltage proof300V AC for 1 minute or 360V AC for 2 second2. EC11E/EC111 Series
+  file: tables/page-10-voltage-proof300v-ac-for-1-minute-or-360v-ac-for-2-second2-ec11e-ec111-series.yaml
+  rowCount: 8
+- page: 10
+  title: Voltage proof300V AC for 1 minute or 360V AC for 2 second3. EC11G SeriesSwitch
+    type
+  file: tables/page-10-voltage-proof300v-ac-for-1-minute-or-360v-ac-for-2-second3-ec11g-seriesswitch-ty.yaml
+  rowCount: 8
+- page: 10
+  title: Voltage proof300V AC for 1 minute or 360V AC for 2 second4. EC11K/EC11J SeriesSwitch
+    type
+  file: tables/page-10-voltage-proof300v-ac-for-1-minute-or-360v-ac-for-2-second4-ec11k-ec11j-seriesswi.yaml
+  rowCount: 8
+- page: 10
+  title: Voltage proof300V AC for 1 minute or 360V AC for 1 second5. EC11E152U SeriesSwitch
+    type
+  file: tables/page-10-voltage-proof300v-ac-for-1-minute-or-360v-ac-for-1-second5-ec11e152u-seriesswitc.yaml
+  rowCount: 8
+- page: 11
+  title: List of Varieties
+  file: tables/page-11-list-of-varieties.yaml
+  rowCount: 32
+- page: 12
+  title: List of Varieties
+  file: tables/page-12-list-of-varieties.yaml
+  rowCount: 32
+- page: 13
+  title: Reference for Manual Soldering
+  file: tables/page-13-reference-for-manual-soldering.yaml
+  rowCount: 2
+- page: 13
+  title: Table 2
+  file: tables/page-13-table-2.yaml
+  rowCount: 4
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

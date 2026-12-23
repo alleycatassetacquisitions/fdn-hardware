@@ -1,0 +1,108 @@
+source: MFRC522_NXP.pdf
+page: 74
+title: Table 151. Operating conditions
+header:
+- Symbol
+- Parameter
+- Conditions
+- ''
+- Min
+- Typ
+- Max
+- Unit
+rows:
+- - VDDA
+  - analog supply voltage
+  - V V = V = V; DD(PVDD)DDADDDDD(TVDD) V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  - '[1][2]'
+  - '2.5'
+  - '3.3'
+  - '3.6'
+  - V
+- - VDDD
+  - digital supply voltage
+  - V V = V = V; DD(PVDD)DDADDDDD(TVDD) V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  - '[1][2]'
+  - '2.5'
+  - '3.3'
+  - '3.6'
+  - V
+- - VDD(TVDD)
+  - TVDD supply voltage
+  - V V = V = V; DD(PVDD)DDADDDDD(TVDD) V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  - '[1][2]'
+  - '2.5'
+  - '3.3'
+  - '3.6'
+  - V
+- - VDD(PVDD)
+  - PVDD supply voltage
+  - V V = V = V; DD(PVDD)DDADDDDD(TVDD) V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  - '[3]'
+  - '1.6'
+  - '1.8'
+  - '3.6'
+  - V
+- - VDD(SVDD)
+  - SVDD supply voltage
+  - V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  - ''
+  - '1.6'
+  - '-'
+  - '3.6'
+  - V
+- - Tamb
+  - ambient temperature
+  - HVQFN32
+  - ''
+  - '-25'
+  - '-'
+  - '+85'
+  - °C
+records:
+- symbol: VDDA
+  parameter: analog supply voltage
+  conditions: V V = V = V; DD(PVDD)DDADDDDD(TVDD) V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  col_3: '[1][2]'
+  min: '2.5'
+  typ: '3.3'
+  max: '3.6'
+  unit: V
+- symbol: VDDD
+  parameter: digital supply voltage
+  conditions: V V = V = V; DD(PVDD)DDADDDDD(TVDD) V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  col_3: '[1][2]'
+  min: '2.5'
+  typ: '3.3'
+  max: '3.6'
+  unit: V
+- symbol: VDD(TVDD)
+  parameter: TVDD supply voltage
+  conditions: V V = V = V; DD(PVDD)DDADDDDD(TVDD) V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  col_3: '[1][2]'
+  min: '2.5'
+  typ: '3.3'
+  max: '3.6'
+  unit: V
+- symbol: VDD(PVDD)
+  parameter: PVDD supply voltage
+  conditions: V V = V = V; DD(PVDD)DDADDDDD(TVDD) V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  col_3: '[3]'
+  min: '1.6'
+  typ: '1.8'
+  max: '3.6'
+  unit: V
+- symbol: VDD(SVDD)
+  parameter: SVDD supply voltage
+  conditions: V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  min: '1.6'
+  typ: '-'
+  max: '3.6'
+  unit: V
+- symbol: Tamb
+  parameter: ambient temperature
+  conditions: HVQFN32
+  min: '-25'
+  typ: '-'
+  max: '+85'
+  unit: °C

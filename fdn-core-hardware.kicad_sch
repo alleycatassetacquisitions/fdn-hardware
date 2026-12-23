@@ -1,0 +1,689 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0c402763-e1d2-49da-976f-f756a5fde16f")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 43.18 91.44) (xy 55.88 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "402f997b-20be-475c-a3a7-cc056416d4db")
+	)
+	(wire
+		(pts
+			(xy 43.18 88.9) (xy 55.88 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2a03e40-61f4-4e31-8738-d8be4cef4f70")
+	)
+	(sheet
+		(at 114.3 142.24)
+		(size 20.32 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "23bace84-ed06-4389-bca0-8369de96fb63")
+		(property "Sheetname" "display-board"
+			(at 114.3 141.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "display_controller.kicad_sch"
+			(at 114.3 156.7946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "fdn-core-hardware"
+				(path "/0c402763-e1d2-49da-976f-f756a5fde16f"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 191.77 39.37)
+		(size 38.1 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "349a4fd5-546d-45fc-9159-f61aa5abd0c6")
+		(property "Sheetname" "jack_breakout"
+			(at 191.77 38.6584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "jack_breakout.kicad_sch"
+			(at 191.77 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 191.77 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "fdn-core-hardware"
+				(path "/0c402763-e1d2-49da-976f-f756a5fde16f"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 116.84 39.37)
+		(size 39.37 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3d8108aa-5880-4740-8059-421473a1e481")
+		(property "Sheetname" "pdn-interface"
+			(at 116.84 38.6584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pdn-interface.kicad_sch"
+			(at 116.84 78.0546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "V5V" input
+			(at 116.84 41.91 180)
+			(uuid "2bd628df-30af-4a58-9f7a-e4e9e4f0bc91")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V3V3" input
+			(at 116.84 44.45 180)
+			(uuid "9302b77e-410c-41ac-9029-d33c1541b205")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NFC_CS" input
+			(at 116.84 46.99 180)
+			(uuid "3cfd45ea-4e21-4762-9b59-fe4a36ba3391")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 116.84 49.53 180)
+			(uuid "0bc24b74-5c2b-4498-8a36-7c663277b484")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "JACK_TX" input
+			(at 116.84 52.07 180)
+			(uuid "6e949ad9-09b3-41b8-a899-a638967ade10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "JACK_RX" input
+			(at 116.84 54.61 180)
+			(uuid "98f59134-2028-44e7-b2f3-f70f286a8b03")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "JACK_GPIO1" input
+			(at 116.84 57.15 180)
+			(uuid "f906a78d-6eb3-46f8-8d05-9c164c699430")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "JACK_GPIO2" input
+			(at 116.84 59.69 180)
+			(uuid "e91ca4e8-588a-4761-98b0-bd838c725952")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI_SCK" input
+			(at 116.84 62.23 180)
+			(uuid "e5369165-2138-4006-b402-bcd069880fa3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI_MOSI" input
+			(at 116.84 64.77 180)
+			(uuid "034f86c9-c121-415f-8e61-0ed196c186fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI_MISO" input
+			(at 116.84 67.31 180)
+			(uuid "78d9538f-e3d2-48a4-8873-b95d85dc8779")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SDA" input
+			(at 116.84 69.85 180)
+			(uuid "e07d1f06-ff29-49bb-8761-1d37dc0041ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SCL" input
+			(at 116.84 72.39 180)
+			(uuid "9b3d8182-f780-4f73-8364-c09379324bb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND_OUT" output
+			(at 116.84 74.93 180)
+			(uuid "e5511844-397a-4d8b-918f-44f6983b9fe0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "JACK_GPIO2_OUT" output
+			(at 156.21 46.99 0)
+			(uuid "3a379005-0f63-4486-b50c-9889fb01a7da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND_OUT" output
+			(at 156.21 44.45 0)
+			(uuid "a759cba3-bb78-4935-a0bf-6f69163946a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "JACK_TX_OUT" output
+			(at 156.21 49.53 0)
+			(uuid "7bcfc127-d797-495f-8ac8-0973fd1a6fb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "JACK_RX_OUT" output
+			(at 156.21 52.07 0)
+			(uuid "b9401baf-3575-494e-adce-22667a7102af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "JACK_GPIO1_OUT" output
+			(at 156.21 54.61 0)
+			(uuid "2a413b8b-8490-41b2-bff0-fe18f8124fcb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "fdn-core-hardware"
+				(path "/0c402763-e1d2-49da-976f-f756a5fde16f"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 68.58 132.08)
+		(size 24.13 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3e70370c-862c-47e4-b092-5b089408179b")
+		(property "Sheetname" "noodles"
+			(at 68.58 131.3684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "noodles.kicad_sch"
+			(at 68.58 152.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "fdn-core-hardware"
+				(path "/0c402763-e1d2-49da-976f-f756a5fde16f"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 55.88 83.82)
+		(size 30.48 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "42e7c290-bf86-4088-a6bb-ee98df357290")
+		(property "Sheetname" "central"
+			(at 55.88 83.1084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "brain.kicad_sch"
+			(at 55.88 109.8046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "GND" input
+			(at 55.88 91.44 180)
+			(uuid "807d8411-cc41-4913-809c-c57656b9f9b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V12V_IN" input
+			(at 55.88 88.9 180)
+			(uuid "8e6ae427-8eb4-4a82-9660-8c1bc09ad2f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "fdn-core-hardware"
+				(path "/0c402763-e1d2-49da-976f-f756a5fde16f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 187.96 82.55)
+		(size 15.24 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bebeb9a2-a983-4cf7-8858-4e3e6a0a1126")
+		(property "Sheetname" "ambient-temp"
+			(at 187.96 81.8384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "temperature_sensor.kicad_sch"
+			(at 187.96 94.5646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "fdn-core-hardware"
+				(path "/0c402763-e1d2-49da-976f-f756a5fde16f"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 156.21 116.84)
+		(size 25.4 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e14ec090-4b1d-44e1-898e-bbc042328310")
+		(property "Sheetname" "fin_leds"
+			(at 156.21 116.1284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "fin_lights.kicad_sch"
+			(at 156.21 132.6646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "fdn-core-hardware"
+				(path "/0c402763-e1d2-49da-976f-f756a5fde16f"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 83.82)
+		(size 21.59 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e25e9142-b25d-4255-9149-b779abbcc0e2")
+		(property "Sheetname" "power-jack"
+			(at 21.59 83.1084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 21.59 97.1046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "GND" output
+			(at 43.18 91.44 0)
+			(uuid "f0c39a38-0c3f-4089-91f1-a056f82c30ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "V12V_IN" output
+			(at 43.18 88.9 0)
+			(uuid "54fe258c-fd9a-4fea-af89-9bfe60a642e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "fdn-core-hardware"
+				(path "/0c402763-e1d2-49da-976f-f756a5fde16f"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 81.28)
+		(size 17.78 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fc89f04c-27fe-4451-9fe2-b285fd8d0549")
+		(property "Sheetname" "uv_sensor"
+			(at 157.48 80.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "uv_sensor.kicad_sch"
+			(at 157.48 94.5646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "fdn-core-hardware"
+				(path "/0c402763-e1d2-49da-976f-f756a5fde16f"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

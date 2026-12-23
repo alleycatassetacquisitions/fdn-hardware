@@ -1,0 +1,343 @@
+source: MFRC522_NXP.pdf
+page: 75
+title: Table 153. Characteristics
+header:
+- Symbol
+- Parameter
+- Conditions
+- ''
+- Min
+- Typ
+- Max
+- Unit
+rows:
+- - Input characteristics
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Pins EA, I2C and NRSTPD
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ILI
+  - input leakage current
+  - ''
+  - ''
+  - '-1'
+  - '-'
+  - '+1'
+  - μA
+- - VIH
+  - HIGH-level input voltage
+  - ''
+  - ''
+  - 0.7VDD(PVDD)
+  - '-'
+  - '-'
+  - V
+- - VIL
+  - LOW-level input voltage
+  - ''
+  - ''
+  - '-'
+  - '-'
+  - 0.3VDD(PVDD)
+  - V
+- - Pin MFIN
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ILI
+  - input leakage current
+  - ''
+  - ''
+  - '-1'
+  - '-'
+  - '+1'
+  - μA
+- - VIH
+  - HIGH-level input voltage
+  - ''
+  - ''
+  - 0.7VDD(SVDD)
+  - '-'
+  - '-'
+  - V
+- - VIL
+  - LOW-level input voltage
+  - ''
+  - ''
+  - '-'
+  - '-'
+  - 0.3VDD(SVDD)
+  - V
+- - Pin SDA
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ILI
+  - input leakage current
+  - ''
+  - ''
+  - '-1'
+  - '-'
+  - '+1'
+  - μA
+- - VIH
+  - HIGH-level input voltage
+  - ''
+  - ''
+  - 0.7VDD(PVDD)
+  - '-'
+  - '-'
+  - V
+- - VIL
+  - LOW-level input voltage
+  - ''
+  - ''
+  - '-'
+  - '-'
+  - 0.3VDD(PVDD)
+  - V
+- - Pin RX[1]
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Vi
+  - input voltage
+  - ''
+  - ''
+  - '-1'
+  - '-'
+  - V +1 DDA
+  - V
+- - Ci
+  - input capacitance
+  - V = 3 V; receiver active; DDAV = 1 V; 1.5 V (DC) RX(p-p) offset
+  - ''
+  - '-'
+  - '10'
+  - '-'
+  - pF
+- - Ri
+  - input resistance
+  - V = 3 V; receiver active; DDAV = 1 V; 1.5 V (DC) RX(p-p) offset
+  - ''
+  - '-'
+  - '350'
+  - '-'
+  - Ω
+- - Input voltage range; see Figure 24
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Vi(p-p)(min)
+  - minimum peak-to-peak input voltage
+  - Manchester encoded; V = 3 VDDA
+  - ''
+  - '-'
+  - '100'
+  - '-'
+  - mV
+- - V i(p-p)(max)
+  - maximum peak-to-peak input voltage
+  - Manchester encoded; V = 3 VDDA
+  - ''
+  - '-'
+  - '4'
+  - '-'
+  - V
+- - Input sensitivity; see Figure 24
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Vmod
+  - modulation voltage
+  - minimum Manchester encoded; V = 3 V; DDARxGain[2:0] = 111b (48 dB)
+  - ''
+  - '-'
+  - '5'
+  - '-'
+  - mV
+- - Pin OSCIN
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ILI
+  - input leakage current
+  - ''
+  - ''
+  - '-1'
+  - '-'
+  - '+1'
+  - μA
+- - VIH
+  - HIGH-level input voltage
+  - ''
+  - ''
+  - 0.7VDDA
+  - '-'
+  - '-'
+  - V
+- - VIL
+  - LOW-level input voltage
+  - ''
+  - ''
+  - '-'
+  - '-'
+  - 0.3VDDA
+  - V
+records:
+- symbol: Input characteristics
+- symbol: Pins EA, I2C and NRSTPD
+- symbol: ILI
+  parameter: input leakage current
+  min: '-1'
+  typ: '-'
+  max: '+1'
+  unit: μA
+- symbol: VIH
+  parameter: HIGH-level input voltage
+  min: 0.7VDD(PVDD)
+  typ: '-'
+  max: '-'
+  unit: V
+- symbol: VIL
+  parameter: LOW-level input voltage
+  min: '-'
+  typ: '-'
+  max: 0.3VDD(PVDD)
+  unit: V
+- symbol: Pin MFIN
+- symbol: ILI
+  parameter: input leakage current
+  min: '-1'
+  typ: '-'
+  max: '+1'
+  unit: μA
+- symbol: VIH
+  parameter: HIGH-level input voltage
+  min: 0.7VDD(SVDD)
+  typ: '-'
+  max: '-'
+  unit: V
+- symbol: VIL
+  parameter: LOW-level input voltage
+  min: '-'
+  typ: '-'
+  max: 0.3VDD(SVDD)
+  unit: V
+- symbol: Pin SDA
+- symbol: ILI
+  parameter: input leakage current
+  min: '-1'
+  typ: '-'
+  max: '+1'
+  unit: μA
+- symbol: VIH
+  parameter: HIGH-level input voltage
+  min: 0.7VDD(PVDD)
+  typ: '-'
+  max: '-'
+  unit: V
+- symbol: VIL
+  parameter: LOW-level input voltage
+  min: '-'
+  typ: '-'
+  max: 0.3VDD(PVDD)
+  unit: V
+- symbol: Pin RX[1]
+- symbol: Vi
+  parameter: input voltage
+  min: '-1'
+  typ: '-'
+  max: V +1 DDA
+  unit: V
+- symbol: Ci
+  parameter: input capacitance
+  conditions: V = 3 V; receiver active; DDAV = 1 V; 1.5 V (DC) RX(p-p) offset
+  min: '-'
+  typ: '10'
+  max: '-'
+  unit: pF
+- symbol: Ri
+  parameter: input resistance
+  conditions: V = 3 V; receiver active; DDAV = 1 V; 1.5 V (DC) RX(p-p) offset
+  min: '-'
+  typ: '350'
+  max: '-'
+  unit: Ω
+- symbol: Input voltage range; see Figure 24
+- symbol: Vi(p-p)(min)
+  parameter: minimum peak-to-peak input voltage
+  conditions: Manchester encoded; V = 3 VDDA
+  min: '-'
+  typ: '100'
+  max: '-'
+  unit: mV
+- symbol: V i(p-p)(max)
+  parameter: maximum peak-to-peak input voltage
+  conditions: Manchester encoded; V = 3 VDDA
+  min: '-'
+  typ: '4'
+  max: '-'
+  unit: V
+- symbol: Input sensitivity; see Figure 24
+- symbol: Vmod
+  parameter: modulation voltage
+  conditions: minimum Manchester encoded; V = 3 V; DDARxGain[2:0] = 111b (48 dB)
+  min: '-'
+  typ: '5'
+  max: '-'
+  unit: mV
+- symbol: Pin OSCIN
+- symbol: ILI
+  parameter: input leakage current
+  min: '-1'
+  typ: '-'
+  max: '+1'
+  unit: μA
+- symbol: VIH
+  parameter: HIGH-level input voltage
+  min: 0.7VDDA
+  typ: '-'
+  max: '-'
+  unit: V
+- symbol: VIL
+  parameter: LOW-level input voltage
+  min: '-'
+  typ: '-'
+  max: 0.3VDDA
+  unit: V

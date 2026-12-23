@@ -1,0 +1,262 @@
+source: SN65DSI83ZXHR.pdf
+page: 10
+title: 6.7 Switching Characteristicsover operating free-air temperature range (unless
+  otherwise noted)
+header:
+- PARAMETER
+- ''
+- TEST CONDITIONS
+- MIN
+- TYP(1)
+- MAX
+- UNIT
+rows:
+- - DSI
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - tDSI LP glitch suppression pulse widthGS
+  - ''
+  - ''
+  - '300'
+  - ''
+  - ''
+  - ps
+- - LVDS
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - tOutput clock periodc
+  - ''
+  - ''
+  - '6.4940'
+  - ''
+  - ''
+  - ns
+- - tHigh-level output clock (CLK) pulse durationw
+  - ''
+  - ''
+  - 4 / 7 tc
+  - ''
+  - ''
+  - ns
+- - tDelay time, CLK↑ to 1st serial bit position0
+  - ''
+  - t = 6.49 ns; cInput clock jitter < 25 ps (REFCLK)
+  - –0.150.15
+  - ''
+  - ''
+  - ns
+- - tDelay time, CLK↑ to 2nd serial bit position1
+  - ''
+  - ''
+  - 1 / 7 t – 0.151 / 7 t + 0.15 cc
+  - ''
+  - ''
+  - ns
+- - tDelay time, CLK↑ to 3rd serial bit position2
+  - ''
+  - ''
+  - 2 / 7 t – 0.152 / 7 t + 0.15 cc
+  - ''
+  - ''
+  - ns
+- - tDelay time, CLK↑ to 4th serial bit position3
+  - ''
+  - ''
+  - 3 / 7 t – 0.153 / 7 t + 0.15 cc
+  - ''
+  - ''
+  - ns
+- - tDelay time, CLK↑ to 5th serial bit position4
+  - ''
+  - ''
+  - 4 / 7 t – 0.154 / 7 t + 0.15 cc
+  - ''
+  - ''
+  - ns
+- - tDelay time, CLK↑ to 6th serial bit position5
+  - ''
+  - ''
+  - 5 / 7 t – 0.155 / 7 t + 0.15 cc
+  - ''
+  - ''
+  - ns
+- - tDelay time, CLK↑ to 7th serial bit position6
+  - ''
+  - ''
+  - 6 / 7 t – 0.156 / 7 t + 0.15 cc
+  - ''
+  - ''
+  - ns
+- - tDifferential output rise timer
+  - ''
+  - See Figure 6-4
+  - '180500'
+  - ''
+  - ''
+  - ps
+- - tDifferential output fall timef
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - EN, ULPS, RESET
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - tEnable time from EN or ULPSen
+  - ''
+  - t = 12.9 nsc(o)
+  - 1 0.1
+  - ''
+  - ''
+  - ms
+- - tDisable time to standbydis
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - tReset Timereset
+  - ''
+  - ''
+  - '10'
+  - ''
+  - ''
+  - ms
+- - REFCLK
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - 'REFCLK freqeuncy. Supported frequencies: FREFCLK25 MHz to 154 MHz'
+  - ''
+  - ''
+  - '25154'
+  - ''
+  - ''
+  - MHz
+- - t, tREFCLK rise and fall timerf
+  - ''
+  - ''
+  - 100 ps1 ns
+  - ''
+  - ''
+  - s
+- - tREFCLK peak-to-peak phase jitterpj
+  - ''
+  - ''
+  - '50'
+  - ''
+  - ''
+  - ps
+- - DutyREFCLK duty cycle
+  - ''
+  - ''
+  - 40%50%60%
+  - ''
+  - ''
+  - ''
+- - REFCLK or DSI CLK (DACP/N, DBCP/N)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - SSC_CLKIN
+  - SSC enabled input CLK center spread depth (2)
+  - ''
+  - 0.5%1%2%
+  - ''
+  - ''
+  - ''
+- - ''
+  - Modulation frequency range
+  - ''
+  - '3060'
+  - ''
+  - ''
+  - kHz
+records:
+- parameter: DSI
+- parameter: tDSI LP glitch suppression pulse widthGS
+  min: '300'
+  unit: ps
+- parameter: LVDS
+- parameter: tOutput clock periodc
+  min: '6.4940'
+  unit: ns
+- parameter: tHigh-level output clock (CLK) pulse durationw
+  min: 4 / 7 tc
+  unit: ns
+- parameter: tDelay time, CLK↑ to 1st serial bit position0
+  test_conditions: t = 6.49 ns; cInput clock jitter < 25 ps (REFCLK)
+  min: –0.150.15
+  unit: ns
+- parameter: tDelay time, CLK↑ to 2nd serial bit position1
+  min: 1 / 7 t – 0.151 / 7 t + 0.15 cc
+  unit: ns
+- parameter: tDelay time, CLK↑ to 3rd serial bit position2
+  min: 2 / 7 t – 0.152 / 7 t + 0.15 cc
+  unit: ns
+- parameter: tDelay time, CLK↑ to 4th serial bit position3
+  min: 3 / 7 t – 0.153 / 7 t + 0.15 cc
+  unit: ns
+- parameter: tDelay time, CLK↑ to 5th serial bit position4
+  min: 4 / 7 t – 0.154 / 7 t + 0.15 cc
+  unit: ns
+- parameter: tDelay time, CLK↑ to 6th serial bit position5
+  min: 5 / 7 t – 0.155 / 7 t + 0.15 cc
+  unit: ns
+- parameter: tDelay time, CLK↑ to 7th serial bit position6
+  min: 6 / 7 t – 0.156 / 7 t + 0.15 cc
+  unit: ns
+- parameter: tDifferential output rise timer
+  test_conditions: See Figure 6-4
+  min: '180500'
+  unit: ps
+- parameter: tDifferential output fall timef
+- parameter: EN, ULPS, RESET
+- parameter: tEnable time from EN or ULPSen
+  test_conditions: t = 12.9 nsc(o)
+  min: 1 0.1
+  unit: ms
+- parameter: tDisable time to standbydis
+- parameter: tReset Timereset
+  min: '10'
+  unit: ms
+- parameter: REFCLK
+- parameter: 'REFCLK freqeuncy. Supported frequencies: FREFCLK25 MHz to 154 MHz'
+  min: '25154'
+  unit: MHz
+- parameter: t, tREFCLK rise and fall timerf
+  min: 100 ps1 ns
+  unit: s
+- parameter: tREFCLK peak-to-peak phase jitterpj
+  min: '50'
+  unit: ps
+- parameter: DutyREFCLK duty cycle
+  min: 40%50%60%
+- parameter: REFCLK or DSI CLK (DACP/N, DBCP/N)
+- parameter: SSC_CLKIN
+  col_1: SSC enabled input CLK center spread depth (2)
+  min: 0.5%1%2%
+- col_1: Modulation frequency range
+  min: '3060'
+  unit: kHz

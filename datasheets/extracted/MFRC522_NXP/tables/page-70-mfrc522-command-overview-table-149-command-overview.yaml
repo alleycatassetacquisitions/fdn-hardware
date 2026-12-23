@@ -1,0 +1,79 @@
+source: MFRC522_NXP.pdf
+page: 70
+title: MFRC522 command overview Table 149. Command overview
+header:
+- Command
+- Command code
+- Action
+rows:
+- - Idle
+  - '0000'
+  - no action, cancels current command execution
+- - Mem
+  - '0001'
+  - stores 25 bytes into the internal buffer
+- - Generate RandomID
+  - '0010'
+  - generates a 10-byte random ID number
+- - CalcCRC
+  - '0011'
+  - activates the CRC coprocessor or performs a self test
+- - Transmit
+  - '0100'
+  - transmits data from the FIFO buffer
+- - NoCmdChange
+  - '0111'
+  - no command change, can be used to modify the CommandReg register bits without
+    affecting the command, for example, the PowerDown bit
+- - Receive
+  - '1000'
+  - activates the receiver circuits
+- - Transceive
+  - '1100'
+  - transmits data from FIFO buffer to antenna and automatically activates the receiver
+    after transmission
+- - '-'
+  - '1101'
+  - reserved for future use
+- - MFAuthent
+  - '1110'
+  - performs the MIFARE standard authentication as a reader
+- - SoftReset
+  - '1111'
+  - resets the MFRC522
+records:
+- command: Idle
+  command_code: '0000'
+  action: no action, cancels current command execution
+- command: Mem
+  command_code: '0001'
+  action: stores 25 bytes into the internal buffer
+- command: Generate RandomID
+  command_code: '0010'
+  action: generates a 10-byte random ID number
+- command: CalcCRC
+  command_code: '0011'
+  action: activates the CRC coprocessor or performs a self test
+- command: Transmit
+  command_code: '0100'
+  action: transmits data from the FIFO buffer
+- command: NoCmdChange
+  command_code: '0111'
+  action: no command change, can be used to modify the CommandReg register bits without
+    affecting the command, for example, the PowerDown bit
+- command: Receive
+  command_code: '1000'
+  action: activates the receiver circuits
+- command: Transceive
+  command_code: '1100'
+  action: transmits data from FIFO buffer to antenna and automatically activates the
+    receiver after transmission
+- command: '-'
+  command_code: '1101'
+  action: reserved for future use
+- command: MFAuthent
+  command_code: '1110'
+  action: performs the MIFARE standard authentication as a reader
+- command: SoftReset
+  command_code: '1111'
+  action: resets the MFRC522

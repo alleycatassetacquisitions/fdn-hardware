@@ -1,0 +1,58 @@
+source: IP101GRI.pdf
+page: 45
+title: Table 3Flexible Clock Source Setting
+header:
+- Pin name
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - Mode
+  - Clock Source
+  - Function
+- - COL/RMII
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+- - '1'
+  - RMII
+  - Crystal 25MHz
+  - Provides a crystal 25MHz into pin X1 and X2.
+- - ''
+  - ''
+  - Clock 25MHz
+  - Provides a clock source 25MHz into pin X1.
+- - ''
+  - ''
+  - Clock 50MHz
+  - Provides a clock source 50MHz into pin TXCLK/50M_CLKI andconnect pin X1 to GND
+    or AGND33.
+- - '0'
+  - MII
+  - Crystal 25MHz
+  - Provides a crystal 25MHz into pin X1 and X2.
+- - ''
+  - ''
+  - Clock 25MHz
+  - Provides a clock source 25MHz into pin X1.
+records:
+- col_1: Mode
+  col_2: Clock Source
+  col_3: Function
+- pin_name: COL/RMII
+- pin_name: '1'
+  col_1: RMII
+  col_2: Crystal 25MHz; Clock 25MHz; Clock 50MHz
+  col_3: Provides a crystal 25MHz into pin X1 and X2.
+  col_3_2: Provides a clock source 50MHz into pin TXCLK/50M_CLKI andconnect pin X1
+    to GND or AGND33.
+- pin_name: '0'
+  col_1: MII
+  col_2: Crystal 25MHz; Clock 25MHz
+  col_3: Provides a crystal 25MHz into pin X1 and X2.
+  col_3_2: Provides a clock source 25MHz into pin X1.

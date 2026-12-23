@@ -1,0 +1,103 @@
+source: MFRC522_NXP.pdf
+page: 40
+title: Table 30.ComIrqReg register bit descriptionsAll bits in the ComIrqReg register
+  are cleared by software.
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - Set1
+  - '1'
+  - indicates that the marked bits in the ComIrqReg register are set
+- - ''
+  - ''
+  - '0'
+  - indicates that the marked bits in the ComIrqReg register are cleared
+- - '6'
+  - TxIRq
+  - '1'
+  - set immediately after the last bit of the transmitted data was sent out
+- - '5'
+  - RxIRq
+  - '1'
+  - receiver has detected the end of a valid data streamif the RxModeReg register’s
+    RxNoErr bit is set to logic 1, the RxIRq bit is only set to logic 1 when data
+    bytes are available in the FIFO
+- - '4'
+  - IdleIRq
+  - '1'
+  - If a command terminates, for example, when the CommandReg changes its value from
+    any command to the Idle command (see Table 149 on page 70) if an unknown command
+    is started, the CommandReg register Command[3:0] value changes to the idle state
+    and the IdleIRq bit is setThe microcontroller starting the Idle command does not
+    set the IdleIRq bit
+- - '3'
+  - HiAlertIRq
+  - '1'
+  - the Status1Reg register’s HiAlert bit is setin opposition to the HiAlert bit,
+    the HiAlertIRq bit stores this event and can only be reset as indicated by the
+    Set1 bit in this register
+- - '2'
+  - LoAlertIRq
+  - '1'
+  - Status1Reg register’s LoAlert bit is setin opposition to the LoAlert bit, the
+    LoAlertIRq bit stores this event and can only be reset as indicated by the Set1
+    bit in this register
+- - '1'
+  - ErrIRq
+  - '1'
+  - any error bit in the ErrorReg register is set
+- - '0'
+  - TimerIRq
+  - '1'
+  - the timer decrements the timer value in register TCounterValReg to zero
+records:
+- bit: '7'
+  symbol: Set1
+  value: '1'
+  description: indicates that the marked bits in the ComIrqReg register are set
+- value: '0'
+  description: indicates that the marked bits in the ComIrqReg register are cleared
+- bit: '6'
+  symbol: TxIRq
+  value: '1'
+  description: set immediately after the last bit of the transmitted data was sent
+    out
+- bit: '5'
+  symbol: RxIRq
+  value: '1'
+  description: receiver has detected the end of a valid data streamif the RxModeReg
+    register’s RxNoErr bit is set to logic 1, the RxIRq bit is only set to logic 1
+    when data bytes are available in the FIFO
+- bit: '4'
+  symbol: IdleIRq
+  value: '1'
+  description: If a command terminates, for example, when the CommandReg changes its
+    value from any command to the Idle command (see Table 149 on page 70) if an unknown
+    command is started, the CommandReg register Command[3:0] value changes to the
+    idle state and the IdleIRq bit is setThe microcontroller starting the Idle command
+    does not set the IdleIRq bit
+- bit: '3'
+  symbol: HiAlertIRq
+  value: '1'
+  description: the Status1Reg register’s HiAlert bit is setin opposition to the HiAlert
+    bit, the HiAlertIRq bit stores this event and can only be reset as indicated by
+    the Set1 bit in this register
+- bit: '2'
+  symbol: LoAlertIRq
+  value: '1'
+  description: Status1Reg register’s LoAlert bit is setin opposition to the LoAlert
+    bit, the LoAlertIRq bit stores this event and can only be reset as indicated by
+    the Set1 bit in this register
+- bit: '1'
+  symbol: ErrIRq
+  value: '1'
+  description: any error bit in the ErrorReg register is set
+- bit: '0'
+  symbol: TimerIRq
+  value: '1'
+  description: the timer decrements the timer value in register TCounterValReg to
+    zero

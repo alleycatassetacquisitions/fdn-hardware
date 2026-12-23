@@ -1,0 +1,61 @@
+source: Esp32-p4_datasheet_en.pdf
+page: 18
+title: PRELIMINARYTable 2-2. Peripheral Signals Routed via IO MUX
+header:
+- PRELIMINARYPin Function
+- PRELIMINARYSignal
+- PRELIMINARYDescription
+rows:
+- - PRELIMINARYMTCK MTDOMTDI MTMS
+  - PRELIMINARYTest clockTest data outTest data inTest mode select
+  - PRELIMINARYJTAG interface for debugging
+- - PRELIMINARYSPI2_HOLD_PADSPI2_CS_PADSPI2_D_PADSPI2_CK_PADSPI2_Q_PADSPI2_WP_PAD
+  - PRELIMINARYHold Chip selectData inClock Data outWrite protect
+  - PRELIMINARY3.3 V SPI2 interface which can operate in masterand slave modes. The
+    interface supports 1-line, 2-line, 4-line, and 8-line modes (the 8-line modeis
+    supported only in the master mode).
+- - PRELIMINARYSPI2_IO…_PADSPI2_DQS_PAD
+  - PRELIMINARYData Data strobe/data mask
+  - PRELIMINARYThe high 4-bit data line interface and the DQSinterface for 3.3 V SPI2
+    interface in 8-line SPI mode
+- - PRELIMINARYUART0_TXD_PADUART0_RXD_PAD
+  - PRELIMINARYTransmit dataReceive data
+  - PRELIMINARYUART0 Interface
+- - PRELIMINARYREF_50M_CLK_PAD
+  - PRELIMINARY50 MHz reference clock output
+  - PRELIMINARYProvides 50 MHz clock for internal and external modules
+- - PRELIMINARYGMAC_PHY_RXDV_PADGMAC_PHY_RXD…_PADGMAC_PHY_RXER_PADGMAC_PHY_TXDV_PADGMAC_PHY_TXD…_PADGMAC_PHY_TXER_PADGMAC_PHY_TXEN_PADGMAC_RMII_CLK_PAD
+  - PRELIMINARYReceive data validReceive data line 0/1 Receive errorTransmit data
+    validTransmit data line 0/1 Transmit errorTransmit enableRMII clock
+  - PRELIMINARYRMII Ethernet PHY interface
+- - PRELIMINARYSD1_CDATA…_PADSD1_CCLK_PADSD1_CCMD_PAD
+  - PRELIMINARYCard data line 0–7 of SD1 Card clock of SD1 Card command of SD1
+  - PRELIMINARYSDIO3.0 interface
+records:
+- preliminarypin_function: PRELIMINARYMTCK MTDOMTDI MTMS
+  preliminarysignal: PRELIMINARYTest clockTest data outTest data inTest mode select
+  preliminarydescription: PRELIMINARYJTAG interface for debugging
+- preliminarypin_function: PRELIMINARYSPI2_HOLD_PADSPI2_CS_PADSPI2_D_PADSPI2_CK_PADSPI2_Q_PADSPI2_WP_PAD
+  preliminarysignal: PRELIMINARYHold Chip selectData inClock Data outWrite protect
+  preliminarydescription: PRELIMINARY3.3 V SPI2 interface which can operate in masterand
+    slave modes. The interface supports 1-line, 2-line, 4-line, and 8-line modes (the
+    8-line modeis supported only in the master mode).
+- preliminarypin_function: PRELIMINARYSPI2_IO…_PADSPI2_DQS_PAD
+  preliminarysignal: PRELIMINARYData Data strobe/data mask
+  preliminarydescription: PRELIMINARYThe high 4-bit data line interface and the DQSinterface
+    for 3.3 V SPI2 interface in 8-line SPI mode
+- preliminarypin_function: PRELIMINARYUART0_TXD_PADUART0_RXD_PAD
+  preliminarysignal: PRELIMINARYTransmit dataReceive data
+  preliminarydescription: PRELIMINARYUART0 Interface
+- preliminarypin_function: PRELIMINARYREF_50M_CLK_PAD
+  preliminarysignal: PRELIMINARY50 MHz reference clock output
+  preliminarydescription: PRELIMINARYProvides 50 MHz clock for internal and external
+    modules
+- preliminarypin_function: PRELIMINARYGMAC_PHY_RXDV_PADGMAC_PHY_RXD…_PADGMAC_PHY_RXER_PADGMAC_PHY_TXDV_PADGMAC_PHY_TXD…_PADGMAC_PHY_TXER_PADGMAC_PHY_TXEN_PADGMAC_RMII_CLK_PAD
+  preliminarysignal: PRELIMINARYReceive data validReceive data line 0/1 Receive errorTransmit
+    data validTransmit data line 0/1 Transmit errorTransmit enableRMII clock
+  preliminarydescription: PRELIMINARYRMII Ethernet PHY interface
+- preliminarypin_function: PRELIMINARYSD1_CDATA…_PADSD1_CCLK_PADSD1_CCMD_PAD
+  preliminarysignal: PRELIMINARYCard data line 0–7 of SD1 Card clock of SD1 Card command
+    of SD1
+  preliminarydescription: PRELIMINARYSDIO3.0 interface

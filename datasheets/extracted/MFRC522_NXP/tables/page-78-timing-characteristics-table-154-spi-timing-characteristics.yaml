@@ -1,0 +1,59 @@
+source: MFRC522_NXP.pdf
+page: 78
+title: Timing characteristics Table 154. SPI timing characteristics
+header:
+- Symbol
+- Parameter
+- Conditions
+- ''
+- Min
+- Typ
+- Max
+- Unit
+rows:
+- - tWL
+  - pulse width LOW
+  - line SCK
+  - ''
+  - '50'
+  - '-'
+  - '-'
+  - ns
+- - tWH
+  - pulse width HIGH
+  - line SCK
+  - ''
+  - '50'
+  - '-'
+  - '-'
+  - ns
+- - th(SCKH-D)
+  - SCK HIGH to data input hold time
+  - SCK to changing MOSI
+  - ''
+  - '25'
+  - '-'
+  - '-'
+  - ns
+records:
+- symbol: tWL
+  parameter: pulse width LOW
+  conditions: line SCK
+  min: '50'
+  typ: '-'
+  max: '-'
+  unit: ns
+- symbol: tWH
+  parameter: pulse width HIGH
+  conditions: line SCK
+  min: '50'
+  typ: '-'
+  max: '-'
+  unit: ns
+- symbol: th(SCKH-D)
+  parameter: SCK HIGH to data input hold time
+  conditions: SCK to changing MOSI
+  min: '25'
+  typ: '-'
+  max: '-'
+  unit: ns

@@ -1,0 +1,34 @@
+source: IP101GRI.pdf
+page: 35
+title: MII page16 Register28
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - LED Pin Driving Control Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '16'
+  - 28[11:9]
+  - ''
+  - R/W
+  - 'LED_DRIVELED PAD Driving Current3’b000: 1.62mA3’b001: 3.24mA3’b010: 4.86mA3’b011:
+    6.48mA3’b100: 8.10mA3’b101: 12.96mA3’b110: 17.82mA3’b111: 22.68mANote: Simulation
+    IC bias to the fixed 0.4V.'
+  - 3’b000
+records:
+- page: LED Pin Driving Control Register
+- page: '16'
+  mii: 28[11:9]
+  rom_r/w: R/W
+  description: 'LED_DRIVELED PAD Driving Current3’b000: 1.62mA3’b001: 3.24mA3’b010:
+    4.86mA3’b011: 6.48mA3’b100: 8.10mA3’b101: 12.96mA3’b110: 17.82mA3’b111: 22.68mANote:
+    Simulation IC bias to the fixed 0.4V.'
+  default: 3’b000

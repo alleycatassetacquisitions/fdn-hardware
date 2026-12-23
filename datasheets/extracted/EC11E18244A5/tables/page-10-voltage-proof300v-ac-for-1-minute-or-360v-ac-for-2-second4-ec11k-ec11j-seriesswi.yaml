@@ -1,0 +1,64 @@
+source: EC11E18244A5.pdf
+page: 10
+title: Voltage proof300V AC for 1 minute or 360V AC for 2 second4. EC11K/EC11J SeriesSwitch
+  type
+header:
+- Switch typeContact arrangement
+- ''
+- Momentary push switch
+- ''
+rows:
+- - Contact arrangementTravel （mm）
+  - ''
+  - Single pole and single throw （Push-on）
+  - ''
+- - Travel （mm） Operating force
+  - ''
+  - 0.5±0.3
+  - 1.5±0.5
+- - Operating forceOperating life
+  - ''
+  - 5±2N
+  - 4±2N
+- - Operating lifeRating
+  - ''
+  - 1,000,000 times
+  - 100,000 times
+- - Electricalperformance
+  - RatingContact resistance
+  - 0.1A 5V DC (0.1mA 5V DC min. ratings）
+  - ''
+- - ''
+  - Contact resistanceInsulation resistance
+  - 100mΩ max. for initial period, 200mΩ max. after operating life.
+  - ''
+- - ''
+  - Insulation resistanceVoltage proof
+  - 100MΩ min. 250V DC
+  - ''
+- - ''
+  - Voltage proof
+  - 300V AC for 1 minute or 360V AC for 1 second
+  - ''
+records:
+- switch_typecontact_arrangement: Contact arrangementTravel （mm）
+  momentary_push_switch: Single pole and single throw （Push-on）
+- switch_typecontact_arrangement: Travel （mm） Operating force
+  momentary_push_switch: 0.5±0.3
+  col_3: 1.5±0.5
+- switch_typecontact_arrangement: Operating forceOperating life
+  momentary_push_switch: 5±2N
+  col_3: 4±2N
+- switch_typecontact_arrangement: Operating lifeRating
+  momentary_push_switch: 1,000,000 times
+  col_3: 100,000 times
+- switch_typecontact_arrangement: Electricalperformance
+  col_1: RatingContact resistance
+  momentary_push_switch: 0.1A 5V DC (0.1mA 5V DC min. ratings）
+- col_1: Contact resistanceInsulation resistance
+  momentary_push_switch: 100mΩ max. for initial period, 200mΩ max. after operating
+    life.
+- col_1: Insulation resistanceVoltage proof
+  momentary_push_switch: 100MΩ min. 250V DC
+- col_1: Voltage proof
+  momentary_push_switch: 300V AC for 1 minute or 360V AC for 1 second

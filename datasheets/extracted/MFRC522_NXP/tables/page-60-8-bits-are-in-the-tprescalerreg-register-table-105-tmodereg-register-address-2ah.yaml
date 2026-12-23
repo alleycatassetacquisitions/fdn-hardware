@@ -1,0 +1,39 @@
+source: MFRC522_NXP.pdf
+page: 60
+title: '8 bits are in the TPrescalerReg register. Table 105. TModeReg register (address
+  2Ah); reset value: 00h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - TAuto
+  - TGated[1:0]
+  - ''
+  - TAutoRestart
+  - TPrescaler_Hi[3:0]
+  - ''
+  - ''
+  - ''
+- - Access
+  - R/W
+  - R/W
+  - ''
+  - R/W
+  - R/W
+  - ''
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': R/W
+  '6': R/W
+  '4': R/W
+  '3': R/W

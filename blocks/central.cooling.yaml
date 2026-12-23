@@ -1,0 +1,90 @@
+# Carried over 2026-12-18 from fdn-v2-hardware blocks/cooling.yaml (block id renamed to central.cooling).
+# Reflects the last state of the old project; /design-consultant reconfirms. Old block/satellite
+# names inside map to the new boards in design.yaml.
+# Shield block — dual fan drive + ambient temperature sense
+id: central.cooling
+board: central
+description: >
+  Two 5 V fans hard-wired to the central board on ONE PWM signal (FAN_PWM, decided 2026-12-20): a single
+  N-MOSFET switches both fans in parallel. Plan ≤0.25 A per fan (0.5 A total) until nameplate known. Ambient air temp via I²C sensor on a
+  short remote harness (preferred) so the reading tracks enclosure air, not central board
+  hotspot. Firmware: threshold band + PWM speed curve.
+status: consultation-complete
+
+rails: [V5V, V3V3, GND]
+
+ics:
+  - refIntent: Q_FAN
+    mpn: AO3400A   # C20917, locked 2026-11-24; qty 1 since 2026-12-20 (was Q_FAN1/Q_FAN2)
+    role: low-side switch / PWM for both fans
+  # U_AMBIENT now lives on board ambient-temp (design.yaml), not on the central board:
+  - refIntent: U_AMBIENT
+    board: ambient-temp
+    mpn: TMP102  # shortlist alt: MCP9808, TMP117
+    role: ambient enclosure temperature (I²C)
+    notes: >
+      Prefer remote placement on short cable/JST from central board into free air / airflow
+      path — not under PoE module or next to NeoPixel connector. Address must not
+      collide with ES8311 @ 0x18 (TMP102 default often 0x48).
+
+electromechanical:
+  - refIntent: W_FAN1
+    role: hard-wire pigtail fan 1 (5 V to V5V, return to the shared switched node; no tach for now)
+  - refIntent: W_FAN2
+    role: hard-wire pigtail fan 2 (same two nodes as fan 1)
+  # J_AMBIENT moved to block central.sensors-io (interconnect ic-ambient):
+  - refIntent: J_AMBIENT
+    mpn: S4B-PH-K-S(LF)(SN)
+    lcsc: C157926
+    role: JST PH 4P RA to remote TMP102 (V3V3, GND, SDA, SCL)
+    pins: [V3V3, GND, SDA, SCL]
+    notes: keep I²C cable short (≲20–30 cm); ESD/series R per q-protection-scope later
+
+passives:
+  - refIntent: R_GATE
+    value: 100ohm
+    role: MOSFET gate series
+    critical: false
+  - refIntent: R_PD
+    value: 10k
+    role: gate pulldown (fans off at reset, and while GPIO39 sits in the 1.8 V VO4 domain)
+    critical: true
+  - refIntent: D_FLY
+    value: Schottky, >= 1 A
+    role: flyback across the fan pair (one diode for both fans in parallel; the PDN's LBAT54HT1G is only 200 mA)
+    critical: true
+
+nets:
+  - V5V
+  - V3V3
+  - GND
+  - FAN_PWM
+  - I2C_SDA  # shared module GPIO12/13 bus (ambient sensor lives on its own board)
+  - I2C_SCL
+
+gpio:
+  - signal: FAN_PWM
+    gpio: 39   # ESP_LDO_VO4 domain: output with pull-down only (q-vo4-domain); LEDC, 25 kHz class to stay inaudible
+
+fans:
+  count: 2
+  voltageV: 5
+  currentPlanA: 0.25  # each, until nameplate
+  drive: single-NMOS-shared-PWM   # one FAN_PWM signal, one AO3400A, both fans in parallel
+  control: threshold-plus-PWM-curve
+  tach: none
+
+sensing:
+  ambientTemp:
+    mpn: TMP102
+    placement: remote-preferred  # see decisions
+    bus: I2C
+
+openQuestions:
+  - "Fan MPN / nameplate current — refine when part chosen"
+  - "Flyback Schottky MPN (PDN LBAT54HT1G is 200 mA: check vs 0.25 A fans)"
+  - "I²C bus share vs dedicated GPIOs — pin-map pass"
+
+consultationComplete: 2026-11-24
+drawnAt: null
+reviewedAt: null

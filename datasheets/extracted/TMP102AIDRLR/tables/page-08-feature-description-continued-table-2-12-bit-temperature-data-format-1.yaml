@@ -1,0 +1,81 @@
+source: TMP102AIDRLR.pdf
+page: 8
+title: Feature Description (continued) Table 2. 12-Bit Temperature Data Format(1)
+header:
+- TEMPERATURE (°C)
+- DIGITAL OUTPUT (BINARY)
+- HEX
+rows:
+- - '128'
+  - 0111 1111 1111
+  - 7FF
+- - '127.9375'
+  - 0111 1111 1111
+  - 7FF
+- - '100'
+  - 0110 0100 0000
+  - '640'
+- - '80'
+  - 0101 0000 0000
+  - '500'
+- - '75'
+  - 0100 1011 0000
+  - 4B0
+- - '50'
+  - 0011 0010 0000
+  - '320'
+- - '25'
+  - 0001 1001 0000
+  - '190'
+- - '0.25'
+  - 0000 0000 0100
+  - '004'
+- - '0'
+  - 0000 0000 0000
+  - '000'
+- - –0.25
+  - 1111 1111 1100
+  - FFC
+- - –25
+  - 1110 0111 0000
+  - E70
+- - –55
+  - 1100 1001 0000
+  - C90
+records:
+- temperature_(°c): '128'
+  digital_output_(binary): 0111 1111 1111
+  hex: 7FF
+- temperature_(°c): '127.9375'
+  digital_output_(binary): 0111 1111 1111
+  hex: 7FF
+- temperature_(°c): '100'
+  digital_output_(binary): 0110 0100 0000
+  hex: '640'
+- temperature_(°c): '80'
+  digital_output_(binary): 0101 0000 0000
+  hex: '500'
+- temperature_(°c): '75'
+  digital_output_(binary): 0100 1011 0000
+  hex: 4B0
+- temperature_(°c): '50'
+  digital_output_(binary): 0011 0010 0000
+  hex: '320'
+- temperature_(°c): '25'
+  digital_output_(binary): 0001 1001 0000
+  hex: '190'
+- temperature_(°c): '0.25'
+  digital_output_(binary): 0000 0000 0100
+  hex: '004'
+- temperature_(°c): '0'
+  digital_output_(binary): 0000 0000 0000
+  hex: '000'
+- temperature_(°c): –0.25
+  digital_output_(binary): 1111 1111 1100
+  hex: FFC
+- temperature_(°c): –25
+  digital_output_(binary): 1110 0111 0000
+  hex: E70
+- temperature_(°c): –55
+  digital_output_(binary): 1100 1001 0000
+  hex: C90

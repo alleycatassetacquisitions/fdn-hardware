@@ -1,0 +1,119 @@
+source: IP101GRI.pdf
+page: 36
+title: MII page4 register16
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - '4'
+  - 16[15]
+  - ''
+  - R/W
+  - WOL_PLUS_ENWOL+ enable function. Set high to enable WOL+ function. 1=Enable0=Disable
+  - '0'
+- - ''
+  - 16[14]
+  - ''
+  - R/W
+  - WOL_PLUS_MASTERWOL+ master mode setting. This bit is used to select WOL+ either
+    master mode or slavemode. 1=WOL+ Master mode0=WOL+ Slave mode
+  - '1'
+- - ''
+  - 16[13]
+  - ''
+  - R/W
+  - INTR_ACT_HIGHInterrupt active high. This bit is used to select the active level
+    either high or low ofinterrupt pin. 1=Pin "INTR" is set to output type and active
+    high. 0=Pin "INTR" is set to open drain type and active low.
+  - '0'
+- - ''
+  - 16[12]
+  - ''
+  - R/W
+  - Reserved
+  - '1'
+- - ''
+  - 16[11]
+  - ''
+  - R/W
+  - SENSE_MAGIC_PKTSense Magic Packet. Set high to enable WOL+ interrupt when magic
+    packet isreceiving. 1=Enable0=Disable
+  - '1'
+- - ''
+  - 16[10]
+  - ''
+  - R/W
+  - SENSE_ANY_PKTSense Any Packet. Set high to enable WOL+ interrupt when any good
+    CRC packetis receiving. 1=Enable0=Disable
+  - '1'
+- - ''
+  - 16[9]
+  - ''
+  - R/W
+  - SENSE_DUTSense DUT. Set high to enable wake up event detection (magic packet,
+    anypacket) of corresponding port. 1=Enable0=Disable
+  - '1'
+- - ''
+  - 16[8]
+  - ''
+  - R/W
+  - WOL_PLUS_DNSPD_ENWOL+ Down Speed Enable. Set high to enable WOL+ down speed function1=Enable0=Disable
+  - '1'
+- - ''
+  - 16[7:6]
+  - ''
+  - R/W
+  - WOL_PLUS_TIMER_SELWOL+ Timer Select, 2’b00 = 30 seconds. 2’b01 = 3 minutes. 2’b10
+    = Reserved for internal test used. 2’b11 = 10 minutes.
+  - 2’b01
+records:
+- page: '4'
+  mii: 16[15]
+  rom_r/w: R/W
+  description: WOL_PLUS_ENWOL+ enable function. Set high to enable WOL+ function.
+    1=Enable0=Disable
+  default: '0'
+- mii: 16[14]
+  rom_r/w: R/W
+  description: WOL_PLUS_MASTERWOL+ master mode setting. This bit is used to select
+    WOL+ either master mode or slavemode. 1=WOL+ Master mode0=WOL+ Slave mode
+  default: '1'
+- mii: 16[13]
+  rom_r/w: R/W
+  description: INTR_ACT_HIGHInterrupt active high. This bit is used to select the
+    active level either high or low ofinterrupt pin. 1=Pin "INTR" is set to output
+    type and active high. 0=Pin "INTR" is set to open drain type and active low.
+  default: '0'
+- mii: 16[12]
+  rom_r/w: R/W
+  description: Reserved
+  default: '1'
+- mii: 16[11]
+  rom_r/w: R/W
+  description: SENSE_MAGIC_PKTSense Magic Packet. Set high to enable WOL+ interrupt
+    when magic packet isreceiving. 1=Enable0=Disable
+  default: '1'
+- mii: 16[10]
+  rom_r/w: R/W
+  description: SENSE_ANY_PKTSense Any Packet. Set high to enable WOL+ interrupt when
+    any good CRC packetis receiving. 1=Enable0=Disable
+  default: '1'
+- mii: 16[9]
+  rom_r/w: R/W
+  description: SENSE_DUTSense DUT. Set high to enable wake up event detection (magic
+    packet, anypacket) of corresponding port. 1=Enable0=Disable
+  default: '1'
+- mii: 16[8]
+  rom_r/w: R/W
+  description: WOL_PLUS_DNSPD_ENWOL+ Down Speed Enable. Set high to enable WOL+ down
+    speed function1=Enable0=Disable
+  default: '1'
+- mii: 16[7:6]
+  rom_r/w: R/W
+  description: WOL_PLUS_TIMER_SELWOL+ Timer Select, 2’b00 = 30 seconds. 2’b01 = 3
+    minutes. 2’b10 = Reserved for internal test used. 2’b11 = 10 minutes.
+  default: 2’b01

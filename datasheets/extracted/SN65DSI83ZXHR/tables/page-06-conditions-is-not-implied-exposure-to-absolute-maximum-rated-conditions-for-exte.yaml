@@ -1,0 +1,25 @@
+source: SN65DSI83ZXHR.pdf
+page: 6
+title: Conditions is not implied. Exposure to absolute-maximum-rated conditions for
+  extended periods may affect device reliability. 6.2 ESD Ratings
+header:
+- ''
+- ''
+- VALUE
+- UNIT
+rows:
+- - VElectrostatic discharge (ESD)
+  - Human body model (HBM), per ANSI/ESDA/JEDEC JS-001(1)
+  - ±2000
+  - V
+- - ''
+  - Charged-device model (CDM), per JEDEC specification JESD22- C101(2)
+  - ±500
+  - ''
+records:
+- col_0: VElectrostatic discharge (ESD)
+  col_1: Human body model (HBM), per ANSI/ESDA/JEDEC JS-001(1)
+  value: ±2000
+  unit: V
+- col_1: Charged-device model (CDM), per JEDEC specification JESD22- C101(2)
+  value: ±500

@@ -1,0 +1,88 @@
+source: TPS62933.pdf
+page: 5
+title: 8.1 Absolute Maximum RatingsOver the recommended operating junction temperature
+  range of –40°C to +150°C , unless otherwise noted(1)
+header:
+- ''
+- ''
+- MIN
+- MAX
+- UNIT
+rows:
+- - Input voltage
+  - VIN ENFB
+  - –0.332
+  - ''
+  - V
+- - ''
+  - ''
+  - –0.36
+  - ''
+  - ''
+- - ''
+  - ''
+  - –0.36
+  - ''
+  - ''
+- - Output voltage
+  - SW, DCSW, transient < 10 nsBST BST–SWSS/PG RT
+  - –0.332
+  - ''
+  - ''
+- - ''
+  - ''
+  - –333
+  - ''
+  - ''
+- - ''
+  - ''
+  - –0.3SW + 6
+  - ''
+  - ''
+- - ''
+  - ''
+  - –0.36
+  - ''
+  - ''
+- - ''
+  - ''
+  - –0.36
+  - ''
+  - ''
+- - ''
+  - ''
+  - –0.36
+  - ''
+  - ''
+- - TJ
+  - Operating junction temperature(2)
+  - –40150
+  - ''
+  - °C
+- - Tstg
+  - Storage temperature
+  - –65150
+  - ''
+  - ''
+records:
+- col_0: Input voltage
+  col_1: VIN ENFB
+  min: –0.332
+  unit: V
+- min: –0.36
+- min: –0.36
+- col_0: Output voltage
+  col_1: SW, DCSW, transient < 10 nsBST BST–SWSS/PG RT
+  min: –0.332
+- min: –333
+- min: –0.3SW + 6
+- min: –0.36
+- min: –0.36
+- min: –0.36
+- col_0: TJ
+  col_1: Operating junction temperature(2)
+  min: –40150
+  unit: °C
+- col_0: Tstg
+  col_1: Storage temperature
+  min: –65150

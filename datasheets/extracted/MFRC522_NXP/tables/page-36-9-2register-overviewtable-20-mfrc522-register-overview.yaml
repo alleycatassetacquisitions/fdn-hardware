@@ -1,0 +1,289 @@
+source: MFRC522_NXP.pdf
+page: 36
+title: 9.2Register overviewTable 20.MFRC522 register overview
+header:
+- Address (hex)
+- Register name
+- Function
+- Refer to
+rows:
+- - 'Page 0: Command and status'
+  - ''
+  - ''
+  - ''
+- - 00h
+  - Reserved
+  - reserved for future use
+  - Table 21 on page 38
+- - 01h
+  - CommandReg
+  - starts and stops command execution
+  - Table 23 on page 38
+- - 02h
+  - ComlEnReg
+  - enable and disable interrupt request control bits
+  - Table 25 on page 38
+- - 03h
+  - DivlEnReg
+  - enable and disable interrupt request control bits
+  - Table 27 on page 39
+- - 04h
+  - ComIrqReg
+  - interrupt request bits
+  - Table 29 on page 39
+- - 05h
+  - DivIrqReg
+  - interrupt request bits
+  - Table 31 on page 40
+- - 06h
+  - ErrorReg
+  - error bits showing the error status of the last command executed
+  - Table 33 on page 41
+- - 07h
+  - Status1Reg
+  - communication status bits
+  - Table 35 on page 42
+- - 08h
+  - Status2Reg
+  - receiver and transmitter status bits
+  - Table 37 on page 43
+- - 09h
+  - FIFODataReg
+  - input and output of 64 byte FIFO buffer
+  - Table 39 on page 44
+- - 0Ah
+  - FIFOLevelReg
+  - number of bytes stored in the FIFO buffer
+  - Table 41 on page 44
+- - 0Bh
+  - WaterLevelReg
+  - level for FIFO underflow and overflow warning
+  - Table 43 on page 44
+- - 0Ch
+  - ControlReg
+  - miscellaneous control registers
+  - Table 45 on page 45
+- - 0Dh
+  - BitFramingReg
+  - adjustments for bit-oriented frames
+  - Table 47 on page 46
+- - 0Eh
+  - CollReg
+  - bit position of the first bit-collision detected on the RF interface
+  - Table 49 on page 46
+- - 0Fh
+  - Reserved
+  - reserved for future use
+  - Table 51 on page 47
+- - 'Page 1: Command'
+  - ''
+  - ''
+  - ''
+- - 10h
+  - Reserved
+  - reserved for future use
+  - Table 53 on page 47
+- - 11h
+  - ModeReg
+  - defines general modes for transmitting and receiving
+  - Table 55 on page 48
+- - 12h
+  - TxModeReg
+  - defines transmission data rate and framing
+  - Table 57 on page 48
+- - 13h
+  - RxModeReg
+  - defines reception data rate and framing
+  - Table 59 on page 49
+- - 14h
+  - TxControlReg
+  - controls the logical behavior of the antenna driver pins TX1 and TX2
+  - Table 61 on page 50
+- - 15h
+  - TxASKReg
+  - controls the setting of the transmission modulation
+  - Table 63 on page 51
+- - 16h
+  - TxSelReg
+  - selects the internal sources for the antenna driver
+  - Table 65 on page 51
+- - 17h
+  - RxSelReg
+  - selects internal receiver settings
+  - Table 67 on page 52
+- - 18h
+  - RxThresholdReg
+  - selects thresholds for the bit decoder
+  - Table 69 on page 53
+- - 19h
+  - DemodReg
+  - defines demodulator settings
+  - Table 71 on page 53
+- - 1Ah
+  - Reserved
+  - reserved for future use
+  - Table 73 on page 54
+- - 1Bh
+  - Reserved
+  - reserved for future use
+  - Table 75 on page 54
+- - 1Ch
+  - MfTxReg
+  - controls some MIFARE communication transmit parameters
+  - Table 77 on page 55
+- - 1Dh
+  - MfRxReg
+  - controls some MIFARE communication receive parameters
+  - Table 79 on page 55
+- - 1Eh
+  - Reserved
+  - reserved for future use
+  - Table 81 on page 55
+- - 1Fh
+  - SerialSpeedReg
+  - selects the speed of the serial UART interface
+  - Table 83 on page 55
+- - 'Page 2: Configuration'
+  - ''
+  - ''
+  - ''
+- - 20h
+  - Reserved
+  - reserved for future use
+  - Table 85 on page 57
+records:
+- address_(hex): 'Page 0: Command and status'
+- address_(hex): 00h
+  register_name: Reserved
+  function: reserved for future use
+  refer_to: Table 21 on page 38
+- address_(hex): 01h
+  register_name: CommandReg
+  function: starts and stops command execution
+  refer_to: Table 23 on page 38
+- address_(hex): 02h
+  register_name: ComlEnReg
+  function: enable and disable interrupt request control bits
+  refer_to: Table 25 on page 38
+- address_(hex): 03h
+  register_name: DivlEnReg
+  function: enable and disable interrupt request control bits
+  refer_to: Table 27 on page 39
+- address_(hex): 04h
+  register_name: ComIrqReg
+  function: interrupt request bits
+  refer_to: Table 29 on page 39
+- address_(hex): 05h
+  register_name: DivIrqReg
+  function: interrupt request bits
+  refer_to: Table 31 on page 40
+- address_(hex): 06h
+  register_name: ErrorReg
+  function: error bits showing the error status of the last command executed
+  refer_to: Table 33 on page 41
+- address_(hex): 07h
+  register_name: Status1Reg
+  function: communication status bits
+  refer_to: Table 35 on page 42
+- address_(hex): 08h
+  register_name: Status2Reg
+  function: receiver and transmitter status bits
+  refer_to: Table 37 on page 43
+- address_(hex): 09h
+  register_name: FIFODataReg
+  function: input and output of 64 byte FIFO buffer
+  refer_to: Table 39 on page 44
+- address_(hex): 0Ah
+  register_name: FIFOLevelReg
+  function: number of bytes stored in the FIFO buffer
+  refer_to: Table 41 on page 44
+- address_(hex): 0Bh
+  register_name: WaterLevelReg
+  function: level for FIFO underflow and overflow warning
+  refer_to: Table 43 on page 44
+- address_(hex): 0Ch
+  register_name: ControlReg
+  function: miscellaneous control registers
+  refer_to: Table 45 on page 45
+- address_(hex): 0Dh
+  register_name: BitFramingReg
+  function: adjustments for bit-oriented frames
+  refer_to: Table 47 on page 46
+- address_(hex): 0Eh
+  register_name: CollReg
+  function: bit position of the first bit-collision detected on the RF interface
+  refer_to: Table 49 on page 46
+- address_(hex): 0Fh
+  register_name: Reserved
+  function: reserved for future use
+  refer_to: Table 51 on page 47
+- address_(hex): 'Page 1: Command'
+- address_(hex): 10h
+  register_name: Reserved
+  function: reserved for future use
+  refer_to: Table 53 on page 47
+- address_(hex): 11h
+  register_name: ModeReg
+  function: defines general modes for transmitting and receiving
+  refer_to: Table 55 on page 48
+- address_(hex): 12h
+  register_name: TxModeReg
+  function: defines transmission data rate and framing
+  refer_to: Table 57 on page 48
+- address_(hex): 13h
+  register_name: RxModeReg
+  function: defines reception data rate and framing
+  refer_to: Table 59 on page 49
+- address_(hex): 14h
+  register_name: TxControlReg
+  function: controls the logical behavior of the antenna driver pins TX1 and TX2
+  refer_to: Table 61 on page 50
+- address_(hex): 15h
+  register_name: TxASKReg
+  function: controls the setting of the transmission modulation
+  refer_to: Table 63 on page 51
+- address_(hex): 16h
+  register_name: TxSelReg
+  function: selects the internal sources for the antenna driver
+  refer_to: Table 65 on page 51
+- address_(hex): 17h
+  register_name: RxSelReg
+  function: selects internal receiver settings
+  refer_to: Table 67 on page 52
+- address_(hex): 18h
+  register_name: RxThresholdReg
+  function: selects thresholds for the bit decoder
+  refer_to: Table 69 on page 53
+- address_(hex): 19h
+  register_name: DemodReg
+  function: defines demodulator settings
+  refer_to: Table 71 on page 53
+- address_(hex): 1Ah
+  register_name: Reserved
+  function: reserved for future use
+  refer_to: Table 73 on page 54
+- address_(hex): 1Bh
+  register_name: Reserved
+  function: reserved for future use
+  refer_to: Table 75 on page 54
+- address_(hex): 1Ch
+  register_name: MfTxReg
+  function: controls some MIFARE communication transmit parameters
+  refer_to: Table 77 on page 55
+- address_(hex): 1Dh
+  register_name: MfRxReg
+  function: controls some MIFARE communication receive parameters
+  refer_to: Table 79 on page 55
+- address_(hex): 1Eh
+  register_name: Reserved
+  function: reserved for future use
+  refer_to: Table 81 on page 55
+- address_(hex): 1Fh
+  register_name: SerialSpeedReg
+  function: selects the speed of the serial UART interface
+  refer_to: Table 83 on page 55
+- address_(hex): 'Page 2: Configuration'
+- address_(hex): 20h
+  register_name: Reserved
+  function: reserved for future use
+  refer_to: Table 85 on page 57

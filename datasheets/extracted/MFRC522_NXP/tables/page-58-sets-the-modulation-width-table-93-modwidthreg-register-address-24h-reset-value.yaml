@@ -1,0 +1,36 @@
+source: MFRC522_NXP.pdf
+page: 58
+title: 'Sets the modulation width. Table 93.ModWidthReg register (address 24h); reset
+  value: 26h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - ModWidth[7:0]
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Access
+  - R/W
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': R/W

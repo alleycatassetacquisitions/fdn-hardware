@@ -1,0 +1,60 @@
+source: TMP102AIDRLR.pdf
+page: 3
+title: 6.1Absolute Maximum Ratingsover operating free-air temperature range (unless
+  otherwise noted)(1)
+header:
+- ''
+- ''
+- MIN
+- MAX
+- UNIT
+rows:
+- - Supply Voltage
+  - ''
+  - '4'
+  - ''
+  - V
+- - Input Voltage(2)
+  - ''
+  - –0.53.6
+  - ''
+  - V
+- - Output voltage
+  - ''
+  - '3.6'
+  - ''
+  - V
+- - Operating temperature
+  - ''
+  - –55150
+  - ''
+  - °C
+- - Junction temperature
+  - ''
+  - '150'
+  - ''
+  - °C
+- - Storage temperature, Tstg
+  - ''
+  - –60150
+  - ''
+  - °C
+records:
+- col_0: Supply Voltage
+  min: '4'
+  unit: V
+- col_0: Input Voltage(2)
+  min: –0.53.6
+  unit: V
+- col_0: Output voltage
+  min: '3.6'
+  unit: V
+- col_0: Operating temperature
+  min: –55150
+  unit: °C
+- col_0: Junction temperature
+  min: '150'
+  unit: °C
+- col_0: Storage temperature, Tstg
+  min: –60150
+  unit: °C

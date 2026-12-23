@@ -1,0 +1,22 @@
+source: MFRC522_NXP.pdf
+page: 29
+title: first. Table 17.CRC coprocessor parameters
+header:
+- Parameter
+- Value
+rows:
+- - CRC register length
+  - 16-bit CRC
+- - CRC algorithm
+  - algorithm according to ISO/IEC 14443 A and ITU-T
+- - CRC preset value
+  - 0000h, 6363h, A671h or FFFFh depending on the setting of the ModeReg register’s
+    CRCPreset[1:0] bits
+records:
+- parameter: CRC register length
+  value: 16-bit CRC
+- parameter: CRC algorithm
+  value: algorithm according to ISO/IEC 14443 A and ITU-T
+- parameter: CRC preset value
+  value: 0000h, 6363h, A671h or FFFFh depending on the setting of the ModeReg register’s
+    CRCPreset[1:0] bits

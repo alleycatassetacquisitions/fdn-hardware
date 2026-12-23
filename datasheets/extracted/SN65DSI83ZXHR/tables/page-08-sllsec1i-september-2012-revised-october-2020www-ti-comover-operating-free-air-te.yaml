@@ -1,0 +1,205 @@
+source: SN65DSI83ZXHR.pdf
+page: 8
+title: SLLSEC1I – SEPTEMBER 2012 – REVISED OCTOBER 2020www.ti.comover operating free-air
+  temperature range (unless otherwise noted)
+header:
+- PARAMETER
+- ''
+- TEST CONDITIONS
+- MIN
+- TYP(1)
+- MAX
+- MAXUNIT
+rows:
+- - FlatLink LVDS OUTPUT
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '|V| OD'
+  - Steady-state differential output voltage forA_Y x P/N and B_Y x P/N
+  - CSR 0x19.3:2 = 00 100-Ω near-end termination
+  - '180245313'
+  - ''
+  - ''
+  - 313 372 430 488 mV261 346 428 511
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 01 100-Ω near-end termination
+  - '215293372'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 10 100-Ω near-end termination
+  - '250341430'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 11 100-Ω near-end termination
+  - '290389488'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 00 200-Ω near-end termination
+  - '150204261'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 01 200-Ω near-end termination
+  - '200271346'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 10 200-Ω near-end termination
+  - '250337428'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 11 200-Ω near-end termination
+  - '300402511'
+  - ''
+  - ''
+  - ''
+- - ''
+  - Steady-state differential output voltage forA_CLKP/N and B_CLKP/N
+  - CSR 0x19.3:2 = 00 100-Ω near-end termination
+  - '140191244'
+  - ''
+  - ''
+  - 244 290 335 381 mV204 270 334 399
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 01 100-Ω near-end termination
+  - '168229290'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 01 100-Ω near-end termination
+  - '195266335'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 11 100-Ω near-end termination
+  - '226303381'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 00 200-Ω near-end termination
+  - '117159204'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 01 200-Ω near-end termination
+  - '156211270'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 10 200-Ω near-end termination
+  - '195263334'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - CSR 0x19.3:2 = 11 200-Ω near-end termination
+  - '234314399'
+  - ''
+  - ''
+  - ''
+- - Change in steady-state differential output Δ|V| ODvoltage between opposite binary
+    states
+  - ''
+  - RL = 100 Ω
+  - '35'
+  - ''
+  - ''
+  - 35mV
+- - Steady state common-mode outputV OC(SS)voltage (3)
+  - ''
+  - CSR 0x19.6 = 1 and CSR 0x1B.6 = 1 (see Figure 6-3)
+  - 0.80.91
+  - ''
+  - ''
+  - 1 V1.35
+- - ''
+  - ''
+  - CSR 0x19.6 = 0 (see Figure 6-3)
+  - 1.151.251.35
+  - ''
+  - ''
+  - ''
+- - Peak-to-peak common-mode outputV OC(PP)voltage
+  - ''
+  - See Figure 6-3
+  - '35'
+  - ''
+  - ''
+  - 35mV
+- - Pulldown resistance for disabled LVDSR LVDS_DISoutputs
+  - ''
+  - ''
+  - '1'
+  - ''
+  - ''
+  - kΩ
+records:
+- parameter: FlatLink LVDS OUTPUT
+- parameter: '|V| OD'
+  col_1: Steady-state differential output voltage forA_Y x P/N and B_Y x P/N
+  test_conditions: CSR 0x19.3:2 = 00 100-Ω near-end termination; CSR 0x19.3:2 = 01
+    100-Ω near-end termination; CSR 0x19.3:2 = 10 100-Ω near-end termination; CSR
+    0x19.3:2 = 11 100-Ω near-end termination; CSR 0x19.3:2 = 00 200-Ω near-end termination;
+    CSR 0x19.3:2 = 01 200-Ω near-end termination; CSR 0x19.3:2 = 10 200-Ω near-end
+    termination; CSR 0x19.3:2 = 11 200-Ω near-end termination; CSR 0x19.3:2 = 00 100-Ω
+    near-end termination; CSR 0x19.3:2 = 01 100-Ω near-end termination; CSR 0x19.3:2
+    = 01 100-Ω near-end termination; CSR 0x19.3:2 = 11 100-Ω near-end termination;
+    CSR 0x19.3:2 = 00 200-Ω near-end termination; CSR 0x19.3:2 = 01 200-Ω near-end
+    termination; CSR 0x19.3:2 = 10 200-Ω near-end termination; CSR 0x19.3:2 = 11 200-Ω
+    near-end termination
+  min: '180245313'
+  maxunit: 313 372 430 488 mV261 346 428 511
+  min_2: '234314399'
+  col_1_2: Steady-state differential output voltage forA_CLKP/N and B_CLKP/N
+  maxunit_2: 244 290 335 381 mV204 270 334 399
+- parameter: Change in steady-state differential output Δ|V| ODvoltage between opposite
+    binary states
+  test_conditions: RL = 100 Ω
+  min: '35'
+  maxunit: 35mV
+- parameter: Steady state common-mode outputV OC(SS)voltage (3)
+  test_conditions: CSR 0x19.6 = 1 and CSR 0x1B.6 = 1 (see Figure 6-3); CSR 0x19.6
+    = 0 (see Figure 6-3)
+  min: 0.80.91
+  maxunit: 1 V1.35
+  min_2: 1.151.251.35
+- parameter: Peak-to-peak common-mode outputV OC(PP)voltage
+  test_conditions: See Figure 6-3
+  min: '35'
+  maxunit: 35mV
+- parameter: Pulldown resistance for disabled LVDSR LVDS_DISoutputs
+  min: '1'
+  maxunit: kΩ

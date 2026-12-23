@@ -1,0 +1,359 @@
+source: EC11E18244A5.pdf
+page: 2
+title: Product Line
+header:
+- ''
+- Product Line
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - Structure
+  - ''
+  - Shaft configuration
+  - Length of the shaft (mm)
+  - Torque （mN・m）
+  - Number of detent
+  - Number of pulse
+  - Push-onswitch
+  - Travel of push-on switch（mm）
+  - Operating life （cycles）
+  - Minimum order unit （pcs.） JapanExport
+  - ''
+  - Minimum order unit （pcs.） Product No.
+  - Drawing No.
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Japan
+  - Export
+  - ''
+  - ''
+- - Reflow
+  - ''
+  - Flat
+  - 20 （After reflow）
+  - 12±5 （Initial） 10±4 （After reflow）
+  - '18'
+  - '9'
+  - Without
+  - ー
+  - 100,000
+  - '600'
+  - '600'
+  - EC11J0920404
+  - '11'
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '30'
+  - '15'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - EC11J152040F
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '18'
+  - '9'
+  - With
+  - '0.5'
+  - ''
+  - ''
+  - ''
+  - EC11J0924411
+  - '12'
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 30 （After reflow）
+  - '15'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - EC11J1524413
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '18'
+  - '9'
+  - ''
+  - '1.5'
+  - ''
+  - ''
+  - ''
+  - EC11J0925403
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '30'
+  - '15'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - EC11J1525402
+  - ''
+- - Push lock
+  - ''
+  - 20-tooth Serrated
+  - '25'
+  - 10±7
+  - ''
+  - ''
+  - Without
+  - ー
+  - 15,000
+  - '800'
+  - 1,600
+  - EC11E152T409
+  - '13'
+- - ''
+  - ''
+  - ''
+  - '26.4'
+  - ''
+  - ''
+  - ''
+  - With
+  - '8'
+  - ''
+  - ''
+  - ''
+  - EC11E152U402
+  - '14'
+- - Self-returnswitch
+  - ''
+  - Flat
+  - '15'
+  - 3 to 30
+  - Without
+  - Self- return switch
+  - Without
+  - ー
+  - ''
+  - 1,200
+  - 2,400
+  - EC1110120005
+  - '15'
+- - ''
+  - ''
+  - ''
+  - 20 Inner-
+  - ''
+  - ''
+  - ''
+  - With
+  - '0.5'
+  - ''
+  - ''
+  - ''
+  - EC111012010H
+  - '16'
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '1.5'
+  - ''
+  - ''
+  - ''
+  - EC1110120201
+  - ''
+- - Dual-shaft
+  - ''
+  - ''
+  - Inner- shaft=25 Outer-
+  - 10±7
+  - '30'
+  - 15 Self-return
+  - ''
+  - '0.5'
+  - 15,000
+  - '700'
+  - 1,400
+  - EC11EBB24C03
+  - '17'
+- - ''
+  - ''
+  - Slotted
+  - Outer- shaft=15 Inner-
+  - ''
+  - ''
+  - ''
+  - Without
+  - ー
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - Flat
+  - Inner- shaft=25 Outer-
+  - ''
+  - ''
+  - ''
+  - With
+  - '1.5'
+  - ''
+  - ''
+  - ''
+  - EC11E0B2LB01
+  - '18'
+- - ''
+  - ''
+  - Slotted
+  - Outer- shaft=15
+  - 3 to 30
+  - Without
+  - Self-return switch
+  - Without
+  - ー
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- col_0: Structure
+  col_2: Shaft configuration
+  col_3: Length of the shaft (mm)
+  col_4: Torque （mN・m）
+  col_5: Number of detent
+  col_6: Number of pulse
+  col_7: Push-onswitch
+  col_8: Travel of push-on switch（mm）
+  col_9: Operating life （cycles）
+  col_10: Minimum order unit （pcs.） JapanExport
+  col_12: Minimum order unit （pcs.） Product No.
+  col_13: Drawing No.
+- col_10: Japan
+  col_11: Export
+- col_0: Reflow
+  col_2: Flat
+  col_3: 20 （After reflow）
+  col_4: 12±5 （Initial） 10±4 （After reflow）
+  col_5: '18'
+  col_6: '9'
+  col_7: Without
+  col_8: ー
+  col_9: 100,000
+  col_10: '600'
+  col_11: '600'
+  col_12: EC11J0920404
+  col_13: '11'
+- col_5: '30'
+  col_6: '15'
+  col_12: EC11J152040F
+- col_5: '18'
+  col_6: '9'
+  col_7: With
+  col_8: '0.5'
+  col_12: EC11J0924411
+  col_13: '12'
+- col_5: 30 （After reflow）
+  col_6: '15'
+  col_12: EC11J1524413
+- col_5: '18'
+  col_6: '9'
+  col_8: '1.5'
+  col_12: EC11J0925403
+- col_5: '30'
+  col_6: '15'
+  col_12: EC11J1525402
+- col_0: Push lock
+  col_2: 20-tooth Serrated
+  col_3: '25'
+  col_4: 10±7
+  col_7: Without
+  col_8: ー
+  col_9: 15,000
+  col_10: '800'
+  col_11: 1,600
+  col_12: EC11E152T409
+  col_13: '13'
+- col_3: '26.4'
+  col_7: With
+  col_8: '8'
+  col_12: EC11E152U402
+  col_13: '14'
+- col_0: Self-returnswitch
+  col_2: Flat
+  col_3: '15'
+  col_4: 3 to 30
+  col_5: Without
+  col_6: Self- return switch
+  col_7: Without
+  col_8: ー
+  col_10: 1,200
+  col_11: 2,400
+  col_12: EC1110120005
+  col_13: '15'
+- col_3: 20 Inner-
+  col_7: With
+  col_8: '0.5'
+  col_12: EC111012010H
+  col_13: '16'
+- col_8: '1.5'
+  col_12: EC1110120201
+- col_0: Dual-shaft
+  col_3: Inner- shaft=25 Outer-
+  col_4: 10±7
+  col_5: '30'
+  col_6: 15 Self-return
+  col_8: '0.5'
+  col_9: 15,000
+  col_10: '700'
+  col_11: 1,400
+  col_12: EC11EBB24C03
+  col_13: '17'
+  col_2: Slotted; Flat; Slotted
+  col_3_2: Outer- shaft=15
+  col_7_2: Without
+  col_8_2: ー
+  col_12_2: EC11E0B2LB01
+  col_13_2: '18'
+  col_4_2: 3 to 30
+  col_5_2: Without
+  col_6_2: Self-return switch

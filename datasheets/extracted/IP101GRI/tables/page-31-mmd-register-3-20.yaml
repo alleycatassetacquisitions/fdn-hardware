@@ -1,0 +1,30 @@
+source: IP101GRI.pdf
+page: 31
+title: MMD register 3.20
+header:
+- page
+- MII
+- ROM
+- R/W
+- Description
+- Default
+rows:
+- - EEE Capability Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - --
+  - 3.20[15:7]
+  - ''
+  - RO
+  - ReservedIgnore when read
+  - '0'
+records:
+- page: EEE Capability Register
+- page: --
+  mii: 3.20[15:7]
+  r/w: RO
+  description: ReservedIgnore when read
+  default: '0'

@@ -1,0 +1,129 @@
+source: TPS62933.pdf
+page: 5
+title: 8.3 Recommended Operating ConditionsOver the recommended operating junction
+  temperature range of –40°C to +150°C, unless otherwise noted(1)
+header:
+- ''
+- ''
+- ''
+- MIN
+- NOM
+- MAX
+- UNIT
+rows:
+- - VEN Input voltageFB PG
+  - VIN
+  - ''
+  - '3.830'
+  - ''
+  - ''
+  - V
+- - ''
+  - EN
+  - ''
+  - –0.15.5
+  - ''
+  - ''
+  - ''
+- - ''
+  - FB
+  - ''
+  - –0.15.5
+  - ''
+  - ''
+  - ''
+- - ''
+  - PG
+  - ''
+  - –0.15.5
+  - ''
+  - ''
+  - ''
+- - VSW, DCOutput voltageSW, transient < 10 nsBST BST-SW
+  - VOUT
+  - ''
+  - '0.822'
+  - ''
+  - ''
+  - ''
+- - ''
+  - SW, DC
+  - ''
+  - –0.130
+  - ''
+  - ''
+  - ''
+- - ''
+  - SW, transient < 10 ns
+  - ''
+  - –332
+  - ''
+  - ''
+  - ''
+- - ''
+  - BST
+  - ''
+  - –0.1SW + 5.5
+  - ''
+  - ''
+  - ''
+- - ''
+  - BST-SW
+  - ''
+  - –0.15.5
+  - ''
+  - ''
+  - ''
+- - Ouput current IOUT
+  - OUT
+  - TPS62933, TPS62933x
+  - '03'
+  - ''
+  - ''
+  - A
+- - ''
+  - ''
+  - TPS62932
+  - '02'
+  - ''
+  - ''
+  - ''
+- - TemperatureOperating junction temperature, T
+  - Operating junction temperature, TJ
+  - ''
+  - –40150
+  - ''
+  - ''
+  - °C
+records:
+- col_0: VEN Input voltageFB PG
+  col_1: VIN
+  min: '3.830'
+  unit: V
+- col_1: EN
+  min: –0.15.5
+- col_1: FB
+  min: –0.15.5
+- col_1: PG
+  min: –0.15.5
+- col_0: VSW, DCOutput voltageSW, transient < 10 nsBST BST-SW
+  col_1: VOUT
+  min: '0.822'
+- col_1: SW, DC
+  min: –0.130
+- col_1: SW, transient < 10 ns
+  min: –332
+- col_1: BST
+  min: –0.1SW + 5.5
+- col_1: BST-SW
+  min: –0.15.5
+- col_0: Ouput current IOUT
+  col_1: OUT
+  col_2: TPS62933, TPS62933x; TPS62932
+  min: '03'
+  unit: A
+  min_2: '02'
+- col_0: TemperatureOperating junction temperature, T
+  col_1: Operating junction temperature, TJ
+  min: –40150
+  unit: °C

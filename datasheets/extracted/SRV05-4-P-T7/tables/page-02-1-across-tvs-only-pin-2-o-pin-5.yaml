@@ -1,0 +1,41 @@
+source: SRV05-4-P-T7.pdf
+page: 2
+title: 1. Across TVS only - pin 2 o pin 5.
+header:
+- ELECTRICAL CHARACTERISTICS PER LINE 25°C Unless Oherwise Specied
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - PARTNUMBER
+  - DEVICEMARKING
+  - RATEDSTAND-OFF VOLTAGE (Note 1) VWM VOLTS
+  - MINIMUMBREAKDOWN VOLTAGE (Note 1) @ 1mAV (BR) VOLTS
+  - MAXIMUMCLAMPING VOLTAGE Fig. 2 Noe 1 @ I = 1AP VC VOLTS
+  - MAXIMUMCLAMPING VOLTAGE Fig. 2 Noe 1 @ I = 5AP VC VOLTS
+  - MAXIMUMLEAKAGE CURRENT Noe 1 @VWM ID µA
+- - SRV05-4
+  - S5
+  - '5.0'
+  - '6.0'
+  - '12.0'
+  - '15.0'
+  - '5'
+records:
+- electrical_characteristics_per_line_25°c_unless_oherwise_specied: PARTNUMBER
+  col_1: DEVICEMARKING
+  col_2: RATEDSTAND-OFF VOLTAGE (Note 1) VWM VOLTS
+  col_3: MINIMUMBREAKDOWN VOLTAGE (Note 1) @ 1mAV (BR) VOLTS
+  col_4: MAXIMUMCLAMPING VOLTAGE Fig. 2 Noe 1 @ I = 1AP VC VOLTS
+  col_5: MAXIMUMCLAMPING VOLTAGE Fig. 2 Noe 1 @ I = 5AP VC VOLTS
+  col_6: MAXIMUMLEAKAGE CURRENT Noe 1 @VWM ID µA
+- electrical_characteristics_per_line_25°c_unless_oherwise_specied: SRV05-4
+  col_1: S5
+  col_2: '5.0'
+  col_3: '6.0'
+  col_4: '12.0'
+  col_5: '15.0'
+  col_6: '5'

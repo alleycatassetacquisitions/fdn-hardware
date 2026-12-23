@@ -1,0 +1,28 @@
+source: MFRC522_NXP.pdf
+page: 60
+title: Table 104. ModGsPReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 6
+  - reserved
+  - reserved for future use
+- - 5 to 0
+  - ModGsP[5:0]
+  - 'defines the conductance of the p-driver output during modulation which can be
+    used to regulate the modulation indexRemark: the conductance value is binary weightedduring
+    soft Power-down mode the highest bit is forced to logic 1 if the TxASKReg register’s
+    Force100ASK bit is set to logic 1 the value of ModGsP has no effect'
+records:
+- bit: 7 to 6
+  symbol: reserved
+  description: reserved for future use
+- bit: 5 to 0
+  symbol: ModGsP[5:0]
+  description: 'defines the conductance of the p-driver output during modulation which
+    can be used to regulate the modulation indexRemark: the conductance value is binary
+    weightedduring soft Power-down mode the highest bit is forced to logic 1 if the
+    TxASKReg register’s Force100ASK bit is set to logic 1 the value of ModGsP has
+    no effect'

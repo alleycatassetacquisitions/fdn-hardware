@@ -1,0 +1,253 @@
+source: MFRC522_NXP.pdf
+page: 7
+title: Table 3.Pin description …continued
+header:
+- Pin
+- Symbol
+- '[1] Type'
+- Description
+rows:
+- - '16'
+  - VMID
+  - P
+  - internal reference voltage
+- - '17'
+  - RX
+  - I
+  - RF signal input
+- - '18'
+  - AVSS
+  - G
+  - analog ground
+- - '19'
+  - AUX1
+  - O
+  - auxiliary outputs for test purposes
+- - '20'
+  - AUX2
+  - O
+  - auxiliary outputs for test purposes
+- - '21'
+  - OSCIN
+  - I
+  - crystal oscillator inverting amplifier input; also the input for an externally
+    generated clock (f = 27.12 MHz) clk
+- - '22'
+  - OSCOUT
+  - O
+  - crystal oscillator inverting amplifier output
+- - '23'
+  - IRQ
+  - O
+  - 'interrupt request output: indicates an interrupt event'
+- - '24'
+  - SDA
+  - I/O
+  - I2C-bus serial data line input/output[2]
+- - ''
+  - NSS
+  - I
+  - SPI signal input[2]
+- - ''
+  - RX
+  - I
+  - UART address input[2]
+- - '25'
+  - D1
+  - I/O
+  - test port[2]
+- - ''
+  - ADR_5
+  - I/O
+  - I2C-bus address 5 input[2]
+- - '26'
+  - D2
+  - I/O
+  - test port
+- - ''
+  - ADR_4
+  - I
+  - I2C-bus address 4 input[2]
+- - '27'
+  - D3
+  - I/O
+  - test port
+- - ''
+  - ADR_3
+  - I
+  - I2C-bus address 3 input[2]
+- - '28'
+  - D4
+  - I/O
+  - test port
+- - ''
+  - ADR_2
+  - I
+  - I2C-bus address 2 input[2]
+- - '29'
+  - D5
+  - I/O
+  - test port
+- - ''
+  - ADR_1
+  - I
+  - I2C-bus address 1 input[2]
+- - ''
+  - SCK
+  - I
+  - SPI serial clock input[2]
+- - ''
+  - DTRQ
+  - O
+  - UART request to send output to microcontroller[2]
+- - '30'
+  - D6
+  - I/O
+  - test port
+- - ''
+  - ADR_0
+  - I
+  - I2C-bus address 0 input[2]
+- - ''
+  - MOSI
+  - I/O
+  - SPI master out, slave in[2]
+- - ''
+  - MX
+  - O
+  - UART output to microcontroller[2]
+- - '31'
+  - D7
+  - I/O
+  - test port
+- - ''
+  - SCL
+  - I/O
+  - I2C-bus clock input/output[2]
+- - ''
+  - MISO
+  - I/O
+  - SPI master in, slave out[2]
+- - ''
+  - TX
+  - O
+  - UART data output to microcontroller[2]
+- - '32'
+  - EA
+  - I
+  - external address input for coding I2C-bus address[2]
+records:
+- pin: '16'
+  symbol: VMID
+  '[1]_type': P
+  description: internal reference voltage
+- pin: '17'
+  symbol: RX
+  '[1]_type': I
+  description: RF signal input
+- pin: '18'
+  symbol: AVSS
+  '[1]_type': G
+  description: analog ground
+- pin: '19'
+  symbol: AUX1
+  '[1]_type': O
+  description: auxiliary outputs for test purposes
+- pin: '20'
+  symbol: AUX2
+  '[1]_type': O
+  description: auxiliary outputs for test purposes
+- pin: '21'
+  symbol: OSCIN
+  '[1]_type': I
+  description: crystal oscillator inverting amplifier input; also the input for an
+    externally generated clock (f = 27.12 MHz) clk
+- pin: '22'
+  symbol: OSCOUT
+  '[1]_type': O
+  description: crystal oscillator inverting amplifier output
+- pin: '23'
+  symbol: IRQ
+  '[1]_type': O
+  description: 'interrupt request output: indicates an interrupt event'
+- pin: '24'
+  symbol: SDA
+  '[1]_type': I/O
+  description: I2C-bus serial data line input/output[2]
+- symbol: NSS
+  '[1]_type': I
+  description: SPI signal input[2]
+- symbol: RX
+  '[1]_type': I
+  description: UART address input[2]
+- pin: '25'
+  symbol: D1
+  '[1]_type': I/O
+  description: test port[2]
+- symbol: ADR_5
+  '[1]_type': I/O
+  description: I2C-bus address 5 input[2]
+- pin: '26'
+  symbol: D2
+  '[1]_type': I/O
+  description: test port
+- symbol: ADR_4
+  '[1]_type': I
+  description: I2C-bus address 4 input[2]
+- pin: '27'
+  symbol: D3
+  '[1]_type': I/O
+  description: test port
+- symbol: ADR_3
+  '[1]_type': I
+  description: I2C-bus address 3 input[2]
+- pin: '28'
+  symbol: D4
+  '[1]_type': I/O
+  description: test port
+- symbol: ADR_2
+  '[1]_type': I
+  description: I2C-bus address 2 input[2]
+- pin: '29'
+  symbol: D5
+  '[1]_type': I/O
+  description: test port
+- symbol: ADR_1
+  '[1]_type': I
+  description: I2C-bus address 1 input[2]
+- symbol: SCK
+  '[1]_type': I
+  description: SPI serial clock input[2]
+- symbol: DTRQ
+  '[1]_type': O
+  description: UART request to send output to microcontroller[2]
+- pin: '30'
+  symbol: D6
+  '[1]_type': I/O
+  description: test port
+- symbol: ADR_0
+  '[1]_type': I
+  description: I2C-bus address 0 input[2]
+- symbol: MOSI
+  '[1]_type': I/O
+  description: SPI master out, slave in[2]
+- symbol: MX
+  '[1]_type': O
+  description: UART output to microcontroller[2]
+- pin: '31'
+  symbol: D7
+  '[1]_type': I/O
+  description: test port
+- symbol: SCL
+  '[1]_type': I/O
+  description: I2C-bus clock input/output[2]
+- symbol: MISO
+  '[1]_type': I/O
+  description: SPI master in, slave out[2]
+- symbol: TX
+  '[1]_type': O
+  description: UART data output to microcontroller[2]
+- pin: '32'
+  symbol: EA
+  '[1]_type': I
+  description: external address input for coding I2C-bus address[2]

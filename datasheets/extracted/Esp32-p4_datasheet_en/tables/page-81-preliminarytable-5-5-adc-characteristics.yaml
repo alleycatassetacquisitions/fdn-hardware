@@ -1,0 +1,34 @@
+source: Esp32-p4_datasheet_en.pdf
+page: 81
+title: PRELIMINARYTable 5-5. ADC Characteristics
+header:
+- PRELIMINARYSymbol
+- PRELIMINARYMin
+- PRELIMINARYMax
+- PRELIMINARYUnit
+rows:
+- - PRELIMINARYDNL (Differential nonlinearity) 1
+  - PRELIMINARY –1
+  - PRELIMINARY3
+  - PRELIMINARYLSB
+- - PRELIMINARYINL (Integral nonlinearity)
+  - PRELIMINARY –5
+  - PRELIMINARY3
+  - PRELIMINARYLSB
+- - PRELIMINARYSampling rate
+  - PRELIMINARY —
+  - PRELIMINARY100
+  - PRELIMINARY kSPS 2
+records:
+- preliminarysymbol: PRELIMINARYDNL (Differential nonlinearity) 1
+  preliminarymin: PRELIMINARY –1
+  preliminarymax: PRELIMINARY3
+  preliminaryunit: PRELIMINARYLSB
+- preliminarysymbol: PRELIMINARYINL (Integral nonlinearity)
+  preliminarymin: PRELIMINARY –5
+  preliminarymax: PRELIMINARY3
+  preliminaryunit: PRELIMINARYLSB
+- preliminarysymbol: PRELIMINARYSampling rate
+  preliminarymin: PRELIMINARY —
+  preliminarymax: PRELIMINARY100
+  preliminaryunit: PRELIMINARY kSPS 2

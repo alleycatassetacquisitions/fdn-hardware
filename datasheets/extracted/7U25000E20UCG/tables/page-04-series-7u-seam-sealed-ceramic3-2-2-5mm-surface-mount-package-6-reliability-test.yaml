@@ -1,0 +1,98 @@
+source: 7U25000E20UCG.pdf
+page: 4
+title: SERIES 7U, SEAM SEALED CERAMIC3.2*2.5MM SURFACE MOUNT PACKAGE 6. RELIABILITY
+  TEST SPECIFICATION / 可靠性试验
+header:
+- 6. RELIABILITY TEST SPECIFICATION / 序号
+- 6. RELIABILITY TEST SPECIFICATION / 试验项目
+- 6. RELIABILITY TEST SPECIFICATION / 试验条件
+- 标准要求
+rows:
+- - '1'
+  - 跌落
+  - 从55cm 位置高度,自由跌落在木板上,连续3 次
+  - 试验前后,频率变化不超过± 5ppm，电阻变化不超过±15%
+- - '2'
+  - 振动
+  - 振动频率：10~55Hz 全振幅：1.5mm 时间：每个方位三面(X、Y、Z）各振动2 小时
+  - 试验前后,频率变化不超过± 5ppm,电阻变化不超过±15%
+- - '3'
+  - 冷热冲击
+  - 晶体放入试验箱中，高低温循环25次 低温为-40±3℃保持30分钟,高温85±2℃保持保持30分钟， 高、低温每3分钟变换一次
+  - 试验前后,频率变化不超过± 5ppm,电阻变化不超过±15%
+- - '4'
+  - 气密性
+  - 氦气气压标准：5±0.5Kg/cm2，氦气加压时间：120 分钟
+  - 漏率标准：≤1×10-9Pa.m3/s
+- - '5'
+  - 耐焊接热
+  - 波峰温度：260ºC±10ºC 时间：15±5 秒
+  - 试验前后,频率变化不超过± 5ppm,电阻变化不超过±15%
+- - '6'
+  - 沾锡试验
+  - 温度：260ºC±10ºC 浸泡时间：3±1 秒
+  - 引脚沾锡后覆盖面积达90%以 上
+- - '7'
+  - 高温高湿
+  - 温度：60ºC±2ºC 湿度：90%~95% 保持时间：240 个小时
+  - 1.试验前后,频率变化不超过 ± 5ppm, 电阻变化不超过± 15% 2. 制品表面不可生锈
+- - '8'
+  - 高温试验
+  - 高温温度：85ºC±2ºC 时间：240 个小时
+  - 试验前后,频率变化不超过± 5ppm,电阻变化不超过±15%
+- - '9'
+  - 低温试验
+  - 高温温度：-40ºC±2ºC 时间：240 个小时
+  - 试验前后,频率变化不超过± 5ppm,电阻变化不超过±15%
+- - '10'
+  - 寿命测试
+  - 電壓 5V 温度：25℃ 时间：1000 小时
+  - 试验前后,频率变化不超过± 5ppm,电阻15%
+- - 备注：
+  - ''
+  - ''
+  - ''
+records:
+- 6_reliability_test_specification_/_序号: '1'
+  6_reliability_test_specification_/_试验项目: 跌落
+  6_reliability_test_specification_/_试验条件: 从55cm 位置高度,自由跌落在木板上,连续3 次
+  标准要求: 试验前后,频率变化不超过± 5ppm，电阻变化不超过±15%
+- 6_reliability_test_specification_/_序号: '2'
+  6_reliability_test_specification_/_试验项目: 振动
+  6_reliability_test_specification_/_试验条件: 振动频率：10~55Hz 全振幅：1.5mm 时间：每个方位三面(X、Y、Z）各振动2
+    小时
+  标准要求: 试验前后,频率变化不超过± 5ppm,电阻变化不超过±15%
+- 6_reliability_test_specification_/_序号: '3'
+  6_reliability_test_specification_/_试验项目: 冷热冲击
+  6_reliability_test_specification_/_试验条件: 晶体放入试验箱中，高低温循环25次 低温为-40±3℃保持30分钟,高温85±2℃保持保持30分钟，
+    高、低温每3分钟变换一次
+  标准要求: 试验前后,频率变化不超过± 5ppm,电阻变化不超过±15%
+- 6_reliability_test_specification_/_序号: '4'
+  6_reliability_test_specification_/_试验项目: 气密性
+  6_reliability_test_specification_/_试验条件: 氦气气压标准：5±0.5Kg/cm2，氦气加压时间：120 分钟
+  标准要求: 漏率标准：≤1×10-9Pa.m3/s
+- 6_reliability_test_specification_/_序号: '5'
+  6_reliability_test_specification_/_试验项目: 耐焊接热
+  6_reliability_test_specification_/_试验条件: 波峰温度：260ºC±10ºC 时间：15±5 秒
+  标准要求: 试验前后,频率变化不超过± 5ppm,电阻变化不超过±15%
+- 6_reliability_test_specification_/_序号: '6'
+  6_reliability_test_specification_/_试验项目: 沾锡试验
+  6_reliability_test_specification_/_试验条件: 温度：260ºC±10ºC 浸泡时间：3±1 秒
+  标准要求: 引脚沾锡后覆盖面积达90%以 上
+- 6_reliability_test_specification_/_序号: '7'
+  6_reliability_test_specification_/_试验项目: 高温高湿
+  6_reliability_test_specification_/_试验条件: 温度：60ºC±2ºC 湿度：90%~95% 保持时间：240 个小时
+  标准要求: 1.试验前后,频率变化不超过 ± 5ppm, 电阻变化不超过± 15% 2. 制品表面不可生锈
+- 6_reliability_test_specification_/_序号: '8'
+  6_reliability_test_specification_/_试验项目: 高温试验
+  6_reliability_test_specification_/_试验条件: 高温温度：85ºC±2ºC 时间：240 个小时
+  标准要求: 试验前后,频率变化不超过± 5ppm,电阻变化不超过±15%
+- 6_reliability_test_specification_/_序号: '9'
+  6_reliability_test_specification_/_试验项目: 低温试验
+  6_reliability_test_specification_/_试验条件: 高温温度：-40ºC±2ºC 时间：240 个小时
+  标准要求: 试验前后,频率变化不超过± 5ppm,电阻变化不超过±15%
+- 6_reliability_test_specification_/_序号: '10'
+  6_reliability_test_specification_/_试验项目: 寿命测试
+  6_reliability_test_specification_/_试验条件: 電壓 5V 温度：25℃ 时间：1000 小时
+  标准要求: 试验前后,频率变化不超过± 5ppm,电阻15%
+- 6_reliability_test_specification_/_序号: 备注：

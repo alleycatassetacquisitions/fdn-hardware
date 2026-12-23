@@ -1,0 +1,85 @@
+source: TPS62933.pdf
+page: 6
+title: 8.4 Thermal Information
+header:
+- ''
+- ''
+- TPS6293x
+- ''
+- ''
+rows:
+- - THERMAL METRIC(1)
+  - ''
+  - DRL (SOT583), 8 PINSJEDEC(2)EVM(3)
+  - ''
+  - UNIT
+- - ''
+  - ''
+  - JEDEC(2)
+  - ''
+  - ''
+- - R θJA
+  - Junction-to-ambient thermal resistance
+  - '112.2'
+  - N/A
+  - °C/W
+- - R θJC(top)
+  - Junction-to-case (top) thermal resistance
+  - '29.1'
+  - N/A
+  - °C/W
+- - R θJB
+  - Junction-to-board thermal resistance
+  - '19.3'
+  - N/A
+  - °C/W
+- - Ψ JT
+  - Junction-to-top characterization parameter
+  - '1.6'
+  - N/A
+  - °C/W
+- - Ψ JB
+  - Junction-to-board characterization parameter
+  - '19.2'
+  - N/A
+  - °C/W
+- - R θJA_EVM
+  - Junction-to-ambient thermal resistance on official EVM board
+  - N/A
+  - '60.2'
+  - °C/W
+records:
+- col_0: THERMAL METRIC(1)
+  tps6293x: DRL (SOT583), 8 PINSJEDEC(2)EVM(3)
+  col_4: UNIT
+- tps6293x: JEDEC(2)
+- col_0: R θJA
+  col_1: Junction-to-ambient thermal resistance
+  tps6293x: '112.2'
+  col_3: N/A
+  col_4: °C/W
+- col_0: R θJC(top)
+  col_1: Junction-to-case (top) thermal resistance
+  tps6293x: '29.1'
+  col_3: N/A
+  col_4: °C/W
+- col_0: R θJB
+  col_1: Junction-to-board thermal resistance
+  tps6293x: '19.3'
+  col_3: N/A
+  col_4: °C/W
+- col_0: Ψ JT
+  col_1: Junction-to-top characterization parameter
+  tps6293x: '1.6'
+  col_3: N/A
+  col_4: °C/W
+- col_0: Ψ JB
+  col_1: Junction-to-board characterization parameter
+  tps6293x: '19.2'
+  col_3: N/A
+  col_4: °C/W
+- col_0: R θJA_EVM
+  col_1: Junction-to-ambient thermal resistance on official EVM board
+  tps6293x: N/A
+  col_3: '60.2'
+  col_4: °C/W

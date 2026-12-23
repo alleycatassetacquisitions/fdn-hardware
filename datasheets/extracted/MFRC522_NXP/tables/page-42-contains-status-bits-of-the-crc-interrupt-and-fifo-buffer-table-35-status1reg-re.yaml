@@ -1,0 +1,43 @@
+source: MFRC522_NXP.pdf
+page: 42
+title: 'Contains status bits of the CRC, interrupt and FIFO buffer. Table 35.Status1Reg
+  register (address 07h); reset value: 21h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - reserved
+  - CRCOk
+  - CRCReady
+  - IRq
+  - TRunning
+  - reserved
+  - HiAlert
+  - LoAlert
+- - Access
+  - '-'
+  - R
+  - R
+  - R
+  - R
+  - '-'
+  - R
+  - R
+records:
+- bit: Access
+  '7': '-'
+  '6': R
+  '5': R
+  '4': R
+  '3': R
+  '2': '-'
+  '1': R
+  '0': R

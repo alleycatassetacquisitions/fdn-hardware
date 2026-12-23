@@ -1,0 +1,70 @@
+source: EC11E18244A5.pdf
+page: 2
+title: Packing SpecificationsTray Number of packages （pcs.）
+header:
+- Product No.
+- Number of packages （pcs.） 1 case /Japan1 case /export packing
+- ''
+- Export package measurements （mm）
+rows:
+- - ''
+  - 1 case /Japan
+  - 1 case /export packing
+  - ''
+- - EC11B
+  - '700'
+  - 1,400
+  - 370×520×201
+- - EC11E09 / 15 / 18
+  - 1,200
+  - 2,400
+  - 540×360×250
+- - EC11G / EC11K
+  - 1,000
+  - 2,000
+  - ''
+- - EC11J
+  - '600'
+  - '600'
+  - 369×283×263
+- - EC11E152T / U
+  - '800'
+  - 1,600
+  - 363×507×230
+- - EC111
+  - 1,200
+  - 2,400
+  - 363×507×216
+- - EC11E0B / BB
+  - '700'
+  - 1,400
+  - ''
+records:
+- number_of_packages_（pcs）_1_case_/japan1_case_/export_packing: 1 case /Japan
+  col_2: 1 case /export packing
+- product_no: EC11B
+  number_of_packages_（pcs）_1_case_/japan1_case_/export_packing: '700'
+  col_2: 1,400
+  export_package_measurements_（mm）: 370×520×201
+- product_no: EC11E09 / 15 / 18
+  number_of_packages_（pcs）_1_case_/japan1_case_/export_packing: 1,200
+  col_2: 2,400
+  export_package_measurements_（mm）: 540×360×250
+- product_no: EC11G / EC11K
+  number_of_packages_（pcs）_1_case_/japan1_case_/export_packing: 1,000
+  col_2: 2,000
+- product_no: EC11J
+  number_of_packages_（pcs）_1_case_/japan1_case_/export_packing: '600'
+  col_2: '600'
+  export_package_measurements_（mm）: 369×283×263
+- product_no: EC11E152T / U
+  number_of_packages_（pcs）_1_case_/japan1_case_/export_packing: '800'
+  col_2: 1,600
+  export_package_measurements_（mm）: 363×507×230
+- product_no: EC111
+  number_of_packages_（pcs）_1_case_/japan1_case_/export_packing: 1,200
+  col_2: 2,400
+  export_package_measurements_（mm）: 363×507×216
+- product_no: EC11E0B / BB
+  number_of_packages_（pcs）_1_case_/japan1_case_/export_packing: '700'
+  col_2: 1,400

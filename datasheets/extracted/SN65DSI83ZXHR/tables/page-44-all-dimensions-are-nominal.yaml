@@ -1,0 +1,30 @@
+source: SN65DSI83ZXHR.pdf
+page: 44
+title: '*All dimensions are nominal'
+header:
+- Device
+- Package Type
+- Package Drawing
+- Pins
+- SPQ
+- Length (mm)
+- Width (mm)
+- Height (mm)
+rows:
+- - SN65DSI83ZXHR
+  - NFBGA
+  - ZXH
+  - '64'
+  - '2500'
+  - '336.6'
+  - '336.6'
+  - '31.8'
+records:
+- device: SN65DSI83ZXHR
+  package_type: NFBGA
+  package_drawing: ZXH
+  pins: '64'
+  spq: '2500'
+  length_(mm): '336.6'
+  width_(mm): '336.6'
+  height_(mm): '31.8'

@@ -1,0 +1,875 @@
+source: MFRC522_NXP.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/MFRC522_NXP.pdf
+sha256: 5e2fdff12348a21b0203fed3fc49a252d589c39511324ad29396e1975fe01451
+extractedAt: '2026-12-21T04:16:00.262212+00:00'
+pageCount: 95
+imageCount: 43
+tableCount: 130
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 2172
+- page: 2
+  file: pages/page-02.md
+  chars: 1590
+- page: 3
+  file: pages/page-03.md
+  chars: 1026
+- page: 4
+  file: pages/page-04.md
+  chars: 722
+- page: 5
+  file: pages/page-05.md
+  chars: 1519
+- page: 6
+  file: pages/page-06.md
+  chars: 901
+- page: 7
+  file: pages/page-07.md
+  chars: 460
+- page: 8
+  file: pages/page-08.md
+  chars: 1538
+- page: 9
+  file: pages/page-09.md
+  chars: 1729
+- page: 10
+  file: pages/page-10.md
+  chars: 1974
+- page: 11
+  file: pages/page-11.md
+  chars: 1593
+- page: 12
+  file: pages/page-12.md
+  chars: 1642
+- page: 13
+  file: pages/page-13.md
+  chars: 1130
+- page: 14
+  file: pages/page-14.md
+  chars: 149
+- page: 15
+  file: pages/page-15.md
+  chars: 957
+- page: 16
+  file: pages/page-16.md
+  chars: 1710
+- page: 17
+  file: pages/page-17.md
+  chars: 1729
+- page: 18
+  file: pages/page-18.md
+  chars: 1716
+- page: 19
+  file: pages/page-19.md
+  chars: 2302
+- page: 20
+  file: pages/page-20.md
+  chars: 1666
+- page: 21
+  file: pages/page-21.md
+  chars: 1931
+- page: 22
+  file: pages/page-22.md
+  chars: 597
+- page: 23
+  file: pages/page-23.md
+  chars: 1366
+- page: 24
+  file: pages/page-24.md
+  chars: 2032
+- page: 25
+  file: pages/page-25.md
+  chars: 1112
+- page: 26
+  file: pages/page-26.md
+  chars: 2681
+- page: 27
+  file: pages/page-27.md
+  chars: 283
+- page: 28
+  file: pages/page-28.md
+  chars: 741
+- page: 29
+  file: pages/page-29.md
+  chars: 2593
+- page: 30
+  file: pages/page-30.md
+  chars: 2904
+- page: 31
+  file: pages/page-31.md
+  chars: 2305
+- page: 32
+  file: pages/page-32.md
+  chars: 1868
+- page: 33
+  file: pages/page-33.md
+  chars: 2286
+- page: 34
+  file: pages/page-34.md
+  chars: 1776
+- page: 35
+  file: pages/page-35.md
+  chars: 578
+- page: 36
+  file: pages/page-36.md
+  chars: 240
+- page: 37
+  file: pages/page-37.md
+  chars: 195
+- page: 38
+  file: pages/page-38.md
+  chars: 1200
+- page: 39
+  file: pages/page-39.md
+  chars: 1141
+- page: 40
+  file: pages/page-40.md
+  chars: 961
+- page: 41
+  file: pages/page-41.md
+  chars: 740
+- page: 42
+  file: pages/page-42.md
+  chars: 599
+- page: 43
+  file: pages/page-43.md
+  chars: 340
+- page: 44
+  file: pages/page-44.md
+  chars: 1462
+- page: 45
+  file: pages/page-45.md
+  chars: 752
+- page: 46
+  file: pages/page-46.md
+  chars: 638
+- page: 47
+  file: pages/page-47.md
+  chars: 1320
+- page: 48
+  file: pages/page-48.md
+  chars: 926
+- page: 49
+  file: pages/page-49.md
+  chars: 481
+- page: 50
+  file: pages/page-50.md
+  chars: 863
+- page: 51
+  file: pages/page-51.md
+  chars: 1089
+- page: 52
+  file: pages/page-52.md
+  chars: 742
+- page: 53
+  file: pages/page-53.md
+  chars: 1149
+- page: 54
+  file: pages/page-54.md
+  chars: 933
+- page: 55
+  file: pages/page-55.md
+  chars: 1172
+- page: 56
+  file: pages/page-56.md
+  chars: 262
+- page: 57
+  file: pages/page-57.md
+  chars: 1744
+- page: 58
+  file: pages/page-58.md
+  chars: 957
+- page: 59
+  file: pages/page-59.md
+  chars: 772
+- page: 60
+  file: pages/page-60.md
+  chars: 1758
+- page: 61
+  file: pages/page-61.md
+  chars: 465
+- page: 62
+  file: pages/page-62.md
+  chars: 1063
+- page: 63
+  file: pages/page-63.md
+  chars: 1068
+- page: 64
+  file: pages/page-64.md
+  chars: 829
+- page: 65
+  file: pages/page-65.md
+  chars: 1290
+- page: 66
+  file: pages/page-66.md
+  chars: 1497
+- page: 67
+  file: pages/page-67.md
+  chars: 463
+- page: 68
+  file: pages/page-68.md
+  chars: 1737
+- page: 69
+  file: pages/page-69.md
+  chars: 1460
+- page: 70
+  file: pages/page-70.md
+  chars: 1373
+- page: 71
+  file: pages/page-71.md
+  chars: 2491
+- page: 72
+  file: pages/page-72.md
+  chars: 1995
+- page: 73
+  file: pages/page-73.md
+  chars: 1118
+- page: 74
+  file: pages/page-74.md
+  chars: 770
+- page: 75
+  file: pages/page-75.md
+  chars: 497
+- page: 76
+  file: pages/page-76.md
+  chars: 169
+- page: 77
+  file: pages/page-77.md
+  chars: 169
+- page: 78
+  file: pages/page-78.md
+  chars: 1258
+- page: 79
+  file: pages/page-79.md
+  chars: 373
+- page: 80
+  file: pages/page-80.md
+  chars: 821
+- page: 81
+  file: pages/page-81.md
+  chars: 732
+- page: 82
+  file: pages/page-82.md
+  chars: 1849
+- page: 83
+  file: pages/page-83.md
+  chars: 1275
+- page: 84
+  file: pages/page-84.md
+  chars: 1350
+- page: 85
+  file: pages/page-85.md
+  chars: 960
+- page: 86
+  file: pages/page-86.md
+  chars: 944
+- page: 87
+  file: pages/page-87.md
+  chars: 1148
+- page: 88
+  file: pages/page-88.md
+  chars: 1241
+- page: 89
+  file: pages/page-89.md
+  chars: 1077
+- page: 90
+  file: pages/page-90.md
+  chars: 372
+- page: 91
+  file: pages/page-91.md
+  chars: 168
+- page: 92
+  file: pages/page-92.md
+  chars: 7030
+- page: 93
+  file: pages/page-93.md
+  chars: 2298
+- page: 94
+  file: pages/page-94.md
+  chars: 6936
+- page: 95
+  file: pages/page-95.md
+  chars: 5745
+tables:
+- page: 2
+  title: Table 1.Quick reference data
+  file: tables/page-02-table-1-quick-reference-data.yaml
+  rowCount: 5
+- page: 3
+  title: Table 1.Quick reference data …continued
+  file: tables/page-03-table-1-quick-reference-data-continued.yaml
+  rowCount: 9
+- page: 3
+  title: Table 2.Ordering information
+  file: tables/page-03-table-2-ordering-information.yaml
+  rowCount: 5
+- page: 6
+  title: 7.1Pin descriptionTable 3.Pin description
+  file: tables/page-06-7-1pin-descriptiontable-3-pin-description.yaml
+  rowCount: 15
+- page: 7
+  title: Table 3.Pin description …continued
+  file: tables/page-07-table-3-pin-description-continued.yaml
+  rowCount: 32
+- page: 8
+  title: The physical parameters are described in Table 4. Table 4.Communication overview
+    for ISO/IEC 14443 A/MIFARE reader/writer
+  file: tables/page-08-the-physical-parameters-are-described-in-table-4-table-4-communication-overview.yaml
+  rowCount: 7
+- page: 9
+  title: configurations. Table 5.Connection protocol for detecting different interface
+    types
+  file: tables/page-09-configurations-table-5-connection-protocol-for-detecting-different-interface-typ.yaml
+  rowCount: 11
+- page: 10
+  title: The first byte sent defines both the mode and the address. Table 6.MOSI and
+    MISO byte order
+  file: tables/page-10-the-first-byte-sent-defines-both-the-mode-and-the-address-table-6-mosi-and-miso.yaml
+  rowCount: 2
+- page: 11
+  title: The first send byte defines both the mode and the address byte. Table 7.MOSI
+    and MISO byte order
+  file: tables/page-11-the-first-send-byte-defines-both-the-mode-and-the-address-byte-table-7-mosi-and.yaml
+  rowCount: 2
+- page: 11
+  title: to 1 define the address and the LSB is set to logic 0. Table 8.Address byte
+    0 register; address MOSI
+  file: tables/page-11-to-1-define-the-address-and-the-lsb-is-set-to-logic-0-table-8-address-byte-0-reg.yaml
+  rowCount: 1
+- page: 12
+  title: transfer speeds and the relevant register settings are given in Table 10.
+    Table 9.BR_T0 and BR_T1 settings
+  file: tables/page-12-transfer-speeds-and-the-relevant-register-settings-are-given-in-table-10-table-9.yaml
+  rowCount: 2
+- page: 12
+  title: Table 10. Selectable UART transfer speeds
+  file: tables/page-12-table-10-selectable-uart-transfer-speeds.yaml
+  rowCount: 13
+- page: 13
+  title: UART framing Table 11.UART framing
+  file: tables/page-13-uart-framing-table-11-uart-framing.yaml
+  rowCount: 3
+- page: 13
+  title: used. The first byte sent defines both the mode and the address. Table 12.Read
+    data byte order
+  file: tables/page-13-used-the-first-byte-sent-defines-both-the-mode-and-the-address-table-12-read-dat.yaml
+  rowCount: 2
+- page: 14
+  title: Table 13.Write data byte order
+  file: tables/page-14-table-13-write-data-byte-order.yaml
+  rowCount: 2
+- page: 16
+  title: Table 14.Address byte 0 register; address MOSI
+  file: tables/page-16-table-14-address-byte-0-register-address-mosi.yaml
+  rowCount: 1
+- page: 24
+  title: different modes and transfer speeds. Table 15.Register and bit settings controlling
+    the signal on pin TX1
+  file: tables/page-24-different-modes-and-transfer-speeds-table-15-register-and-bit-settings-controlli.yaml
+  rowCount: 7
+- page: 25
+  title: Table 16.Register and bit settings controlling the signal on pin TX2
+  file: tables/page-25-table-16-register-and-bit-settings-controlling-the-signal-on-pin-tx2.yaml
+  rowCount: 13
+- page: 29
+  title: first. Table 17.CRC coprocessor parameters
+  file: tables/page-29-first-table-17-crc-coprocessor-parameters.yaml
+  rowCount: 3
+- page: 31
+  title: during send or receive. This is indicated when any bit is set to logic 1
+    in register ErrorReg. Table 18.Interrupt sources
+  file: tables/page-31-during-send-or-receive-this-is-indicated-when-any-bit-is-set-to-logic-1-in-regis.yaml
+  rowCount: 8
+- page: 35
+  title: conditions are described in Table 19. Table 19.Behavior of register bits
+    and their designation
+  file: tables/page-35-conditions-are-described-in-table-19-table-19-behavior-of-register-bits-and-thei.yaml
+  rowCount: 6
+- page: 36
+  title: 9.2Register overviewTable 20.MFRC522 register overview
+  file: tables/page-36-9-2register-overviewtable-20-mfrc522-register-overview.yaml
+  rowCount: 36
+- page: 37
+  title: Table 20.MFRC522 register overview …continued
+  file: tables/page-37-table-20-mfrc522-register-overview-continued.yaml
+  rowCount: 29
+- page: 38
+  title: 'Starts and stops command execution. Table 23.CommandReg register (address
+    01h); reset value: 20h bit allocation'
+  file: tables/page-38-starts-and-stops-command-execution-table-23-commandreg-register-address-01h-rese.yaml
+  rowCount: 2
+- page: 38
+  title: Table 24. CommandReg register bit descriptions
+  file: tables/page-38-table-24-commandreg-register-bit-descriptions.yaml
+  rowCount: 5
+- page: 38
+  title: 'Control bits to enable and disable the passing of interrupt requests. Table
+    25.ComIEnReg register (address 02h); reset value: 80h bit allocation'
+  file: tables/page-38-control-bits-to-enable-and-disable-the-passing-of-interrupt-requests-table-25-co.yaml
+  rowCount: 2
+- page: 39
+  title: Table 26.ComIEnReg register bit descriptions
+  file: tables/page-39-table-26-comienreg-register-bit-descriptions.yaml
+  rowCount: 9
+- page: 39
+  title: 'Control bits to enable and disable the passing of interrupt requests. Table
+    27.DivIEnReg register (address 03h); reset value: 00h bit allocation'
+  file: tables/page-39-control-bits-to-enable-and-disable-the-passing-of-interrupt-requests-table-27-di.yaml
+  rowCount: 2
+- page: 39
+  title: Table 28. DivIEnReg register bit descriptions
+  file: tables/page-39-table-28-divienreg-register-bit-descriptions.yaml
+  rowCount: 7
+- page: 39
+  title: 'Interrupt request bits. Table 29.ComIrqReg register (address 04h); reset
+    value: 14h bit allocation'
+  file: tables/page-39-interrupt-request-bits-table-29-comirqreg-register-address-04h-reset-value-14h-b.yaml
+  rowCount: 2
+- page: 40
+  title: Table 30.ComIrqReg register bit descriptionsAll bits in the ComIrqReg register
+    are cleared by software.
+  file: tables/page-40-table-30-comirqreg-register-bit-descriptionsall-bits-in-the-comirqreg-register-a.yaml
+  rowCount: 9
+- page: 40
+  title: 'Interrupt request bits. Table 31.DivIrqReg register (address 05h); reset
+    value: x0h bit allocation'
+  file: tables/page-40-interrupt-request-bits-table-31-divirqreg-register-address-05h-reset-value-x0h-b.yaml
+  rowCount: 2
+- page: 40
+  title: Table 32.DivIrqReg register bit descriptionsAll bits in the DivIrqReg register
+    are cleared by software.
+  file: tables/page-40-table-32-divirqreg-register-bit-descriptionsall-bits-in-the-divirqreg-register-a.yaml
+  rowCount: 7
+- page: 41
+  title: 'Error bit register showing the error status of the last command executed.
+    Table 33.ErrorReg register (address 06h); reset value: 00h bit allocation'
+  file: tables/page-41-error-bit-register-showing-the-error-status-of-the-last-command-executed-table-3.yaml
+  rowCount: 2
+- page: 41
+  title: Table 34. ErrorReg register bit descriptions
+  file: tables/page-41-table-34-errorreg-register-bit-descriptions.yaml
+  rowCount: 8
+- page: 42
+  title: 'Contains status bits of the CRC, interrupt and FIFO buffer. Table 35.Status1Reg
+    register (address 07h); reset value: 21h bit allocation'
+  file: tables/page-42-contains-status-bits-of-the-crc-interrupt-and-fifo-buffer-table-35-status1reg-re.yaml
+  rowCount: 2
+- page: 42
+  title: Table 36. Status1Reg register bit descriptions
+  file: tables/page-42-table-36-status1reg-register-bit-descriptions.yaml
+  rowCount: 8
+- page: 43
+  title: Table 38.Status2Reg register bit descriptions
+  file: tables/page-43-table-38-status2reg-register-bit-descriptions.yaml
+  rowCount: 14
+- page: 44
+  title: 'Input and output of 64 byte FIFO buffer. Table 39.FIFODataReg register (address
+    09h); reset value: xxh bit allocation'
+  file: tables/page-44-input-and-output-of-64-byte-fifo-buffer-table-39-fifodatareg-register-address-09.yaml
+  rowCount: 2
+- page: 44
+  title: Table 40.FIFODataReg register bit descriptions
+  file: tables/page-44-table-40-fifodatareg-register-bit-descriptions.yaml
+  rowCount: 1
+- page: 44
+  title: 'Indicates the number of bytes stored in the FIFO. Table 41.FIFOLevelReg
+    register (address 0Ah); reset value: 00h bit allocation'
+  file: tables/page-44-indicates-the-number-of-bytes-stored-in-the-fifo-table-41-fifolevelreg-register.yaml
+  rowCount: 2
+- page: 44
+  title: Table 42.FIFOLevelReg register bit descriptions
+  file: tables/page-44-table-42-fifolevelreg-register-bit-descriptions.yaml
+  rowCount: 2
+- page: 44
+  title: 'Defines the level for FIFO under- and overflow warning. Table 43.WaterLevelReg
+    register (address 0Bh); reset value: 08h bit allocation'
+  file: tables/page-44-defines-the-level-for-fifo-under-and-overflow-warning-table-43-waterlevelreg-reg.yaml
+  rowCount: 2
+- page: 45
+  title: Table 44.WaterLevelReg register bit descriptions
+  file: tables/page-45-table-44-waterlevelreg-register-bit-descriptions.yaml
+  rowCount: 2
+- page: 45
+  title: 'Miscellaneous control bits. Table 45.ControlReg register (address 0Ch);
+    reset value: 10h bit allocation'
+  file: tables/page-45-miscellaneous-control-bits-table-45-controlreg-register-address-0ch-reset-value.yaml
+  rowCount: 2
+- page: 45
+  title: Table 46. ControlReg register bit descriptions
+  file: tables/page-45-table-46-controlreg-register-bit-descriptions.yaml
+  rowCount: 4
+- page: 46
+  title: 'Adjustments for bit-oriented frames. Table 47.BitFramingReg register (address
+    0Dh); reset value: 00h bit allocation'
+  file: tables/page-46-adjustments-for-bit-oriented-frames-table-47-bitframingreg-register-address-0dh.yaml
+  rowCount: 2
+- page: 46
+  title: Table 48.BitFramingReg register bit descriptions
+  file: tables/page-46-table-48-bitframingreg-register-bit-descriptions.yaml
+  rowCount: 7
+- page: 47
+  title: Table 50.CollReg register bit descriptions …continued
+  file: tables/page-47-table-50-collreg-register-bit-descriptions-continued.yaml
+  rowCount: 4
+- page: 47
+  title: 'Functionality is reserved for future use. Table 51.Reserved register (address
+    0Fh); reset value: 00h bit allocation'
+  file: tables/page-47-functionality-is-reserved-for-future-use-table-51-reserved-register-address-0fh.yaml
+  rowCount: 2
+- page: 47
+  title: 'Functionality is reserved for future use. Table 53.Reserved register (address
+    10h); reset value: 00h bit allocation'
+  file: tables/page-47-functionality-is-reserved-for-future-use-table-53-reserved-register-address-10h.yaml
+  rowCount: 2
+- page: 47
+  title: Table 54. Reserved register bit descriptions
+  file: tables/page-47-table-54-reserved-register-bit-descriptions.yaml
+  rowCount: 1
+- page: 48
+  title: 'Defines general mode settings for transmitting and receiving. Table 55.ModeReg
+    register (address 11h); reset value: 3Fh bit allocation'
+  file: tables/page-48-defines-general-mode-settings-for-transmitting-and-receiving-table-55-modereg-re.yaml
+  rowCount: 2
+- page: 48
+  title: Table 56.ModeReg register bit descriptions
+  file: tables/page-48-table-56-modereg-register-bit-descriptions.yaml
+  rowCount: 13
+- page: 48
+  title: 'Defines the data rate during transmission. Table 57.TxModeReg register (address
+    12h); reset value: 00h bit allocation'
+  file: tables/page-48-defines-the-data-rate-during-transmission-table-57-txmodereg-register-address-12.yaml
+  rowCount: 2
+- page: 49
+  title: Table 58.TxModeReg register bit descriptions
+  file: tables/page-49-table-58-txmodereg-register-bit-descriptions.yaml
+  rowCount: 12
+- page: 49
+  title: Table 60. RxModeReg register bit descriptions
+  file: tables/page-49-table-60-rxmodereg-register-bit-descriptions.yaml
+  rowCount: 11
+- page: 50
+  title: Table 60.RxModeReg register bit descriptions …continued
+  file: tables/page-50-table-60-rxmodereg-register-bit-descriptions-continued.yaml
+  rowCount: 3
+- page: 50
+  title: 'Controls the logical behavior of the antenna driver pins TX1 and TX2. Table
+    61.TxControlReg register (address 14h); reset value: 80h bit allocation'
+  file: tables/page-50-controls-the-logical-behavior-of-the-antenna-driver-pins-tx1-and-tx2-table-61-tx.yaml
+  rowCount: 2
+- page: 50
+  title: Table 62.TxControlReg register bit descriptions
+  file: tables/page-50-table-62-txcontrolreg-register-bit-descriptions.yaml
+  rowCount: 9
+- page: 51
+  title: 'Controls transmit modulation settings. Table 63.TxASKReg register (address
+    15h); reset value: 00h bit allocation'
+  file: tables/page-51-controls-transmit-modulation-settings-table-63-txaskreg-register-address-15h-res.yaml
+  rowCount: 2
+- page: 51
+  title: Table 64. TxASKReg register bit descriptions
+  file: tables/page-51-table-64-txaskreg-register-bit-descriptions.yaml
+  rowCount: 3
+- page: 51
+  title: 'Selects the internal sources for the analog module. Table 65.TxSelReg register
+    (address 16h); reset value: 10h bit allocation'
+  file: tables/page-51-selects-the-internal-sources-for-the-analog-module-table-65-txselreg-register-ad.yaml
+  rowCount: 2
+- page: 51
+  title: Table 66.TxSelReg register bit descriptions
+  file: tables/page-51-table-66-txselreg-register-bit-descriptions.yaml
+  rowCount: 6
+- page: 52
+  title: Table 66.TxSelReg register bit descriptions …continued
+  file: tables/page-52-table-66-txselreg-register-bit-descriptions-continued.yaml
+  rowCount: 10
+- page: 52
+  title: 'Selects internal receiver settings. Table 67.RxSelReg register (address
+    17h); reset value: 84h bit allocation'
+  file: tables/page-52-selects-internal-receiver-settings-table-67-rxselreg-register-address-17h-reset.yaml
+  rowCount: 2
+- page: 52
+  title: Table 68.RxSelReg register bit descriptions
+  file: tables/page-52-table-68-rxselreg-register-bit-descriptions.yaml
+  rowCount: 5
+- page: 53
+  title: 'Selects thresholds for the bit decoder. Table 69.RxThresholdReg register
+    (address 18h); reset value: 84h bit allocation'
+  file: tables/page-53-selects-thresholds-for-the-bit-decoder-table-69-rxthresholdreg-register-address.yaml
+  rowCount: 2
+- page: 53
+  title: Table 70.RxThresholdReg register bit descriptions
+  file: tables/page-53-table-70-rxthresholdreg-register-bit-descriptions.yaml
+  rowCount: 3
+- page: 53
+  title: 'Defines demodulator settings. Table 71.DemodReg register (address 19h);
+    reset value: 4Dh bit allocation'
+  file: tables/page-53-defines-demodulator-settings-table-71-demodreg-register-address-19h-reset-value.yaml
+  rowCount: 2
+- page: 53
+  title: Table 72. DemodReg register bit descriptions
+  file: tables/page-53-table-72-demodreg-register-bit-descriptions.yaml
+  rowCount: 5
+- page: 54
+  title: Table 72.DemodReg register bit descriptions …continued
+  file: tables/page-54-table-72-demodreg-register-bit-descriptions-continued.yaml
+  rowCount: 3
+- page: 54
+  title: 'Functionality is reserved for future use. Table 75.Reserved register (address
+    1Bh); reset value: 00h bit allocation'
+  file: tables/page-54-functionality-is-reserved-for-future-use-table-75-reserved-register-address-1bh.yaml
+  rowCount: 2
+- page: 55
+  title: 'MfRxReg register Table 79.MfRxReg register (address 1Dh); reset value: 00h
+    bit allocation'
+  file: tables/page-55-mfrxreg-register-table-79-mfrxreg-register-address-1dh-reset-value-00h-bit-alloc.yaml
+  rowCount: 2
+- page: 55
+  title: Table 80.MfRxReg register bit descriptions
+  file: tables/page-55-table-80-mfrxreg-register-bit-descriptions.yaml
+  rowCount: 3
+- page: 55
+  title: 'Selects the speed of the serial UART interface. Table 83.SerialSpeedReg
+    register (address 1Fh); reset value: EBh bit allocation'
+  file: tables/page-55-selects-the-speed-of-the-serial-uart-interface-table-83-serialspeedreg-register.yaml
+  rowCount: 2
+- page: 56
+  title: Table 84.SerialSpeedReg register bit descriptions
+  file: tables/page-56-table-84-serialspeedreg-register-bit-descriptions.yaml
+  rowCount: 2
+- page: 58
+  title: 'Sets the modulation width. Table 93.ModWidthReg register (address 24h);
+    reset value: 26h bit allocation'
+  file: tables/page-58-sets-the-modulation-width-table-93-modwidthreg-register-address-24h-reset-value.yaml
+  rowCount: 2
+- page: 58
+  title: Table 94.ModWidthReg register bit descriptions
+  file: tables/page-58-table-94-modwidthreg-register-bit-descriptions.yaml
+  rowCount: 1
+- page: 58
+  title: 'Functionality is reserved for future use. Table 95.Reserved register (address
+    25h); reset value: 87h bit allocation'
+  file: tables/page-58-functionality-is-reserved-for-future-use-table-95-reserved-register-address-25h.yaml
+  rowCount: 2
+- page: 59
+  title: 'Configures the receiver gain. Table 97.RFCfgReg register (address 26h);
+    reset value: 48h bit allocation'
+  file: tables/page-59-configures-the-receiver-gain-table-97-rfcfgreg-register-address-26h-reset-value.yaml
+  rowCount: 2
+- page: 59
+  title: Table 98.RFCfgReg register bit descriptions
+  file: tables/page-59-table-98-rfcfgreg-register-bit-descriptions.yaml
+  rowCount: 11
+- page: 59
+  title: Table 100. GsNReg register bit descriptions
+  file: tables/page-59-table-100-gsnreg-register-bit-descriptions.yaml
+  rowCount: 2
+- page: 60
+  title: 'Defines the conductance of the p-driver output during periods of no modulation.
+    Table 101. CWGsPReg register (address 28h); reset value: 20h bit allocation'
+  file: tables/page-60-defines-the-conductance-of-the-p-driver-output-during-periods-of-no-modulation-t.yaml
+  rowCount: 2
+- page: 60
+  title: Table 102. CWGsPReg register bit descriptions
+  file: tables/page-60-table-102-cwgspreg-register-bit-descriptions.yaml
+  rowCount: 2
+- page: 60
+  title: 'Defines the conductance of the p-driver output during modulation. Table
+    103. ModGsPReg register (address 29h); reset value: 20h bit allocation'
+  file: tables/page-60-defines-the-conductance-of-the-p-driver-output-during-modulation-table-103-modgs.yaml
+  rowCount: 2
+- page: 60
+  title: Table 104. ModGsPReg register bit descriptions
+  file: tables/page-60-table-104-modgspreg-register-bit-descriptions.yaml
+  rowCount: 2
+- page: 60
+  title: '8 bits are in the TPrescalerReg register. Table 105. TModeReg register (address
+    2Ah); reset value: 00h bit allocation'
+  file: tables/page-60-8-bits-are-in-the-tprescalerreg-register-table-105-tmodereg-register-address-2ah.yaml
+  rowCount: 2
+- page: 61
+  title: Table 106. TModeReg register bit descriptions
+  file: tables/page-61-table-106-tmodereg-register-bit-descriptions.yaml
+  rowCount: 9
+- page: 61
+  title: 'Table 107. TPrescalerReg register (address 2Bh); reset value: 00h bit allocation'
+  file: tables/page-61-table-107-tprescalerreg-register-address-2bh-reset-value-00h-bit-allocation.yaml
+  rowCount: 2
+- page: 62
+  title: Table 108. TPrescalerReg register bit descriptions
+  file: tables/page-62-table-108-tprescalerreg-register-bit-descriptions.yaml
+  rowCount: 1
+- page: 62
+  title: 'Table 111. TReloadReg (lower bits) register (address 2Dh); reset value:
+    00h bit allocation'
+  file: tables/page-62-table-111-treloadreg-lower-bits-register-address-2dh-reset-value-00h-bit-allocat.yaml
+  rowCount: 2
+- page: 62
+  title: Table 112. TReloadReg register lower bit descriptions
+  file: tables/page-62-table-112-treloadreg-register-lower-bit-descriptions.yaml
+  rowCount: 1
+- page: 63
+  title: 'Functionality is reserved for future use. Table 117. Reserved register (address
+    30h); reset value: 00h bit allocation'
+  file: tables/page-63-functionality-is-reserved-for-future-use-table-117-reserved-register-address-30h.yaml
+  rowCount: 2
+- page: 63
+  title: 'General test signal configuration. Table 119. TestSel1Reg register (address
+    31h); reset value: 00h bit allocation'
+  file: tables/page-63-general-test-signal-configuration-table-119-testsel1reg-register-address-31h-res.yaml
+  rowCount: 2
+- page: 64
+  title: Table 120. TestSel1Reg register bit descriptions
+  file: tables/page-64-table-120-testsel1reg-register-bit-descriptions.yaml
+  rowCount: 2
+- page: 64
+  title: Table 122. TestSel2Reg register bit descriptions
+  file: tables/page-64-table-122-testsel2reg-register-bit-descriptions.yaml
+  rowCount: 4
+- page: 64
+  title: 'Enables the test bus pin output driver. Table 123. TestPinEnReg register
+    (address 33h); reset value: 80h bit allocation'
+  file: tables/page-64-enables-the-test-bus-pin-output-driver-table-123-testpinenreg-register-address-3.yaml
+  rowCount: 2
+- page: 65
+  title: Table 124. TestPinEnReg register bit descriptions
+  file: tables/page-65-table-124-testpinenreg-register-bit-descriptions.yaml
+  rowCount: 3
+- page: 65
+  title: 'Defines the HIGH and LOW values for the test port D1 to D7 when it is used
+    as I/O. Table 125. TestPinValueReg register (address 34h); reset value: 00h bit
+    allocation'
+  file: tables/page-65-defines-the-high-and-low-values-for-the-test-port-d1-to-d7-when-it-is-used-as-i.yaml
+  rowCount: 2
+- page: 65
+  title: Table 126. TestPinValueReg register bit descriptions
+  file: tables/page-65-table-126-testpinvaluereg-register-bit-descriptions.yaml
+  rowCount: 3
+- page: 65
+  title: 'Shows the status of the internal test bus. Table 127. TestBusReg register
+    (address 35h); reset value: xxh bit allocation'
+  file: tables/page-65-shows-the-status-of-the-internal-test-bus-table-127-testbusreg-register-address.yaml
+  rowCount: 2
+- page: 66
+  title: Table 128. TestBusReg register bit descriptions
+  file: tables/page-66-table-128-testbusreg-register-bit-descriptions.yaml
+  rowCount: 1
+- page: 66
+  title: 'Controls the digital self-test. Table 129. AutoTestReg register (address
+    36h); reset value: 40h bit allocation'
+  file: tables/page-66-controls-the-digital-self-test-table-129-autotestreg-register-address-36h-reset.yaml
+  rowCount: 2
+- page: 66
+  title: Table 130. AutoTestReg register bit descriptions
+  file: tables/page-66-table-130-autotestreg-register-bit-descriptions.yaml
+  rowCount: 4
+- page: 66
+  title: 'Shows the MFRC522 software version. Table 131. VersionReg register (address
+    37h); reset value: xxh bit allocation'
+  file: tables/page-66-shows-the-mfrc522-software-version-table-131-versionreg-register-address-37h-res.yaml
+  rowCount: 2
+- page: 66
+  title: Table 132. VersionReg register bit descriptions
+  file: tables/page-66-table-132-versionreg-register-bit-descriptions.yaml
+  rowCount: 2
+- page: 67
+  title: Table 134. AnalogTestReg register bit descriptions
+  file: tables/page-67-table-134-analogtestreg-register-bit-descriptions.yaml
+  rowCount: 18
+- page: 68
+  title: 'Defines the test value for TestDAC1. Table 135. TestDAC1Reg register (address
+    39h); reset value: xxh bit allocation'
+  file: tables/page-68-defines-the-test-value-for-testdac1-table-135-testdac1reg-register-address-39h-r.yaml
+  rowCount: 2
+- page: 68
+  title: Table 136. TestDAC1Reg register bit descriptions
+  file: tables/page-68-table-136-testdac1reg-register-bit-descriptions.yaml
+  rowCount: 3
+- page: 68
+  title: 'Defines the test value for TestDAC2. Table 137. TestDAC2Reg register (address
+    3Ah); reset value: xxh bit allocation'
+  file: tables/page-68-defines-the-test-value-for-testdac2-table-137-testdac2reg-register-address-3ah-r.yaml
+  rowCount: 2
+- page: 68
+  title: Table 138. TestDAC2Reg register bit descriptions
+  file: tables/page-68-table-138-testdac2reg-register-bit-descriptions.yaml
+  rowCount: 2
+- page: 68
+  title: 'Shows the values of ADC I and Q channels. Table 139. TestADCReg register
+    (address 3Bh); reset value: xxh bit allocation'
+  file: tables/page-68-shows-the-values-of-adc-i-and-q-channels-table-139-testadcreg-register-address-3.yaml
+  rowCount: 2
+- page: 70
+  title: MFRC522 command overview Table 149. Command overview
+  file: tables/page-70-mfrc522-command-overview-table-149-command-overview.yaml
+  rowCount: 11
+- page: 74
+  title: Table 150. Limiting values In accordance with the Absolute Maximum Rating
+    System (IEC 60134).
+  file: tables/page-74-table-150-limiting-values-in-accordance-with-the-absolute-maximum-rating-system.yaml
+  rowCount: 14
+- page: 74
+  title: Table 151. Operating conditions
+  file: tables/page-74-table-151-operating-conditions.yaml
+  rowCount: 6
+- page: 75
+  title: Table 152. Thermal characteristics
+  file: tables/page-75-table-152-thermal-characteristics.yaml
+  rowCount: 1
+- page: 75
+  title: Table 153. Characteristics
+  file: tables/page-75-table-153-characteristics.yaml
+  rowCount: 26
+- page: 76
+  title: Table 153. Characteristics …continued
+  file: tables/page-76-table-153-characteristics-continued.yaml
+  rowCount: 27
+- page: 77
+  title: Table 153. Characteristics …continued
+  file: tables/page-77-table-153-characteristics-continued.yaml
+  rowCount: 23
+- page: 78
+  title: Table 153. Characteristics …continued
+  file: tables/page-78-table-153-characteristics-continued.yaml
+  rowCount: 9
+- page: 78
+  title: Timing characteristics Table 154. SPI timing characteristics
+  file: tables/page-78-timing-characteristics-table-154-spi-timing-characteristics.yaml
+  rowCount: 3
+- page: 79
+  title: Table 154. SPI timing characteristics …continued
+  file: tables/page-79-table-154-spi-timing-characteristics-continued.yaml
+  rowCount: 4
+- page: 79
+  title: Table 155. I2C-bus timing in Fast mode
+  file: tables/page-79-table-155-i2c-bus-timing-in-fast-mode.yaml
+  rowCount: 14
+- page: 83
+  title: 'Table 156. Test bus signals: TestBusSel[4:0] = 07h'
+  file: tables/page-83-table-156-test-bus-signals-testbussel-4-0-07h.yaml
+  rowCount: 6
+- page: 83
+  title: 'Table 157. Test bus signals: TestBusSel[4:0] = 0Dh'
+  file: tables/page-83-table-157-test-bus-signals-testbussel-4-0-0dh.yaml
+  rowCount: 5
+- page: 83
+  title: pull-down resistor is connected to pin AUX1 or AUX2. Table 158. Test signal
+    descriptions
+  file: tables/page-83-pull-down-resistor-is-connected-to-pin-aux1-or-aux2-table-158-test-signal-descri.yaml
+  rowCount: 11
+- page: 90
+  title: Table 159. Abbreviations
+  file: tables/page-90-table-159-abbreviations.yaml
+  rowCount: 21
+- page: 91
+  title: Table 160. Revision history
+  file: tables/page-91-table-160-revision-history.yaml
+  rowCount: 13
+- page: 92
+  title: 23.1 Data sheet status
+  file: tables/page-92-23-1-data-sheet-status.yaml
+  rowCount: 3
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

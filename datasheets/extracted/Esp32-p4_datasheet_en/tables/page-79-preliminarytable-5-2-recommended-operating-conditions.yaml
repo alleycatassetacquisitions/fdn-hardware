@@ -1,0 +1,72 @@
+source: Esp32-p4_datasheet_en.pdf
+page: 79
+title: PRELIMINARYTable 5-2. Recommended Operating Conditions
+header:
+- PRELIMINARYParameter
+- PRELIMINARYDescription
+- PRELIMINARYMin
+- PRELIMINARYTyp
+- PRELIMINARYMax
+- PRELIMINARY Unit
+rows:
+- - PRELIMINARYVDD_LDO, VDD_DCDCC, VDD_ANA, VDD_BAT, VDD_LP
+  - PRELIMINARYRecommended input voltage
+  - PRELIMINARY3.0
+  - PRELIMINARY3.3
+  - PRELIMINARY3.6
+  - PRELIMINARYV
+- - PRELIMINARYVDD_IO_0, VDD_FLASHIO, VDD_IO_4, VDD_IO_5, VDD_IO_6
+  - PRELIMINARYRecommended input voltage
+  - PRELIMINARY1.65/3.0
+  - PRELIMINARY1.8/3.3
+  - PRELIMINARY1.95/3.6
+  - PRELIMINARYV
+- - VDD_PSRAM_0, VDD_PSRAM_1
+  - Recommended input voltage
+  - '1.65'
+  - '1.8'
+  - '1.95'
+  - V
+- - VDD_HP_0, VDD_HP_2, VDD_HP_3
+  - Recommended input voltage
+  - '0.99'
+  - '1.1'
+  - '1.3'
+  - V
+- - VDD_MIPI_DPHY
+  - Recommended input voltage
+  - '2.25'
+  - '2.5'
+  - '2.75'
+  - V
+records:
+- preliminaryparameter: PRELIMINARYVDD_LDO, VDD_DCDCC, VDD_ANA, VDD_BAT, VDD_LP
+  preliminarydescription: PRELIMINARYRecommended input voltage
+  preliminarymin: PRELIMINARY3.0
+  preliminarytyp: PRELIMINARY3.3
+  preliminarymax: PRELIMINARY3.6
+  preliminary_unit: PRELIMINARYV
+- preliminaryparameter: PRELIMINARYVDD_IO_0, VDD_FLASHIO, VDD_IO_4, VDD_IO_5, VDD_IO_6
+  preliminarydescription: PRELIMINARYRecommended input voltage
+  preliminarymin: PRELIMINARY1.65/3.0
+  preliminarytyp: PRELIMINARY1.8/3.3
+  preliminarymax: PRELIMINARY1.95/3.6
+  preliminary_unit: PRELIMINARYV
+- preliminaryparameter: VDD_PSRAM_0, VDD_PSRAM_1
+  preliminarydescription: Recommended input voltage
+  preliminarymin: '1.65'
+  preliminarytyp: '1.8'
+  preliminarymax: '1.95'
+  preliminary_unit: V
+- preliminaryparameter: VDD_HP_0, VDD_HP_2, VDD_HP_3
+  preliminarydescription: Recommended input voltage
+  preliminarymin: '0.99'
+  preliminarytyp: '1.1'
+  preliminarymax: '1.3'
+  preliminary_unit: V
+- preliminaryparameter: VDD_MIPI_DPHY
+  preliminarydescription: Recommended input voltage
+  preliminarymin: '2.25'
+  preliminarytyp: '2.5'
+  preliminarymax: '2.75'
+  preliminary_unit: V

@@ -1,0 +1,233 @@
+source: SN65DSI83ZXHR.pdf
+page: 7
+title: 6.5 Electrical Characteristicsover operating free-air temperature range (unless
+  otherwise noted)
+header:
+- PARAMETER
+- TEST CONDITIONS
+- MIN
+- TYP(1)
+- MAX
+- UNIT
+rows:
+- - VLow-level control signal input voltageIL
+  - ''
+  - 0.3 × VCC
+  - ''
+  - ''
+  - V
+- - VHigh-level control signal input voltageIH
+  - ''
+  - 0.7 × VCC
+  - ''
+  - ''
+  - ''
+- - VHigh-level output voltageOH
+  - I = –4 mAOH
+  - '1.25'
+  - ''
+  - ''
+  - ''
+- - VLow-level output voltageOL
+  - I = 4 mAOL
+  - '0.4'
+  - ''
+  - ''
+  - ''
+- - IInput failsafe leakage currentLKG
+  - V = 0; V = 1.8 VCCCC(PIN)
+  - ±30
+  - ''
+  - ''
+  - μA
+- - IHigh-level input currentIH
+  - Any input pin
+  - ±30
+  - ''
+  - ''
+  - ''
+- - ILow-level input currentIL
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - IHigh-impedance output currentOZ
+  - Any output pin
+  - ±10
+  - ''
+  - ''
+  - ''
+- - IShort-circuit output currentOS
+  - Any output driving GND short
+  - ±20
+  - ''
+  - ''
+  - mA
+- - IDevice active currentCC
+  - See (2)
+  - '77112'
+  - ''
+  - ''
+  - mA
+- - IDevice standby currentULPS
+  - All data and clock lanes are in ultra-lowpower state (ULPS)
+  - '7.710'
+  - ''
+  - ''
+  - ''
+- - IShutdown currentRST
+  - EN = 0
+  - 0.040.06
+  - ''
+  - ''
+  - ''
+- - REN control input resistorEN
+  - ''
+  - '200'
+  - ''
+  - ''
+  - kΩ
+- - MIPI DSI INTERFACE
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - VLP receiver input high thresholdIH-LP
+  - See Figure 6-2
+  - '880'
+  - ''
+  - ''
+  - mV
+- - VLP receiver input low thresholdIL-LP
+  - ''
+  - '550'
+  - ''
+  - ''
+  - ''
+- - '|V|HS differential input voltageID'
+  - ''
+  - '70270'
+  - ''
+  - ''
+  - ''
+- - '|V|HS differential input voltage thresholdIDT'
+  - ''
+  - '50'
+  - ''
+  - ''
+  - ''
+- - LP receiver input low threshold; ultra-lowV IL-ULPSpower state (ULPS)
+  - ''
+  - '300'
+  - ''
+  - ''
+  - ''
+- - VHS common mode voltage; steady-stateCM-HS
+  - ''
+  - '70330'
+  - ''
+  - ''
+  - ''
+- - HS common mode peak-to-peak variation ΔVCM-HSincluding symbol delta and interference
+  - ''
+  - '100'
+  - ''
+  - ''
+  - ''
+- - VHS single-ended input high voltageIH-HS
+  - See Figure 6-2
+  - '460'
+  - ''
+  - ''
+  - ''
+- - VHS single-ended input low voltageIL-HS
+  - ''
+  - –40
+  - ''
+  - ''
+  - ''
+- - HS termination enable; single-ended inputV TERM-ENvoltage (both Dp and Dn apply
+    to enable)
+  - Termination is switched simultaneous forDn and Dp
+  - '450'
+  - ''
+  - ''
+  - ''
+- - RHS mode differential input impedanceDIFF-HS
+  - ''
+  - '80125'
+  - ''
+  - ''
+  - Ω
+records:
+- parameter: VLow-level control signal input voltageIL
+  min: 0.3 × VCC
+  unit: V
+- parameter: VHigh-level control signal input voltageIH
+  min: 0.7 × VCC
+- parameter: VHigh-level output voltageOH
+  test_conditions: I = –4 mAOH
+  min: '1.25'
+- parameter: VLow-level output voltageOL
+  test_conditions: I = 4 mAOL
+  min: '0.4'
+- parameter: IInput failsafe leakage currentLKG
+  test_conditions: V = 0; V = 1.8 VCCCC(PIN)
+  min: ±30
+  unit: μA
+- parameter: IHigh-level input currentIH
+  test_conditions: Any input pin
+  min: ±30
+- parameter: ILow-level input currentIL
+- parameter: IHigh-impedance output currentOZ
+  test_conditions: Any output pin
+  min: ±10
+- parameter: IShort-circuit output currentOS
+  test_conditions: Any output driving GND short
+  min: ±20
+  unit: mA
+- parameter: IDevice active currentCC
+  test_conditions: See (2)
+  min: '77112'
+  unit: mA
+- parameter: IDevice standby currentULPS
+  test_conditions: All data and clock lanes are in ultra-lowpower state (ULPS)
+  min: '7.710'
+- parameter: IShutdown currentRST
+  test_conditions: EN = 0
+  min: 0.040.06
+- parameter: REN control input resistorEN
+  min: '200'
+  unit: kΩ
+- parameter: MIPI DSI INTERFACE
+- parameter: VLP receiver input high thresholdIH-LP
+  test_conditions: See Figure 6-2
+  min: '880'
+  unit: mV
+- parameter: VLP receiver input low thresholdIL-LP
+  min: '550'
+- parameter: '|V|HS differential input voltageID'
+  min: '70270'
+- parameter: '|V|HS differential input voltage thresholdIDT'
+  min: '50'
+- parameter: LP receiver input low threshold; ultra-lowV IL-ULPSpower state (ULPS)
+  min: '300'
+- parameter: VHS common mode voltage; steady-stateCM-HS
+  min: '70330'
+- parameter: HS common mode peak-to-peak variation ΔVCM-HSincluding symbol delta and
+    interference
+  min: '100'
+- parameter: VHS single-ended input high voltageIH-HS
+  test_conditions: See Figure 6-2
+  min: '460'
+- parameter: VHS single-ended input low voltageIL-HS
+  min: –40
+- parameter: HS termination enable; single-ended inputV TERM-ENvoltage (both Dp and
+    Dn apply to enable)
+  test_conditions: Termination is switched simultaneous forDn and Dp
+  min: '450'
+- parameter: RHS mode differential input impedanceDIFF-HS
+  min: '80125'
+  unit: Ω

@@ -1,0 +1,43 @@
+source: MFRC522_NXP.pdf
+page: 41
+title: 'Error bit register showing the error status of the last command executed.
+  Table 33.ErrorReg register (address 06h); reset value: 00h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - WrErr
+  - TempErr
+  - reserved
+  - BufferOvfl
+  - CollErr
+  - CRCErr
+  - ParityErr
+  - ProtocolErr
+- - Access
+  - R
+  - R
+  - '-'
+  - R
+  - R
+  - R
+  - R
+  - R
+records:
+- bit: Access
+  '7': R
+  '6': R
+  '5': '-'
+  '4': R
+  '3': R
+  '2': R
+  '1': R
+  '0': R

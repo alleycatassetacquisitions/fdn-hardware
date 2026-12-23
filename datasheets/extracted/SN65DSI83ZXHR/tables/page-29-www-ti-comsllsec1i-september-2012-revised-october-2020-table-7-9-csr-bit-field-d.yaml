@@ -1,0 +1,192 @@
+source: SN65DSI83ZXHR.pdf
+page: 29
+title: www.ti.comSLLSEC1I – SEPTEMBER 2012 – REVISED OCTOBER 2020 Table 7-9. CSR Bit
+  Field Definitions – IRQ Registers
+header:
+- ADDRESS
+- BIT
+- DESCRIPTION
+- DEFAULT
+- ACCESS (1)
+rows:
+- - '0xE0'
+  - '0'
+  - IRQ_ENWhen enabled by this field, the IRQ output is driven high to communicateIRQ
+    events. 0 – IRQ output is high-impedance (default) 1 – IRQ output is driven high
+    when a bit is set in registers 0xE5 that also hasthe corresponding IRQ_EN bit
+    set to enable the interrupt condition
+  - '0'
+  - R/W
+- - '0xE1'
+  - '7'
+  - CHA_SYNCH_ERR_EN0 – CHA_SYNCH_ERR is masked1 – CHA_SYNCH_ERR is enabled to generate
+    IRQ events
+  - '0'
+  - R/W
+- - ''
+  - '6'
+  - CHA_CRC_ERR_EN0 – CHA_CRC_ERR is masked1 – CHA_CRC_ERR is enabled to generate
+    IRQ events
+  - '0'
+  - R/W
+- - ''
+  - '5'
+  - CHA_UNC_ECC_ERR_EN0 – CHA_UNC_ECC_ERR is masked1 – CHA_UNC_ECC_ERR is enabled
+    to generate IRQ events
+  - '0'
+  - R/W
+- - ''
+  - '4'
+  - CHA_COR_ECC_ERR_EN0 – CHA_COR_ECC_ERR is masked1 – CHA_COR_ECC_ERR is enabled
+    to generate IRQ events
+  - '0'
+  - R/W
+- - ''
+  - '3'
+  - CHA_LLP_ERR_EN0 – CHA_LLP_ERR is masked1 – CHA_ LLP_ERR is enabled to generate
+    IRQ events
+  - '0'
+  - R/W
+- - ''
+  - '2'
+  - CHA_SOT_BIT_ERR_EN0 – CHA_SOT_BIT_ERR is masked1 – CHA_SOT_BIT_ERR is enabled
+    to generate IRQ events
+  - '0'
+  - R/W
+- - ''
+  - '0'
+  - PLL_UNLOCK_EN0 – PLL_UNLOCK is masked1 – PLL_UNLOCK is enabled to generate IRQ
+    events
+  - '0'
+  - R/W
+- - '0xE5'
+  - '7'
+  - CHA_SYNCH_ERRWhen the DSI channel A packet processor detects an HS or VSsynchronization
+    error, that is, an unexpected sync packet; this bit is set; thisbit is cleared
+    by writing a 1 value.
+  - '0'
+  - R/W1C
+- - ''
+  - '6'
+  - CHA_CRC_ERRWhen the DSI channel A packet processor detects a data stream CRC error,
+    this bit is set; this bit is cleared by writing a 1 value.
+  - '0'
+  - R/W1C
+- - ''
+  - '5'
+  - CHA_UNC_ECC_ERRWhen the DSI channel A packet processor detects an uncorrectable
+    ECCerror, this bit is set; this bit is cleared by writing a 1 value.
+  - '0'
+  - R/W1C
+- - ''
+  - '4'
+  - CHA_COR_ECC_ERRWhen the DSI channel A packet processor detects a correctable ECC
+    error, this bit is set; this bit is cleared by writing a 1 value.
+  - '0'
+  - R/W1C
+- - ''
+  - '3'
+  - CHA_LLP_ERRWhen the DSI channel A packet processor detects a low level protocol
+    error, this bit is set; this bit is cleared by writing a 1 value. Low-level protocol
+    errors include SoT and EoT sync errors, Escape Modeentry command errors, LP transmission
+    sync errors, and false control errors. Lane merge errors are reported by this
+    status condition.
+  - '0'
+  - R/W1C
+- - ''
+  - '2'
+  - CHA_SOT_BIT_ERRWhen the DSI channel A packet processor detects an SoT leader sequencebit
+    error, this bit is set; this bit is cleared by writing a 1 value.
+  - '0'
+  - R/W1C
+- - ''
+  - '0'
+  - PLL_UNLOCKThis bit is set whenever the PLL Lock status transitions from LOCK toUNLOCK.
+  - '1'
+  - R/W1C
+records:
+- address: '0xE0'
+  bit: '0'
+  description: IRQ_ENWhen enabled by this field, the IRQ output is driven high to
+    communicateIRQ events. 0 – IRQ output is high-impedance (default) 1 – IRQ output
+    is driven high when a bit is set in registers 0xE5 that also hasthe corresponding
+    IRQ_EN bit set to enable the interrupt condition
+  default: '0'
+  access_(1): R/W
+- address: '0xE1'
+  bit: '7'
+  description: CHA_SYNCH_ERR_EN0 – CHA_SYNCH_ERR is masked1 – CHA_SYNCH_ERR is enabled
+    to generate IRQ events
+  default: '0'
+  access_(1): R/W
+- bit: '6'
+  description: CHA_CRC_ERR_EN0 – CHA_CRC_ERR is masked1 – CHA_CRC_ERR is enabled to
+    generate IRQ events
+  default: '0'
+  access_(1): R/W
+- bit: '5'
+  description: CHA_UNC_ECC_ERR_EN0 – CHA_UNC_ECC_ERR is masked1 – CHA_UNC_ECC_ERR
+    is enabled to generate IRQ events
+  default: '0'
+  access_(1): R/W
+- bit: '4'
+  description: CHA_COR_ECC_ERR_EN0 – CHA_COR_ECC_ERR is masked1 – CHA_COR_ECC_ERR
+    is enabled to generate IRQ events
+  default: '0'
+  access_(1): R/W
+- bit: '3'
+  description: CHA_LLP_ERR_EN0 – CHA_LLP_ERR is masked1 – CHA_ LLP_ERR is enabled
+    to generate IRQ events
+  default: '0'
+  access_(1): R/W
+- bit: '2'
+  description: CHA_SOT_BIT_ERR_EN0 – CHA_SOT_BIT_ERR is masked1 – CHA_SOT_BIT_ERR
+    is enabled to generate IRQ events
+  default: '0'
+  access_(1): R/W
+- bit: '0'
+  description: PLL_UNLOCK_EN0 – PLL_UNLOCK is masked1 – PLL_UNLOCK is enabled to generate
+    IRQ events
+  default: '0'
+  access_(1): R/W
+- address: '0xE5'
+  bit: '7'
+  description: CHA_SYNCH_ERRWhen the DSI channel A packet processor detects an HS
+    or VSsynchronization error, that is, an unexpected sync packet; this bit is set;
+    thisbit is cleared by writing a 1 value.
+  default: '0'
+  access_(1): R/W1C
+- bit: '6'
+  description: CHA_CRC_ERRWhen the DSI channel A packet processor detects a data stream
+    CRC error, this bit is set; this bit is cleared by writing a 1 value.
+  default: '0'
+  access_(1): R/W1C
+- bit: '5'
+  description: CHA_UNC_ECC_ERRWhen the DSI channel A packet processor detects an uncorrectable
+    ECCerror, this bit is set; this bit is cleared by writing a 1 value.
+  default: '0'
+  access_(1): R/W1C
+- bit: '4'
+  description: CHA_COR_ECC_ERRWhen the DSI channel A packet processor detects a correctable
+    ECC error, this bit is set; this bit is cleared by writing a 1 value.
+  default: '0'
+  access_(1): R/W1C
+- bit: '3'
+  description: CHA_LLP_ERRWhen the DSI channel A packet processor detects a low level
+    protocol error, this bit is set; this bit is cleared by writing a 1 value. Low-level
+    protocol errors include SoT and EoT sync errors, Escape Modeentry command errors,
+    LP transmission sync errors, and false control errors. Lane merge errors are reported
+    by this status condition.
+  default: '0'
+  access_(1): R/W1C
+- bit: '2'
+  description: CHA_SOT_BIT_ERRWhen the DSI channel A packet processor detects an SoT
+    leader sequencebit error, this bit is set; this bit is cleared by writing a 1
+    value.
+  default: '0'
+  access_(1): R/W1C
+- bit: '0'
+  description: PLL_UNLOCKThis bit is set whenever the PLL Lock status transitions
+    from LOCK toUNLOCK.
+  default: '1'
+  access_(1): R/W1C

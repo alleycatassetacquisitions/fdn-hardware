@@ -1,0 +1,130 @@
+source: TMP102AIDRLR.pdf
+page: 5
+title: Electrical Characteristics (continued) At T = 25°C and V = 1.4 to 3.6 V, unless
+  otherwise noted. AS
+header:
+- ''
+- PARAMETER
+- ''
+- TEST CONDITIONS
+- MIN
+- TYP
+- MAX
+- UNIT
+rows:
+- - POWER SUPPLY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Operating supply range
+  - ''
+  - ''
+  - ''
+  - +1.4+3.6
+  - ''
+  - ''
+  - V
+- - IAverage quiescent currentQ
+  - ''
+  - ''
+  - Serial bus inactive, CR1 = 1, CR0 = 0 (default)
+  - '710'
+  - ''
+  - ''
+  - μA
+- - ''
+  - ''
+  - ''
+  - Serial bus active, SCL frequency = 400 kHz
+  - '15'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - Serial bus active, SCL frequency = 3.4 MHz
+  - '85'
+  - ''
+  - ''
+  - ''
+- - IShutdown currentSD
+  - ''
+  - ''
+  - Serial bus inactive
+  - '0.51'
+  - ''
+  - ''
+  - μA
+- - ''
+  - ''
+  - ''
+  - Serial bus active, SCL frequency = 400 kHz
+  - '10'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - Serial bus active, SCL frequency = 3.4 MHz
+  - '80'
+  - ''
+  - ''
+  - ''
+- - TEMPERATURE
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Specified range
+  - ''
+  - ''
+  - ''
+  - –40125
+  - ''
+  - ''
+  - °C
+- - Operating range
+  - ''
+  - ''
+  - ''
+  - –55150
+  - ''
+  - ''
+  - °C
+records:
+- col_0: POWER SUPPLY
+- col_0: Operating supply range
+  min: +1.4+3.6
+  unit: V
+- col_0: IAverage quiescent currentQ
+  test_conditions: Serial bus inactive, CR1 = 1, CR0 = 0 (default)
+  min: '710'
+  unit: μA
+- test_conditions: Serial bus active, SCL frequency = 400 kHz
+  min: '15'
+- test_conditions: Serial bus active, SCL frequency = 3.4 MHz
+  min: '85'
+- col_0: IShutdown currentSD
+  test_conditions: Serial bus inactive
+  min: '0.51'
+  unit: μA
+- test_conditions: Serial bus active, SCL frequency = 400 kHz
+  min: '10'
+- test_conditions: Serial bus active, SCL frequency = 3.4 MHz
+  min: '80'
+- col_0: TEMPERATURE
+- col_0: Specified range
+  min: –40125
+  unit: °C
+- col_0: Operating range
+  min: –55150
+  unit: °C

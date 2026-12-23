@@ -1,0 +1,36 @@
+source: MFRC522_NXP.pdf
+page: 66
+title: 'Shows the MFRC522 software version. Table 131. VersionReg register (address
+  37h); reset value: xxh bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - Version[7:0]
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Access
+  - R
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': R

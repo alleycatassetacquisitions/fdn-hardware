@@ -1,0 +1,164 @@
+source: SVH-21T-P1.1.pdf
+page: 3
+title: Table 1
+header:
+- Circuits
+- Model No.
+- ''
+- Dimensions (mm)
+- ''
+- Q'ty/box
+- ''
+rows:
+- - ''
+  - Top entrytype
+  - Side entrytype
+  - A
+  - B
+  - Top entrytype
+  - Side entrytype
+- - '2'
+  - B2P-VH
+  - B2PS-VH
+  - '3.96'
+  - '7.86'
+  - 1,000
+  - 1,000
+- - 3 4
+  - B3P-VHB4P-VH
+  - B3PS-VHB4PS-VH
+  - 7.92 11.88
+  - 11.82 15.78
+  - 1,000 500
+  - 500 500
+- - 4 5 6
+  - B4P-VHB5P-VH B6P-VH
+  - B4PS-VHB5PS-VH B6PS-VH
+  - 11.88 15.84 19.80
+  - 15.78 19.74 23.70
+  - 500 500 250
+  - 500 250 250
+- - '6'
+  - B6P-VH
+  - B6PS-VH
+  - '19.80'
+  - '23.70'
+  - '250'
+  - '250'
+- - '7'
+  - B7P-VH
+  - B7PS-VH
+  - '23.76'
+  - '27.66'
+  - '250'
+  - '250'
+- - 7 8
+  - B7P-VHB8P-VH
+  - B7PS-VHB8PS-VH
+  - 23.76 27.72
+  - 27.66 31.62
+  - 250 200
+  - 250 200
+- - '9'
+  - B8P-VHB9P-VH
+  - B8PS-VHB9PS-VH
+  - '31.68'
+  - '35.58'
+  - '200'
+  - '200'
+- - '10'
+  - B10P-VH
+  - B10PS-VH
+  - '35.64'
+  - '39.54'
+  - '200'
+  - '100'
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Material and Finish
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - 'Post: Brass, copper-undercoated, tin-plated (reflow treatment) Wafer: PA 66,
+    UL94V-0, natural (white) RoHS compliance This product displays (LF)(SN) on a label.'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- model_no: Top entrytype
+  col_2: Side entrytype
+  dimensions_(mm): A
+  col_4: B
+  q'ty/box: Top entrytype
+  col_6: Side entrytype
+- circuits: '2'
+  model_no: B2P-VH
+  col_2: B2PS-VH
+  dimensions_(mm): '3.96'
+  col_4: '7.86'
+  q'ty/box: 1,000
+  col_6: 1,000
+- circuits: 3 4
+  model_no: B3P-VHB4P-VH
+  col_2: B3PS-VHB4PS-VH
+  dimensions_(mm): 7.92 11.88
+  col_4: 11.82 15.78
+  q'ty/box: 1,000 500
+  col_6: 500 500
+- circuits: 4 5 6
+  model_no: B4P-VHB5P-VH B6P-VH
+  col_2: B4PS-VHB5PS-VH B6PS-VH
+  dimensions_(mm): 11.88 15.84 19.80
+  col_4: 15.78 19.74 23.70
+  q'ty/box: 500 500 250
+  col_6: 500 250 250
+- circuits: '6'
+  model_no: B6P-VH
+  col_2: B6PS-VH
+  dimensions_(mm): '19.80'
+  col_4: '23.70'
+  q'ty/box: '250'
+  col_6: '250'
+- circuits: '7'
+  model_no: B7P-VH
+  col_2: B7PS-VH
+  dimensions_(mm): '23.76'
+  col_4: '27.66'
+  q'ty/box: '250'
+  col_6: '250'
+- circuits: 7 8
+  model_no: B7P-VHB8P-VH
+  col_2: B7PS-VHB8PS-VH
+  dimensions_(mm): 23.76 27.72
+  col_4: 27.66 31.62
+  q'ty/box: 250 200
+  col_6: 250 200
+- circuits: '9'
+  model_no: B8P-VHB9P-VH
+  col_2: B8PS-VHB9PS-VH
+  dimensions_(mm): '31.68'
+  col_4: '35.58'
+  q'ty/box: '200'
+  col_6: '200'
+- circuits: '10'
+  model_no: B10P-VH
+  col_2: B10PS-VH
+  dimensions_(mm): '35.64'
+  col_4: '39.54'
+  q'ty/box: '200'
+  col_6: '100'
+- circuits: Material and Finish
+- circuits: 'Post: Brass, copper-undercoated, tin-plated (reflow treatment) Wafer:
+    PA 66, UL94V-0, natural (white) RoHS compliance This product displays (LF)(SN)
+    on a label.'

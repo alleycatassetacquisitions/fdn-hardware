@@ -1,0 +1,135 @@
+source: MFRC522_NXP.pdf
+page: 6
+title: 7.1Pin descriptionTable 3.Pin description
+header:
+- Pin
+- Symbol
+- '[1] Type'
+- Description
+rows:
+- - '1'
+  - I2C
+  - I
+  - I2C-bus enable input[2]
+- - '2'
+  - PVDD
+  - P
+  - pin power supply
+- - '3'
+  - DVDD
+  - P
+  - digital power supply
+- - '4'
+  - DVSS
+  - G
+  - digital ground[3]
+- - '5'
+  - PVSS
+  - G
+  - pin power supply ground
+- - '6'
+  - NRSTPD
+  - I
+  - 'reset and power-down input: power-down: enabled when LOW; internal current sinks
+    are switched off, the oscillator is inhibited and the input pins are disconnected
+    from the outside worldreset: enabled by a positive edge'
+- - '7'
+  - MFIN
+  - I
+  - MIFARE signal input
+- - '8'
+  - MFOUT
+  - O
+  - MIFARE signal output
+- - '9'
+  - SVDD
+  - P
+  - MFIN and MFOUT pin power supply
+- - '10'
+  - TVSS
+  - G
+  - transmitter output stage 1 ground
+- - '11'
+  - TX1
+  - O
+  - transmitter 1 modulated 13.56 MHz energy carrier output
+- - '12'
+  - TVDD
+  - P
+  - 'transmitter power supply: supplies the output stage of transmitters 1 and 2'
+- - '13'
+  - TX2
+  - O
+  - transmitter 2 modulated 13.56 MHz energy carrier output
+- - '14'
+  - TVSS
+  - G
+  - transmitter output stage 2 ground
+- - '15'
+  - AVDD
+  - P
+  - analog power supply
+records:
+- pin: '1'
+  symbol: I2C
+  '[1]_type': I
+  description: I2C-bus enable input[2]
+- pin: '2'
+  symbol: PVDD
+  '[1]_type': P
+  description: pin power supply
+- pin: '3'
+  symbol: DVDD
+  '[1]_type': P
+  description: digital power supply
+- pin: '4'
+  symbol: DVSS
+  '[1]_type': G
+  description: digital ground[3]
+- pin: '5'
+  symbol: PVSS
+  '[1]_type': G
+  description: pin power supply ground
+- pin: '6'
+  symbol: NRSTPD
+  '[1]_type': I
+  description: 'reset and power-down input: power-down: enabled when LOW; internal
+    current sinks are switched off, the oscillator is inhibited and the input pins
+    are disconnected from the outside worldreset: enabled by a positive edge'
+- pin: '7'
+  symbol: MFIN
+  '[1]_type': I
+  description: MIFARE signal input
+- pin: '8'
+  symbol: MFOUT
+  '[1]_type': O
+  description: MIFARE signal output
+- pin: '9'
+  symbol: SVDD
+  '[1]_type': P
+  description: MFIN and MFOUT pin power supply
+- pin: '10'
+  symbol: TVSS
+  '[1]_type': G
+  description: transmitter output stage 1 ground
+- pin: '11'
+  symbol: TX1
+  '[1]_type': O
+  description: transmitter 1 modulated 13.56 MHz energy carrier output
+- pin: '12'
+  symbol: TVDD
+  '[1]_type': P
+  description: 'transmitter power supply: supplies the output stage of transmitters
+    1 and 2'
+- pin: '13'
+  symbol: TX2
+  '[1]_type': O
+  description: transmitter 2 modulated 13.56 MHz energy carrier output
+- pin: '14'
+  symbol: TVSS
+  '[1]_type': G
+  description: transmitter output stage 2 ground
+- pin: '15'
+  symbol: AVDD
+  '[1]_type': P
+  description: analog power supply

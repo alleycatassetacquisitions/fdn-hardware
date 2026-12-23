@@ -1,0 +1,61 @@
+source: IP101GRI.pdf
+page: 35
+title: MII page18 register17
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - RX Counter Interrupt Control/Status Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '18'
+  - 17[15]
+  - ''
+  - R/W
+  - RXERR_INTR_ENSet 1 to enable RXERR interrupt function
+  - '0'
+- - ''
+  - 17[14]
+  - ''
+  - R/W
+  - RXERR_INTR_SELSelect RXERR interrupt type0= RX CRC error1= RX Symbol error
+  - '0'
+- - ''
+  - 17[13:1]
+  - ''
+  - RO
+  - Reserved
+  - '0x000'
+- - ''
+  - 17[0]
+  - ''
+  - RO/ LH
+  - INTR_RXERR_CNTDOWNFlag to indicate RX error countdown interrupt
+  - '0'
+records:
+- page: RX Counter Interrupt Control/Status Register
+- page: '18'
+  mii: 17[15]
+  rom_r/w: R/W
+  description: RXERR_INTR_ENSet 1 to enable RXERR interrupt function
+  default: '0'
+- mii: 17[14]
+  rom_r/w: R/W
+  description: RXERR_INTR_SELSelect RXERR interrupt type0= RX CRC error1= RX Symbol
+    error
+  default: '0'
+- mii: 17[13:1]
+  rom_r/w: RO
+  description: Reserved
+  default: '0x000'
+- mii: 17[0]
+  rom_r/w: RO/ LH
+  description: INTR_RXERR_CNTDOWNFlag to indicate RX error countdown interrupt
+  default: '0'

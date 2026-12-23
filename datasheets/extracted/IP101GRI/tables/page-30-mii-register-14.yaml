@@ -1,0 +1,39 @@
+source: IP101GRI.pdf
+page: 30
+title: MII register 14
+header:
+- page
+- MII
+- ROM
+- R/W
+- Description
+- Default
+rows:
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - MMD Access Address Data Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - --
+  - 14[15:0]
+  - --
+  - R/W
+  - Address DataIf 13.15:14 = 00, MMD DEVAD’s address register. Otherwise, MMD DEVAD’s
+    data register as indicated by thecontents of its address register
+  - '0'
+records:
+- page: MMD Access Address Data Register
+- page: --
+  mii: 14[15:0]
+  rom: --
+  r/w: R/W
+  description: Address DataIf 13.15:14 = 00, MMD DEVAD’s address register. Otherwise,
+    MMD DEVAD’s data register as indicated by thecontents of its address register
+  default: '0'

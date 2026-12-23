@@ -1,0 +1,34 @@
+source: IP101GRI.pdf
+page: 37
+title: MII page5 register16
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - PHY WOL+ MAC Address Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '5'
+  - 16[15:0]
+  - ''
+  - R/W
+  - WOL_PLUS_MAC_ADDRWOL+ MAC address table. Continuously write/read this register
+    3 times to set/obtainWOL+ Magic packet MAC address. The sequence of MAC address
+    is [31~16], [47~32] then [15~0].
+  - '0x0000'
+records:
+- page: PHY WOL+ MAC Address Register
+- page: '5'
+  mii: 16[15:0]
+  rom_r/w: R/W
+  description: WOL_PLUS_MAC_ADDRWOL+ MAC address table. Continuously write/read this
+    register 3 times to set/obtainWOL+ Magic packet MAC address. The sequence of MAC
+    address is [31~16], [47~32] then [15~0].
+  default: '0x0000'

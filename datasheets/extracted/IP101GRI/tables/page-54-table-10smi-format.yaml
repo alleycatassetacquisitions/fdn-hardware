@@ -1,0 +1,18 @@
+source: IP101GRI.pdf
+page: 54
+title: Table 10SMI Format
+header:
+- Frameformat
+- <Idle><start><op code><PHY address><Registers address><turnaround><data><idle>
+rows:
+- - ReadOperation
+  - <Idle><01><10><AAAAA><RRRRR><Z0><b b b b b b b b b b b b b b bb><Idle> 43210432101514131211109876543210
+- - WriteOperation
+  - <Idle><01><01><AAAAA><RRRRR><10><b b b b b b b b b b b b b b bb><Idle> 43210432101514131211109876543210
+records:
+- frameformat: ReadOperation
+  <idle><start><op_code><phy_address><registers_address><turnaround><data><idle>: <Idle><01><10><AAAAA><RRRRR><Z0><b
+    b b b b b b b b b b b b b bb><Idle> 43210432101514131211109876543210
+- frameformat: WriteOperation
+  <idle><start><op_code><phy_address><registers_address><turnaround><data><idle>: <Idle><01><01><AAAAA><RRRRR><10><b
+    b b b b b b b b b b b b b bb><Idle> 43210432101514131211109876543210

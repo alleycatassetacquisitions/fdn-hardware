@@ -1,0 +1,35 @@
+source: MFRC522_NXP.pdf
+page: 59
+title: Table 100. GsNReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 4
+  - CWGsN [3:0]
+  - 'defines the conductance of the output n-driver during periods without modulation
+    which can be used to regulate the output power and subsequently current consumption
+    and operating distanceRemark: the conductance value is binary-weightedduring soft
+    Power-down mode the highest bit is forced to logic 1 value is only used if driver
+    TX1 or TX2 is switched on'
+- - 3 to 0
+  - ModGsN [3:0]
+  - 'defines the conductance of the output n-driver during periods without modulation
+    which can be used to regulate the modulation indexRemark: the conductance value
+    is binary weightedduring soft Power-down mode the highest bit is forced to logic
+    1 value is only used if driver TX1 or TX2 is switched on'
+records:
+- bit: 7 to 4
+  symbol: CWGsN [3:0]
+  description: 'defines the conductance of the output n-driver during periods without
+    modulation which can be used to regulate the output power and subsequently current
+    consumption and operating distanceRemark: the conductance value is binary-weightedduring
+    soft Power-down mode the highest bit is forced to logic 1 value is only used if
+    driver TX1 or TX2 is switched on'
+- bit: 3 to 0
+  symbol: ModGsN [3:0]
+  description: 'defines the conductance of the output n-driver during periods without
+    modulation which can be used to regulate the modulation indexRemark: the conductance
+    value is binary weightedduring soft Power-down mode the highest bit is forced
+    to logic 1 value is only used if driver TX1 or TX2 is switched on'

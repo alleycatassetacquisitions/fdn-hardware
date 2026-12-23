@@ -1,0 +1,146 @@
+source: MF-MSMF200L-2.pdf
+page: 1
+title: Electrical Characteristics
+header:
+- Model
+- V max. Volts
+- I max. Amps
+- Ihold
+- Itrip
+- Resistance
+- ''
+- Max. TimeTo Trip
+- ''
+- TrippedPower Dissipation
+rows:
+- - ''
+  - ''
+  - ''
+  - Amperesat 23 °C
+  - ''
+  - Ohmsat 23 °C
+  - ''
+  - Amperesat 23 °C
+  - Secondsat 23 °C
+  - Wattsat 23 °C
+- - ''
+  - ''
+  - ''
+  - Hold
+  - Trip
+  - RMin.
+  - R1Max.
+  - ''
+  - ''
+  - Typ.
+- - MF-MSMF110L
+  - '6.0'
+  - '100'
+  - '1.10'
+  - '2.20'
+  - '0.04'
+  - '0.21'
+  - '8.0'
+  - '0.30'
+  - '0.8'
+- - MF-MSMF150L
+  - '6.0'
+  - '100'
+  - '1.50'
+  - '3.00'
+  - '0.03'
+  - '0.120'
+  - '8.0'
+  - '0.5'
+  - '0.8'
+- - MF-MSMF160L
+  - '8.0'
+  - '100'
+  - '1.60'
+  - '2.80'
+  - '0.035'
+  - '0.099'
+  - '8.0'
+  - '2.0'
+  - '0.8'
+- - MF-MSMF200L
+  - '8.0'
+  - '40'
+  - '2.00'
+  - '4.00'
+  - '0.020'
+  - '0.080'
+  - '8.0'
+  - '3.0'
+  - '0.8'
+- - MF-MSMF260L
+  - '6.0'
+  - '100'
+  - '2.60'
+  - '5.20'
+  - '0.015'
+  - '0.080'
+  - '8.0'
+  - '5.0'
+  - '0.8'
+records:
+- ihold: Amperesat 23 °C
+  resistance: Ohmsat 23 °C
+  max_timeto_trip: Amperesat 23 °C
+  col_8: Secondsat 23 °C
+  trippedpower_dissipation: Wattsat 23 °C
+- ihold: Hold
+  itrip: Trip
+  resistance: RMin.
+  col_6: R1Max.
+  trippedpower_dissipation: Typ.
+- model: MF-MSMF110L
+  v_max_volts: '6.0'
+  i_max_amps: '100'
+  ihold: '1.10'
+  itrip: '2.20'
+  resistance: '0.04'
+  col_6: '0.21'
+  max_timeto_trip: '8.0'
+  col_8: '0.30'
+  trippedpower_dissipation: '0.8'
+- model: MF-MSMF150L
+  v_max_volts: '6.0'
+  i_max_amps: '100'
+  ihold: '1.50'
+  itrip: '3.00'
+  resistance: '0.03'
+  col_6: '0.120'
+  max_timeto_trip: '8.0'
+  col_8: '0.5'
+  trippedpower_dissipation: '0.8'
+- model: MF-MSMF160L
+  v_max_volts: '8.0'
+  i_max_amps: '100'
+  ihold: '1.60'
+  itrip: '2.80'
+  resistance: '0.035'
+  col_6: '0.099'
+  max_timeto_trip: '8.0'
+  col_8: '2.0'
+  trippedpower_dissipation: '0.8'
+- model: MF-MSMF200L
+  v_max_volts: '8.0'
+  i_max_amps: '40'
+  ihold: '2.00'
+  itrip: '4.00'
+  resistance: '0.020'
+  col_6: '0.080'
+  max_timeto_trip: '8.0'
+  col_8: '3.0'
+  trippedpower_dissipation: '0.8'
+- model: MF-MSMF260L
+  v_max_volts: '6.0'
+  i_max_amps: '100'
+  ihold: '2.60'
+  itrip: '5.20'
+  resistance: '0.015'
+  col_6: '0.080'
+  max_timeto_trip: '8.0'
+  col_8: '5.0'
+  trippedpower_dissipation: '0.8'

@@ -1,0 +1,97 @@
+source: Esp32-p4_datasheet_en.pdf
+page: 81
+title: PRELIMINARYTable 5-7. Current Consumption in Active Mode
+header:
+- PRELIMINARYWork mode
+- PRELIMINARYFrequency
+- PRELIMINARYDescription
+- PRELIMINARY
+- PRELIMINARYTyp1
+- PRELIMINARY
+- PRELIMINARY
+- PRELIMINARYTyp2
+- PRELIMINARY
+rows:
+- - ''
+  - PRELIMINARY (MHz)
+  - ''
+  - ''
+  - PRELIMINARY (mA)
+  - ''
+  - ''
+  - PRELIMINARY (mA)
+  - ''
+- - PRELIMINARY
+  - PRELIMINARY360
+  - PRELIMINARYWAITI (Dual core in idle state)
+  - PRELIMINARY35
+  - ''
+  - ''
+  - PRELIMINARY65
+  - ''
+  - ''
+- - ''
+  - ''
+  - PRELIMINARYDual-core while(1) loop operation
+  - PRELIMINARY80
+  - ''
+  - ''
+  - PRELIMINARY103
+  - ''
+  - ''
+- - ''
+  - ''
+  - Single core running CoreMark instructions, theother core in idle state
+  - '70'
+  - ''
+  - ''
+  - '92'
+  - ''
+  - ''
+- - ''
+  - ''
+  - Dual core running 32-bit data access instructions
+  - '92'
+  - ''
+  - ''
+  - '123'
+  - ''
+  - ''
+- - ''
+  - '180'
+  - WAITI (Dual core in idle state)
+  - '32'
+  - ''
+  - ''
+  - '59'
+  - ''
+  - ''
+- - ''
+  - ''
+  - Dual-core while(1) loop operation
+  - '56'
+  - ''
+  - ''
+  - '77'
+  - ''
+  - ''
+records:
+- preliminaryfrequency: PRELIMINARY (MHz)
+  preliminarytyp1: PRELIMINARY (mA)
+  preliminarytyp2: PRELIMINARY (mA)
+- preliminarywork_mode: PRELIMINARY
+  preliminaryfrequency: PRELIMINARY360
+  preliminarydescription: PRELIMINARYWAITI (Dual core in idle state)
+  preliminary: PRELIMINARY65
+- preliminarydescription: PRELIMINARYDual-core while(1) loop operation
+  preliminary: PRELIMINARY103
+- preliminarydescription: Single core running CoreMark instructions, theother core
+    in idle state
+  preliminary: '92'
+- preliminarydescription: Dual core running 32-bit data access instructions
+  preliminary: '123'
+- preliminaryfrequency: '180'
+  preliminarydescription: WAITI (Dual core in idle state)
+  preliminary: '59'
+- preliminarydescription: Dual-core while(1) loop operation
+  preliminary: '77'

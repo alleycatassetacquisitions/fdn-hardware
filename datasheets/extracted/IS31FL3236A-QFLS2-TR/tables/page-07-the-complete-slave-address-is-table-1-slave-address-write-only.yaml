@@ -1,0 +1,18 @@
+source: IS31FL3236A-QFLS2-TR.pdf
+page: 7
+title: 'The complete slave address is: Table 1 Slave Address (Write Only):'
+header:
+- Bit
+- A7:A3
+- A2:A1
+- A0
+rows:
+- - Value
+  - '01111'
+  - AD
+  - '0'
+records:
+- bit: Value
+  a7:a3: '01111'
+  a2:a1: AD
+  a0: '0'

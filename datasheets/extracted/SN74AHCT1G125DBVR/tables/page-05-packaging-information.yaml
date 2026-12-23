@@ -1,0 +1,317 @@
+source: SN74AHCT1G125DBVR.pdf
+page: 5
+title: PACKAGING INFORMATION
+header:
+- Orderable Device
+- Status (1)
+- Package Type
+- PackageDrawing
+- Pins
+- PackageQty
+- Eco Plan (2)
+- Lead/Ball Finish (6)
+- MSL Peak Temp (3)
+- Op Temp (°C)
+- Device Marking (4/5)
+- Samples
+rows:
+- - 74AHCT1G125DBVRE4
+  - ACTIVE
+  - SOT-23
+  - DBV
+  - '5'
+  - '3000'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 85
+  - (B253 ~ B25G ~ B25J ~ B25L ~ B25S)
+  - ''
+- - 74AHCT1G125DBVRG4
+  - ACTIVE
+  - SOT-23
+  - DBV
+  - '5'
+  - '3000'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 85
+  - (B253 ~ B25G ~ B25J ~ B25L ~ B25S)
+  - ''
+- - 74AHCT1G125DBVTE4
+  - ACTIVE
+  - SOT-23
+  - DBV
+  - '5'
+  - '250'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 85
+  - (B253 ~ B25G ~ B25L ~ B25S)
+  - ''
+- - 74AHCT1G125DBVTG4
+  - ACTIVE
+  - SOT-23
+  - DBV
+  - '5'
+  - '250'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 85
+  - (B253 ~ B25G ~ B25L ~ B25S)
+  - ''
+- - 74AHCT1G125DCKRG4
+  - ACTIVE
+  - SC70
+  - DCK
+  - '5'
+  - '3000'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 85
+  - (BM3 ~ BMG ~ BMJ ~ BML ~ BMS)
+  - ''
+- - 74AHCT1G125DCKTE4
+  - ACTIVE
+  - SC70
+  - DCK
+  - '5'
+  - '250'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 85
+  - (BM3 ~ BMG ~ BML ~ BMS)
+  - ''
+- - 74AHCT1G125DCKTG4
+  - ACTIVE
+  - SC70
+  - DCK
+  - '5'
+  - '250'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 85
+  - (BM3 ~ BMG ~ BML ~ BMS)
+  - ''
+- - 74AHCT1G125DRLRG4
+  - ACTIVE
+  - SOT
+  - DRL
+  - '5'
+  - '4000'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 85
+  - (BMB ~ BMS)
+  - ''
+- - SN74AHCT1G125DBVR
+  - ACTIVE
+  - SOT-23
+  - DBV
+  - '5'
+  - '3000'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 85
+  - (B253 ~ B25G ~ B25J ~ B25L ~ B25S)
+  - ''
+- - SN74AHCT1G125DBVT
+  - ACTIVE
+  - SOT-23
+  - DBV
+  - '5'
+  - '250'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 85
+  - (B253 ~ B25G ~ B25L ~ B25S)
+  - ''
+- - SN74AHCT1G125DCKR
+  - ACTIVE
+  - SC70
+  - DCK
+  - '5'
+  - '3000'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 85
+  - (BM3 ~ BMG ~ BMJ ~ BML ~ BMS)
+  - ''
+- - SN74AHCT1G125DCKT
+  - ACTIVE
+  - SC70
+  - DCK
+  - '5'
+  - '250'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 85
+  - (BM3 ~ BMG ~ BML ~ BMS)
+  - ''
+- - SN74AHCT1G125DRLR
+  - ACTIVE
+  - SOT
+  - DRL
+  - '5'
+  - '4000'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 85
+  - (BMB ~ BMS)
+  - ''
+records:
+- orderable_device: 74AHCT1G125DBVRE4
+  status_(1): ACTIVE
+  package_type: SOT-23
+  packagedrawing: DBV
+  pins: '5'
+  packageqty: '3000'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 85
+  device_marking_(4/5): (B253 ~ B25G ~ B25J ~ B25L ~ B25S)
+- orderable_device: 74AHCT1G125DBVRG4
+  status_(1): ACTIVE
+  package_type: SOT-23
+  packagedrawing: DBV
+  pins: '5'
+  packageqty: '3000'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 85
+  device_marking_(4/5): (B253 ~ B25G ~ B25J ~ B25L ~ B25S)
+- orderable_device: 74AHCT1G125DBVTE4
+  status_(1): ACTIVE
+  package_type: SOT-23
+  packagedrawing: DBV
+  pins: '5'
+  packageqty: '250'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 85
+  device_marking_(4/5): (B253 ~ B25G ~ B25L ~ B25S)
+- orderable_device: 74AHCT1G125DBVTG4
+  status_(1): ACTIVE
+  package_type: SOT-23
+  packagedrawing: DBV
+  pins: '5'
+  packageqty: '250'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 85
+  device_marking_(4/5): (B253 ~ B25G ~ B25L ~ B25S)
+- orderable_device: 74AHCT1G125DCKRG4
+  status_(1): ACTIVE
+  package_type: SC70
+  packagedrawing: DCK
+  pins: '5'
+  packageqty: '3000'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 85
+  device_marking_(4/5): (BM3 ~ BMG ~ BMJ ~ BML ~ BMS)
+- orderable_device: 74AHCT1G125DCKTE4
+  status_(1): ACTIVE
+  package_type: SC70
+  packagedrawing: DCK
+  pins: '5'
+  packageqty: '250'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 85
+  device_marking_(4/5): (BM3 ~ BMG ~ BML ~ BMS)
+- orderable_device: 74AHCT1G125DCKTG4
+  status_(1): ACTIVE
+  package_type: SC70
+  packagedrawing: DCK
+  pins: '5'
+  packageqty: '250'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 85
+  device_marking_(4/5): (BM3 ~ BMG ~ BML ~ BMS)
+- orderable_device: 74AHCT1G125DRLRG4
+  status_(1): ACTIVE
+  package_type: SOT
+  packagedrawing: DRL
+  pins: '5'
+  packageqty: '4000'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 85
+  device_marking_(4/5): (BMB ~ BMS)
+- orderable_device: SN74AHCT1G125DBVR
+  status_(1): ACTIVE
+  package_type: SOT-23
+  packagedrawing: DBV
+  pins: '5'
+  packageqty: '3000'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 85
+  device_marking_(4/5): (B253 ~ B25G ~ B25J ~ B25L ~ B25S)
+- orderable_device: SN74AHCT1G125DBVT
+  status_(1): ACTIVE
+  package_type: SOT-23
+  packagedrawing: DBV
+  pins: '5'
+  packageqty: '250'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 85
+  device_marking_(4/5): (B253 ~ B25G ~ B25L ~ B25S)
+- orderable_device: SN74AHCT1G125DCKR
+  status_(1): ACTIVE
+  package_type: SC70
+  packagedrawing: DCK
+  pins: '5'
+  packageqty: '3000'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 85
+  device_marking_(4/5): (BM3 ~ BMG ~ BMJ ~ BML ~ BMS)
+- orderable_device: SN74AHCT1G125DCKT
+  status_(1): ACTIVE
+  package_type: SC70
+  packagedrawing: DCK
+  pins: '5'
+  packageqty: '250'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 85
+  device_marking_(4/5): (BM3 ~ BMG ~ BML ~ BMS)
+- orderable_device: SN74AHCT1G125DRLR
+  status_(1): ACTIVE
+  package_type: SOT
+  packagedrawing: DRL
+  pins: '5'
+  packageqty: '4000'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 85
+  device_marking_(4/5): (BMB ~ BMS)

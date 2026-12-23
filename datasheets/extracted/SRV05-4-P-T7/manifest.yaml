@@ -1,0 +1,66 @@
+source: SRV05-4-P-T7.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/SRV05-4-P-T7.pdf
+sha256: 9c085a75e7d3577ebedfc904818cb58e1a95d212f3e1d4806414d77268cfb10f
+extractedAt: '2026-12-21T04:21:57.935439+00:00'
+pageCount: 8
+imageCount: 19
+tableCount: 7
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 2027
+- page: 2
+  file: pages/page-02.md
+  chars: 595
+- page: 3
+  file: pages/page-03.md
+  chars: 745
+- page: 4
+  file: pages/page-04.md
+  chars: 683
+- page: 5
+  file: pages/page-05.md
+  chars: 559
+- page: 6
+  file: pages/page-06.md
+  chars: 760
+- page: 7
+  file: pages/page-07.md
+  chars: 1148
+- page: 8
+  file: pages/page-08.md
+  chars: 2757
+tables:
+- page: 2
+  title: TYPICAL DEVICE CHARACTERISTICS
+  file: tables/page-02-typical-device-characteristics.yaml
+  rowCount: 7
+- page: 2
+  title: 1. Across TVS only - pin 2 o pin 5.
+  file: tables/page-02-1-across-tvs-only-pin-2-o-pin-5.yaml
+  rowCount: 2
+- page: 2
+  title: SRV05-4S55.0
+  file: tables/page-02-srv05-4s55-0.yaml
+  rowCount: 2
+- page: 5
+  title: Table 1
+  file: tables/page-05-table-1.yaml
+  rowCount: 11
+- page: 6
+  title: SOT-23-6 PACKAGE INFORMATION
+  file: tables/page-06-sot-23-6-package-information.yaml
+  rowCount: 13
+- page: 6
+  title: Table 2
+  file: tables/page-06-table-2.yaml
+  rowCount: 8
+- page: 7
+  title: Package ouline, pad layouand ape specicaons per documennumber 06013.R5
+    2/11
+  file: tables/page-07-package-ou-line-pad-layou-and-ape-speci-ca-ons-per-documen-number-06013-r5-2-11.yaml
+  rowCount: 3
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

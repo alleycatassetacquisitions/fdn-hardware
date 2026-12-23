@@ -1,0 +1,42 @@
+source: IP101GRI.pdf
+page: 38
+title: MII page17 register17
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - '17'
+  - 17[1]
+  - ''
+  - RO/ LH
+  - 'WOL_PLUS_SLEEPWOL+ sleep status. This bit is a latched high signal that provide
+    a previous statusfor WOL+ sleep mode. Master mode: 1=IP101G has entered WOL+ sleep
+    mode. Slave mode: 1=IP101G is ready for entering WOL+ sleep mode.'
+  - '0'
+- - '17'
+  - 17[0]
+  - ''
+  - RO/ LH
+  - 'WOL_PLUS_WAKEWOL+ wake status. This bit is a latched high signal that provide
+    a previous statusfor WOL+ wake up. Master mode: 1=IP101G has left WOL+ sleep mode.
+    Slave mode: 1=IP101G is ready for wake up.'
+  - '0'
+records:
+- page: '17'
+  mii: 17[1]
+  rom_r/w: RO/ LH
+  description: 'WOL_PLUS_SLEEPWOL+ sleep status. This bit is a latched high signal
+    that provide a previous statusfor WOL+ sleep mode. Master mode: 1=IP101G has entered
+    WOL+ sleep mode. Slave mode: 1=IP101G is ready for entering WOL+ sleep mode.'
+  default: '0'
+- page: '17'
+  mii: 17[0]
+  rom_r/w: RO/ LH
+  description: 'WOL_PLUS_WAKEWOL+ wake status. This bit is a latched high signal that
+    provide a previous statusfor WOL+ wake up. Master mode: 1=IP101G has left WOL+
+    sleep mode. Slave mode: 1=IP101G is ready for wake up.'
+  default: '0'

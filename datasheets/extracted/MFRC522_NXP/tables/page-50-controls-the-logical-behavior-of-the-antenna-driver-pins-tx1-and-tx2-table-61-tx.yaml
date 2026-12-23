@@ -1,0 +1,43 @@
+source: MFRC522_NXP.pdf
+page: 50
+title: 'Controls the logical behavior of the antenna driver pins TX1 and TX2. Table
+  61.TxControlReg register (address 14h); reset value: 80h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - InvTx2RFOn
+  - InvTx1RFOn
+  - InvTx2RFOff
+  - InvTx1RFOff
+  - Tx2CW
+  - reserved
+  - Tx2RFEn
+  - Tx1RFEn
+- - Access
+  - R/W
+  - R/W
+  - R/W
+  - R/W
+  - R/W
+  - '-'
+  - R/W
+  - R/W
+records:
+- bit: Access
+  '7': R/W
+  '6': R/W
+  '5': R/W
+  '4': R/W
+  '3': R/W
+  '2': '-'
+  '1': R/W
+  '0': R/W

@@ -1,0 +1,143 @@
+source: B2B-XH-A_LF_SN.pdf
+page: 4
+title: The shrouded headers are interchangeable with those of the NR and NRD insulation
+  displacement connectors, and JQ board-to-board connectors.
+header:
+- Circuits
+- Model No.
+- Dimensions (mm) AB
+- ''
+- Q'ty/ box
+rows:
+- - ''
+  - ''
+  - A
+  - ''
+  - ''
+- - '1'
+  - '*B1B-XH-AM'
+  - ―
+  - ―
+  - 1,000
+- - '2'
+  - B2B-XH-AM
+  - '2.5'
+  - '7.4'
+  - 1,000
+- - '3'
+  - B3B-XH-AM
+  - '5.0'
+  - '9.9'
+  - 1,000
+- - '4'
+  - B4B-XH-AM
+  - '7.5'
+  - '12.4'
+  - '500'
+- - '5'
+  - B5B-XH-AM
+  - '10.0'
+  - '14.9'
+  - '500'
+- - 6 7
+  - B6B-XH-AM B7B-XH-AM
+  - 12.5 15.0
+  - 17.4 19.9
+  - 500 500
+- - 7 8
+  - B7B-XH-AM B8B-XH-AM
+  - 15.0 17.5
+  - 19.9 22.4
+  - 500 250
+- - '9'
+  - B9B-XH-AM
+  - '20.0'
+  - '24.9'
+  - '250'
+- - '10'
+  - B10B-XH-AM
+  - '22.5'
+  - '27.4'
+  - '250'
+- - '12'
+  - B12B-XH-AM
+  - '27.5'
+  - '32.4'
+  - '250'
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Material and Finish
+  - ''
+  - ''
+  - ''
+  - ''
+- - 'Post: Brass, copper-undercoated, tin-plated (reflow treatment) Wafer: PA 66,
+    UL94V-0, natural (white)'
+  - ''
+  - ''
+  - ''
+  - ''
+- - RoHS complianceThis product displays (LF)(SN) on a label.
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- dimensions_(mm)_ab: A
+- circuits: '1'
+  model_no: '*B1B-XH-AM'
+  dimensions_(mm)_ab: ―
+  col_3: ―
+  q'ty/_box: 1,000
+- circuits: '2'
+  model_no: B2B-XH-AM
+  dimensions_(mm)_ab: '2.5'
+  col_3: '7.4'
+  q'ty/_box: 1,000
+- circuits: '3'
+  model_no: B3B-XH-AM
+  dimensions_(mm)_ab: '5.0'
+  col_3: '9.9'
+  q'ty/_box: 1,000
+- circuits: '4'
+  model_no: B4B-XH-AM
+  dimensions_(mm)_ab: '7.5'
+  col_3: '12.4'
+  q'ty/_box: '500'
+- circuits: '5'
+  model_no: B5B-XH-AM
+  dimensions_(mm)_ab: '10.0'
+  col_3: '14.9'
+  q'ty/_box: '500'
+- circuits: 6 7
+  model_no: B6B-XH-AM B7B-XH-AM
+  dimensions_(mm)_ab: 12.5 15.0
+  col_3: 17.4 19.9
+  q'ty/_box: 500 500
+- circuits: 7 8
+  model_no: B7B-XH-AM B8B-XH-AM
+  dimensions_(mm)_ab: 15.0 17.5
+  col_3: 19.9 22.4
+  q'ty/_box: 500 250
+- circuits: '9'
+  model_no: B9B-XH-AM
+  dimensions_(mm)_ab: '20.0'
+  col_3: '24.9'
+  q'ty/_box: '250'
+- circuits: '10'
+  model_no: B10B-XH-AM
+  dimensions_(mm)_ab: '22.5'
+  col_3: '27.4'
+  q'ty/_box: '250'
+- circuits: '12'
+  model_no: B12B-XH-AM
+  dimensions_(mm)_ab: '27.5'
+  col_3: '32.4'
+  q'ty/_box: '250'
+- circuits: Material and Finish
+- circuits: 'Post: Brass, copper-undercoated, tin-plated (reflow treatment) Wafer:
+    PA 66, UL94V-0, natural (white)'
+- circuits: RoHS complianceThis product displays (LF)(SN) on a label.

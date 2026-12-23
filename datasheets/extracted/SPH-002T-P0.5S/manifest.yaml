@@ -1,0 +1,45 @@
+source: SPH-002T-P0.5S.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/SPH-002T-P0.5S.pdf
+sha256: d90234bf3385eb2550b9bd8d8eb85f6aea8bb2ca9c14aa30487c9788d30b5f38
+extractedAt: '2026-12-21T03:24:28.912876+00:00'
+pageCount: 4
+imageCount: 10
+tableCount: 5
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 2792
+- page: 2
+  file: pages/page-02.md
+  chars: 2689
+- page: 3
+  file: pages/page-03.md
+  chars: 2026
+- page: 4
+  file: pages/page-04.md
+  chars: 2642
+tables:
+- page: 2
+  title: Table 1
+  file: tables/page-02-table-1.yaml
+  rowCount: 4
+- page: 2
+  title: Table 2
+  file: tables/page-02-table-2.yaml
+  rowCount: 16
+- page: 2
+  title: Table 3
+  file: tables/page-02-table-3.yaml
+  rowCount: 15
+- page: 3
+  title: Table 1
+  file: tables/page-03-table-1.yaml
+  rowCount: 12
+- page: 3
+  title: Table 2
+  file: tables/page-03-table-2.yaml
+  rowCount: 15
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

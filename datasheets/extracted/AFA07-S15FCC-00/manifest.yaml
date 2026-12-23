@@ -1,0 +1,16 @@
+source: AFA07-S15FCC-00.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/AFA07-S15FCC-00.pdf
+sha256: 02b2bcac2264f9a5568f35a15620d06da44f1edf39c3dd244a7f62e16065ed33
+extractedAt: '2026-12-21T03:22:27.656225+00:00'
+pageCount: 1
+imageCount: 7
+tableCount: 0
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 853
+tables: []
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

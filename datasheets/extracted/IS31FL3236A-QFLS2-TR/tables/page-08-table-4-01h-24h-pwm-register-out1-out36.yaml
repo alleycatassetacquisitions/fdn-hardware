@@ -1,0 +1,14 @@
+source: IS31FL3236A-QFLS2-TR.pdf
+page: 8
+title: Table 4 01h~24h PWM Register (OUT1~OUT36)
+header:
+- D7:D0
+- ''
+rows:
+- - PWM
+  - ''
+- - 0000 0000
+  - ''
+records:
+- d7:d0: PWM
+- d7:d0: 0000 0000

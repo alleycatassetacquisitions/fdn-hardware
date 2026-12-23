@@ -1,0 +1,112 @@
+source: IP101GRI.pdf
+page: 31
+title: MMD register 3.1
+header:
+- page
+- MII
+- ROM
+- R/W
+- Description
+- Default
+rows:
+- - PCS Status 1 Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - --
+  - 3.1[15:12]
+  - ''
+  - RO
+  - ReservedIgnore when read
+  - '0'
+- - --
+  - 3.1.11
+  - ''
+  - RO/LH
+  - Tx LPI received1 = Tx PCS has received LPI0 = LPI not received
+  - '0'
+- - --
+  - 3.1.10
+  - ''
+  - RO/LH
+  - Rx LPI received1 = Rx PCS has received LPI0 = LPI not received
+  - '0'
+- - --
+  - 3.1.9
+  - ''
+  - RO
+  - Tx LPI indication1 = Tx PCS is currently receiving LPI0 = PCS is not currently
+    receiving LPI
+  - '0'
+- - --
+  - 3.1.8
+  - ''
+  - RO
+  - Rx LPI indication1 = Rx PCS is currently receiving LPI0 = PCS is not currently
+    receiving LPI
+  - '0'
+- - --
+  - 3.1.7
+  - ''
+  - RO
+  - ReservedIgnore on read
+  - '0'
+- - --
+  - 3.1.6
+  - ''
+  - RO
+  - Clock stop capable1 = The MAC may stop the clock during LPI0 = Clock not stoppable
+  - '0'
+- - --
+  - 3.1[5:0]
+  - ''
+  - RO
+  - ReservedIgnore when read
+  - '0'
+records:
+- page: PCS Status 1 Register
+- page: --
+  mii: 3.1[15:12]
+  r/w: RO
+  description: ReservedIgnore when read
+  default: '0'
+- page: --
+  mii: 3.1.11
+  r/w: RO/LH
+  description: Tx LPI received1 = Tx PCS has received LPI0 = LPI not received
+  default: '0'
+- page: --
+  mii: 3.1.10
+  r/w: RO/LH
+  description: Rx LPI received1 = Rx PCS has received LPI0 = LPI not received
+  default: '0'
+- page: --
+  mii: 3.1.9
+  r/w: RO
+  description: Tx LPI indication1 = Tx PCS is currently receiving LPI0 = PCS is not
+    currently receiving LPI
+  default: '0'
+- page: --
+  mii: 3.1.8
+  r/w: RO
+  description: Rx LPI indication1 = Rx PCS is currently receiving LPI0 = PCS is not
+    currently receiving LPI
+  default: '0'
+- page: --
+  mii: 3.1.7
+  r/w: RO
+  description: ReservedIgnore on read
+  default: '0'
+- page: --
+  mii: 3.1.6
+  r/w: RO
+  description: Clock stop capable1 = The MAC may stop the clock during LPI0 = Clock
+    not stoppable
+  default: '0'
+- page: --
+  mii: 3.1[5:0]
+  r/w: RO
+  description: ReservedIgnore when read
+  default: '0'

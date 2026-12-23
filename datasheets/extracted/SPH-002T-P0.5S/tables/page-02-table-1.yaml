@@ -1,0 +1,36 @@
+source: SPH-002T-P0.5S.pdf
+page: 2
+title: Table 1
+header:
+- Model No.
+- Applicable wire
+- ''
+- ''
+- Q'ty/ reel
+rows:
+- - ''
+  - mm2
+  - 'AWG #'
+  - Insulation O.D. (mm)
+  - ''
+- - ''
+  - 0.05 to 0.22 0.08 to 0.22
+  - 30 to 24 28 to 24
+  - 0.8 to 1.5 0.8 to 1.5
+  - ''
+- - ''
+  - 0.08 to 0.22 0.032 to 0.08
+  - 28 to 24 32 to 28
+  - 0.8 to 1.5 0.5 to 0.9
+  - ''
+- - ''
+  - 0.032 to 0.08
+  - 32 to 28
+  - 0.5 to 0.9
+  - ''
+records:
+- applicable_wire: mm2
+  col_2: 'AWG #; 30 to 24 28 to 24; 28 to 24 32 to 28; 32 to 28'
+  col_3: Insulation O.D. (mm)
+  applicable_wire_2: 0.032 to 0.08
+  col_3_2: 0.5 to 0.9

@@ -1,0 +1,76 @@
+source: NH-Z1921RGBA-SG.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/NH-Z1921RGBA-SG.pdf
+sha256: fba4dd41f3582d3a22c197b173ab30b665f0857138129b954a0ead81aa415e0f
+extractedAt: '2026-12-21T04:21:54.879131+00:00'
+pageCount: 13
+imageCount: 35
+tableCount: 6
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 580
+- page: 2
+  file: pages/page-02.md
+  chars: 2401
+- page: 3
+  file: pages/page-03.md
+  chars: 912
+- page: 4
+  file: pages/page-04.md
+  chars: 1813
+- page: 5
+  file: pages/page-05.md
+  chars: 596
+- page: 6
+  file: pages/page-06.md
+  chars: 978
+- page: 7
+  file: pages/page-07.md
+  chars: 1179
+- page: 8
+  file: pages/page-08.md
+  chars: 1892
+- page: 9
+  file: pages/page-09.md
+  chars: 1151
+- page: 10
+  file: pages/page-10.md
+  chars: 1708
+- page: 11
+  file: pages/page-11.md
+  chars: 2136
+- page: 12
+  file: pages/page-12.md
+  chars: 1905
+- page: 13
+  file: pages/page-13.md
+  chars: 1864
+tables:
+- page: 1
+  title: Table 1
+  file: tables/page-01-table-1.yaml
+  rowCount: 5
+- page: 1
+  title: Table 2
+  file: tables/page-01-table-2.yaml
+  rowCount: 7
+- page: 3
+  title: 极限参数温度=25℃  Absolute Maximum Ratings (Temperature=25°C)
+  file: tables/page-03-25-absolute-maximum-ratings-temperature-25-c.yaml
+  rowCount: 9
+- page: 3
+  title: 光电参数温度=25℃  Electro-Optical Characteristics (Temperature=25°C)
+  file: tables/page-03-25-electro-optical-characteristics-temperature-25-c.yaml
+  rowCount: 17
+- page: 5
+  title: 可靠性试验 Reliability Test Items And Conditions
+  file: tables/page-05-reliability-test-items-and-conditions.yaml
+  rowCount: 7
+- page: 5
+  title: 寿命试验合格判断标准 Criteria For Passing Qualification Of Lifespan Test
+  file: tables/page-05-criteria-for-passing-qualification-of-lifespan-test.yaml
+  rowCount: 4
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

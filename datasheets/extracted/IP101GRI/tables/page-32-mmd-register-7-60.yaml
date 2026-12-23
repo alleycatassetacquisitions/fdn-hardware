@@ -1,0 +1,75 @@
+source: IP101GRI.pdf
+page: 32
+title: MMD register 7.60
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - EEE Advertisement Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - --
+  - 7.60[15:7]
+  - ''
+  - ROReservedIgnore when read
+  - ReservedIgnore when read
+  - '0'
+- - --
+  - 7.60.6
+  - ''
+  - RO10GBASE-KR EEE1 = Advertise that the 10GBASE-KR has EEE capability0 = Do not
+    advertise that the 10GBASE-KR has EEE capability
+  - 10GBASE-KR EEE1 = Advertise that the 10GBASE-KR has EEE capability0 = Do not advertise
+    that the 10GBASE-KR has EEE capability
+  - '0'
+- - --
+  - 7.60.5
+  - ''
+  - RO10GBASE-KX4 EEE1 = Advertise that the 10GBASE-KX4 has EEE capability0 = Do not
+    advertise that the 10GBASE-KX4 has EEE capability
+  - 10GBASE-KX4 EEE1 = Advertise that the 10GBASE-KX4 has EEE capability0 = Do not
+    advertise that the 10GBASE-KX4 has EEE capability
+  - '0'
+- - --
+  - 7.60.4
+  - ''
+  - RO1000BASE-KX EEE1 = Advertise that the 1000BASE-KX has EEE capability0 = Do not
+    advertise that the 1000BASE-KX has EEE capability
+  - 1000BASE-KX EEE1 = Advertise that the 1000BASE-KX has EEE capability0 = Do not
+    advertise that the 1000BASE-KX has EEE capability
+  - '0'
+records:
+- page: EEE Advertisement Register
+- page: --
+  mii: 7.60[15:7]
+  rom_r/w: ROReservedIgnore when read
+  description: ReservedIgnore when read
+  default: '0'
+- page: --
+  mii: 7.60.6
+  rom_r/w: RO10GBASE-KR EEE1 = Advertise that the 10GBASE-KR has EEE capability0 =
+    Do not advertise that the 10GBASE-KR has EEE capability
+  description: 10GBASE-KR EEE1 = Advertise that the 10GBASE-KR has EEE capability0
+    = Do not advertise that the 10GBASE-KR has EEE capability
+  default: '0'
+- page: --
+  mii: 7.60.5
+  rom_r/w: RO10GBASE-KX4 EEE1 = Advertise that the 10GBASE-KX4 has EEE capability0
+    = Do not advertise that the 10GBASE-KX4 has EEE capability
+  description: 10GBASE-KX4 EEE1 = Advertise that the 10GBASE-KX4 has EEE capability0
+    = Do not advertise that the 10GBASE-KX4 has EEE capability
+  default: '0'
+- page: --
+  mii: 7.60.4
+  rom_r/w: RO1000BASE-KX EEE1 = Advertise that the 1000BASE-KX has EEE capability0
+    = Do not advertise that the 1000BASE-KX has EEE capability
+  description: 1000BASE-KX EEE1 = Advertise that the 1000BASE-KX has EEE capability0
+    = Do not advertise that the 1000BASE-KX has EEE capability
+  default: '0'

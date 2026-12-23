@@ -1,0 +1,116 @@
+source: IP101GRI.pdf
+page: 59
+title: 7.4.1 Reset, Pin Latched-in, Clock and Power Source Table 15Reset, Pin Latched-in,
+  Clock and Power Source Timing Requirements
+header:
+- Symbol
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - Description
+  - Min.
+  - Typ.
+  - Max.
+  - Unit
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Tclk_lead
+  - X1 input clock valid period before reset released
+  - '10'
+  - '-'
+  - '-'
+  - ms
+- - Trst
+  - Reset period
+  - '10'
+  - '-'
+  - '-'
+  - ms
+- - Tclk_MII_rdy
+  - MII/RMII clock output ready after reset released (Pins settings are latched into
+    IP101G this moment.)
+  - '-'
+  - '-'
+  - '10'
+  - ms
+- - Tdiff
+  - Time difference between AVDD33 and VDDIO, DVDD_REGIN
+  - '-'
+  - '-'
+  - '30'
+  - ms
+- - Tpwr_lead
+  - All power source ready before reset released
+  - '11'
+  - '-'
+  - '-'
+  - ms
+- - Tlat_s
+  - Latched-in pin signal setup time
+  - '10'
+  - '-'
+  - '-'
+  - µs
+- - Tlat_h
+  - Latched-in pin signal hold time
+  - '2.63'
+  - '-'
+  - '-'
+  - ms
+records:
+- col_1: Description
+  col_2: Min.
+  col_3: Typ.
+  col_4: Max.
+  col_5: Unit
+- symbol: Tclk_lead
+  col_1: X1 input clock valid period before reset released
+  col_2: '10'
+  col_3: '-'
+  col_4: '-'
+  col_5: ms
+- symbol: Trst
+  col_1: Reset period
+  col_2: '10'
+  col_3: '-'
+  col_4: '-'
+  col_5: ms
+- symbol: Tclk_MII_rdy
+  col_1: MII/RMII clock output ready after reset released (Pins settings are latched
+    into IP101G this moment.)
+  col_2: '-'
+  col_3: '-'
+  col_4: '10'
+  col_5: ms
+- symbol: Tdiff
+  col_1: Time difference between AVDD33 and VDDIO, DVDD_REGIN
+  col_2: '-'
+  col_3: '-'
+  col_4: '30'
+  col_5: ms
+- symbol: Tpwr_lead
+  col_1: All power source ready before reset released
+  col_2: '11'
+  col_3: '-'
+  col_4: '-'
+  col_5: ms
+- symbol: Tlat_s
+  col_1: Latched-in pin signal setup time
+  col_2: '10'
+  col_3: '-'
+  col_4: '-'
+  col_5: µs
+- symbol: Tlat_h
+  col_1: Latched-in pin signal hold time
+  col_2: '2.63'
+  col_3: '-'
+  col_4: '-'
+  col_5: ms

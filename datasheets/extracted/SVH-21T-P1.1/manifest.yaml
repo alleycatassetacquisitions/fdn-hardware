@@ -1,0 +1,37 @@
+source: SVH-21T-P1.1.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/SVH-21T-P1.1.pdf
+sha256: 48ff1d65901e110e92e04d3203a5f3df28f75174c33141a0a17d9f49ab67607a
+extractedAt: '2026-12-21T03:24:32.039983+00:00'
+pageCount: 4
+imageCount: 15
+tableCount: 3
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 3103
+- page: 2
+  file: pages/page-02.md
+  chars: 2938
+- page: 3
+  file: pages/page-03.md
+  chars: 2417
+- page: 4
+  file: pages/page-04.md
+  chars: 1222
+tables:
+- page: 3
+  title: Table 1
+  file: tables/page-03-table-1.yaml
+  rowCount: 12
+- page: 3
+  title: O…orange Y…yellow PK…pink H…gray
+  file: tables/page-03-o-orange-y-yellow-pk-pink-h-gray.yaml
+  rowCount: 9
+- page: 4
+  title: Table 1
+  file: tables/page-04-table-1.yaml
+  rowCount: 9
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

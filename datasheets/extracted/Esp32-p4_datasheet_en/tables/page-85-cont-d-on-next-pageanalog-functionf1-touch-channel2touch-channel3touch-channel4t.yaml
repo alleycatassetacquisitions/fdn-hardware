@@ -1,0 +1,1566 @@
+source: Esp32-p4_datasheet_en.pdf
+page: 85
+title: Cont’d on next pageAnalog FunctionF1–––––––––––––––––––––––––––––––––––––––––––––
+  TOUCH_CHANNEL2TOUCH_CHANNEL3TOUCH_CHANNEL4TOUCH_CHANNEL5TOUCH_CHANNEL6TOUCH_CHANNEL7TOUCH_CHANNEL8TOUCH_CHANNEL9TOUCH_CHANNEL10TOUCH_CHANNEL11TOUCH_CHANNEL12TOUCH_CHANNEL13TOUCH_CHANNEL14
+  TOUCH_CHANNEL1
+header:
+- Analog Function
+- Analog FunctionTOUCH_CHANNEL1TOUCH_CHANNEL2TOUCH_CHANNEL3TOUCH_CHANNEL4
+- TOUCH_CHANNEL4TOUCH_CHANNEL5TOUCH_CHANNEL6TOUCH_CHANNEL7TOUCH_CHANNEL8
+- TOUCH_CHANNEL8TOUCH_CHANNEL9TOUCH_CHANNEL10TOUCH_CHANNEL11TOUCH_CHANNEL12TOUCH_CHANNEL13TOUCH_CHANNEL14
+  ADC1_CHANNEL0
+- ADC1_CHANNEL0ADC1_CHANNEL1ADC1_CHANNEL2ADC1_CHANNEL3ADC1_CHANNEL4ADC1_CHANNEL5ADC1_CHANNEL6ADC1_CHANNEL7
+- ''
+- Cont’d on next page
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - Analog Function
+  - Analog FunctionTOUCH_CHANNEL1TOUCH_CHANNEL2TOUCH_CHANNEL3TOUCH_CHANNEL4 XTAL_32K_P
+  - TOUCH_CHANNEL4TOUCH_CHANNEL5TOUCH_CHANNEL6TOUCH_CHANNEL7TOUCH_CHANNEL8
+  - TOUCH_CHANNEL8TOUCH_CHANNEL9TOUCH_CHANNEL10TOUCH_CHANNEL11TOUCH_CHANNEL12TOUCH_CHANNEL13TOUCH_CHANNEL14
+    ADC1_CHANNEL0
+  - ADC1_CHANNEL0ADC1_CHANNEL1ADC1_CHANNEL2ADC1_CHANNEL3
+  - ADC1_CHANNEL4ADC1_CHANNEL5ADC1_CHANNEL6ADC1_CHANNEL7
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Analog Function
+  - Analog FunctionTOUCH_CHANNEL1TOUCH_CHANNEL2TOUCH_CHANNEL3TOUCH_CHANNEL4 XTAL_32K_P
+  - TOUCH_CHANNEL4TOUCH_CHANNEL5TOUCH_CHANNEL6TOUCH_CHANNEL7TOUCH_CHANNEL8
+  - TOUCH_CHANNEL8TOUCH_CHANNEL9TOUCH_CHANNEL10TOUCH_CHANNEL11TOUCH_CHANNEL12TOUCH_CHANNEL13TOUCH_CHANNEL14
+    ADC1_CHANNEL0
+  - ADC1_CHANNEL0ADC1_CHANNEL1ADC1_CHANNEL2ADC1_CHANNEL3
+  - ADC1_CHANNEL4ADC1_CHANNEL5ADC1_CHANNEL6ADC1_CHANNEL7
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - TOUCH_CHANNEL1TOUCH_CHANNEL2TOUCH_CHANNEL3TOUCH_CHANNEL4 XTAL_32K_P
+  - TOUCH_CHANNEL4TOUCH_CHANNEL5TOUCH_CHANNEL6TOUCH_CHANNEL7TOUCH_CHANNEL8
+  - TOUCH_CHANNEL8TOUCH_CHANNEL9TOUCH_CHANNEL10TOUCH_CHANNEL11TOUCH_CHANNEL12TOUCH_CHANNEL13TOUCH_CHANNEL14
+    ADC1_CHANNEL0
+  - ADC1_CHANNEL0ADC1_CHANNEL1ADC1_CHANNEL2ADC1_CHANNEL3
+  - ADC1_CHANNEL4ADC1_CHANNEL5ADC1_CHANNEL6ADC1_CHANNEL7
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - TOUCH_CHANNEL1TOUCH_CHANNEL2TOUCH_CHANNEL3TOUCH_CHANNEL4 XTAL_32K_PF0
+  - TOUCH_CHANNEL4TOUCH_CHANNEL5TOUCH_CHANNEL6TOUCH_CHANNEL7TOUCH_CHANNEL8
+  - TOUCH_CHANNEL8TOUCH_CHANNEL9TOUCH_CHANNEL10TOUCH_CHANNEL11TOUCH_CHANNEL12TOUCH_CHANNEL13TOUCH_CHANNEL14
+    ADC1_CHANNEL0
+  - ADC1_CHANNEL0ADC1_CHANNEL1ADC1_CHANNEL2ADC1_CHANNEL3
+  - ADC1_CHANNEL4ADC1_CHANNEL5ADC1_CHANNEL6ADC1_CHANNEL7
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - TOUCH_CHANNEL1TOUCH_CHANNEL2TOUCH_CHANNEL3TOUCH_CHANNEL4 XTAL_32K_PF0
+  - TOUCH_CHANNEL4TOUCH_CHANNEL5TOUCH_CHANNEL6TOUCH_CHANNEL7TOUCH_CHANNEL8 –
+  - TOUCH_CHANNEL8TOUCH_CHANNEL9TOUCH_CHANNEL10TOUCH_CHANNEL11TOUCH_CHANNEL12TOUCH_CHANNEL13TOUCH_CHANNEL14
+    ADC1_CHANNEL0
+  - ADC1_CHANNEL0ADC1_CHANNEL1ADC1_CHANNEL2ADC1_CHANNEL3 –
+  - ADC1_CHANNEL4ADC1_CHANNEL5ADC1_CHANNEL6ADC1_CHANNEL7 ––
+  - ––––––
+  - ––
+  - ––
+  - ––
+  - –––
+  - ––
+  - –––
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - TypeI/O/TI/O/TI/O/TI/O/TI/O/T
+  - I/O/TI/O/TI/O/TI/O/TI/O/T
+  - I/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/T
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - TypeI/O/TI/O/TI/O/TI/O/TI/O/T
+  - I/O/TI/O/TI/O/TI/O/TI/O/T –
+  - I/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/T –
+  - –––––
+  - ––––––
+  - ––––––
+  - ––
+  - ––
+  - ––
+  - –––
+  - ––
+  - –––
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - LP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5
+  - LP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9
+  - LP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13LP_GPIO14LP_GPIO15
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - LP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5
+  - LP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9
+  - LP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13LP_GPIO14LP_GPIO15
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - LP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5 PRELIMINARYF1
+  - LP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9 PRELIMINARY
+  - LP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13LP_GPIO14LP_GPIO15 PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - LP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5 PRELIMINARYF1
+  - LP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9 PRELIMINARY–
+  - LP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13LP_GPIO14LP_GPIO15 PRELIMINARY–
+  - PRELIMINARY–––––
+  - PRELIMINARY––––––
+  - PRELIMINARY––––––
+  - PRELIMINARY––
+  - PRELIMINARY––
+  - PRELIMINARY––
+  - PRELIMINARY–––
+  - PRELIMINARY––
+  - PRELIMINARY–––
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYLP IO MUX
+  - PRELIMINARYLP IO MUX
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYLP IO MUX
+  - PRELIMINARYLP IO MUXTypeI/O/TI/O/TI/O/TI/O/TI/O/T
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/T
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/T
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYLP IO MUX
+  - PRELIMINARYLP IO MUXTypeI/O/TI/O/TI/O/TI/O/TI/O/T
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/T –
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/T OI1–
+  - PRELIMINARY –––––
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYLP IO MUX
+  - PRELIMINARYLP IO MUX
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARYLP_UART_TXD_PADLP_UART_RXD_PAD
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARYLP_UART_TXD_PADLP_UART_RXD_PAD
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARYLP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5
+  - PRELIMINARYLP_GPIO5LP_GPIO6LP_GPIO8LP_GPIO9
+  - PRELIMINARYLP_UART_TXD_PADLP_UART_RXD_PADLP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARYLP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5
+  - PRELIMINARYLP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9
+  - PRELIMINARYLP_UART_TXD_PADLP_UART_RXD_PADLP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARYLP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5
+  - PRELIMINARYLP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9
+  - PRELIMINARYLP_UART_TXD_PADLP_UART_RXD_PADLP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARYLP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5 F0
+  - PRELIMINARYLP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9 –
+  - PRELIMINARYLP_UART_TXD_PADLP_UART_RXD_PADLP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13
+    –
+  - PRELIMINARY –––––
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARYI1/O/TI1/O/TI1/O/TI1/O/T
+  - PRELIMINARYI1/O/TI1/O/TI1/O/T
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARYType
+  - PRELIMINARYI1/O/TI1/O/TI1/O/TI1/O/T
+  - PRELIMINARYI1/O/TI1/O/TI1/O/T
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARYType –––––
+  - PRELIMINARYI1/O/TI1/O/TI1/O/TI1/O/T ––
+  - PRELIMINARYI1/O/TI1/O/TI1/O/T –––––
+  - PRELIMINARY –––––
+  - PRELIMINARY ––––O–
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARYREF_50M_CLK_PAD
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARYSPI2_HOLD_PAD
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARYREF_50M_CLK_PAD
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARYSPI2_HOLD_PADSPI2_CS_PADSPI2_CK_PAD
+  - PRELIMINARYSPI2_CK_PADSPI2_WP_PAD
+  - PRELIMINARY
+  - PRELIMINARYREF_50M_CLK_PAD
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARYSPI2_HOLD_PADSPI2_CS_PADSPI2_CK_PADSPI2_D_PAD
+  - PRELIMINARYSPI2_CK_PADSPI2_WP_PADSPI2_Q_PAD
+  - PRELIMINARY
+  - PRELIMINARYREF_50M_CLK_PAD
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARYSPI2_HOLD_PADSPI2_CS_PADSPI2_CK_PADSPI2_D_PAD
+  - PRELIMINARYSPI2_CK_PADSPI2_WP_PADSPI2_Q_PAD
+  - PRELIMINARY
+  - PRELIMINARYREF_50M_CLK_PAD
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARYSPI2_HOLD_PADSPI2_CS_PADSPI2_CK_PADSPI2_D_PAD
+  - PRELIMINARYSPI2_CK_PADSPI2_WP_PADSPI2_Q_PAD
+  - PRELIMINARY
+  - PRELIMINARYREF_50M_CLK_PAD
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARY
+  - PRELIMINARYF3 ––––– Type
+  - PRELIMINARYSPI2_HOLD_PADSPI2_CS_PADSPI2_CK_PADSPI2_D_PAD ––
+  - PRELIMINARYSPI2_CK_PADSPI2_WP_PADSPI2_Q_PAD –––––
+  - PRELIMINARY –––––
+  - PRELIMINARYREF_50M_CLK_PAD –––––
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  - PRELIMINARYType –––––
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––––––––
+  - PRELIMINARY –––––
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin OverviewHP IO MUX Function
+  - PRELIMINARYHP IO MUX Function
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin OverviewHP IO MUX Function
+  - PRELIMINARYHP IO MUX Function
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin OverviewHP IO MUX Function
+  - PRELIMINARYHP IO MUX FunctionF2 –––––
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––––––––
+  - PRELIMINARY –––––
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin OverviewHP IO MUX Function
+  - PRELIMINARYHP IO MUX FunctionTypeI/O/TI/O/TI/O/TI/O/TI/O/T
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/T
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/T
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/T
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/T
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  - PRELIMINARYTypeI/O/TI/O/TI/O/TI/O/TI/O/T
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/T –
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/T GPIO10GPIO12GPIO13GPIO14GPIO15GPIO16
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/T – GPIO16GPIO17GPIO18GPIO19
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/T –– GPIO20GPIO21GPIO22GPIO23
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  - PRELIMINARYGPIO1GPIO2GPIO3GPIO4GPIO5
+  - PRELIMINARYGPIO5GPIO6GPIO7GPIO8GPIO9
+  - PRELIMINARYGPIO9GPIO10GPIO11GPIO12GPIO13GPIO14GPIO15GPIO16
+  - PRELIMINARYGPIO16GPIO17GPIO18GPIO19
+  - PRELIMINARYGPIO20GPIO21GPIO22GPIO23
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  - PRELIMINARYGPIO1GPIO2GPIO3GPIO4GPIO5 F1
+  - PRELIMINARYGPIO5GPIO6GPIO7GPIO8GPIO9 –
+  - PRELIMINARYGPIO9GPIO10GPIO11GPIO12GPIO13GPIO14GPIO15GPIO16
+  - PRELIMINARYGPIO16GPIO17GPIO18GPIO19 –
+  - PRELIMINARYGPIO20GPIO21GPIO22GPIO23 ––
+  - PRELIMINARY ––––––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY ––
+  - PRELIMINARY –––
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  - PRELIMINARYTypeI/O/T O/TI1I1I0
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/T O/T –
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/T
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/T –
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/T ––
+  - PRELIMINARYI/O/TI/O/TI/O/T O–O
+  - PRELIMINARYI/O/TI/O/T
+  - PRELIMINARYI/O/TI/O/T
+  - PRELIMINARYI/O/TI/O/T
+  - PRELIMINARYI/O/TI/O/TI/O/T
+  - PRELIMINARYI/O/T –
+  - PRELIMINARYI/O/TI/O/TI/O/T
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  - PRELIMINARYTypeI/O/T O/TI1I1I0
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/T O/T –
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/T
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/T –
+  - PRELIMINARYI/O/TI/O/TI/O/TI/O/T ––
+  - PRELIMINARYI/O/TI/O/TI/O/T O–O
+  - PRELIMINARYI/O/TI/O/T PHY4.02 KΩ EXTER-NAL RESISTOR
+  - PRELIMINARYI/O/TI/O/T NAL RESISTORPHYPHY
+  - PRELIMINARYI/O/TI/O/T PHY
+  - PRELIMINARYI/O/TI/O/TI/O/T PHYPHYPHY
+  - PRELIMINARYI/O/T – PHYPHY
+  - PRELIMINARYI/O/TI/O/TI/O/T PHYPHYPHY
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  - PRELIMINARY
+  - PRELIMINARY
+  - PRELIMINARYGPIO10GPIO12GPIO13GPIO14GPIO15GPIO16
+  - PRELIMINARYGPIO16GPIO17GPIO18GPIO19
+  - PRELIMINARYGPIO20GPIO21GPIO22GPIO23
+  - PRELIMINARYFLASH_HOLDFLASH_CSFLASH_WPFLASH_CKFLASH_Q
+  - PRELIMINARYPHY4.02 KΩ EXTER-NAL RESISTOR FLASH_DDSI
+  - PRELIMINARYNAL RESISTORPHYPHY DSIDSIDATAP1
+  - PRELIMINARYPHY DSIDATAN1
+  - PRELIMINARYPHYPHYPHY DSIDSIDSIDATAP0DATAN0
+  - PRELIMINARYPHYPHY CSICSIDATAN0
+  - PRELIMINARYPHYPHYPHY CSICSICSIDATAP0
+  - PRELIMINARY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- analog_function: Analog Function
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: Analog
+    FunctionTOUCH_CHANNEL1TOUCH_CHANNEL2TOUCH_CHANNEL3TOUCH_CHANNEL4 XTAL_32K_P
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: TOUCH_CHANNEL4TOUCH_CHANNEL5TOUCH_CHANNEL6TOUCH_CHANNEL7TOUCH_CHANNEL8
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: TOUCH_CHANNEL8TOUCH_CHANNEL9TOUCH_CHANNEL10TOUCH_CHANNEL11TOUCH_CHANNEL12TOUCH_CHANNEL13TOUCH_CHANNEL14
+    ADC1_CHANNEL0
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: ADC1_CHANNEL0ADC1_CHANNEL1ADC1_CHANNEL2ADC1_CHANNEL3
+  col_5: ADC1_CHANNEL4ADC1_CHANNEL5ADC1_CHANNEL6ADC1_CHANNEL7
+- analog_function: Analog Function
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: Analog
+    FunctionTOUCH_CHANNEL1TOUCH_CHANNEL2TOUCH_CHANNEL3TOUCH_CHANNEL4 XTAL_32K_P
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: TOUCH_CHANNEL4TOUCH_CHANNEL5TOUCH_CHANNEL6TOUCH_CHANNEL7TOUCH_CHANNEL8
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: TOUCH_CHANNEL8TOUCH_CHANNEL9TOUCH_CHANNEL10TOUCH_CHANNEL11TOUCH_CHANNEL12TOUCH_CHANNEL13TOUCH_CHANNEL14
+    ADC1_CHANNEL0
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: ADC1_CHANNEL0ADC1_CHANNEL1ADC1_CHANNEL2ADC1_CHANNEL3
+  col_5: ADC1_CHANNEL4ADC1_CHANNEL5ADC1_CHANNEL6ADC1_CHANNEL7
+- analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: TOUCH_CHANNEL1TOUCH_CHANNEL2TOUCH_CHANNEL3TOUCH_CHANNEL4
+    XTAL_32K_P
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: TOUCH_CHANNEL4TOUCH_CHANNEL5TOUCH_CHANNEL6TOUCH_CHANNEL7TOUCH_CHANNEL8
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: TOUCH_CHANNEL8TOUCH_CHANNEL9TOUCH_CHANNEL10TOUCH_CHANNEL11TOUCH_CHANNEL12TOUCH_CHANNEL13TOUCH_CHANNEL14
+    ADC1_CHANNEL0
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: ADC1_CHANNEL0ADC1_CHANNEL1ADC1_CHANNEL2ADC1_CHANNEL3
+  col_5: ADC1_CHANNEL4ADC1_CHANNEL5ADC1_CHANNEL6ADC1_CHANNEL7
+- analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: TOUCH_CHANNEL1TOUCH_CHANNEL2TOUCH_CHANNEL3TOUCH_CHANNEL4
+    XTAL_32K_PF0
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: TOUCH_CHANNEL4TOUCH_CHANNEL5TOUCH_CHANNEL6TOUCH_CHANNEL7TOUCH_CHANNEL8
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: TOUCH_CHANNEL8TOUCH_CHANNEL9TOUCH_CHANNEL10TOUCH_CHANNEL11TOUCH_CHANNEL12TOUCH_CHANNEL13TOUCH_CHANNEL14
+    ADC1_CHANNEL0
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: ADC1_CHANNEL0ADC1_CHANNEL1ADC1_CHANNEL2ADC1_CHANNEL3
+  col_5: ADC1_CHANNEL4ADC1_CHANNEL5ADC1_CHANNEL6ADC1_CHANNEL7
+- analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: TOUCH_CHANNEL1TOUCH_CHANNEL2TOUCH_CHANNEL3TOUCH_CHANNEL4
+    XTAL_32K_PF0
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: TOUCH_CHANNEL4TOUCH_CHANNEL5TOUCH_CHANNEL6TOUCH_CHANNEL7TOUCH_CHANNEL8
+    –
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: TOUCH_CHANNEL8TOUCH_CHANNEL9TOUCH_CHANNEL10TOUCH_CHANNEL11TOUCH_CHANNEL12TOUCH_CHANNEL13TOUCH_CHANNEL14
+    ADC1_CHANNEL0
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: ADC1_CHANNEL0ADC1_CHANNEL1ADC1_CHANNEL2ADC1_CHANNEL3
+    –
+  col_5: ADC1_CHANNEL4ADC1_CHANNEL5ADC1_CHANNEL6ADC1_CHANNEL7 ––
+  cont’d_on_next_page: ––––––
+  col_7: ––
+  col_8: ––
+  col_9: ––
+  col_10: –––
+  col_11: ––
+  col_12: –––
+- analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: TypeI/O/TI/O/TI/O/TI/O/TI/O/T
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: I/O/TI/O/TI/O/TI/O/TI/O/T
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: I/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/T
+- analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: TypeI/O/TI/O/TI/O/TI/O/TI/O/T
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: I/O/TI/O/TI/O/TI/O/TI/O/T
+    –
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: I/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/T
+    –
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: –––––
+  col_5: ––––––
+  cont’d_on_next_page: ––––––
+  col_7: ––
+  col_8: ––
+  col_9: ––
+  col_10: –––
+  col_11: ––
+  col_12: –––
+- analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: LP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: LP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: LP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13LP_GPIO14LP_GPIO15
+- analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: LP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: LP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: LP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13LP_GPIO14LP_GPIO15
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: LP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5
+    PRELIMINARYF1
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: LP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9
+    PRELIMINARY
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: LP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13LP_GPIO14LP_GPIO15
+    PRELIMINARY
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: LP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5
+    PRELIMINARYF1
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: LP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9
+    PRELIMINARY–
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: LP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13LP_GPIO14LP_GPIO15
+    PRELIMINARY–
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY–––––
+  col_5: PRELIMINARY––––––
+  cont’d_on_next_page: PRELIMINARY––––––
+  col_7: PRELIMINARY––
+  col_8: PRELIMINARY––
+  col_9: PRELIMINARY––
+  col_10: PRELIMINARY–––
+  col_11: PRELIMINARY––
+  col_12: PRELIMINARY–––
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYLP IO MUX
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYLP
+    IO MUX
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARY
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARY
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYLP IO MUX
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYLP
+    IO MUXTypeI/O/TI/O/TI/O/TI/O/TI/O/T
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/T
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/T
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYLP IO MUX
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYLP
+    IO MUXTypeI/O/TI/O/TI/O/TI/O/TI/O/T
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/T
+    –
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/T
+    OI1–
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+    –––––
+  col_5: PRELIMINARY ––––––
+  cont’d_on_next_page: PRELIMINARY ––––––
+  col_7: PRELIMINARY ––
+  col_8: PRELIMINARY ––
+  col_9: PRELIMINARY ––
+  col_10: PRELIMINARY –––
+  col_11: PRELIMINARY ––
+  col_12: PRELIMINARY –––
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYLP IO MUX
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYLP
+    IO MUX
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARY
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARY
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARY
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARY
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYLP_UART_TXD_PADLP_UART_RXD_PAD
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARY
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARY
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYLP_UART_TXD_PADLP_UART_RXD_PAD
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYLP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYLP_GPIO5LP_GPIO6LP_GPIO8LP_GPIO9
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYLP_UART_TXD_PADLP_UART_RXD_PADLP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYLP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYLP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYLP_UART_TXD_PADLP_UART_RXD_PADLP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYLP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYLP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYLP_UART_TXD_PADLP_UART_RXD_PADLP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYLP_GPIO1LP_GPIO2LP_GPIO3LP_GPIO4LP_GPIO5
+    F0
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYLP_GPIO5LP_GPIO6LP_GPIO7LP_GPIO8LP_GPIO9
+    –
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYLP_UART_TXD_PADLP_UART_RXD_PADLP_GPIO9LP_GPIO10LP_GPIO11LP_GPIO12LP_GPIO13
+    –
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+    –––––
+  col_5: PRELIMINARY ––––––
+  cont’d_on_next_page: PRELIMINARY ––––––
+  col_7: PRELIMINARY ––
+  col_8: PRELIMINARY ––
+  col_9: PRELIMINARY ––
+  col_10: PRELIMINARY –––
+  col_11: PRELIMINARY ––
+  col_12: PRELIMINARY –––
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARY
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARY
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARY
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARY
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYI1/O/TI1/O/TI1/O/TI1/O/T
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYI1/O/TI1/O/TI1/O/T
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYType
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYI1/O/TI1/O/TI1/O/TI1/O/T
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYI1/O/TI1/O/TI1/O/T
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYType
+    –––––
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYI1/O/TI1/O/TI1/O/TI1/O/T
+    ––
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYI1/O/TI1/O/TI1/O/T
+    –––––
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+    –––––
+  col_5: PRELIMINARY ––––O–
+  cont’d_on_next_page: PRELIMINARY ––––––
+  col_7: PRELIMINARY ––
+  col_8: PRELIMINARY ––
+  col_9: PRELIMINARY ––
+  col_10: PRELIMINARY –––
+  col_11: PRELIMINARY ––
+  col_12: PRELIMINARY –––
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARY
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARY
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARY
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARY
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARY
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARY
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARYREF_50M_CLK_PAD
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARY
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYSPI2_HOLD_PAD
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARY
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARYREF_50M_CLK_PAD
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARY
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYSPI2_HOLD_PADSPI2_CS_PADSPI2_CK_PAD
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYSPI2_CK_PADSPI2_WP_PAD
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARYREF_50M_CLK_PAD
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARY
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYSPI2_HOLD_PADSPI2_CS_PADSPI2_CK_PADSPI2_D_PAD
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYSPI2_CK_PADSPI2_WP_PADSPI2_Q_PAD
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARYREF_50M_CLK_PAD
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARY
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYSPI2_HOLD_PADSPI2_CS_PADSPI2_CK_PADSPI2_D_PAD
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYSPI2_CK_PADSPI2_WP_PADSPI2_Q_PAD
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARYREF_50M_CLK_PAD
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARY
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYSPI2_HOLD_PADSPI2_CS_PADSPI2_CK_PADSPI2_D_PAD
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYSPI2_CK_PADSPI2_WP_PADSPI2_Q_PAD
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARYREF_50M_CLK_PAD
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARY
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYF3
+    ––––– Type
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYSPI2_HOLD_PADSPI2_CS_PADSPI2_CK_PADSPI2_D_PAD
+    ––
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYSPI2_CK_PADSPI2_WP_PADSPI2_Q_PAD
+    –––––
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+    –––––
+  col_5: PRELIMINARYREF_50M_CLK_PAD –––––
+  cont’d_on_next_page: PRELIMINARY ––––––
+  col_7: PRELIMINARY ––
+  col_8: PRELIMINARY ––
+  col_9: PRELIMINARY ––
+  col_10: PRELIMINARY –––
+  col_11: PRELIMINARY ––
+  col_12: PRELIMINARY –––
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYType
+    –––––
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARY
+    ––––––
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARY
+    ––––––––
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+    –––––
+  col_5: PRELIMINARY ––––––
+  cont’d_on_next_page: PRELIMINARY ––––––
+  col_7: PRELIMINARY ––
+  col_8: PRELIMINARY ––
+  col_9: PRELIMINARY ––
+  col_10: PRELIMINARY –––
+  col_11: PRELIMINARY ––
+  col_12: PRELIMINARY –––
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin OverviewHP IO
+    MUX Function
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYHP
+    IO MUX Function
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARY
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARY
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin OverviewHP IO
+    MUX Function
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYHP
+    IO MUX Function
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARY
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARY
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+  col_5: PRELIMINARY
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin OverviewHP IO
+    MUX Function
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYHP
+    IO MUX FunctionF2 –––––
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARY
+    ––––––
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARY
+    ––––––––
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARY
+    –––––
+  col_5: PRELIMINARY ––––––
+  cont’d_on_next_page: PRELIMINARY ––––––
+  col_7: PRELIMINARY ––
+  col_8: PRELIMINARY ––
+  col_9: PRELIMINARY ––
+  col_10: PRELIMINARY –––
+  col_11: PRELIMINARY ––
+  col_12: PRELIMINARY –––
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin OverviewHP IO
+    MUX Function
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYHP
+    IO MUX FunctionTypeI/O/TI/O/TI/O/TI/O/TI/O/T
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/T
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/T
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARYI/O/TI/O/TI/O/TI/O/T
+  col_5: PRELIMINARYI/O/TI/O/TI/O/TI/O/T
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYTypeI/O/TI/O/TI/O/TI/O/TI/O/T
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/T
+    –
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/T
+    GPIO10GPIO12GPIO13GPIO14GPIO15GPIO16
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARYI/O/TI/O/TI/O/TI/O/T
+    – GPIO16GPIO17GPIO18GPIO19
+  col_5: PRELIMINARYI/O/TI/O/TI/O/TI/O/T –– GPIO20GPIO21GPIO22GPIO23
+  cont’d_on_next_page: PRELIMINARY ––––––
+  col_7: PRELIMINARY ––
+  col_8: PRELIMINARY ––
+  col_9: PRELIMINARY ––
+  col_10: PRELIMINARY –––
+  col_11: PRELIMINARY ––
+  col_12: PRELIMINARY –––
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYGPIO1GPIO2GPIO3GPIO4GPIO5
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYGPIO5GPIO6GPIO7GPIO8GPIO9
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYGPIO9GPIO10GPIO11GPIO12GPIO13GPIO14GPIO15GPIO16
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARYGPIO16GPIO17GPIO18GPIO19
+  col_5: PRELIMINARYGPIO20GPIO21GPIO22GPIO23
+  cont’d_on_next_page: PRELIMINARY
+  col_7: PRELIMINARY
+  col_8: PRELIMINARY
+  col_9: PRELIMINARY
+  col_10: PRELIMINARY
+  col_11: PRELIMINARY
+  col_12: PRELIMINARY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYGPIO1GPIO2GPIO3GPIO4GPIO5
+    F1
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYGPIO5GPIO6GPIO7GPIO8GPIO9
+    –
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYGPIO9GPIO10GPIO11GPIO12GPIO13GPIO14GPIO15GPIO16
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARYGPIO16GPIO17GPIO18GPIO19
+    –
+  col_5: PRELIMINARYGPIO20GPIO21GPIO22GPIO23 ––
+  cont’d_on_next_page: PRELIMINARY ––––––
+  col_7: PRELIMINARY ––
+  col_8: PRELIMINARY ––
+  col_9: PRELIMINARY ––
+  col_10: PRELIMINARY –––
+  col_11: PRELIMINARY ––
+  col_12: PRELIMINARY –––
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYTypeI/O/T
+    O/TI1I1I0
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYI/O/TI/O/TI/O/TI/O/T
+    O/T –
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/T
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARYI/O/TI/O/TI/O/TI/O/T
+    –
+  col_5: PRELIMINARYI/O/TI/O/TI/O/TI/O/T ––
+  cont’d_on_next_page: PRELIMINARYI/O/TI/O/TI/O/T O–O
+  col_7: PRELIMINARYI/O/TI/O/T
+  col_8: PRELIMINARYI/O/TI/O/T
+  col_9: PRELIMINARYI/O/TI/O/T
+  col_10: PRELIMINARYI/O/TI/O/TI/O/T
+  col_11: PRELIMINARYI/O/T –
+  col_12: PRELIMINARYI/O/TI/O/TI/O/T
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARYTypeI/O/T
+    O/TI1I1I0
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARYI/O/TI/O/TI/O/TI/O/T
+    O/T –
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/TI/O/T
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARYI/O/TI/O/TI/O/TI/O/T
+    –
+  col_5: PRELIMINARYI/O/TI/O/TI/O/TI/O/T ––
+  cont’d_on_next_page: PRELIMINARYI/O/TI/O/TI/O/T O–O
+  col_7: PRELIMINARYI/O/TI/O/T PHY4.02 KΩ EXTER-NAL RESISTOR
+  col_8: PRELIMINARYI/O/TI/O/T NAL RESISTORPHYPHY
+  col_9: PRELIMINARYI/O/TI/O/T PHY
+  col_10: PRELIMINARYI/O/TI/O/TI/O/T PHYPHYPHY
+  col_11: PRELIMINARYI/O/T – PHYPHY
+  col_12: PRELIMINARYI/O/TI/O/TI/O/T PHYPHYPHY
+  col_13: PRELIMINARY
+- analog_function: PRELIMINARYAppendix A – ESP32-P4 Consolidated Pin Overview
+  analog_functiontouch_channel1touch_channel2touch_channel3touch_channel4: PRELIMINARY
+  touch_channel4touch_channel5touch_channel6touch_channel7touch_channel8: PRELIMINARY
+  touch_channel8touch_channel9touch_channel10touch_channel11touch_channel12touch_channel13touch_channel14_adc1_channel0: PRELIMINARYGPIO10GPIO12GPIO13GPIO14GPIO15GPIO16
+  adc1_channel0adc1_channel1adc1_channel2adc1_channel3adc1_channel4adc1_channel5adc1_channel6adc1_channel7: PRELIMINARYGPIO16GPIO17GPIO18GPIO19
+  col_5: PRELIMINARYGPIO20GPIO21GPIO22GPIO23
+  cont’d_on_next_page: PRELIMINARYFLASH_HOLDFLASH_CSFLASH_WPFLASH_CKFLASH_Q
+  col_7: PRELIMINARYPHY4.02 KΩ EXTER-NAL RESISTOR FLASH_DDSI
+  col_8: PRELIMINARYNAL RESISTORPHYPHY DSIDSIDATAP1
+  col_9: PRELIMINARYPHY DSIDATAN1
+  col_10: PRELIMINARYPHYPHYPHY DSIDSIDSIDATAP0DATAN0
+  col_11: PRELIMINARYPHYPHY CSICSIDATAN0
+  col_12: PRELIMINARYPHYPHYPHY CSICSICSIDATAP0
+  col_13: PRELIMINARY

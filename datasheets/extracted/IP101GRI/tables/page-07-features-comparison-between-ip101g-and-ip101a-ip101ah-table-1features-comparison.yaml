@@ -1,0 +1,478 @@
+source: IP101GRI.pdf
+page: 7
+title: Features comparison between IP101G and IP101A/IP101AH Table 1Features comparison
+  between IP101G and IP101A/IP101AH
+header:
+- ''
+- Product Name
+- ''
+- ''
+- IP101GR
+- ''
+- ''
+- IP101G
+- ''
+- IP101GA
+- ''
+- ''
+- IP101A
+- ''
+- ''
+- IP101AH
+- ''
+rows:
+- - Package Type
+  - ''
+  - ''
+  - 32pin QFN
+  - ''
+  - ''
+  - Dice
+  - ''
+  - ''
+  - 48pin LQFP
+  - ''
+  - 48pin LQFP
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - REGOUT(1) Output Voltageand location
+  - ''
+  - ''
+  - 1.0V, pin28
+  - ''
+  - ''
+  - 1.0V, pad5 and pad11
+  - ''
+  - ''
+  - 1.0V, pin8
+  - ''
+  - 2.5V, pin32
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - REGIN Input Voltage andlocation
+  - ''
+  - ''
+  - NA(2)
+  - ''
+  - ''
+  - 1.0V, pad23 and pad26
+  - ''
+  - ''
+  - NA
+  - ''
+  - 2.5V, pin8
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - RMII mode setting
+  - ''
+  - ''
+  - Pin4
+  - ''
+  - ''
+  - Pad18
+  - ''
+  - ''
+  - Pin1
+  - ''
+  - Pin1 and pin44
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - 'Fiber mode setting: Fiber FXSD signal:'
+  - ''
+  - ''
+  - Pin19 Pin1
+  - ''
+  - ''
+  - Pad39 Pad13
+  - ''
+  - ''
+  - Pin22 Pin43
+  - ''
+  - NA
+  - ''
+  - ''
+  - Pin24 and pin48 Pin37
+  - ''
+  - ''
+- - Number of LED
+  - ''
+  - ''
+  - '2'
+  - ''
+  - ''
+  - '4'
+  - ''
+  - ''
+  - '4'
+  - ''
+  - '5'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - LED mode
+  - ''
+  - ''
+  - 1 and 2
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 1 and 2
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - LED Blink Timing
+  - ''
+  - ''
+  - On 26ms -> Off 78ms
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - On 26ms -> Off 78ms
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - PHY address number(3)
+  - ''
+  - ''
+  - 'Single: 0 ~ 1 Multi: 2 ~ 31'
+  - ''
+  - ''
+  - 'Single: 0 ~ 7 Multi: 8 ~ 31'
+  - ''
+  - ''
+  - ''
+  - ''
+  - 'Single: 0 ~ 31'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Center-tap of transformer
+  - ''
+  - ''
+  - Do not connect to any power
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 2.5V input power
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Built-in 49.9ohm resistors
+  - ''
+  - ''
+  - 'Yes'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 'No'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Power consumption
+  - ''
+  - ''
+  - ~150mW
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ~480mW
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Process
+  - ''
+  - ''
+  - 85nm
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 0.25μm
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - IEEE 802.3az
+  - ''
+  - ''
+  - 'Yes'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 'No'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - 10Base TX amplitude
+  - ''
+  - ''
+  - ~1.75V (10Base-Te)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ~2.5V (10Base-T)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - WOL+ (Wake On LAN Plus)
+  - ''
+  - ''
+  - 'Yes'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 'No'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Analog OFF
+  - ''
+  - ''
+  - 'Yes'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 'No'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - 16 bit RX counter
+  - ''
+  - ''
+  - 'Yes'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 'No'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - 9 bit RXER/CRC counter
+  - ''
+  - ''
+  - 'Yes'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 'No'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - RX to TX Loopback
+  - ''
+  - ''
+  - 'Yes'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 'No'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Loopback MII/RMII
+  - ''
+  - ''
+  - 'Yes'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 'Yes'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - SNI mode
+  - ''
+  - ''
+  - 'No'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 'Yes'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- col_0: Package Type
+  col_3: 32pin QFN
+  col_6: Dice
+  ip101ga: 48pin LQFP
+  col_11: 48pin LQFP
+- col_0: REGOUT(1) Output Voltageand location
+  col_3: 1.0V, pin28
+  col_6: 1.0V, pad5 and pad11
+  ip101ga: 1.0V, pin8
+  col_11: 2.5V, pin32
+- col_0: REGIN Input Voltage andlocation
+  col_3: NA(2)
+  col_6: 1.0V, pad23 and pad26
+  ip101ga: NA
+  col_11: 2.5V, pin8
+- col_0: RMII mode setting
+  col_3: Pin4
+  col_6: Pad18
+  ip101ga: Pin1
+  col_11: Pin1 and pin44
+- col_0: 'Fiber mode setting: Fiber FXSD signal:'
+  col_3: Pin19 Pin1
+  col_6: Pad39 Pad13
+  ip101ga: Pin22 Pin43
+  col_11: NA
+  col_14: Pin24 and pin48 Pin37
+- col_0: Number of LED
+  col_3: '2'
+  col_6: '4'
+  ip101ga: '4'
+  col_11: '5'
+- col_0: LED mode
+  col_3: 1 and 2
+  col_11: 1 and 2
+- col_0: LED Blink Timing
+  col_3: On 26ms -> Off 78ms
+  col_11: On 26ms -> Off 78ms
+- col_0: PHY address number(3)
+  col_3: 'Single: 0 ~ 1 Multi: 2 ~ 31'
+  col_6: 'Single: 0 ~ 7 Multi: 8 ~ 31'
+  col_11: 'Single: 0 ~ 31'
+- col_0: Center-tap of transformer
+  col_3: Do not connect to any power
+  col_11: 2.5V input power
+- col_0: Built-in 49.9ohm resistors
+  col_3: 'Yes'
+  col_11: 'No'
+- col_0: Power consumption
+  col_3: ~150mW
+  col_11: ~480mW
+- col_0: Process
+  col_3: 85nm
+  col_11: 0.25μm
+- col_0: IEEE 802.3az
+  col_3: 'Yes'
+  col_11: 'No'
+- col_0: 10Base TX amplitude
+  col_3: ~1.75V (10Base-Te)
+  col_11: ~2.5V (10Base-T)
+- col_0: WOL+ (Wake On LAN Plus)
+  col_3: 'Yes'
+  col_11: 'No'
+- col_0: Analog OFF
+  col_3: 'Yes'
+  col_11: 'No'
+- col_0: 16 bit RX counter
+  col_3: 'Yes'
+  col_11: 'No'
+- col_0: 9 bit RXER/CRC counter
+  col_3: 'Yes'
+  col_11: 'No'
+- col_0: RX to TX Loopback
+  col_3: 'Yes'
+  col_11: 'No'
+- col_0: Loopback MII/RMII
+  col_3: 'Yes'
+  col_11: 'Yes'
+- col_0: SNI mode
+  col_3: 'No'
+  col_11: 'Yes'

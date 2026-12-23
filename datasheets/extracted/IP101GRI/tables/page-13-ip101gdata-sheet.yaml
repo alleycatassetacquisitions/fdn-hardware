@@ -1,0 +1,146 @@
+source: IP101GRI.pdf
+page: 13
+title: IP101GData Sheet
+header:
+- IP101GA
+- ''
+- ''
+- ''
+- ''
+rows:
+- - Pin no.
+  - Label
+  - Type Reset
+  - Type Reset
+  - Description
+- - ''
+  - ''
+  - ''
+  - State
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - In MII mode, TXD[3:0] is synchronous to TXCLK. In RMII mode, TXD[1:0] is synchronous
+    to 50M_CLKI.
+- - '22'
+  - RXDV/CRS_DV/ FX_HEN
+  - O/LI (PD)
+  - I (PD)
+  - 'Receive Data Valid or Media Type Selection: FX_HEN The input state is latched
+    upon reset to determinewhether TP or fiber interface is selected. If it is at
+    logic “0” (default) state upon reset, the TP interface isselected; otherwise the
+    fiber interface is selected. RXDV/CRS_DV In MII mode, this pin indicates the Receive
+    Data Validfunction. In RMII mode, this pin indicates the Carrier Sense andReceive
+    Data Valid function.'
+- - '16'
+  - RXCLK/ 50M_CLKO
+  - O
+  - Hi-Z
+  - 'Receive Clock: In MII mode, this pin provides 25MHz for 100BT or2.5MHz for 10BT.
+    In RMII mode, this pin output a 50 MHz clock for the timingreference of MAC side.'
+- - 18,19, 20,21
+  - RXD[3:0]
+  - O
+  - Hi-Z
+  - 'Receive Data: In MII mode, RXD[3:0] is synchronous to RXCLK. In RMII mode, RXD[1:0]
+    is synchronous to 50M_CLKI.'
+- - '24'
+  - RXER
+  - O
+  - Hi-Z
+  - 'Receive error: RXDVRXERDescription 11Decodingerrorofthereceived signal01Combine
+    RXD[3:0]equal to0001indicatesPHYis receiving LPI. 10Normal operation00 This pin
+    RXER is an optional input for MAC/CPU device.'
+- - '1'
+  - COL/RMII
+  - O/LI (PD)
+  - I (PD)
+  - 'Collision Detected: During the normal operation, thispin outputs a high status
+    signal it means collision isdetected. RMII Mode Selection: During the power on
+    reset, thispin status is latched to determine what kind MACinterface will be used.
+    Logic “1” is for RMII mode andlogic “0” is for MII mode.'
+- - '23'
+  - CRS/LEDMOD
+  - O/LI (PD)
+  - I (PD)
+  - 'Carrier Sense: When signal output from this pin is highindicates the transmission
+    or reception is in process andat low status means the line is in idle state. LEDMOD:
+    During power on reset, this pin status islatched to determine which either LED
+    mode 1 or 2 isselected, please refer to the LED pins description.'
+- - Cable Transmission Interface
+  - ''
+  - ''
+  - ''
+  - ''
+- - 34,33
+  - MDI_TPMDI_TN
+  - I/OI/O
+  - Hi-Z
+  - 'Transmit Output Pair: Differentialpairsharedby100Base-TX and 10Base-T modes.
+    When configured as100Base-TX, output is an MLT-3 encoded waveform. When configured
+    as 10Base-T, the output is Manchester'
+records:
+- ip101ga: Pin no.
+  col_1: Label
+  col_2: Type Reset
+  col_3: Type Reset
+  col_4: Description
+- col_3: State
+- col_4: In MII mode, TXD[3:0] is synchronous to TXCLK. In RMII mode, TXD[1:0] is
+    synchronous to 50M_CLKI.
+- ip101ga: '22'
+  col_1: RXDV/CRS_DV/ FX_HEN
+  col_2: O/LI (PD)
+  col_3: I (PD)
+  col_4: 'Receive Data Valid or Media Type Selection: FX_HEN The input state is latched
+    upon reset to determinewhether TP or fiber interface is selected. If it is at
+    logic “0” (default) state upon reset, the TP interface isselected; otherwise the
+    fiber interface is selected. RXDV/CRS_DV In MII mode, this pin indicates the Receive
+    Data Validfunction. In RMII mode, this pin indicates the Carrier Sense andReceive
+    Data Valid function.'
+- ip101ga: '16'
+  col_1: RXCLK/ 50M_CLKO
+  col_2: O
+  col_3: Hi-Z
+  col_4: 'Receive Clock: In MII mode, this pin provides 25MHz for 100BT or2.5MHz for
+    10BT. In RMII mode, this pin output a 50 MHz clock for the timingreference of
+    MAC side.'
+- ip101ga: 18,19, 20,21
+  col_1: RXD[3:0]
+  col_2: O
+  col_3: Hi-Z
+  col_4: 'Receive Data: In MII mode, RXD[3:0] is synchronous to RXCLK. In RMII mode,
+    RXD[1:0] is synchronous to 50M_CLKI.'
+- ip101ga: '24'
+  col_1: RXER
+  col_2: O
+  col_3: Hi-Z
+  col_4: 'Receive error: RXDVRXERDescription 11Decodingerrorofthereceived signal01Combine
+    RXD[3:0]equal to0001indicatesPHYis receiving LPI. 10Normal operation00 This pin
+    RXER is an optional input for MAC/CPU device.'
+- ip101ga: '1'
+  col_1: COL/RMII
+  col_2: O/LI (PD)
+  col_3: I (PD)
+  col_4: 'Collision Detected: During the normal operation, thispin outputs a high
+    status signal it means collision isdetected. RMII Mode Selection: During the power
+    on reset, thispin status is latched to determine what kind MACinterface will be
+    used. Logic “1” is for RMII mode andlogic “0” is for MII mode.'
+- ip101ga: '23'
+  col_1: CRS/LEDMOD
+  col_2: O/LI (PD)
+  col_3: I (PD)
+  col_4: 'Carrier Sense: When signal output from this pin is highindicates the transmission
+    or reception is in process andat low status means the line is in idle state. LEDMOD:
+    During power on reset, this pin status islatched to determine which either LED
+    mode 1 or 2 isselected, please refer to the LED pins description.'
+- ip101ga: Cable Transmission Interface
+- ip101ga: 34,33
+  col_1: MDI_TPMDI_TN
+  col_2: I/OI/O
+  col_3: Hi-Z
+  col_4: 'Transmit Output Pair: Differentialpairsharedby100Base-TX and 10Base-T modes.
+    When configured as100Base-TX, output is an MLT-3 encoded waveform. When configured
+    as 10Base-T, the output is Manchester'

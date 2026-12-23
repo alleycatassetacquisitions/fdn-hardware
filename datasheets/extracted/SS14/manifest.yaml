@@ -1,0 +1,36 @@
+source: SS14.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/SS14.pdf
+sha256: 8619938cb3927d97ca0d4c21ede811f9a50817163bb25d21501fe23f4e5b0ecc
+extractedAt: '2026-12-21T04:22:00.796842+00:00'
+pageCount: 3
+imageCount: 9
+tableCount: 3
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 1890
+- page: 2
+  file: pages/page-02.md
+  chars: 1868
+- page: 3
+  file: pages/page-03.md
+  chars: 1548
+tables:
+- page: 1
+  title: Ratings at 25 C ambient temperature unless otherwise specified. Single phase
+    half-wave 60Hz,resistive or inductive load,for capacitive load current derate
+    by 20%.
+  file: tables/page-01-ratings-at-25-c-ambient-temperature-unless-otherwise-specified-single-phase-half.yaml
+  rowCount: 12
+- page: 3
+  title: Reel packing
+  file: tables/page-03-reel-packing.yaml
+  rowCount: 2
+- page: 3
+  title: Table 2
+  file: tables/page-03-table-2.yaml
+  rowCount: 5
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

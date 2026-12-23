@@ -1,0 +1,31 @@
+source: SN65DSI83ZXHR.pdf
+page: 23
+title: by the ADDR control input. Table 7-3 clarifies the SN65DSI83 device target
+  address. Table 7-3. SN65DSI83 I2C Target Address Description (1) (2)
+header:
+- BIT 7 (MSB)
+- BIT 6
+- BIT 5
+- BIT 4
+- BIT 3
+- BIT 2
+- BIT 1
+- BIT 0 (W/R)
+rows:
+- - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - ADDR
+  - 0/1
+records:
+- bit_7_(msb): '0'
+  bit_6: '1'
+  bit_5: '0'
+  bit_4: '1'
+  bit_3: '1'
+  bit_2: '0'
+  bit_1: ADDR
+  bit_0_(w/r): 0/1

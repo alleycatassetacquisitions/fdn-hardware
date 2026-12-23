@@ -1,0 +1,25 @@
+source: MFRC522_NXP.pdf
+page: 16
+title: Table 14.Address byte 0 register; address MOSI
+header:
+- 7 (MSB)
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- 0 (LSB)
+rows:
+- - 1 = read0 = write
+  - reserved
+  - address
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- 7_(msb): 1 = read0 = write
+  '6': reserved
+  '5': address

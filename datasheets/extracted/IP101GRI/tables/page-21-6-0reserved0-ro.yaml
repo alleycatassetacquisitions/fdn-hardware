@@ -1,0 +1,147 @@
+source: IP101GRI.pdf
+page: 21
+title: 6:0Reserved0, RO
+header:
+- ''
+- ''
+- ''
+- Default value
+rows:
+- - Bit
+  - Name
+  - Description/Usage
+  - ''
+- - ''
+  - ''
+  - ''
+  - '(h): 7849'
+- - ''
+  - ''
+  - ''
+  - ''
+- - 'Register 1 : Status Register'
+  - ''
+  - ''
+  - ''
+- - '15'
+  - 100Base-T4
+  - 1 = enable 100Base-T4 support0 = suppress 100Base-T4 support
+  - 0, RO
+- - '14'
+  - 100Base-TXFullDuplex
+  - 1 = enable 100Base-TX full duplex support0 = suppress 100Base-TX full duplex support
+  - 1, RO
+- - '13'
+  - 100BASE-TX Half1 = enable 100Base-TX half duplex supportDuplex
+  - Half1 = enable 100Base-TX half duplex support0 = suppress 100Base-TX half duplex
+    support
+  - 1, RO
+- - '12'
+  - 10Base-TFullDuplex
+  - 1 = enable 10Base-T full duplex support0 = suppress 10Base-T full duplex support
+  - 1, RO
+- - '11'
+  - 10_Base-THalf1 = enable 10Base-T half duplex supportDuplex
+  - Half1 = enable 10Base-T half duplex support0 = suppress 10Base-T half duplex support
+  - 1, RO
+- - '10:7'
+  - Reserved
+  - ''
+  - 0, RO
+- - '6'
+  - MF PreambleSuppression
+  - The IP101G will accept management frames with preamblesuppressed. The IP101G accepts
+    management frames withoutpreamble. A Minimum of 32 preamble bits is required for
+    the firstSMI read/write transaction after reset. One idle bit is requiredbetween
+    any two management transactions as per IEEE802.3uspecifications
+  - 1, RO
+- - '5'
+  - Auto- NegotiationComplete
+  - 1 = auto-negotiation process completed0 = auto-negotiation process not completed
+  - 0, RO
+- - '4'
+  - Remote Fault
+  - 1 = remote fault condition detected (cleared on read) 0 = no remote fault condition
+    detected
+  - 0, RO/LH
+- - '3'
+  - Auto- Negotiation
+  - 1 = able to perform auto-negotiation0 = unable to perform auto-negotiation
+  - 1, RO
+- - '2'
+  - Link Status
+  - 1 = valid link established0 = no valid link established
+  - 0, RO/LL
+- - '1'
+  - Jabber Detect
+  - 1 = jabber condition detected0 = no jabber condition detected
+  - 0, RO/LH
+- - '0'
+  - ExtendedCapability
+  - 1 = extended register capability0 = basic register capability only
+  - 1, RO
+records:
+- col_0: Bit
+  col_1: Name
+  col_2: Description/Usage
+- default_value: '(h): 7849'
+- col_0: 'Register 1 : Status Register'
+- col_0: '15'
+  col_1: 100Base-T4
+  col_2: 1 = enable 100Base-T4 support0 = suppress 100Base-T4 support
+  default_value: 0, RO
+- col_0: '14'
+  col_1: 100Base-TXFullDuplex
+  col_2: 1 = enable 100Base-TX full duplex support0 = suppress 100Base-TX full duplex
+    support
+  default_value: 1, RO
+- col_0: '13'
+  col_1: 100BASE-TX Half1 = enable 100Base-TX half duplex supportDuplex
+  col_2: Half1 = enable 100Base-TX half duplex support0 = suppress 100Base-TX half
+    duplex support
+  default_value: 1, RO
+- col_0: '12'
+  col_1: 10Base-TFullDuplex
+  col_2: 1 = enable 10Base-T full duplex support0 = suppress 10Base-T full duplex
+    support
+  default_value: 1, RO
+- col_0: '11'
+  col_1: 10_Base-THalf1 = enable 10Base-T half duplex supportDuplex
+  col_2: Half1 = enable 10Base-T half duplex support0 = suppress 10Base-T half duplex
+    support
+  default_value: 1, RO
+- col_0: '10:7'
+  col_1: Reserved
+  default_value: 0, RO
+- col_0: '6'
+  col_1: MF PreambleSuppression
+  col_2: The IP101G will accept management frames with preamblesuppressed. The IP101G
+    accepts management frames withoutpreamble. A Minimum of 32 preamble bits is required
+    for the firstSMI read/write transaction after reset. One idle bit is requiredbetween
+    any two management transactions as per IEEE802.3uspecifications
+  default_value: 1, RO
+- col_0: '5'
+  col_1: Auto- NegotiationComplete
+  col_2: 1 = auto-negotiation process completed0 = auto-negotiation process not completed
+  default_value: 0, RO
+- col_0: '4'
+  col_1: Remote Fault
+  col_2: 1 = remote fault condition detected (cleared on read) 0 = no remote fault
+    condition detected
+  default_value: 0, RO/LH
+- col_0: '3'
+  col_1: Auto- Negotiation
+  col_2: 1 = able to perform auto-negotiation0 = unable to perform auto-negotiation
+  default_value: 1, RO
+- col_0: '2'
+  col_1: Link Status
+  col_2: 1 = valid link established0 = no valid link established
+  default_value: 0, RO/LL
+- col_0: '1'
+  col_1: Jabber Detect
+  col_2: 1 = jabber condition detected0 = no jabber condition detected
+  default_value: 0, RO/LH
+- col_0: '0'
+  col_1: ExtendedCapability
+  col_2: 1 = extended register capability0 = basic register capability only
+  default_value: 1, RO

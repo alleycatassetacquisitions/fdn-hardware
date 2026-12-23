@@ -1,0 +1,32 @@
+source: IP101GRI.pdf
+page: 27
+title: MII page16 register17
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - ''
+  - 17[1]
+  - ''
+  - RO (SC)
+  - Duplex ChangeFlag to indicate duplex change interrupt
+  - '0'
+- - ''
+  - 17[0]
+  - ''
+  - RO (SC)
+  - Link ChangeFlag to indicate link status change interrupt
+  - '0'
+records:
+- mii: 17[1]
+  rom_r/w: RO (SC)
+  description: Duplex ChangeFlag to indicate duplex change interrupt
+  default: '0'
+- mii: 17[0]
+  rom_r/w: RO (SC)
+  description: Link ChangeFlag to indicate link status change interrupt
+  default: '0'

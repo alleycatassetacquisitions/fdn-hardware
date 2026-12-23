@@ -1,0 +1,38 @@
+source: MFRC522_NXP.pdf
+page: 51
+title: 'Controls transmit modulation settings. Table 63.TxASKReg register (address
+  15h); reset value: 00h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - reserved
+  - Force100ASK
+  - reserved
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Access
+  - '-'
+  - R/W
+  - '-'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': '-'
+  '6': R/W
+  '5': '-'

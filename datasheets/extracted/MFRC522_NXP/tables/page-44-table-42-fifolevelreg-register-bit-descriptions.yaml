@@ -1,0 +1,30 @@
+source: MFRC522_NXP.pdf
+page: 44
+title: Table 42.FIFOLevelReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - FlushBuffer
+  - '1'
+  - immediately clears the internal FIFO buffer’s read and write pointer and ErrorReg
+    register’s BufferOvfl bitreading this bit always returns 0
+- - 6 to 0
+  - FIFOLevel [6:0]
+  - '-'
+  - indicates the number of bytes stored in the FIFO bufferwriting to the FIFODataReg
+    register increments and reading decrements the FIFOLevel value
+records:
+- bit: '7'
+  symbol: FlushBuffer
+  value: '1'
+  description: immediately clears the internal FIFO buffer’s read and write pointer
+    and ErrorReg register’s BufferOvfl bitreading this bit always returns 0
+- bit: 6 to 0
+  symbol: FIFOLevel [6:0]
+  value: '-'
+  description: indicates the number of bytes stored in the FIFO bufferwriting to the
+    FIFODataReg register increments and reading decrements the FIFOLevel value

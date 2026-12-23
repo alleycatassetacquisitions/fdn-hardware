@@ -1,0 +1,115 @@
+source: IP101GRI.pdf
+page: 15
+title: IP101GData Sheet
+header:
+- IP101GA
+- ''
+- ''
+- ''
+- ''
+rows:
+- - Pin no.
+  - Label
+  - Type Reset
+  - Type Reset
+  - Description
+- - ''
+  - ''
+  - ''
+  - State
+  - ''
+- - ''
+  - ''
+  - (PD)
+  - (PD)
+  - For normal operation, this pin doesn’t need to beconnected.
+- - Power and Ground
+  - ''
+  - ''
+  - ''
+  - ''
+- - '32'
+  - NC
+  - --
+  - --
+  - It’s a NC pin.
+- - '8'
+  - REGOUT
+  - P
+  - P
+  - 'Regulator Power Output: This is a regulator poweroutput. A 10uF and 0.1uF should
+    be connected to this pinto filter the power noise.'
+- - '14'
+  - VDDIO
+  - P
+  - P
+  - 'Digital Power input: Either 3.3V or 2.5V for I/O power supply.'
+- - '36'
+  - AVDD33
+  - P
+  - P
+  - '3.3V Analog power input: This is a 3.3V power supplyfor analog circuitry, and
+    it should be decoupled carefully.'
+- - '35'
+  - AGND33
+  - P
+  - P
+  - Ground.
+- - '29'
+  - AGND1V
+  - P
+  - P
+  - Ground
+- - 45,11,17 DGND
+  - 45,11,17 DGND
+  - P
+  - P
+  - Ground.
+records:
+- ip101ga: Pin no.
+  col_1: Label
+  col_2: Type Reset
+  col_3: Type Reset
+  col_4: Description
+- col_3: State
+  col_2: (PD)
+  col_3_2: (PD)
+  col_4_2: For normal operation, this pin doesn’t need to beconnected.
+- ip101ga: Power and Ground
+- ip101ga: '32'
+  col_1: NC
+  col_2: --
+  col_3: --
+  col_4: It’s a NC pin.
+- ip101ga: '8'
+  col_1: REGOUT
+  col_2: P
+  col_3: P
+  col_4: 'Regulator Power Output: This is a regulator poweroutput. A 10uF and 0.1uF
+    should be connected to this pinto filter the power noise.'
+- ip101ga: '14'
+  col_1: VDDIO
+  col_2: P
+  col_3: P
+  col_4: 'Digital Power input: Either 3.3V or 2.5V for I/O power supply.'
+- ip101ga: '36'
+  col_1: AVDD33
+  col_2: P
+  col_3: P
+  col_4: '3.3V Analog power input: This is a 3.3V power supplyfor analog circuitry,
+    and it should be decoupled carefully.'
+- ip101ga: '35'
+  col_1: AGND33
+  col_2: P
+  col_3: P
+  col_4: Ground.
+- ip101ga: '29'
+  col_1: AGND1V
+  col_2: P
+  col_3: P
+  col_4: Ground
+- ip101ga: 45,11,17 DGND
+  col_1: 45,11,17 DGND
+  col_2: P
+  col_3: P
+  col_4: Ground.

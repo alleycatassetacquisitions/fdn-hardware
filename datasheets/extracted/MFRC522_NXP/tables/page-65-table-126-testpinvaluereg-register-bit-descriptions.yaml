@@ -1,0 +1,46 @@
+source: MFRC522_NXP.pdf
+page: 65
+title: Table 126. TestPinValueReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - UseIO
+  - '1'
+  - enables the I/O functionality for the test port when one of the serial interfaces
+    is usedthe input/output behavior is defined by value TestPinEn[5:0] in the TestPinEnReg
+    registerthe value for the output behavior is defined by TestPinValue[5:0]
+- - 6 to 1
+  - TestPinValue [5:0]
+  - '-'
+  - 'defines the value of the test port when it is used as I/O and each output must
+    be enabled by TestPinEn[5:0] in the TestPinEnReg registerRemark: Reading the register
+    indicates the status of pins D6 to D1 if the UseIO bit is set to logic 1. If the
+    UseIO bit is set to logic 0, the value of the TestPinValueReg register is read
+    back.'
+- - '0'
+  - reserved
+  - '-'
+  - reserved for future use
+records:
+- bit: '7'
+  symbol: UseIO
+  value: '1'
+  description: enables the I/O functionality for the test port when one of the serial
+    interfaces is usedthe input/output behavior is defined by value TestPinEn[5:0]
+    in the TestPinEnReg registerthe value for the output behavior is defined by TestPinValue[5:0]
+- bit: 6 to 1
+  symbol: TestPinValue [5:0]
+  value: '-'
+  description: 'defines the value of the test port when it is used as I/O and each
+    output must be enabled by TestPinEn[5:0] in the TestPinEnReg registerRemark: Reading
+    the register indicates the status of pins D6 to D1 if the UseIO bit is set to
+    logic 1. If the UseIO bit is set to logic 0, the value of the TestPinValueReg
+    register is read back.'
+- bit: '0'
+  symbol: reserved
+  value: '-'
+  description: reserved for future use

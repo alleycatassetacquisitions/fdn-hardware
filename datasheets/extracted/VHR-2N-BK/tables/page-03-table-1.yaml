@@ -1,0 +1,22 @@
+source: VHR-2N-BK.pdf
+page: 3
+title: Table 1
+header:
+- No. of circuits
+- Model No.
+- A
+- Q’ty/bag
+rows:
+- - ''
+  - VHS-3VVHS-5V
+  - 7.52 15.44
+  - ''
+- - ''
+  - VHS-5VVHS-7V
+  - 15.44 23.36
+  - ''
+records:
+- model_no: VHS-3VVHS-5V
+  a: 7.52 15.44
+- model_no: VHS-5VVHS-7V
+  a: 15.44 23.36

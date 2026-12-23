@@ -1,0 +1,156 @@
+source: B2B-XH-A_LF_SN.pdf
+page: 3
+title: Table 2
+header:
+- Circuits
+- Model No.
+- Dimensions (mm)
+- ''
+- Q’ty/ bag
+rows:
+- - ''
+  - ''
+  - A
+  - B
+  - ''
+- - 2 3
+  - B2B-XH-2 B3B-XH-2
+  - 2.5 5.0
+  - 7.4 9.9
+  - 1,000 1,000
+- - 3 4
+  - B3B-XH-2 B4B-XH-2
+  - 5.0 7.5
+  - 9.9 12.4
+  - 1,000 500
+- - 5 6
+  - B5B-XH-2 B6B-XH-2
+  - 10.0 12.5
+  - 14.9 17.4
+  - 500 500
+- - 6 7
+  - B6B-XH-2 B7B-XH-2
+  - 12.5 15.0
+  - 17.4 19.9
+  - 500 500
+- - '8'
+  - B8B-XH-2
+  - '17.5'
+  - '22.4'
+  - '250'
+- - '9'
+  - B9B-XH-2
+  - '20.0'
+  - '24.9'
+  - '250'
+- - '10'
+  - B10B-XH-2
+  - '22.5'
+  - '27.4'
+  - '250'
+- - '11'
+  - B11B-XH-2
+  - '25.0'
+  - '29.9'
+  - '250'
+- - '12'
+  - B12B-XH-2
+  - '27.5'
+  - '32.4'
+  - '250'
+- - '13'
+  - B13B-XH-2
+  - '30.0'
+  - '34.9'
+  - '250'
+- - '14'
+  - B14B-XH-2
+  - '32.5'
+  - '37.4'
+  - '250'
+- - 15 B15B-XH-235.039.9250
+  - ''
+  - ''
+  - ''
+  - ''
+- - Material and Finish
+  - ''
+  - ''
+  - ''
+  - ''
+- - 'Post: Brass, copper-undercoated, tin-plated (reflow treatment) Wafer: Glass-filled
+    PA 66, UL94V-0, natural (ivory)'
+  - ''
+  - ''
+  - ''
+  - ''
+- - RoHS complianceThis product displays (LF)(SN) on a label. <For reference>As the
+    color identification,
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- dimensions_(mm): A
+  col_3: B
+- circuits: 2 3
+  model_no: B2B-XH-2 B3B-XH-2
+  dimensions_(mm): 2.5 5.0
+  col_3: 7.4 9.9
+  q’ty/_bag: 1,000 1,000
+- circuits: 3 4
+  model_no: B3B-XH-2 B4B-XH-2
+  dimensions_(mm): 5.0 7.5
+  col_3: 9.9 12.4
+  q’ty/_bag: 1,000 500
+- circuits: 5 6
+  model_no: B5B-XH-2 B6B-XH-2
+  dimensions_(mm): 10.0 12.5
+  col_3: 14.9 17.4
+  q’ty/_bag: 500 500
+- circuits: 6 7
+  model_no: B6B-XH-2 B7B-XH-2
+  dimensions_(mm): 12.5 15.0
+  col_3: 17.4 19.9
+  q’ty/_bag: 500 500
+- circuits: '8'
+  model_no: B8B-XH-2
+  dimensions_(mm): '17.5'
+  col_3: '22.4'
+  q’ty/_bag: '250'
+- circuits: '9'
+  model_no: B9B-XH-2
+  dimensions_(mm): '20.0'
+  col_3: '24.9'
+  q’ty/_bag: '250'
+- circuits: '10'
+  model_no: B10B-XH-2
+  dimensions_(mm): '22.5'
+  col_3: '27.4'
+  q’ty/_bag: '250'
+- circuits: '11'
+  model_no: B11B-XH-2
+  dimensions_(mm): '25.0'
+  col_3: '29.9'
+  q’ty/_bag: '250'
+- circuits: '12'
+  model_no: B12B-XH-2
+  dimensions_(mm): '27.5'
+  col_3: '32.4'
+  q’ty/_bag: '250'
+- circuits: '13'
+  model_no: B13B-XH-2
+  dimensions_(mm): '30.0'
+  col_3: '34.9'
+  q’ty/_bag: '250'
+- circuits: '14'
+  model_no: B14B-XH-2
+  dimensions_(mm): '32.5'
+  col_3: '37.4'
+  q’ty/_bag: '250'
+- circuits: 15 B15B-XH-235.039.9250
+- circuits: Material and Finish
+- circuits: 'Post: Brass, copper-undercoated, tin-plated (reflow treatment) Wafer:
+    Glass-filled PA 66, UL94V-0, natural (ivory)'
+- circuits: RoHS complianceThis product displays (LF)(SN) on a label. <For reference>As
+    the color identification,

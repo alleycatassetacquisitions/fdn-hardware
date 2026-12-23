@@ -1,0 +1,31 @@
+source: SMBJ15A.pdf
+sourcePath: /Users/carbs/Development/alleycat/fdn-v2-hardware/datasheets/SMBJ15A.pdf
+sha256: d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b
+extractedAt: '2026-12-14T08:34:07.319608+00:00'
+pageCount: 6
+imageCount: 14
+tableCount: 0
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 3452
+- page: 2
+  file: pages/page-02.md
+  chars: 4512
+- page: 3
+  file: pages/page-03.md
+  chars: 1253
+- page: 4
+  file: pages/page-04.md
+  chars: 1588
+- page: 5
+  file: pages/page-05.md
+  chars: 2686
+- page: 6
+  file: pages/page-06.md
+  chars: 1227
+tables: []
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

@@ -1,0 +1,127 @@
+source: AO3400A.pdf
+page: 1
+title: Table 1
+header:
+- AO3400A30V N-Channel MOSFET
+- ''
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - General DescriptionThe AO3400A combines advanced trench MOSFETtechnology with
+    a low resistance package to provideextremely low R. This device is suitable for
+    use as aDS(ON) load switch or in PWM applications.
+  - ''
+  - ''
+  - Product SummaryV30V DS I (at V=10V)5.7ADGS R (at V=10V)< 26.5mΩ DS(ON)GS R(at
+    V = 4.5V)< 32mΩ DS(ON) GS R(at V = 2.5V)< 48mΩ DS(ON) GS
+  - ''
+- - SOT23SOT23 DDTop View Bottom View Top View Bottom View DDDD GGG G SSSS GGSSAbsolute
+    Maximum Ratings T=25°C unless otherwise noted
+  - ''
+  - ''
+  - ''
+  - ''
+- - Absolute Maximum Ratings T=25°C unless otherwise notedA ParameterSymbolMaximumUnits
+  - ''
+  - ''
+  - ''
+  - ''
+- - Parameter
+  - ''
+  - Symbol
+  - Maximum
+  - Units
+- - ParameterDrain-Source VoltageaSou ceo tage
+  - ''
+  - SymbolV DSDS
+  - Maximum3030
+  - UnitsV
+- - Gate-Source VoltageT=25°C
+  - ''
+  - VGS
+  - ±12
+  - V
+- - Continuous DrainCurrent C
+  - T=25°CA T=70°C
+  - ID
+  - '5.7'
+  - A
+- - ''
+  - T=70°CA C
+  - ''
+  - '4.7'
+  - ''
+- - Pulsed Drain Current CT=25°C
+  - ''
+  - IDM
+  - '30'
+  - ''
+- - Power Dissipation B
+  - T=25°CA T=70°C
+  - PD
+  - '1.4'
+  - W
+- - ''
+  - T=70°CA
+  - ''
+  - '0.9'
+  - ''
+- - Junction and Storage Temperature Range
+  - ''
+  - T, TJSTG
+  - -55 to 150
+  - °C
+records:
+- ao3400a30v_n-channel_mosfet: General DescriptionThe AO3400A combines advanced trench
+    MOSFETtechnology with a low resistance package to provideextremely low R. This
+    device is suitable for use as aDS(ON) load switch or in PWM applications.
+  col_3: Product SummaryV30V DS I (at V=10V)5.7ADGS R (at V=10V)< 26.5mΩ DS(ON)GS
+    R(at V = 4.5V)< 32mΩ DS(ON) GS R(at V = 2.5V)< 48mΩ DS(ON) GS
+- ao3400a30v_n-channel_mosfet: SOT23SOT23 DDTop View Bottom View Top View Bottom View
+    DDDD GGG G SSSS GGSSAbsolute Maximum Ratings T=25°C unless otherwise noted
+- ao3400a30v_n-channel_mosfet: Absolute Maximum Ratings T=25°C unless otherwise notedA
+    ParameterSymbolMaximumUnits
+- ao3400a30v_n-channel_mosfet: Parameter
+  col_2: Symbol
+  col_3: Maximum
+  col_4: Units
+- ao3400a30v_n-channel_mosfet: ParameterDrain-Source VoltageaSou ceo tage
+  col_2: SymbolV DSDS
+  col_3: Maximum3030
+  col_4: UnitsV
+- ao3400a30v_n-channel_mosfet: Gate-Source VoltageT=25°C
+  col_2: VGS
+  col_3: ±12
+  col_4: V
+- ao3400a30v_n-channel_mosfet: Continuous DrainCurrent C
+  col_1: T=25°CA T=70°C
+  col_2: ID
+  col_3: '5.7'
+  col_4: A
+- col_1: T=70°CA C
+  col_3: '4.7'
+- ao3400a30v_n-channel_mosfet: Pulsed Drain Current CT=25°C
+  col_2: IDM
+  col_3: '30'
+- ao3400a30v_n-channel_mosfet: Power Dissipation B
+  col_1: T=25°CA T=70°C
+  col_2: PD
+  col_3: '1.4'
+  col_4: W
+- col_1: T=70°CA
+  col_3: '0.9'
+- ao3400a30v_n-channel_mosfet: Junction and Storage Temperature Range
+  col_2: T, TJSTG
+  col_3: -55 to 150
+  col_4: °C

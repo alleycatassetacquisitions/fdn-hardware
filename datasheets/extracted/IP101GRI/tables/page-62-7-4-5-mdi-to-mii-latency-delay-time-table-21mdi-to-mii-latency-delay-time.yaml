@@ -1,0 +1,96 @@
+source: IP101GRI.pdf
+page: 62
+title: 7.4.5 MDI to MII latency delay time Table 21MDI to MII latency delay time
+header:
+- Sub-layer
+- Input timing
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - ''
+  - Input timing
+  - ''
+  - ''
+  - ''
+  - ''
+- - measurement
+  - Input timing Eventreference
+  - ''
+  - Min.
+  - Typ.
+  - Max.
+  - Unit
+- - ''
+  - ''
+  - reference
+  - ''
+  - ''
+  - ''
+  - ''
+- - points
+  - reference
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - MIIÙMDI
+  - 100BASE-TX TX_EN Sampled to MDI OutputTX_CLKassertrising
+  - TX_CLKrising
+  - ''
+  - '80'
+  - '100'
+  - ns
+- - ''
+  - 100BASE-TX MDI input to RX_DV assert1st symbolof SSD
+  - 1st symbolof SSD
+  - ''
+  - '260'
+  - '300'
+  - ns
+- - ''
+  - 100BASE-TX TX_EN Sampled to MDI OutputTX_CLKdeassertrising
+  - TX_CLKrising
+  - ''
+  - '80'
+  - '100'
+  - ns
+- - ''
+  - 100BASE-TX MDI input to RX_DV deassert1st symbolof SSD
+  - 1st symbolof SSD
+  - ''
+  - '260'
+  - '300'
+  - ns
+records:
+- col_2: Input timing
+- sub-layer: measurement
+  input_timing: Input timing Eventreference
+  col_3: Min.
+  col_4: Typ.
+  col_5: Max.
+  col_6: Unit
+  col_2: reference
+- sub-layer: points
+  input_timing: reference
+- sub-layer: MIIÙMDI
+  input_timing: 100BASE-TX TX_EN Sampled to MDI OutputTX_CLKassertrising
+  col_2: TX_CLKrising; 1st symbolof SSD; TX_CLKrising; 1st symbolof SSD
+  col_4: '80'
+  col_5: '100'
+  col_6: ns
+  input_timing_2: 100BASE-TX MDI input to RX_DV deassert1st symbolof SSD
+  col_4_2: '260'
+  col_5_2: '300'
+  col_6_2: ns

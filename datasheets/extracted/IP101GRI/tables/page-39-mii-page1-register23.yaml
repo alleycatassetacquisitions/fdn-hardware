@@ -1,0 +1,76 @@
+source: IP101GRI.pdf
+page: 39
+title: MII page1 register23
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - ''
+  - 23[13]
+  - ''
+  - R/W
+  - RX2TX_LPBK1= Rx to Tx loopback mode for debugging0= Normal mode (INTR pin of IP101G/IP101GA
+    should pull 5.1K resistor toDVDD33_IO for normal mode operation. We can connect
+    INTRpin to GND for Rx to Tx loopback test.)
+  - '0'
+- - ''
+  - 23[12]
+  - ''
+  - R/W
+  - Reserved
+  - '0'
+- - ''
+  - 23[11]
+  - ''
+  - R/W
+  - FIX_TXD_EN1= Fix TXD pattern0= Normal mode
+  - '0'
+- - ''
+  - 23[10]
+  - ''
+  - R/W
+  - FIX_TXD_SEL1= Long pulse0= Short pulse
+  - '0'
+- - ''
+  - 23[9]
+  - ''
+  - R/W
+  - FORCE_TX_LPI1= Force TX LPI0= TX respond to MII
+  - '0'
+- - ''
+  - 23[8:0]
+  - ''
+  - R/W
+  - Reserved
+  - '0'
+records:
+- mii: 23[13]
+  rom_r/w: R/W
+  description: RX2TX_LPBK1= Rx to Tx loopback mode for debugging0= Normal mode (INTR
+    pin of IP101G/IP101GA should pull 5.1K resistor toDVDD33_IO for normal mode operation.
+    We can connect INTRpin to GND for Rx to Tx loopback test.)
+  default: '0'
+- mii: 23[12]
+  rom_r/w: R/W
+  description: Reserved
+  default: '0'
+- mii: 23[11]
+  rom_r/w: R/W
+  description: FIX_TXD_EN1= Fix TXD pattern0= Normal mode
+  default: '0'
+- mii: 23[10]
+  rom_r/w: R/W
+  description: FIX_TXD_SEL1= Long pulse0= Short pulse
+  default: '0'
+- mii: 23[9]
+  rom_r/w: R/W
+  description: FORCE_TX_LPI1= Force TX LPI0= TX respond to MII
+  default: '0'
+- mii: 23[8:0]
+  rom_r/w: R/W
+  description: Reserved
+  default: '0'

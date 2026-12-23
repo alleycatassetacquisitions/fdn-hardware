@@ -1,0 +1,55 @@
+source: MFRC522_NXP.pdf
+page: 38
+title: Table 24. CommandReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - 7 to 6
+  - reserved
+  - '-'
+  - reserved for future use
+- - '5'
+  - RcvOff
+  - '1'
+  - analog part of the receiver is switched off
+- - '4'
+  - PowerDown
+  - '1'
+  - Soft power-down mode entered
+- - ''
+  - ''
+  - '0'
+  - 'MFRC522 starts the wake up procedure during which this bit is read as a logic
+    1; it is read as a logic 0 when the MFRC522 is ready; see Section 8.6.2 on page
+    33 Remark: The PowerDown bit cannot be set when the SoftReset command is activated'
+- - 3 to 0
+  - Command[3:0]
+  - '-'
+  - activates a command based on the Command value; reading this register shows which
+    command is executed; see Section 10.3 on page 70
+records:
+- bit: 7 to 6
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: '5'
+  symbol: RcvOff
+  value: '1'
+  description: analog part of the receiver is switched off
+- bit: '4'
+  symbol: PowerDown
+  value: '1'
+  description: Soft power-down mode entered
+- value: '0'
+  description: 'MFRC522 starts the wake up procedure during which this bit is read
+    as a logic 1; it is read as a logic 0 when the MFRC522 is ready; see Section 8.6.2
+    on page 33 Remark: The PowerDown bit cannot be set when the SoftReset command
+    is activated'
+- bit: 3 to 0
+  symbol: Command[3:0]
+  value: '-'
+  description: activates a command based on the Command value; reading this register
+    shows which command is executed; see Section 10.3 on page 70

@@ -1,0 +1,22 @@
+source: MFRC522_NXP.pdf
+page: 66
+title: Table 132. VersionReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 4
+  - Chiptype
+  - ‘9’ stands for MFRC522
+- - 3 to 0
+  - Version
+  - ‘1’ stands for MFRC522 version 1.0 and ‘2’ stands for MFRC522 version 2.0.
+records:
+- bit: 7 to 4
+  symbol: Chiptype
+  description: ‘9’ stands for MFRC522
+- bit: 3 to 0
+  symbol: Version
+  description: ‘1’ stands for MFRC522 version 1.0 and ‘2’ stands for MFRC522 version
+    2.0.

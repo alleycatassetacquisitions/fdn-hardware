@@ -1,0 +1,39 @@
+source: MFRC522_NXP.pdf
+page: 66
+title: 'Controls the digital self-test. Table 129. AutoTestReg register (address 36h);
+  reset value: 40h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - reserved
+  - AmpRcv
+  - RFT
+  - ''
+  - SelfTest[3:0]
+  - ''
+  - ''
+  - ''
+- - Access
+  - '-'
+  - R/W
+  - '-'
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': '-'
+  '6': R/W
+  '5': '-'
+  '3': R/W

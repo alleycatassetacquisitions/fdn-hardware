@@ -1,0 +1,259 @@
+source: TPS62933.pdf
+sourcePath: /Users/carbs/Development/alleycat/fdn-v2-hardware/datasheets/TPS62933.pdf
+sha256: 16ec2eac43c7374eb9e7edd7df7bdb24de6862f695e1582c68716ced4820e5f6
+extractedAt: '2026-12-14T08:31:38.325690+00:00'
+pageCount: 51
+imageCount: 80
+tableCount: 18
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 3326
+- page: 2
+  file: pages/page-02.md
+  chars: 3731
+- page: 3
+  file: pages/page-03.md
+  chars: 1731
+- page: 4
+  file: pages/page-04.md
+  chars: 404
+- page: 5
+  file: pages/page-05.md
+  chars: 2229
+- page: 6
+  file: pages/page-06.md
+  chars: 1474
+- page: 7
+  file: pages/page-07.md
+  chars: 889
+- page: 8
+  file: pages/page-08.md
+  chars: 940
+- page: 9
+  file: pages/page-09.md
+  chars: 1308
+- page: 10
+  file: pages/page-10.md
+  chars: 1430
+- page: 11
+  file: pages/page-11.md
+  chars: 1356
+- page: 12
+  file: pages/page-12.md
+  chars: 1595
+- page: 13
+  file: pages/page-13.md
+  chars: 1644
+- page: 14
+  file: pages/page-14.md
+  chars: 1659
+- page: 15
+  file: pages/page-15.md
+  chars: 449
+- page: 16
+  file: pages/page-16.md
+  chars: 4262
+- page: 17
+  file: pages/page-17.md
+  chars: 457
+- page: 18
+  file: pages/page-18.md
+  chars: 3121
+- page: 19
+  file: pages/page-19.md
+  chars: 3109
+- page: 20
+  file: pages/page-20.md
+  chars: 2185
+- page: 21
+  file: pages/page-21.md
+  chars: 1868
+- page: 22
+  file: pages/page-22.md
+  chars: 2569
+- page: 23
+  file: pages/page-23.md
+  chars: 2082
+- page: 24
+  file: pages/page-24.md
+  chars: 2212
+- page: 25
+  file: pages/page-25.md
+  chars: 2631
+- page: 26
+  file: pages/page-26.md
+  chars: 4040
+- page: 27
+  file: pages/page-27.md
+  chars: 2343
+- page: 28
+  file: pages/page-28.md
+  chars: 1745
+- page: 29
+  file: pages/page-29.md
+  chars: 3253
+- page: 30
+  file: pages/page-30.md
+  chars: 3303
+- page: 31
+  file: pages/page-31.md
+  chars: 3168
+- page: 32
+  file: pages/page-32.md
+  chars: 3789
+- page: 33
+  file: pages/page-33.md
+  chars: 3330
+- page: 34
+  file: pages/page-34.md
+  chars: 146
+- page: 35
+  file: pages/page-35.md
+  chars: 1545
+- page: 36
+  file: pages/page-36.md
+  chars: 1146
+- page: 37
+  file: pages/page-37.md
+  chars: 1051
+- page: 38
+  file: pages/page-38.md
+  chars: 1385
+- page: 39
+  file: pages/page-39.md
+  chars: 2978
+- page: 40
+  file: pages/page-40.md
+  chars: 2659
+- page: 41
+  file: pages/page-41.md
+  chars: 211
+- page: 42
+  file: pages/page-42.md
+  chars: 3179
+- page: 43
+  file: pages/page-43.md
+  chars: 382
+- page: 44
+  file: pages/page-44.md
+  chars: 2466
+- page: 45
+  file: pages/page-45.md
+  chars: 471
+- page: 46
+  file: pages/page-46.md
+  chars: 1051
+- page: 47
+  file: pages/page-47.md
+  chars: 348
+- page: 48
+  file: pages/page-48.md
+  chars: 1040
+- page: 49
+  file: pages/page-49.md
+  chars: 982
+- page: 50
+  file: pages/page-50.md
+  chars: 643
+- page: 51
+  file: pages/page-51.md
+  chars: 2022
+tables:
+- page: 1
+  title: audible noise. Device Information
+  file: tables/page-01-audible-noise-device-information.yaml
+  rowCount: 1
+- page: 3
+  title: pinout for easy PCB layout and promotes good EMI performance. 6 Device Comparison
+    Table
+  file: tables/page-03-pinout-for-easy-pcb-layout-and-promotes-good-emi-performance-6-device-comparison.yaml
+  rowCount: 5
+- page: 3
+  title: 8-Pin SOT583 DRL Package (Top View) SOT583 DRL Package (Top View) Table 7-1.
+    Pin Functions
+  file: tables/page-03-8-pin-sot583-drl-package-top-view-sot583-drl-package-top-view-table-7-1-pin-func.yaml
+  rowCount: 7
+- page: 4
+  title: SLUSEA4D – JUNE 2021 – REVISED AUGUST 2022www.ti.comTable 7-1. Pin Functions
+    (continued)
+  file: tables/page-04-slusea4d-june-2021-revised-august-2022www-ti-comtable-7-1-pin-functions-continue.yaml
+  rowCount: 4
+- page: 5
+  title: 8.1 Absolute Maximum RatingsOver the recommended operating junction temperature
+    range of –40°C to +150°C , unless otherwise noted(1)
+  file: tables/page-05-8-1-absolute-maximum-ratingsover-the-recommended-operating-junction-temperature.yaml
+  rowCount: 11
+- page: 5
+  title: (2)Operating at junction temperatures greater than 150°C, although possible,
+    degrades the lifetime of the device. 8.2 ESD Ratings
+  file: tables/page-05-2-operating-at-junction-temperatures-greater-than-150-c-although-possible-degrad.yaml
+  rowCount: 2
+- page: 5
+  title: 8.3 Recommended Operating ConditionsOver the recommended operating junction
+    temperature range of –40°C to +150°C, unless otherwise noted(1)
+  file: tables/page-05-8-3-recommended-operating-conditionsover-the-recommended-operating-junction-temp.yaml
+  rowCount: 12
+- page: 6
+  title: 8.4 Thermal Information
+  file: tables/page-06-8-4-thermal-information.yaml
+  rowCount: 8
+- page: 6
+  title: The electrical ratings specified in this section apply to all specifications
+    in this document, unless otherwise noted. These specifications are interpreted
+    as conditions that do not degrade the device parametric or functional specifications
+    for the life of the product containing it. T = –40°C to +150°C, V = 3.8 V to 30
+    V, unless otherwise noted. JIN
+  file: tables/page-06-the-electrical-ratings-specified-in-this-section-apply-to-all-specifications-in.yaml
+  rowCount: 25
+- page: 7
+  title: The electrical ratings specified in this section apply to all specifications
+    in this document, unless otherwise noted. These specifications are interpreted
+    as conditions that do not degrade the device parametric or functional specifications
+    for the life of the product containing it. T = –40°C to +150°C, V = 3.8 V to 30
+    V, unless otherwise noted. JIN
+  file: tables/page-07-the-electrical-ratings-specified-in-this-section-apply-to-all-specifications-in.yaml
+  rowCount: 38
+- page: 8
+  title: The electrical ratings specified in this section apply to all specifications
+    in this document, unless otherwise noted. These specifications are interpreted
+    as conditions that do not degrade the device parametric or functional specifications
+    for the life of the product containing it. T = –40°C to +150°C, V = 3.8 V to 30
+    V, unless otherwise noted. JIN
+  file: tables/page-08-the-electrical-ratings-specified-in-this-section-apply-to-all-specifications-in.yaml
+  rowCount: 1
+- page: 20
+  title: •f is the switching frequency in kHz. SWTable 9-1. RT Pin Resistor Settings
+  file: tables/page-20-f-is-the-switching-frequency-in-khz-swtable-9-1-rt-pin-resistor-settings.yaml
+  rowCount: 3
+- page: 22
+  title: conditions. VIN must remain present for the PG pin to stay low. Table 9-2.
+    PG Status
+  file: tables/page-22-conditions-vin-must-remain-present-for-the-pg-pin-to-stay-low-table-9-2-pg-statu.yaml
+  rowCount: 7
+- page: 28
+  title: Table 10-1 shows the design parameters for this application. Table 10-1.
+    Design Parameters
+  file: tables/page-28-table-10-1-shows-the-design-parameters-for-this-application-table-10-1-design-pa.yaml
+  rowCount: 11
+- page: 32
+  title: Table 10-2 shows the recommended LC combination. Table 10-2. Recommended
+    LC Combination for TPS62933
+  file: tables/page-32-table-10-2-shows-the-recommended-lc-combination-table-10-2-recommended-lc-combin.yaml
+  rowCount: 5
+- page: 44
+  title: PACKAGING INFORMATION
+  file: tables/page-44-packaging-information.yaml
+  rowCount: 10
+- page: 46
+  title: '*All dimensions are nominal'
+  file: tables/page-46-all-dimensions-are-nominal.yaml
+  rowCount: 5
+- page: 47
+  title: '*All dimensions are nominal'
+  file: tables/page-47-all-dimensions-are-nominal.yaml
+  rowCount: 5
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

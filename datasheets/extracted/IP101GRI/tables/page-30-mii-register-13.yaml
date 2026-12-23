@@ -1,0 +1,60 @@
+source: IP101GRI.pdf
+page: 30
+title: MII register 13
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - MMD Access Control Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - --
+  - 13[15:14]
+  - --
+  - R/W
+  - Function00 = address01 = data, no post increment10 = data, post increment on reads
+    and writes11 = data, post increment on writes only
+  - '0'
+- - --
+  - 13[13:5]
+  - --
+  - R/W
+  - ReservedWrite as 0, ignore on read
+  - '0'
+- - --
+  - 13[4:0]
+  - --
+  - R/W
+  - DEVADDevice Address
+  - '0'
+records:
+- page: MMD Access Control Register
+- page: --
+  mii: 13[15:14]
+  rom_r/w: R/W
+  description: Function00 = address01 = data, no post increment10 = data, post increment
+    on reads and writes11 = data, post increment on writes only
+  default: '0'
+- page: --
+  mii: 13[13:5]
+  rom_r/w: R/W
+  description: ReservedWrite as 0, ignore on read
+  default: '0'
+- page: --
+  mii: 13[4:0]
+  rom_r/w: R/W
+  description: DEVADDevice Address
+  default: '0'

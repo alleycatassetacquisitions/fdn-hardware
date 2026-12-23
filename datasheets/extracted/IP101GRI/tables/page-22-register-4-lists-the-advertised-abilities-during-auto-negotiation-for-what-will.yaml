@@ -1,0 +1,144 @@
+source: IP101GRI.pdf
+page: 22
+title: Register 4 lists the advertised abilities during auto-negotiation for what
+  will be transmitted to IP101G’sLink Partner.
+header:
+- ''
+- ''
+- Description/Usage
+- Description/Usage Default value
+rows:
+- - Bit
+  - Name
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - 'Description/Usage (h): 01E1'
+- - ''
+  - ''
+  - ''
+  - ''
+- - 'Register 4 : Auto-Negotiation Advertisement Register'
+  - ''
+  - ''
+  - ''
+- - '15'
+  - NP
+  - Next Page bit. 0 = transmitting the primary capability data page1 = transmitting
+    the protocol specific data page
+  - 0, RW
+- - '14'
+  - Reserved
+  - ''
+  - 0, RO
+- - '13'
+  - RF
+  - 1 = advertise remote fault detection capability0 = do not advertise remote fault
+    detection capability
+  - 0, RW
+- - '12'
+  - Reserved
+  - ''
+  - 0, RO
+- - '11'
+  - Asymmetric. Pause
+  - 1 = asymmetric flow control is supported by local node0 = asymmetric flow control
+    is NOT supported by local node
+  - 0, RW
+- - '10'
+  - Pause
+  - 1 = flow control is supported by local node0 = flow control is NOT supported by
+    local node
+  - 0, RW
+- - '9'
+  - T4
+  - 1 = 100Base-T4 is supported by local node0 = 100Base-T4 not supported by local
+    node
+  - 0, RO
+- - '8'
+  - TX Full Duplex
+  - 1 = 100Base-TX full duplex is supported by local node0 = 100Base-TX full duplex
+    not supported by local node
+  - 1, RW
+- - '7'
+  - TX
+  - 1 = 100Base-TX is supported by local node0 = 100Base-TX not supported by local
+    node
+  - 1, RW
+- - '6'
+  - 10 Full Duplex
+  - 1 = 10Base-T full duplex supported by local node0 = 10Base-T full duplex not supported
+    by local node
+  - 1, RW
+- - '5'
+  - '10'
+  - 1 = 10Base-T is supported by local node0 = 10Base-T not supported by local node
+  - 1, RW
+- - '4:0'
+  - Selector
+  - Binary encoded selector supported by this node. Currently onlyCSMA/CD <00001>
+    is specified. No other protocols aresupported.
+  - <00001>, RO
+records:
+- col_0: Bit
+  col_1: Name
+- description/usage_default_value: 'Description/Usage (h): 01E1'
+- col_0: 'Register 4 : Auto-Negotiation Advertisement Register'
+- col_0: '15'
+  col_1: NP
+  description/usage: Next Page bit. 0 = transmitting the primary capability data page1
+    = transmitting the protocol specific data page
+  description/usage_default_value: 0, RW
+- col_0: '14'
+  col_1: Reserved
+  description/usage_default_value: 0, RO
+- col_0: '13'
+  col_1: RF
+  description/usage: 1 = advertise remote fault detection capability0 = do not advertise
+    remote fault detection capability
+  description/usage_default_value: 0, RW
+- col_0: '12'
+  col_1: Reserved
+  description/usage_default_value: 0, RO
+- col_0: '11'
+  col_1: Asymmetric. Pause
+  description/usage: 1 = asymmetric flow control is supported by local node0 = asymmetric
+    flow control is NOT supported by local node
+  description/usage_default_value: 0, RW
+- col_0: '10'
+  col_1: Pause
+  description/usage: 1 = flow control is supported by local node0 = flow control is
+    NOT supported by local node
+  description/usage_default_value: 0, RW
+- col_0: '9'
+  col_1: T4
+  description/usage: 1 = 100Base-T4 is supported by local node0 = 100Base-T4 not supported
+    by local node
+  description/usage_default_value: 0, RO
+- col_0: '8'
+  col_1: TX Full Duplex
+  description/usage: 1 = 100Base-TX full duplex is supported by local node0 = 100Base-TX
+    full duplex not supported by local node
+  description/usage_default_value: 1, RW
+- col_0: '7'
+  col_1: TX
+  description/usage: 1 = 100Base-TX is supported by local node0 = 100Base-TX not supported
+    by local node
+  description/usage_default_value: 1, RW
+- col_0: '6'
+  col_1: 10 Full Duplex
+  description/usage: 1 = 10Base-T full duplex supported by local node0 = 10Base-T
+    full duplex not supported by local node
+  description/usage_default_value: 1, RW
+- col_0: '5'
+  col_1: '10'
+  description/usage: 1 = 10Base-T is supported by local node0 = 10Base-T not supported
+    by local node
+  description/usage_default_value: 1, RW
+- col_0: '4:0'
+  col_1: Selector
+  description/usage: Binary encoded selector supported by this node. Currently onlyCSMA/CD
+    <00001> is specified. No other protocols aresupported.
+  description/usage_default_value: <00001>, RO

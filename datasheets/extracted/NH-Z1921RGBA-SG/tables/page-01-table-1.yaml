@@ -1,0 +1,66 @@
+source: NH-Z1921RGBA-SG.pdf
+page: 1
+title: Table 1
+header:
+- ''
+- 顾客名称
+- ''
+- ''
+- ''
+- 产品名称
+- ''
+- TOP LED
+rows:
+- - ''
+  - Customer
+  - ''
+  - ''
+  - ''
+  - Product
+  - ''
+  - ''
+- - ''
+  - 顾客型号
+  - ''
+  - ''
+  - ''
+  - 产品型号
+  - ''
+  - NH-Z1921RGBA-SG
+- - ''
+  - Customer Type
+  - ''
+  - ''
+  - ''
+  - Type
+  - ''
+  - ''
+- - ''
+  - 顾客部品号
+  - ''
+  - ''
+  - ''
+  - 版本号
+  - ''
+  - B1 版
+- - ''
+  - Customer No.
+  - ''
+  - ''
+  - ''
+  - Version NO
+  - ''
+  - ''
+records:
+- 顾客名称: Customer
+  产品名称: Product
+- 顾客名称: 顾客型号
+  产品名称: 产品型号
+  top_led: NH-Z1921RGBA-SG
+- 顾客名称: Customer Type
+  产品名称: Type
+- 顾客名称: 顾客部品号
+  产品名称: 版本号
+  top_led: B1 版
+- 顾客名称: Customer No.
+  产品名称: Version NO

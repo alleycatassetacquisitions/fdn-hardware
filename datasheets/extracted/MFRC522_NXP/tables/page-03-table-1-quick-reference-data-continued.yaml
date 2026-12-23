@@ -1,0 +1,138 @@
+source: MFRC522_NXP.pdf
+page: 3
+title: Table 1.Quick reference data …continued
+header:
+- Symbol
+- Parameter
+- Conditions
+- ''
+- Min
+- Typ
+- Max
+- Unit
+rows:
+- - Ipd
+  - power-down current
+  - V = V = V = V = 3 VDDADDDDD(TVDD)DD(PVDD)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - hard power-down; pin NRSTPD set LOW
+  - '[4]'
+  - '-'
+  - '-'
+  - '5'
+  - μA
+- - ''
+  - ''
+  - soft power-down; RF level detector on
+  - '[4]'
+  - '-'
+  - '-'
+  - '10'
+  - μA
+- - IDDD
+  - digital supply current
+  - pin DVDD; V = 3 VDDD
+  - ''
+  - '-'
+  - '6.5'
+  - '9'
+  - mA
+- - IDDA
+  - analog supply current
+  - pin AVDD; V = 3 V, CommandReg register’s DDARcvOff bit = 0
+  - ''
+  - '-'
+  - '7'
+  - '10'
+  - mA
+- - ''
+  - ''
+  - pin AVDD; receiver switched off; V = 3 V, DDACommandReg register’s RcvOff bit
+    = 1
+  - ''
+  - '-'
+  - '3'
+  - '5'
+  - mA
+- - IDD(PVDD)
+  - PVDD supply current
+  - pin PVDD
+  - '[5]'
+  - '-'
+  - '-'
+  - '40'
+  - mA
+- - IDD(TVDD)
+  - TVDD supply current
+  - pin TVDD; continuous wave
+  - '[6][7][8]'
+  - '-'
+  - '60'
+  - '100'
+  - mA
+- - Tamb
+  - ambient temperature
+  - HVQFN32
+  - ''
+  - '-25'
+  - '-'
+  - '+85'
+  - °C
+records:
+- symbol: Ipd
+  parameter: power-down current
+  conditions: V = V = V = V = 3 VDDADDDDD(TVDD)DD(PVDD); hard power-down; pin NRSTPD
+    set LOW; soft power-down; RF level detector on
+  col_3_2: '[4]'
+  min_2: '-'
+  typ_2: '-'
+  max_2: '10'
+  unit_2: μA
+- symbol: IDDD
+  parameter: digital supply current
+  conditions: pin DVDD; V = 3 VDDD
+  min: '-'
+  typ: '6.5'
+  max: '9'
+  unit: mA
+- symbol: IDDA
+  parameter: analog supply current
+  conditions: pin AVDD; V = 3 V, CommandReg register’s DDARcvOff bit = 0; pin AVDD;
+    receiver switched off; V = 3 V, DDACommandReg register’s RcvOff bit = 1
+  min: '-'
+  typ: '7'
+  max: '10'
+  unit: mA
+  min_2: '-'
+  typ_2: '3'
+  max_2: '5'
+  unit_2: mA
+- symbol: IDD(PVDD)
+  parameter: PVDD supply current
+  conditions: pin PVDD
+  col_3: '[5]'
+  min: '-'
+  typ: '-'
+  max: '40'
+  unit: mA
+- symbol: IDD(TVDD)
+  parameter: TVDD supply current
+  conditions: pin TVDD; continuous wave
+  col_3: '[6][7][8]'
+  min: '-'
+  typ: '60'
+  max: '100'
+  unit: mA
+- symbol: Tamb
+  parameter: ambient temperature
+  conditions: HVQFN32
+  min: '-25'
+  typ: '-'
+  max: '+85'
+  unit: °C

@@ -1,0 +1,27 @@
+source: SRV05-4-P-T7.pdf
+page: 2
+title: SRV05-4S55.0
+header:
+- 25°C Unless Oherwise Specied
+- ''
+- ''
+- ''
+rows:
+- - TYPICALCAPACITANCE I/O to GND @0V, 1MHzC J(SD) pF
+  - MAXIMUMCAPACITANCE I/O to GND @0V, 1MHzC J(SD) pF
+  - TYPICALCAPACITANCE I/O to I/O @0V, 1MHzC J(SD) pF
+  - MAXIMUMCAPACITANCE I/O to I/O @0V, 1MHzC J(SD) pF
+- - '3.5'
+  - '5.0'
+  - '2.5'
+  - '4.0'
+records:
+- 25°c_unless_oherwise_specied: TYPICALCAPACITANCE I/O to GND @0V, 1MHzC J(SD)
+    pF
+  col_1: MAXIMUMCAPACITANCE I/O to GND @0V, 1MHzC J(SD) pF
+  col_2: TYPICALCAPACITANCE I/O to I/O @0V, 1MHzC J(SD) pF
+  col_3: MAXIMUMCAPACITANCE I/O to I/O @0V, 1MHzC J(SD) pF
+- 25°c_unless_oherwise_specied: '3.5'
+  col_1: '5.0'
+  col_2: '2.5'
+  col_3: '4.0'

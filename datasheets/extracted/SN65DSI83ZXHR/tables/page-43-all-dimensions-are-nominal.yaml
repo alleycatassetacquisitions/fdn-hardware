@@ -1,0 +1,45 @@
+source: SN65DSI83ZXHR.pdf
+page: 43
+title: '*All dimensions are nominal'
+header:
+- Device
+- PackageType
+- PackagePackageDrawing
+- Pins
+- SPQ
+- ReelDiameter (mm)W1 (mm)
+- ReelWidth W1 (mm)
+- A0 (mm)
+- B0 (mm)
+- K0 (mm)
+- P1 (mm)
+- W (mm)
+- Pin1 Quadrant
+rows:
+- - SN65DSI83ZXHR
+  - NFBGA
+  - ZXH
+  - '64'
+  - '2500'
+  - '330.0'
+  - '12.4'
+  - '5.3'
+  - '5.3'
+  - '1.5'
+  - '8.0'
+  - '12.0'
+  - Q1
+records:
+- device: SN65DSI83ZXHR
+  packagetype: NFBGA
+  packagepackagedrawing: ZXH
+  pins: '64'
+  spq: '2500'
+  reeldiameter_(mm)w1_(mm): '330.0'
+  reelwidth_w1_(mm): '12.4'
+  a0_(mm): '5.3'
+  b0_(mm): '5.3'
+  k0_(mm): '1.5'
+  p1_(mm): '8.0'
+  w_(mm): '12.0'
+  pin1_quadrant: Q1

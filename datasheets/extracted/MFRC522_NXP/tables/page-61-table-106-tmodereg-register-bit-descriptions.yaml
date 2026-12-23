@@ -1,0 +1,103 @@
+source: MFRC522_NXP.pdf
+page: 61
+title: Table 106. TModeReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - TAuto
+  - '1'
+  - timer starts automatically at the end of the transmission in all communication
+    modes at all speedsif the RxModeReg register’s RxMultiple bit is not set, the
+    timer stops immediately after receiving the 5th bit (1 start bit, 4 data bits)
+    if the RxMultiple bit is set to logic 1 the timer never stops, in which case the
+    timer can be stopped by setting the ControlReg register’s TStopNow bit to logic
+    1
+- - ''
+  - ''
+  - '0'
+  - indicates that the timer is not influenced by the protocol
+- - 6 to 5
+  - TGated[1:0]
+  - '00'
+  - 'internal timer is running in gated modeRemark: in gated mode, the Status1Reg
+    register’s TRunning bit is logic 1 when the timer is enabled by the TModeReg register’s
+    TGated[1:0] bitsthis bit does not influence the gating signalnon-gated mode'
+- - ''
+  - ''
+  - '01'
+  - gated by pin MFIN
+- - ''
+  - ''
+  - '10'
+  - gated by pin AUX1
+- - ''
+  - ''
+  - '11'
+  - '-'
+- - '4'
+  - TAutoRestart
+  - '1'
+  - timer automatically restarts its count-down from the 16-bit timer reload value
+    instead of counting down to zero
+- - ''
+  - ''
+  - '0'
+  - timer decrements to 0 and the ComIrqReg register’s TimerIRq bit is set to logic
+    1
+- - 3 to 0
+  - TPrescaler_Hi[3:0]
+  - '-'
+  - 'defines the higher 4 bits of the TPrescaler valueThe following formula is used
+    to calculate the timer frequency if the DemodReg register’s TPrescalEven bit in
+    Demot Regis set to logic 0: f = 13.56 MHz / (2*TPreScaler+1). timerWhere TPreScaler
+    = [TPrescaler_Hi:TPrescaler_Lo] (TPrescaler value on 12 bits) (Default TPrescalEven
+    bit is logic 0) The following formula is used to calculate the timer frequency
+    if the DemodReg register’s TPrescalEven bit is set to logic 1: f = 13.56 MHz /
+    (2*TPreScaler+2). timerSee Section 8.5 “Timer unit”.'
+records:
+- bit: '7'
+  symbol: TAuto
+  value: '1'
+  description: timer starts automatically at the end of the transmission in all communication
+    modes at all speedsif the RxModeReg register’s RxMultiple bit is not set, the
+    timer stops immediately after receiving the 5th bit (1 start bit, 4 data bits)
+    if the RxMultiple bit is set to logic 1 the timer never stops, in which case the
+    timer can be stopped by setting the ControlReg register’s TStopNow bit to logic
+    1
+- value: '0'
+  description: indicates that the timer is not influenced by the protocol
+- bit: 6 to 5
+  symbol: TGated[1:0]
+  value: '00'
+  description: 'internal timer is running in gated modeRemark: in gated mode, the
+    Status1Reg register’s TRunning bit is logic 1 when the timer is enabled by the
+    TModeReg register’s TGated[1:0] bitsthis bit does not influence the gating signalnon-gated
+    mode'
+- value: '01'
+  description: gated by pin MFIN
+- value: '10'
+  description: gated by pin AUX1
+- value: '11'
+  description: '-'
+- bit: '4'
+  symbol: TAutoRestart
+  value: '1'
+  description: timer automatically restarts its count-down from the 16-bit timer reload
+    value instead of counting down to zero
+- value: '0'
+  description: timer decrements to 0 and the ComIrqReg register’s TimerIRq bit is
+    set to logic 1
+- bit: 3 to 0
+  symbol: TPrescaler_Hi[3:0]
+  value: '-'
+  description: 'defines the higher 4 bits of the TPrescaler valueThe following formula
+    is used to calculate the timer frequency if the DemodReg register’s TPrescalEven
+    bit in Demot Regis set to logic 0: f = 13.56 MHz / (2*TPreScaler+1). timerWhere
+    TPreScaler = [TPrescaler_Hi:TPrescaler_Lo] (TPrescaler value on 12 bits) (Default
+    TPrescalEven bit is logic 0) The following formula is used to calculate the timer
+    frequency if the DemodReg register’s TPrescalEven bit is set to logic 1: f = 13.56
+    MHz / (2*TPreScaler+2). timerSee Section 8.5 “Timer unit”.'

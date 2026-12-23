@@ -1,0 +1,52 @@
+source: MFRC522_NXP.pdf
+page: 12
+title: transfer speeds and the relevant register settings are given in Table 10. Table
+  9.BR_T0 and BR_T1 settings
+header:
+- BR_Tn
+- Bit 0
+- Bit 1
+- Bit 2
+- Bit 3
+- Bit 4
+- Bit 5
+- Bit 6
+- Bit 7
+rows:
+- - BR_T0 factor
+  - '1'
+  - '1'
+  - '2'
+  - '4'
+  - '8'
+  - '16'
+  - '32'
+  - '64'
+- - BR_T1 range
+  - 1 to 32
+  - 33 to 64
+  - 33 to 64
+  - 33 to 64
+  - 33 to 64
+  - 33 to 64
+  - 33 to 64
+  - 33 to 64
+records:
+- br_tn: BR_T0 factor
+  bit_0: '1'
+  bit_1: '1'
+  bit_2: '2'
+  bit_3: '4'
+  bit_4: '8'
+  bit_5: '16'
+  bit_6: '32'
+  bit_7: '64'
+- br_tn: BR_T1 range
+  bit_0: 1 to 32
+  bit_1: 33 to 64
+  bit_2: 33 to 64
+  bit_3: 33 to 64
+  bit_4: 33 to 64
+  bit_5: 33 to 64
+  bit_6: 33 to 64
+  bit_7: 33 to 64

@@ -1,0 +1,212 @@
+source: LTR-390UV-01.pdf
+page: 21
+title: Table 2
+header:
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - Field
+  - ''
+  - ''
+  - Bits
+  - ''
+  - ''
+  - Default
+  - ''
+  - ''
+  - Description
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Reserved
+  - ''
+  - ''
+  - '7:6'
+  - ''
+  - ''
+  - '00'
+  - ''
+  - ''
+  - --
+  - ''
+  - ''
+  - ''
+- - LS Interrupt Selection
+  - ''
+  - ''
+  - '5:4'
+  - ''
+  - ''
+  - '01'
+  - ''
+  - ''
+  - '00'
+  - ''
+  - Reserved
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '01'
+  - ''
+  - ALS Channel (Default)
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '10'
+  - ''
+  - Reserved
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '11'
+  - ''
+  - UVS Channel
+  - ''
+- - LS Variation Mode
+  - ''
+  - ''
+  - '3'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - LS threshold interrupt mode (default)
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '1'
+  - ''
+  - LS variation interrupt mode
+  - ''
+- - LS interrupt enable
+  - ''
+  - ''
+  - '2'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - LS interrupt disabled (default)
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '1'
+  - ''
+  - LS interrupt enabled
+  - ''
+- - Reserved
+  - ''
+  - ''
+  - '1:0'
+  - ''
+  - ''
+  - '00'
+  - ''
+  - ''
+  - Write as ‘00’
+  - ''
+  - ''
+  - ''
+records:
+- col_1: Field
+  col_4: Bits
+  col_7: Default
+  col_10: Description
+- col_0: Reserved
+  col_3: '7:6'
+  col_6: '00'
+  col_9: --
+- col_0: LS Interrupt Selection
+  col_3: '5:4'
+  col_6: '01'
+  col_9: '00'
+  col_11: Reserved
+- col_9: '01'
+  col_11: ALS Channel (Default)
+- col_9: '10'
+  col_11: Reserved
+- col_9: '11'
+  col_11: UVS Channel
+- col_0: LS Variation Mode
+  col_3: '3'
+  col_6: '0'
+  col_9: '0'
+  col_11: LS threshold interrupt mode (default)
+- col_9: '1'
+  col_11: LS variation interrupt mode
+- col_0: LS interrupt enable
+  col_3: '2'
+  col_6: '0'
+  col_9: '0'
+  col_11: LS interrupt disabled (default)
+- col_9: '1'
+  col_11: LS interrupt enabled
+- col_0: Reserved
+  col_3: '1:0'
+  col_6: '00'
+  col_9: Write as ‘00’

@@ -1,0 +1,46 @@
+source: MFRC522_NXP.pdf
+page: 54
+title: Table 72.DemodReg register bit descriptions …continued
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '4'
+  - TPrescalEven
+  - R/W
+  - 'Available on RC522 version 1.0 and version 2.0: If set to logic 0 the following
+    formula is used to calculate the timer frequency of the prescaler: f = 13.56 MHz
+    / (2*TPreScaler+1). timerOnly available on version 2.0: If set to logic 1 the
+    following formula is used to calculate the timer frequency of the prescaler: f
+    = 13.56 MHz / (2*TPreScaler+2). timerDefault TPrescalEven bit is logic 0, find
+    more information on the prescaler in Section 8.5.'
+- - 3 to 2
+  - TauRcv[1:0]
+  - '-'
+  - 'changes the time-constant of the internal PLL during data receptionRemark: if
+    set to 00b the PLL is frozen during data reception'
+- - 1 to 0
+  - TauSync[1:0]
+  - '-'
+  - changes the time-constant of the internal PLL during burst
+records:
+- bit: '4'
+  symbol: TPrescalEven
+  value: R/W
+  description: 'Available on RC522 version 1.0 and version 2.0: If set to logic 0
+    the following formula is used to calculate the timer frequency of the prescaler:
+    f = 13.56 MHz / (2*TPreScaler+1). timerOnly available on version 2.0: If set to
+    logic 1 the following formula is used to calculate the timer frequency of the
+    prescaler: f = 13.56 MHz / (2*TPreScaler+2). timerDefault TPrescalEven bit is
+    logic 0, find more information on the prescaler in Section 8.5.'
+- bit: 3 to 2
+  symbol: TauRcv[1:0]
+  value: '-'
+  description: 'changes the time-constant of the internal PLL during data receptionRemark:
+    if set to 00b the PLL is frozen during data reception'
+- bit: 1 to 0
+  symbol: TauSync[1:0]
+  value: '-'
+  description: changes the time-constant of the internal PLL during burst

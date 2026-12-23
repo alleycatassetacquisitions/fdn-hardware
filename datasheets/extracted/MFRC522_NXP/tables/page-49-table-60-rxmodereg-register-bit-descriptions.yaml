@@ -1,0 +1,87 @@
+source: MFRC522_NXP.pdf
+page: 49
+title: Table 60. RxModeReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - RxCRCEn
+  - '1'
+  - 'enables the CRC calculation during receptionRemark: can only be set to logic
+    0 at 106 kBd'
+- - 6 to 4
+  - RxSpeed[2:0]
+  - ''
+  - defines the bit rate while receiving datathe MFRC522 handles transfer speeds up
+    to 848 kBd
+- - ''
+  - ''
+  - '000'
+  - 106 kBd
+- - ''
+  - ''
+  - '001'
+  - 212 kBd
+- - ''
+  - ''
+  - '010'
+  - 424 kBd
+- - ''
+  - ''
+  - '011'
+  - 848 kBd
+- - ''
+  - ''
+  - '100'
+  - reserved
+- - ''
+  - ''
+  - '101'
+  - reserved
+- - ''
+  - ''
+  - '110'
+  - reserved
+- - ''
+  - ''
+  - '111'
+  - reserved
+- - '3'
+  - RxNoErr
+  - '1'
+  - an invalid received data stream (less than 4 bits received) will be ignored and
+    the receiver remains active
+records:
+- bit: '7'
+  symbol: RxCRCEn
+  value: '1'
+  description: 'enables the CRC calculation during receptionRemark: can only be set
+    to logic 0 at 106 kBd'
+- bit: 6 to 4
+  symbol: RxSpeed[2:0]
+  description: defines the bit rate while receiving datathe MFRC522 handles transfer
+    speeds up to 848 kBd
+- value: '000'
+  description: 106 kBd
+- value: '001'
+  description: 212 kBd
+- value: '010'
+  description: 424 kBd
+- value: '011'
+  description: 848 kBd
+- value: '100'
+  description: reserved
+- value: '101'
+  description: reserved
+- value: '110'
+  description: reserved
+- value: '111'
+  description: reserved
+- bit: '3'
+  symbol: RxNoErr
+  value: '1'
+  description: an invalid received data stream (less than 4 bits received) will be
+    ignored and the receiver remains active

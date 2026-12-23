@@ -1,0 +1,108 @@
+source: AP2112K-1.8TRG1.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/AP2112K-1.8TRG1.pdf
+sha256: ef8d376f2ec356e29172eb9e053819a0ebdcc576dba7fc9ab0505c568427920f
+extractedAt: '2026-12-21T03:49:16.248841+00:00'
+pageCount: 18
+imageCount: 46
+tableCount: 9
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 3179
+- page: 2
+  file: pages/page-02.md
+  chars: 938
+- page: 3
+  file: pages/page-03.md
+  chars: 741
+- page: 4
+  file: pages/page-04.md
+  chars: 643
+- page: 5
+  file: pages/page-05.md
+  chars: 651
+- page: 6
+  file: pages/page-06.md
+  chars: 650
+- page: 7
+  file: pages/page-07.md
+  chars: 650
+- page: 8
+  file: pages/page-08.md
+  chars: 650
+- page: 9
+  file: pages/page-09.md
+  chars: 2124
+- page: 10
+  file: pages/page-10.md
+  chars: 2050
+- page: 11
+  file: pages/page-11.md
+  chars: 2148
+- page: 12
+  file: pages/page-12.md
+  chars: 198
+- page: 13
+  file: pages/page-13.md
+  chars: 616
+- page: 14
+  file: pages/page-14.md
+  chars: 1841
+- page: 15
+  file: pages/page-15.md
+  chars: 1086
+- page: 16
+  file: pages/page-16.md
+  chars: 450
+- page: 17
+  file: pages/page-17.md
+  chars: 1964
+- page: 18
+  file: pages/page-18.md
+  chars: 3704
+tables:
+- page: 2
+  title: Pin Descriptions
+  file: tables/page-02-pin-descriptions.yaml
+  rowCount: 8
+- page: 3
+  title: Absolute Maximum Ratings (Note 5)
+  file: tables/page-03-absolute-maximum-ratings-note-5.yaml
+  rowCount: 9
+- page: 3
+  title: Recommended Operating Conditions
+  file: tables/page-03-recommended-operating-conditions.yaml
+  rowCount: 2
+- page: 4
+  title: AP2112-1.2 Electrical Characteristics (@V= 2.5V, C= 1.0µF (Ceramic), C= 1.0µF
+    (Ceramic), Typical T= +25°C, IN IN OUT A unless otherwise specified (Note 6))
+  file: tables/page-04-ap2112-1-2-electrical-characteristics-v-2-5v-c-1-0-f-ceramic-c-1-0-f-ceramic-typ.yaml
+  rowCount: 24
+- page: 5
+  title: AP2112-1.8 Electrical Characteristics (@V= 2.8V, C= 1.0µF (Ceramic), C= 1.0µF
+    (Ceramic), Typical T= +25°C, IN IN OUT A unless otherwise specified (Note 6))
+  file: tables/page-05-ap2112-1-8-electrical-characteristics-v-2-8v-c-1-0-f-ceramic-c-1-0-f-ceramic-typ.yaml
+  rowCount: 24
+- page: 6
+  title: AP2112-2.5 Electrical Characteristics (@V= 3.5V, C= 1.0µF (Ceramic), C= 1.0µF
+    (Ceramic), Typical T= +25°C, IN IN OUT A unless otherwise specified (Note 6))
+  file: tables/page-06-ap2112-2-5-electrical-characteristics-v-3-5v-c-1-0-f-ceramic-c-1-0-f-ceramic-typ.yaml
+  rowCount: 24
+- page: 7
+  title: AP2112-2.6 Electrical Characteristics (@V= 3.6V, C= 1.0µF (Ceramic), C= 1.0µF
+    (Ceramic), Typical T= +25°C, IN IN OUT A unless otherwise specified (Note 6))
+  file: tables/page-07-ap2112-2-6-electrical-characteristics-v-3-6v-c-1-0-f-ceramic-c-1-0-f-ceramic-typ.yaml
+  rowCount: 24
+- page: 8
+  title: AP2112-3.3 Electrical Characteristics (@V= 4.3V, C= 1.0µF (Ceramic), C= 1.0µF
+    (Ceramic), Typical T= +25°C, IN IN OUT A unless otherwise specified (Note 6))
+  file: tables/page-08-ap2112-3-3-electrical-characteristics-v-4-3v-c-1-0-f-ceramic-c-1-0-f-ceramic-typ.yaml
+  rowCount: 24
+- page: 12
+  title: '2.6 : 2.6V3.3 : 3.3V'
+  file: tables/page-12-2-6-2-6v3-3-3-3v.yaml
+  rowCount: 20
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

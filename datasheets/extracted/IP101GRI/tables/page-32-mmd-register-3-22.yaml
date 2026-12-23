@@ -1,0 +1,32 @@
+source: IP101GRI.pdf
+page: 32
+title: MMD register 3.22
+header:
+- page
+- MII
+- ROM
+- R/W
+- Description
+- Default
+rows:
+- - EEE Wake Error Count Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - --
+  - 3.22[15:0]
+  - ''
+  - RO (SC)
+  - EEE wake error countCount wake time faults where IP101G fails to complete itsnormal
+    wake sequence within the time required for the specificPHY type.
+  - '0x0000'
+records:
+- page: EEE Wake Error Count Register
+- page: --
+  mii: 3.22[15:0]
+  r/w: RO (SC)
+  description: EEE wake error countCount wake time faults where IP101G fails to complete
+    itsnormal wake sequence within the time required for the specificPHY type.
+  default: '0x0000'

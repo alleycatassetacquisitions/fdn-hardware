@@ -1,0 +1,156 @@
+source: TMP102AIDRLR.pdf
+page: 24
+title: PACKAGING INFORMATION
+header:
+- Orderable Device
+- Status (1)
+- Package Type
+- PackageDrawing
+- Pins
+- PackageQty
+- Eco Plan (2)
+- Lead/Ball Finish (6)
+- MSL Peak Temp (3)
+- Op Temp (°C)
+- Device Marking (4/5)
+- Samples
+rows:
+- - HPA00330AIDRLR
+  - ACTIVE
+  - SOT-5X3
+  - DRL
+  - '6'
+  - '4000'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 125
+  - CBZ
+  - ''
+- - HPA00330AIDRLRG4
+  - ACTIVE
+  - SOT-5X3
+  - DRL
+  - '6'
+  - '4000'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 125
+  - CBZ
+  - ''
+- - TMP102AIDRLR
+  - ACTIVE
+  - SOT-5X3
+  - DRL
+  - '6'
+  - '4000'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 125
+  - CBZ
+  - ''
+- - TMP102AIDRLRG4
+  - ACTIVE
+  - SOT-5X3
+  - DRL
+  - '6'
+  - '4000'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 125
+  - CBZ
+  - ''
+- - TMP102AIDRLT
+  - ACTIVE
+  - SOT-5X3
+  - DRL
+  - '6'
+  - '250'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 125
+  - CBZ
+  - ''
+- - TMP102AIDRLTG4
+  - ACTIVE
+  - SOT-5X3
+  - DRL
+  - '6'
+  - '250'
+  - Green (RoHS & no Sb/Br)
+  - CU NIPDAU
+  - Level-1-260C-UNLIM
+  - -40 to 125
+  - CBZ
+  - ''
+records:
+- orderable_device: HPA00330AIDRLR
+  status_(1): ACTIVE
+  package_type: SOT-5X3
+  packagedrawing: DRL
+  pins: '6'
+  packageqty: '4000'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 125
+  device_marking_(4/5): CBZ
+- orderable_device: HPA00330AIDRLRG4
+  status_(1): ACTIVE
+  package_type: SOT-5X3
+  packagedrawing: DRL
+  pins: '6'
+  packageqty: '4000'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 125
+  device_marking_(4/5): CBZ
+- orderable_device: TMP102AIDRLR
+  status_(1): ACTIVE
+  package_type: SOT-5X3
+  packagedrawing: DRL
+  pins: '6'
+  packageqty: '4000'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 125
+  device_marking_(4/5): CBZ
+- orderable_device: TMP102AIDRLRG4
+  status_(1): ACTIVE
+  package_type: SOT-5X3
+  packagedrawing: DRL
+  pins: '6'
+  packageqty: '4000'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 125
+  device_marking_(4/5): CBZ
+- orderable_device: TMP102AIDRLT
+  status_(1): ACTIVE
+  package_type: SOT-5X3
+  packagedrawing: DRL
+  pins: '6'
+  packageqty: '250'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 125
+  device_marking_(4/5): CBZ
+- orderable_device: TMP102AIDRLTG4
+  status_(1): ACTIVE
+  package_type: SOT-5X3
+  packagedrawing: DRL
+  pins: '6'
+  packageqty: '250'
+  eco_plan_(2): Green (RoHS & no Sb/Br)
+  lead/ball_finish_(6): CU NIPDAU
+  msl_peak_temp_(3): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 125
+  device_marking_(4/5): CBZ

@@ -1,0 +1,98 @@
+source: MFRC522_NXP.pdf
+page: 9
+title: configurations. Table 5.Connection protocol for detecting different interface
+  types
+header:
+- Pin
+- Interface type
+- ''
+- ''
+rows:
+- - ''
+  - UART (input)
+  - SPI (output)
+  - I2C-bus (I/O)
+- - SDA
+  - RX
+  - NSS
+  - SDA
+- - I2C
+  - '0'
+  - '0'
+  - '1'
+- - EA
+  - '0'
+  - '1'
+  - EA
+- - D7
+  - TX
+  - MISO
+  - SCL
+- - D6
+  - MX
+  - MOSI
+  - ADR_0
+- - D5
+  - DTRQ
+  - SCK
+  - ADR_1
+- - D4
+  - '-'
+  - '-'
+  - ADR_2
+- - D3
+  - '-'
+  - '-'
+  - ADR_3
+- - D2
+  - '-'
+  - '-'
+  - ADR_4
+- - D1
+  - '-'
+  - '-'
+  - ADR_5
+records:
+- interface_type: UART (input)
+  col_2: SPI (output)
+  col_3: I2C-bus (I/O)
+- pin: SDA
+  interface_type: RX
+  col_2: NSS
+  col_3: SDA
+- pin: I2C
+  interface_type: '0'
+  col_2: '0'
+  col_3: '1'
+- pin: EA
+  interface_type: '0'
+  col_2: '1'
+  col_3: EA
+- pin: D7
+  interface_type: TX
+  col_2: MISO
+  col_3: SCL
+- pin: D6
+  interface_type: MX
+  col_2: MOSI
+  col_3: ADR_0
+- pin: D5
+  interface_type: DTRQ
+  col_2: SCK
+  col_3: ADR_1
+- pin: D4
+  interface_type: '-'
+  col_2: '-'
+  col_3: ADR_2
+- pin: D3
+  interface_type: '-'
+  col_2: '-'
+  col_3: ADR_3
+- pin: D2
+  interface_type: '-'
+  col_2: '-'
+  col_3: ADR_4
+- pin: D1
+  interface_type: '-'
+  col_2: '-'
+  col_3: ADR_5

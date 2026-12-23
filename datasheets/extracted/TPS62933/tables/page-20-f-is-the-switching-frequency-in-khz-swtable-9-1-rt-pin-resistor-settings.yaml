@@ -1,0 +1,27 @@
+source: TPS62933.pdf
+page: 20
+title: •f is the switching frequency in kHz. SWTable 9-1. RT Pin Resistor Settings
+header:
+- RT Pin
+- Resistance
+- Switching Frequency
+rows:
+- - Floating
+  - '> 280 kΩ'
+  - 500 kHz
+- - GND
+  - < 1 kΩ
+  - 1200 kHz
+- - RT to GND
+  - 8.9 kΩ to 111 kΩ
+  - 200 kHz to 2200 kHz
+records:
+- rt_pin: Floating
+  resistance: '> 280 kΩ'
+  switching_frequency: 500 kHz
+- rt_pin: GND
+  resistance: < 1 kΩ
+  switching_frequency: 1200 kHz
+- rt_pin: RT to GND
+  resistance: 8.9 kΩ to 111 kΩ
+  switching_frequency: 200 kHz to 2200 kHz

@@ -1,0 +1,252 @@
+source: TMP102AIDRLR.pdf
+page: 4
+title: 6.5Electrical CharacteristicsAt T = 25°C and V = 1.4 to 3.6 V, unless otherwise
+  noted. AS
+header:
+- ''
+- PARAMETER
+- ''
+- TEST CONDITIONS
+- MIN
+- TYP
+- MAX
+- MAXUNIT
+rows:
+- - TEMPERATURE INPUT
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Range
+  - ''
+  - ''
+  - ''
+  - –40125
+  - ''
+  - ''
+  - 125°C
+- - Accuracy (temperature error)
+  - ''
+  - ''
+  - –25°C to 85°C
+  - ±0.5±2
+  - ''
+  - ''
+  - ±2 °C ±3
+- - ''
+  - ''
+  - ''
+  - –40°C to 125°C
+  - ±1±3
+  - ''
+  - ''
+  - ''
+- - vs supply
+  - ''
+  - ''
+  - ''
+  - 0.20.5
+  - ''
+  - ''
+  - 0.5°C/V
+- - Resolution
+  - ''
+  - ''
+  - ''
+  - '0.0625'
+  - ''
+  - ''
+  - °C
+- - DIGITAL INPUT/OUTPUT
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Input capacitance
+  - ''
+  - ''
+  - ''
+  - '3'
+  - ''
+  - ''
+  - pF
+- - VInput logic highIH
+  - ''
+  - ''
+  - ''
+  - 0.7 × (V+)3.6
+  - ''
+  - ''
+  - 3.6V
+- - VInput logic lowIL
+  - ''
+  - ''
+  - ''
+  - –0.50.3 × (V+)
+  - ''
+  - ''
+  - 0.3 × (V+)V
+- - IInput currentIN
+  - ''
+  - ''
+  - 0 < V < 3.6 VIN
+  - '1'
+  - ''
+  - ''
+  - 1μA
+- - VOutput logicOL
+  - ''
+  - SDA
+  - V+ > 2 V, I = 3 mAOL
+  - '00.4'
+  - ''
+  - ''
+  - 0.4 0.2 × (V+) V0.4 0.2 × (V+)
+- - ''
+  - ''
+  - ''
+  - V+ < 2 V, I = 3 mAOL
+  - 00.2 × (V+)
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ALERT
+  - V+ > 2 V, I = 3 mAOL
+  - '00.4'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - V+ < 2 V, I = 3 mAOL
+  - 00.2 × (V+)
+  - ''
+  - ''
+  - ''
+- - Resolution
+  - ''
+  - ''
+  - ''
+  - '12'
+  - ''
+  - ''
+  - Bit
+- - Conversion time
+  - ''
+  - ''
+  - ''
+  - '2635'
+  - ''
+  - ''
+  - 35ms
+- - Conversion modes
+  - ''
+  - ''
+  - CR1 = 0, CR0 = 0
+  - '0.25'
+  - ''
+  - ''
+  - Conv/s
+- - ''
+  - ''
+  - ''
+  - CR1 = 0, CR0 = 1
+  - '1'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - CR1 = 1, CR0 = 0 (default)
+  - '4'
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - CR1 = 1, CR0 = 1
+  - '8'
+  - ''
+  - ''
+  - ''
+- - Timeout time
+  - ''
+  - ''
+  - ''
+  - '3040'
+  - ''
+  - ''
+  - 40ms
+records:
+- col_0: TEMPERATURE INPUT
+- col_0: Range
+  min: –40125
+  maxunit: 125°C
+- col_0: Accuracy (temperature error)
+  test_conditions: –25°C to 85°C
+  min: ±0.5±2
+  maxunit: ±2 °C ±3
+- test_conditions: –40°C to 125°C
+  min: ±1±3
+- col_0: vs supply
+  min: 0.20.5
+  maxunit: 0.5°C/V
+- col_0: Resolution
+  min: '0.0625'
+  maxunit: °C
+- col_0: DIGITAL INPUT/OUTPUT
+- col_0: Input capacitance
+  min: '3'
+  maxunit: pF
+- col_0: VInput logic highIH
+  min: 0.7 × (V+)3.6
+  maxunit: 3.6V
+- col_0: VInput logic lowIL
+  min: –0.50.3 × (V+)
+  maxunit: 0.3 × (V+)V
+- col_0: IInput currentIN
+  test_conditions: 0 < V < 3.6 VIN
+  min: '1'
+  maxunit: 1μA
+- col_0: VOutput logicOL
+  col_2: SDA
+  test_conditions: V+ > 2 V, I = 3 mAOL
+  min: '00.4'
+  maxunit: 0.4 0.2 × (V+) V0.4 0.2 × (V+)
+- test_conditions: V+ < 2 V, I = 3 mAOL
+  min: 00.2 × (V+)
+  col_2: ALERT
+  test_conditions_2: V+ > 2 V, I = 3 mAOL
+  min_2: '00.4'
+- test_conditions: V+ < 2 V, I = 3 mAOL
+  min: 00.2 × (V+)
+- col_0: Resolution
+  min: '12'
+  maxunit: Bit
+- col_0: Conversion time
+  min: '2635'
+  maxunit: 35ms
+- col_0: Conversion modes
+  test_conditions: CR1 = 0, CR0 = 0
+  min: '0.25'
+  maxunit: Conv/s
+- test_conditions: CR1 = 0, CR0 = 1
+  min: '1'
+- test_conditions: CR1 = 1, CR0 = 0 (default)
+  min: '4'
+- test_conditions: CR1 = 1, CR0 = 1
+  min: '8'
+- col_0: Timeout time
+  min: '3040'
+  maxunit: 40ms

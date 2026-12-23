@@ -1,0 +1,57 @@
+source: MFRC522_NXP.pdf
+page: 3
+title: Table 2.Ordering information
+header:
+- Type number
+- Package
+- ''
+- ''
+rows:
+- - ''
+  - Name
+  - Description
+  - Version
+- - MFRC52201HN1/TRAYB[1]
+  - HVQFN32
+  - plastic thermal enhanced very thin quad flat package; no leads; 32 terminal; body
+    5  5  0.85 mm
+  - SOT617-1
+- - MFRC52201HN1/TRAYBM[2]
+  - HVQFN32
+  - plastic thermal enhanced very thin quad flat package; no leads; 32 terminal; body
+    5  5  0.85 mm
+  - SOT617-1
+- - MFRC52202HN1/TRAYB[1]
+  - HVQFN32
+  - plastic thermal enhanced very thin quad flat package; no leads; 32 terminal; body
+    5  5  0.85 mm
+  - SOT617-1
+- - MFRC52202HN1/TRAYBM[2]
+  - HVQFN32
+  - plastic thermal enhanced very thin quad flat package; no leads; 32 terminal; body
+    5  5  0.85 mm
+  - SOT617-1
+records:
+- package: Name
+  col_2: Description
+  col_3: Version
+- type_number: MFRC52201HN1/TRAYB[1]
+  package: HVQFN32
+  col_2: plastic thermal enhanced very thin quad flat package; no leads; 32 terminal;
+    body 5  5  0.85 mm
+  col_3: SOT617-1
+- type_number: MFRC52201HN1/TRAYBM[2]
+  package: HVQFN32
+  col_2: plastic thermal enhanced very thin quad flat package; no leads; 32 terminal;
+    body 5  5  0.85 mm
+  col_3: SOT617-1
+- type_number: MFRC52202HN1/TRAYB[1]
+  package: HVQFN32
+  col_2: plastic thermal enhanced very thin quad flat package; no leads; 32 terminal;
+    body 5  5  0.85 mm
+  col_3: SOT617-1
+- type_number: MFRC52202HN1/TRAYBM[2]
+  package: HVQFN32
+  col_2: plastic thermal enhanced very thin quad flat package; no leads; 32 terminal;
+    body 5  5  0.85 mm
+  col_3: SOT617-1

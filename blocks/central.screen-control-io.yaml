@@ -1,0 +1,66 @@
+# Carried over 2026-12-18 from fdn-v2-hardware blocks/screen-control-io.yaml (block id renamed to central.screen-control-io).
+# 2026-12-19: the screen-control board merged into display-board (block display-board.ui); this cable now ends there.
+# Reflects the last state of the old project; /design-consultant reconfirms. Old block/satellite
+# names inside map to the new boards in design.yaml.
+# Shield block — encoder + 2 buttons via JST
+id: central.screen-control-io
+board: central
+description: >
+  JST to screen-control satellite: rotary encoder A/B + integrated SW, plus two
+  pushbuttons. All switches to GND; 4.7 kΩ board pull-ups to V3V3 (decision 2026-12-15). Cable 5–15 cm.
+  Light ESD / series R on central board; debounce in firmware. No ICs required.
+status: consultation-complete
+
+rails: [V3V3, GND]
+
+ics: []
+
+electromechanical:
+  - refIntent: J_SCREEN_CTRL
+    mpn: S7B-PH-K-S(LF)(SN)
+    lcsc: C157917
+    role: JST PH 7P RA to screen-control board
+    pins: [ENC_A, ENC_B, ENC_SW, BTN1, BTN2, V3V3, GND]
+    notes: V3V3 optional if satellite only needs GND returns — keep for future LEDs
+
+passives:
+  - refIntent: R_SER_A
+    value: 100ohm
+    role: series on ENC_A (ESD / cable damping)
+    critical: false
+  - refIntent: R_SER_B
+    value: 100ohm
+    role: series on ENC_B
+    critical: false
+  - refIntent: R_SER_SW
+    value: 100ohm
+    role: series on ENC_SW
+    critical: false
+  - refIntent: R_SER_BTN1
+    value: 100ohm
+    role: series on BTN1
+    critical: false
+  - refIntent: R_SER_BTN2
+    value: 100ohm
+    role: series on BTN2
+    critical: false
+  # Optional TVS arrays later under q-protection-scope
+
+nets: [V3V3, GND, ENC_A, ENC_B, ENC_SW, BTN1, BTN2]
+
+gpio:
+  assignment: any-free  # 5 GPIOs; pin-map pass later
+  activeLevel: active-low  # switch to GND, pull-ups HIGH when open
+
+satellite:
+  id: screen-control
+  contents: [rotary-encoder-with-SW, pushbutton, pushbutton]
+  cableLengthCm: [5, 15]
+
+openQuestions:
+  - "GPIO numbers — pin-map pass"
+  - "q-protection-scope — TVS yes/no on these lines"
+
+consultationComplete: 2026-11-24
+drawnAt: null
+reviewedAt: null

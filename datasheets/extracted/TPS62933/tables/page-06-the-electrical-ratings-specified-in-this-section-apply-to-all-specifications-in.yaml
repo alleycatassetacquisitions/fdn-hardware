@@ -1,0 +1,229 @@
+source: TPS62933.pdf
+page: 6
+title: The electrical ratings specified in this section apply to all specifications
+  in this document, unless otherwise noted. These specifications are interpreted as
+  conditions that do not degrade the device parametric or functional specifications
+  for the life of the product containing it. T = –40°C to +150°C, V = 3.8 V to 30
+  V, unless otherwise noted. JIN
+header:
+- JPARAMETER
+- INTEST CONDITIONS
+- MIN
+- TYP
+- MAX
+- MAXUNIT
+rows:
+- - POWER SUPPLY (VIN PIN)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - VOperation input voltageIN
+  - ''
+  - '3.830'
+  - ''
+  - ''
+  - V
+- - INonswitching quiescent currentQ
+  - EN = 5 V, V = 0.85 V, TPS62932, FBTPS62933, and TPS62933P
+  - '12'
+  - ''
+  - ''
+  - µA
+- - ''
+  - EN = 5 V, V = 1 V, TPS62933FFB
+  - '125'
+  - ''
+  - ''
+  - ''
+- - ''
+  - EN = 5 V, V = 1 V, TPS62933OFB
+  - '45'
+  - ''
+  - ''
+  - ''
+- - IShutdown supply currentSHDN
+  - V= 0 VEN
+  - '2'
+  - ''
+  - ''
+  - µA
+- - Input undervoltage lockout VIN_UVLOthresholds
+  - Rising threshold
+  - 3.43.63.8
+  - ''
+  - ''
+  - V
+- - ''
+  - Falling threshold
+  - 3.13.33.5
+  - ''
+  - ''
+  - V
+- - ''
+  - Hysteresis
+  - '300'
+  - ''
+  - ''
+  - mV
+- - ENABLE (EN PIN)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - VEnable thresholdEN_RISE
+  - Rising enable threshold
+  - 1.211.28
+  - ''
+  - ''
+  - V
+- - VDisable thresholdEN_FALL
+  - Falling disable threshold
+  - 1.11.17
+  - ''
+  - ''
+  - V
+- - IEN pullup currentp
+  - V = 1.0 VEN
+  - '0.7'
+  - ''
+  - ''
+  - µA
+- - IEN pullup hysteresis currenth
+  - V = 1.5 VEN
+  - '1.4'
+  - ''
+  - ''
+  - µA
+- - VOLTAGE REFERENCE (FB PIN)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - VFB voltageFB
+  - T = 25°CJ
+  - '792800808'
+  - ''
+  - ''
+  - mV
+- - ''
+  - T = 0°C to 85°CJ
+  - '788800812'
+  - ''
+  - ''
+  - mV
+- - ''
+  - T = –40°C to 150°CJ
+  - '784800816'
+  - ''
+  - ''
+  - mV
+- - IInput leakage currentFB
+  - V = 0.8 VFB
+  - '0.15'
+  - ''
+  - ''
+  - μA
+- - INTEGRATED POWER MOSFETS
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - RHigh-side MOSFET on-resistanceDSON_HS
+  - T = 25°C, V – SW = 5 VJBST
+  - '76'
+  - ''
+  - ''
+  - mΩ
+- - RLow-side MOSFET on-resistanceDSON_LS
+  - T = 25°CJ
+  - '32'
+  - ''
+  - ''
+  - mΩ
+- - CURRENT LIMIT
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - IHigh-side MOSFET current limitHS_LIMIT
+  - TPS62933 and TPS62933x
+  - 4.255.8
+  - ''
+  - ''
+  - A
+- - ''
+  - TPS62932
+  - 2.83.44
+  - ''
+  - ''
+  - ''
+records:
+- jparameter: POWER SUPPLY (VIN PIN)
+- jparameter: VOperation input voltageIN
+  min: '3.830'
+  maxunit: V
+- jparameter: INonswitching quiescent currentQ
+  intest_conditions: EN = 5 V, V = 0.85 V, TPS62932, FBTPS62933, and TPS62933P; EN
+    = 5 V, V = 1 V, TPS62933FFB; EN = 5 V, V = 1 V, TPS62933OFB
+  min: '12'
+  maxunit: µA
+  min_2: '45'
+- jparameter: IShutdown supply currentSHDN
+  intest_conditions: V= 0 VEN
+  min: '2'
+  maxunit: µA
+- jparameter: Input undervoltage lockout VIN_UVLOthresholds
+  intest_conditions: Rising threshold; Falling threshold; Hysteresis
+  min: 3.43.63.8
+  maxunit: V
+  min_2: '300'
+  maxunit_2: mV
+- jparameter: ENABLE (EN PIN)
+- jparameter: VEnable thresholdEN_RISE
+  intest_conditions: Rising enable threshold
+  min: 1.211.28
+  maxunit: V
+- jparameter: VDisable thresholdEN_FALL
+  intest_conditions: Falling disable threshold
+  min: 1.11.17
+  maxunit: V
+- jparameter: IEN pullup currentp
+  intest_conditions: V = 1.0 VEN
+  min: '0.7'
+  maxunit: µA
+- jparameter: IEN pullup hysteresis currenth
+  intest_conditions: V = 1.5 VEN
+  min: '1.4'
+  maxunit: µA
+- jparameter: VOLTAGE REFERENCE (FB PIN)
+- jparameter: VFB voltageFB
+  intest_conditions: T = 25°CJ; T = 0°C to 85°CJ; T = –40°C to 150°CJ
+  min: '792800808'
+  maxunit: mV
+  min_2: '784800816'
+  maxunit_2: mV
+- jparameter: IInput leakage currentFB
+  intest_conditions: V = 0.8 VFB
+  min: '0.15'
+  maxunit: μA
+- jparameter: INTEGRATED POWER MOSFETS
+- jparameter: RHigh-side MOSFET on-resistanceDSON_HS
+  intest_conditions: T = 25°C, V – SW = 5 VJBST
+  min: '76'
+  maxunit: mΩ
+- jparameter: RLow-side MOSFET on-resistanceDSON_LS
+  intest_conditions: T = 25°CJ
+  min: '32'
+  maxunit: mΩ
+- jparameter: CURRENT LIMIT
+- jparameter: IHigh-side MOSFET current limitHS_LIMIT
+  intest_conditions: TPS62933 and TPS62933x; TPS62932
+  min: 4.255.8
+  maxunit: A
+  min_2: 2.83.44

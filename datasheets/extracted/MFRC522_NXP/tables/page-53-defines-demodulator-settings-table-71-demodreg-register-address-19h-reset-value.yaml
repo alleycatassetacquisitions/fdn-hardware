@@ -1,0 +1,40 @@
+source: MFRC522_NXP.pdf
+page: 53
+title: 'Defines demodulator settings. Table 71.DemodReg register (address 19h); reset
+  value: 4Dh bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - AddIQ[1:0]
+  - ''
+  - FixIQ
+  - TPrescalEven
+  - TauRcv[1:0]
+  - ''
+  - TauSync[1:0]
+  - ''
+- - Access
+  - R/W
+  - ''
+  - R/W
+  - R/W
+  - R/W
+  - ''
+  - R/W
+  - ''
+records:
+- bit: Access
+  '7': R/W
+  '5': R/W
+  '4': R/W
+  '3': R/W
+  '1': R/W

@@ -1,0 +1,19 @@
+source: ESP32-P4-Module-datasheet.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/ESP32-P4-Module-datasheet.pdf
+sha256: f636c5ed01376a41c1a73712a84f1b1e127770c73327f60509fc3a7be8126b56
+extractedAt: '2026-12-20T00:21:29.338842+00:00'
+pageCount: 2
+imageCount: 2
+tableCount: 0
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 10143
+- page: 2
+  file: pages/page-02.md
+  chars: 4117
+tables: []
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

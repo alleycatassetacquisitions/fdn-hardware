@@ -1,0 +1,210 @@
+source: XHP-7.pdf
+page: 2
+title: Table 2
+header:
+- Circuits
+- Model No.
+- Dimensions (mm) ABC
+- ''
+- ''
+- Q'ty/ bag
+rows:
+- - ''
+  - ''
+  - A
+  - B
+  - ''
+  - ''
+- - ''
+  - XHP-1
+  - A ― 
+  - B3.2
+  - C4.8
+  - ''
+- - ''
+  - XHP-2
+  - 2.5
+  - 5.7
+  - 7.3
+  - ''
+- - ''
+  - XHP-2(10.0)-U
+  - 10.0
+  - 13.2
+  - 14.8
+  - ''
+- - ''
+  - XHP-2(10.0)-U XHP-3
+  - 10.0 5.0
+  - 13.2 8.2
+  - 14.8 9.8
+  - ''
+- - ''
+  - XHP-4 XHP-5
+  - 7.5 10.0
+  - 10.7 13.2
+  - 12.3 14.8
+  - ''
+- - ''
+  - XHP-5
+  - 10.0
+  - 13.2
+  - 14.8
+  - ''
+- - ''
+  - XHP-6
+  - 12.5
+  - 15.7
+  - 17.3
+  - ''
+- - ''
+  - XHP-6 XHP-6(5.0)-U
+  - 12.5 25.0
+  - 15.7 28.2
+  - 17.3 29.8
+  - ''
+- - ''
+  - XHP-7
+  - 15.0
+  - 18.2
+  - 19.8
+  - ''
+- - ''
+  - XHP-8
+  - 17.5
+  - 20.7
+  - 22.3
+  - ''
+- - ''
+  - XHP-9
+  - 20.0
+  - 23.2
+  - 24.8
+  - ''
+- - ''
+  - XHP-10
+  - 22.5
+  - 25.7
+  - 27.3
+  - ''
+- - ''
+  - XHP-11
+  - 25.0
+  - 28.2
+  - 29.8
+  - ''
+- - ''
+  - XHP-12
+  - 27.5
+  - 30.7
+  - 32.3
+  - ''
+- - ''
+  - XHP-13
+  - 30.0
+  - 33.2
+  - 34.8
+  - ''
+- - ''
+  - XHP-14
+  - 32.5
+  - 35.7
+  - 37.3
+  - ''
+- - ''
+  - XHP-15 XHP-16
+  - 35.0 37.5
+  - 38.2 40.7
+  - 39.8 42.3
+  - ''
+- - ''
+  - XHP-16
+  - 37.5
+  - 40.7
+  - 42.3
+  - ''
+- - ''
+  - XHP-20
+  - '47.5'
+  - '50.7'
+  - '52.3'
+  - ''
+records:
+- dimensions_(mm)_abc: A
+  col_3: B
+- model_no: XHP-1
+  dimensions_(mm)_abc: A ― 
+  col_3: B3.2
+  col_4: C4.8
+- model_no: XHP-2
+  dimensions_(mm)_abc: 2.5
+  col_3: 5.7
+  col_4: 7.3
+- model_no: XHP-2(10.0)-U
+  dimensions_(mm)_abc: 10.0
+  col_3: 13.2
+  col_4: 14.8
+- model_no: XHP-2(10.0)-U XHP-3
+  dimensions_(mm)_abc: 10.0 5.0
+  col_3: 13.2 8.2
+  col_4: 14.8 9.8
+- model_no: XHP-4 XHP-5
+  dimensions_(mm)_abc: 7.5 10.0
+  col_3: 10.7 13.2
+  col_4: 12.3 14.8
+- model_no: XHP-5
+  dimensions_(mm)_abc: 10.0
+  col_3: 13.2
+  col_4: 14.8
+- model_no: XHP-6
+  dimensions_(mm)_abc: 12.5
+  col_3: 15.7
+  col_4: 17.3
+- model_no: XHP-6 XHP-6(5.0)-U
+  dimensions_(mm)_abc: 12.5 25.0
+  col_3: 15.7 28.2
+  col_4: 17.3 29.8
+- model_no: XHP-7
+  dimensions_(mm)_abc: 15.0
+  col_3: 18.2
+  col_4: 19.8
+- model_no: XHP-8
+  dimensions_(mm)_abc: 17.5
+  col_3: 20.7
+  col_4: 22.3
+- model_no: XHP-9
+  dimensions_(mm)_abc: 20.0
+  col_3: 23.2
+  col_4: 24.8
+- model_no: XHP-10
+  dimensions_(mm)_abc: 22.5
+  col_3: 25.7
+  col_4: 27.3
+- model_no: XHP-11
+  dimensions_(mm)_abc: 25.0
+  col_3: 28.2
+  col_4: 29.8
+- model_no: XHP-12
+  dimensions_(mm)_abc: 27.5
+  col_3: 30.7
+  col_4: 32.3
+- model_no: XHP-13
+  dimensions_(mm)_abc: 30.0
+  col_3: 33.2
+  col_4: 34.8
+- model_no: XHP-14
+  dimensions_(mm)_abc: 32.5
+  col_3: 35.7
+  col_4: 37.3
+- model_no: XHP-15 XHP-16
+  dimensions_(mm)_abc: 35.0 37.5
+  col_3: 38.2 40.7
+  col_4: 39.8 42.3
+- model_no: XHP-16
+  dimensions_(mm)_abc: 37.5
+  col_3: 40.7
+  col_4: 42.3
+- model_no: XHP-20
+  dimensions_(mm)_abc: '47.5'
+  col_3: '50.7'
+  col_4: '52.3'

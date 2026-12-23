@@ -1,0 +1,168 @@
+source: SN65DSI83ZXHR.pdf
+page: 5
+title: www.ti.comSLLSEC1I – SEPTEMBER 2012 – REVISED OCTOBER 2020 Table 5-1. Pin Functions
+  (continued)
+header:
+- PIN
+- ''
+- I/O
+- DESCRIPTION
+rows:
+- - NAME
+  - NO.
+  - I/O
+  - DESCRIPTION
+- - DA1N
+  - J4
+  - (failsafe)
+  - MIPI D-PHY Channel A Data Lane 1; data rate up to 1 Gbps
+- - DA1P
+  - H4
+  - ''
+  - ''
+- - DA2N
+  - J6
+  - ''
+  - MIPI D-PHY Channel A Data Lane 2; data rate up to 1 Gbps
+- - DA2P
+  - H6
+  - ''
+  - ''
+- - DA3N
+  - J7
+  - ''
+  - MIPI D-PHY Channel A Data Lane 3; data rate up to 1 Gbps
+- - DA3P
+  - H7
+  - ''
+  - ''
+- - DACN
+  - J5
+  - ''
+  - MIPI D-PHY Channel A Clock Lane; operates up to 500 MHz
+- - DACP
+  - H5
+  - ''
+  - ''
+- - EN
+  - B1
+  - CMOS Input withpullup (failsafe)
+  - Chip enable and reset. Device is reset (shutdown) when EN is low.
+- - GND
+  - A2, A8, B9, D5, E4, F4, F5, H9
+  - Power Supply
+  - Reference ground
+- - IRQ
+  - J9
+  - CMOS Output
+  - Interrupt signal
+- - NC
+  - B3, A3, B4, A4, B5, A5, B6, A6, B7, A7, C2, C1, D2, D1, F2, F1, G2, G1, E2, E1
+  - No connects
+  - These pins must not be connected to any signal, power or ground.
+- - REFCLK
+  - H2
+  - CMOS Input (Failsafe)
+  - Optional external reference clock for LVDS pixel clock. If an external reference
+    clock is notused, this pin must be pulled to GND with an external resistor. The
+    source of the referenceclock must be placed as close as possible with a series
+    resistor near the source to reduceEMI.
+- - RSVD1
+  - H8
+  - CMOS Input/Outputwith pulldown
+  - Reserved. This pin must be left unconnected for normal operation.
+- - RSVD2
+  - B2
+  - CMOS Input withpulldown
+  - Reserved. This pin must be left unconnected for normal operation.
+- - SCL
+  - H1
+  - CMOS Input (Failsafe)
+  - Local I2C interface clock
+- - SDA
+  - J1
+  - Open Drain I/O (failsafe)
+  - Local I2C interface bidirectional data signal
+- - VCC
+  - A9, B8, D6, E5, E6, F6, J2
+  - Power Supply
+  - 1.8-V power supply
+- - VCORE
+  - J8
+  - ''
+  - 1.1-V output from voltage regulator. This pin must have a 1-µF external capacitor
+    to GND.
+records:
+- pin: NAME
+  col_1: NO.
+  i/o: I/O
+  description: DESCRIPTION
+- pin: DA1N
+  col_1: J4
+  i/o: (failsafe)
+  description: MIPI D-PHY Channel A Data Lane 1; data rate up to 1 Gbps
+- pin: DA1P
+  col_1: H4
+- pin: DA2N
+  col_1: J6
+  description: MIPI D-PHY Channel A Data Lane 2; data rate up to 1 Gbps
+- pin: DA2P
+  col_1: H6
+- pin: DA3N
+  col_1: J7
+  description: MIPI D-PHY Channel A Data Lane 3; data rate up to 1 Gbps
+- pin: DA3P
+  col_1: H7
+- pin: DACN
+  col_1: J5
+  description: MIPI D-PHY Channel A Clock Lane; operates up to 500 MHz
+- pin: DACP
+  col_1: H5
+- pin: EN
+  col_1: B1
+  i/o: CMOS Input withpullup (failsafe)
+  description: Chip enable and reset. Device is reset (shutdown) when EN is low.
+- pin: GND
+  col_1: A2, A8, B9, D5, E4, F4, F5, H9
+  i/o: Power Supply
+  description: Reference ground
+- pin: IRQ
+  col_1: J9
+  i/o: CMOS Output
+  description: Interrupt signal
+- pin: NC
+  col_1: B3, A3, B4, A4, B5, A5, B6, A6, B7, A7, C2, C1, D2, D1, F2, F1, G2, G1, E2,
+    E1
+  i/o: No connects
+  description: These pins must not be connected to any signal, power or ground.
+- pin: REFCLK
+  col_1: H2
+  i/o: CMOS Input (Failsafe)
+  description: Optional external reference clock for LVDS pixel clock. If an external
+    reference clock is notused, this pin must be pulled to GND with an external resistor.
+    The source of the referenceclock must be placed as close as possible with a series
+    resistor near the source to reduceEMI.
+- pin: RSVD1
+  col_1: H8
+  i/o: CMOS Input/Outputwith pulldown
+  description: Reserved. This pin must be left unconnected for normal operation.
+- pin: RSVD2
+  col_1: B2
+  i/o: CMOS Input withpulldown
+  description: Reserved. This pin must be left unconnected for normal operation.
+- pin: SCL
+  col_1: H1
+  i/o: CMOS Input (Failsafe)
+  description: Local I2C interface clock
+- pin: SDA
+  col_1: J1
+  i/o: Open Drain I/O (failsafe)
+  description: Local I2C interface bidirectional data signal
+- pin: VCC
+  col_1: A9, B8, D6, E5, E6, F6, J2
+  i/o: Power Supply
+  description: 1.8-V power supply
+- pin: VCORE
+  col_1: J8
+  description: 1.1-V output from voltage regulator. This pin must have a 1-µF external
+    capacitor to GND.

@@ -1,0 +1,42 @@
+source: MFRC522_NXP.pdf
+page: 65
+title: Table 124. TestPinEnReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - RS232LineEn
+  - '0'
+  - serial UART lines MX and DTRQ are disabled
+- - 6 to 1
+  - TestPinEn [5:0]
+  - '-'
+  - 'enables the output driver on one of the data pins D1 to D7 which outputs a test
+    signalExample: setting bit 1 to logic 1 enables pin D1 outputsetting bit 5 to
+    logic 1 enables pin D5 outputRemark: If the SPI is used, only pins D1 to D4 can
+    be used. If the serial UART interface is used and the RS232LineEn bit is set to
+    logic 1 only pins D1 to D4 can be used.'
+- - '0'
+  - reserved
+  - '-'
+  - reserved for future use
+records:
+- bit: '7'
+  symbol: RS232LineEn
+  value: '0'
+  description: serial UART lines MX and DTRQ are disabled
+- bit: 6 to 1
+  symbol: TestPinEn [5:0]
+  value: '-'
+  description: 'enables the output driver on one of the data pins D1 to D7 which outputs
+    a test signalExample: setting bit 1 to logic 1 enables pin D1 outputsetting bit
+    5 to logic 1 enables pin D5 outputRemark: If the SPI is used, only pins D1 to
+    D4 can be used. If the serial UART interface is used and the RS232LineEn bit is
+    set to logic 1 only pins D1 to D4 can be used.'
+- bit: '0'
+  symbol: reserved
+  value: '-'
+  description: reserved for future use

@@ -1,0 +1,27 @@
+source: MFRC522_NXP.pdf
+page: 60
+title: Table 102. CWGsPReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 6
+  - reserved
+  - reserved for future use
+- - 5 to 0
+  - CWGsP[5:0]
+  - 'defines the conductance of the p-driver output which can be used to regulate
+    the output power and subsequently current consumption and operating distanceRemark:
+    the conductance value is binary weightedduring soft Power-down mode the highest
+    bit is forced to logic 1'
+records:
+- bit: 7 to 6
+  symbol: reserved
+  description: reserved for future use
+- bit: 5 to 0
+  symbol: CWGsP[5:0]
+  description: 'defines the conductance of the p-driver output which can be used to
+    regulate the output power and subsequently current consumption and operating distanceRemark:
+    the conductance value is binary weightedduring soft Power-down mode the highest
+    bit is forced to logic 1'

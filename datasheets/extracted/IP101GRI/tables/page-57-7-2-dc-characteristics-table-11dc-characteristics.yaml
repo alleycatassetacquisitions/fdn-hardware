@@ -1,0 +1,66 @@
+source: IP101GRI.pdf
+page: 57
+title: 7.2 DC Characteristics Table 11DC Characteristics
+header:
+- Symbol
+- Specific Name
+- Minimum
+- Typical
+- Maximum Condition
+- Maximum Condition
+rows:
+- - REGOUT
+  - Linear regulator outputvoltage
+  - 1.07V
+  - 1.10V
+  - 1.18V
+  - ''
+- - DVDD_REGIN
+  - Digital core supply voltage
+  - 1.07V
+  - 1.10V
+  - 1.18V
+  - ''
+- - VDDIO
+  - I/O pad supply voltage forLED, RESETB and MII/RMII
+  - 3.135V
+  - 3.30V
+  - 3.465V
+  - MAC uses 3.3V I/O supplyvoltage.
+- - ''
+  - ''
+  - 2.375V
+  - 2.50V
+  - 2.625V
+  - MAC uses 2.5V I/O supplyvoltage. Both MAC andIP101G sides use the sameI/O supply
+    voltage forMII/RMII.
+- - AVDD33
+  - Analog core supply voltage
+  - 3.135V
+  - 3.30V
+  - 3.465V
+  - ''
+records:
+- symbol: REGOUT
+  specific_name: Linear regulator outputvoltage
+  minimum: 1.07V
+  typical: 1.10V
+  maximum_condition: 1.18V
+- symbol: DVDD_REGIN
+  specific_name: Digital core supply voltage
+  minimum: 1.07V
+  typical: 1.10V
+  maximum_condition: 1.18V
+- symbol: VDDIO
+  specific_name: I/O pad supply voltage forLED, RESETB and MII/RMII
+  minimum: 3.135V
+  typical: 3.30V
+  maximum_condition: MAC uses 3.3V I/O supplyvoltage.; MAC uses 2.5V I/O supplyvoltage.
+    Both MAC andIP101G sides use the sameI/O supply voltage forMII/RMII.
+  minimum_2: 2.375V
+  typical_2: 2.50V
+- symbol: AVDD33
+  specific_name: Analog core supply voltage
+  minimum: 3.135V
+  typical: 3.30V
+  maximum_condition: 3.465V

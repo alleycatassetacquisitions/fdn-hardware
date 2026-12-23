@@ -1,0 +1,62 @@
+source: IP101GRI.pdf
+page: 34
+title: MII page8 register17
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - RX Counter Control Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '8'
+  - 17[15]
+  - ''
+  - R/W
+  - RXERR_CNT_RDCLR_ENSet 1 to clear RX error counter after reading
+  - '0'
+- - ''
+  - 17[14]
+  - ''
+  - R/W
+  - RXERR_CNT_REPEATThis bit is set to 0 when RXERR_INTR_EN = 1
+  - '1'
+- - ''
+  - 17[13:12]
+  - ''
+  - R/W
+  - 'RXERR_CNTDOWN_SELSelect the RX error countdown value2’b00: 1 2’b01: 255 2’b10:
+    1023 2’b11: 65535'
+  - 2’b11
+- - ''
+  - 17[11:0]
+  - ''
+  - RO
+  - Reserved
+  - '0x000'
+records:
+- page: RX Counter Control Register
+- page: '8'
+  mii: 17[15]
+  rom_r/w: R/W
+  description: RXERR_CNT_RDCLR_ENSet 1 to clear RX error counter after reading
+  default: '0'
+- mii: 17[14]
+  rom_r/w: R/W
+  description: RXERR_CNT_REPEATThis bit is set to 0 when RXERR_INTR_EN = 1
+  default: '1'
+- mii: 17[13:12]
+  rom_r/w: R/W
+  description: 'RXERR_CNTDOWN_SELSelect the RX error countdown value2’b00: 1 2’b01:
+    255 2’b10: 1023 2’b11: 65535'
+  default: 2’b11
+- mii: 17[11:0]
+  rom_r/w: RO
+  description: Reserved
+  default: '0x000'

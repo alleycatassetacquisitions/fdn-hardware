@@ -1,0 +1,32 @@
+source: TMP102AIDRLR.pdf
+page: 3
+title: (2)Input voltage rating applies to all TMP102 input voltages. 6.2Handling Ratings
+header:
+- ''
+- ''
+- ''
+- VALUE
+- UNIT
+rows:
+- - VElectrostatic discharge (ESD)
+  - ''
+  - Human-body model (HBM), per ANSI/ESDA/JEDEC JS-001(1)
+  - ±2000
+  - V
+- - ''
+  - ''
+  - Charged-device model (CDM), per JEDEC specification JESD22-C101(2)
+  - ±1000
+  - ''
+- - ''
+  - ''
+  - Machine model (MM)
+  - ±200
+  - ''
+records:
+- col_0: VElectrostatic discharge (ESD)
+  col_2: Human-body model (HBM), per ANSI/ESDA/JEDEC JS-001(1); Charged-device model
+    (CDM), per JEDEC specification JESD22-C101(2); Machine model (MM)
+  value: ±2000
+  unit: V
+  value_2: ±200

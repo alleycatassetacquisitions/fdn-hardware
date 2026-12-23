@@ -1,0 +1,301 @@
+source: LTR-390UV-01.pdf
+page: 14
+title: Table 1
+header:
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - Field
+  - ''
+  - ''
+  - Bits
+  - ''
+  - ''
+  - Default
+  - ''
+  - ''
+  - Description
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Reserved
+  - ''
+  - ''
+  - '7'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - ''
+  - --
+  - ''
+  - --
+  - ''
+- - ALS/UVS Resolution
+  - ''
+  - ''
+  - '6:4'
+  - ''
+  - ''
+  - '010'
+  - ''
+  - ''
+  - '000'
+  - ''
+  - 20 Bit, Conversion time = 400ms
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '001'
+  - ''
+  - 19 Bit, Conversion time = 200ms
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '010'
+  - ''
+  - 18 Bit, Conversion time = 100ms(default)
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '011'
+  - ''
+  - 17 Bit, Conversion time = 50ms
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '100'
+  - ''
+  - 16 Bit, Conversion time = 25ms
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '101'
+  - ''
+  - 13 Bit, Conversion time = 12.5ms
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 110/111
+  - ''
+  - Reserved
+  - ''
+- - Reserved
+  - ''
+  - ''
+  - '3'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - ''
+  - --
+  - ''
+  - Reserved
+  - ''
+- - ALS/UVS Measurement Rate
+  - ''
+  - ''
+  - '2:0'
+  - ''
+  - ''
+  - '010'
+  - ''
+  - ''
+  - '000'
+  - ''
+  - 25ms
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '001'
+  - ''
+  - 50ms
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '010'
+  - ''
+  - 100ms (default)
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '011'
+  - ''
+  - 200ms
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '100'
+  - ''
+  - 500ms
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '101'
+  - ''
+  - 1000ms
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 110/111
+  - ''
+  - 2000ms
+  - ''
+records:
+- col_1: Field
+  col_4: Bits
+  col_7: Default
+  col_10: Description
+- col_0: Reserved
+  col_3: '7'
+  col_6: '0'
+  col_9: --
+  col_11: --
+- col_0: ALS/UVS Resolution
+  col_3: '6:4'
+  col_6: '010'
+  col_9: '000'
+  col_11: 20 Bit, Conversion time = 400ms
+- col_9: '001'
+  col_11: 19 Bit, Conversion time = 200ms
+- col_9: '010'
+  col_11: 18 Bit, Conversion time = 100ms(default)
+- col_9: '011'
+  col_11: 17 Bit, Conversion time = 50ms
+- col_9: '100'
+  col_11: 16 Bit, Conversion time = 25ms
+- col_9: '101'
+  col_11: 13 Bit, Conversion time = 12.5ms
+- col_9: 110/111
+  col_11: Reserved
+- col_0: Reserved
+  col_3: '3'
+  col_6: '0'
+  col_9: --
+  col_11: Reserved
+- col_0: ALS/UVS Measurement Rate
+  col_3: '2:0'
+  col_6: '010'
+  col_9: '000'
+  col_11: 25ms
+- col_9: '001'
+  col_11: 50ms
+- col_9: '010'
+  col_11: 100ms (default)
+- col_9: '011'
+  col_11: 200ms
+- col_9: '100'
+  col_11: 500ms
+- col_9: '101'
+  col_11: 1000ms
+- col_9: 110/111
+  col_11: 2000ms

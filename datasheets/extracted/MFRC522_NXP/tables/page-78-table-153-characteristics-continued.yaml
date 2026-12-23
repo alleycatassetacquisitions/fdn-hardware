@@ -1,0 +1,136 @@
+source: MFRC522_NXP.pdf
+page: 78
+title: Table 153. Characteristics …continued
+header:
+- Symbol
+- Parameter
+- Conditions
+- ''
+- Min
+- Typ
+- Max
+- Unit
+rows:
+- - VOH
+  - HIGH-level output voltage
+  - pin OSCOUT
+  - ''
+  - '-'
+  - '1.1'
+  - '-'
+  - V
+- - VOL
+  - LOW-level output voltage
+  - pin OSCOUT
+  - ''
+  - '-'
+  - '0.2'
+  - '-'
+  - V
+- - Ci
+  - input capacitance
+  - pin OSCOUT
+  - ''
+  - '-'
+  - '2'
+  - '-'
+  - pF
+- - ''
+  - ''
+  - pin OSCIN
+  - ''
+  - '-'
+  - '2'
+  - '-'
+  - pF
+- - Typical input requirements
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - fxtal
+  - crystal frequency
+  - ''
+  - ''
+  - '-'
+  - '27.12'
+  - '-'
+  - MHz
+- - ESR
+  - equivalent series resistance
+  - ''
+  - ''
+  - '-'
+  - '-'
+  - '100'
+  - Ω
+- - CL
+  - load capacitance
+  - ''
+  - ''
+  - '-'
+  - '10'
+  - '-'
+  - pF
+- - Pxtal
+  - crystal power dissipation
+  - ''
+  - ''
+  - '-'
+  - '50'
+  - '100'
+  - mW
+records:
+- symbol: VOH
+  parameter: HIGH-level output voltage
+  conditions: pin OSCOUT
+  min: '-'
+  typ: '1.1'
+  max: '-'
+  unit: V
+- symbol: VOL
+  parameter: LOW-level output voltage
+  conditions: pin OSCOUT
+  min: '-'
+  typ: '0.2'
+  max: '-'
+  unit: V
+- symbol: Ci
+  parameter: input capacitance
+  conditions: pin OSCOUT; pin OSCIN
+  min: '-'
+  typ: '2'
+  max: '-'
+  unit: pF
+  min_2: '-'
+  typ_2: '2'
+  max_2: '-'
+  unit_2: pF
+- symbol: Typical input requirements
+- symbol: fxtal
+  parameter: crystal frequency
+  min: '-'
+  typ: '27.12'
+  max: '-'
+  unit: MHz
+- symbol: ESR
+  parameter: equivalent series resistance
+  min: '-'
+  typ: '-'
+  max: '100'
+  unit: Ω
+- symbol: CL
+  parameter: load capacitance
+  min: '-'
+  typ: '10'
+  max: '-'
+  unit: pF
+- symbol: Pxtal
+  parameter: crystal power dissipation
+  min: '-'
+  typ: '50'
+  max: '100'
+  unit: mW

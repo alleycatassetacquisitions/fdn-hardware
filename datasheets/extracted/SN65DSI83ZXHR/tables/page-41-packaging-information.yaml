@@ -1,0 +1,56 @@
+source: SN65DSI83ZXHR.pdf
+page: 41
+title: PACKAGING INFORMATION
+header:
+- Orderable part number
+- Status (1)
+- Material type (2)
+- Package | Pins
+- Package qty | Carrier
+- RoHS (3)
+- Lead finish/ Ball material (4)
+- MSL rating/ Peak reflow (5)
+- Op temp (°C)
+- Part marking (6)
+rows:
+- - SN65DSI83ZXHR
+  - Active
+  - Production
+  - NFBGA (ZXH) | 64
+  - 2500 | LARGE T&R
+  - 'Yes'
+  - SNAGCU
+  - Level-3-260C-168 HR
+  - -40 to 85
+  - DSI83
+- - SN65DSI83ZXHR.A
+  - Active
+  - Production
+  - NFBGA (ZXH) | 64
+  - 2500 | LARGE T&R
+  - 'Yes'
+  - SNAGCU
+  - Level-3-260C-168 HR
+  - -40 to 85
+  - DSI83
+records:
+- orderable_part_number: SN65DSI83ZXHR
+  status_(1): Active
+  material_type_(2): Production
+  package_|_pins: NFBGA (ZXH) | 64
+  package_qty_|_carrier: 2500 | LARGE T&R
+  rohs_(3): 'Yes'
+  lead_finish/_ball_material_(4): SNAGCU
+  msl_rating/_peak_reflow_(5): Level-3-260C-168 HR
+  op_temp_(°c): -40 to 85
+  part_marking_(6): DSI83
+- orderable_part_number: SN65DSI83ZXHR.A
+  status_(1): Active
+  material_type_(2): Production
+  package_|_pins: NFBGA (ZXH) | 64
+  package_qty_|_carrier: 2500 | LARGE T&R
+  rohs_(3): 'Yes'
+  lead_finish/_ball_material_(4): SNAGCU
+  msl_rating/_peak_reflow_(5): Level-3-260C-168 HR
+  op_temp_(°c): -40 to 85
+  part_marking_(6): DSI83

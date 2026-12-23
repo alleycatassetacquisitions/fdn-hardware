@@ -1,0 +1,20 @@
+source: IP101GRI.pdf
+page: 58
+title: IP101GData Sheet
+header:
+- Symbol Specific Name
+- Symbol Specific Name
+- Minimum
+- Typical
+- Maximum
+- Condition
+rows:
+- - t / trf
+  - Fiber Rise time & Fall time onTXOP, TXOM
+  - ''
+  - ''
+  - 6ns
+  - ''
+records:
+- symbol_specific_name: Fiber Rise time & Fall time onTXOP, TXOM
+  maximum: 6ns

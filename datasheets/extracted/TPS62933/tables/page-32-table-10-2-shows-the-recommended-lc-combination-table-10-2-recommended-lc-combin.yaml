@@ -1,0 +1,78 @@
+source: TPS62933.pdf
+page: 32
+title: Table 10-2 shows the recommended LC combination. Table 10-2. Recommended LC
+  Combination for TPS62933
+header:
+- V(V) OUT
+- f (kHz) SW
+- R(kΩ) TOP
+- R(kΩ) DOWN
+- Typical Inductor L (μH)
+- Typical Effective C (μF) OUT
+- Minimum Effective COUT (μF)
+rows:
+- - '3.3'
+  - '500'
+  - '31.3'
+  - '10.0'
+  - '4.7'
+  - '40'
+  - '15'
+- - ''
+  - '1200'
+  - ''
+  - ''
+  - '2.2'
+  - '30'
+  - '10'
+- - '5'
+  - '500'
+  - '52.5'
+  - '10.0'
+  - '6.8'
+  - '20'
+  - '10'
+- - ''
+  - '1200'
+  - ''
+  - ''
+  - '3.3'
+  - '20'
+  - '10'
+- - '12'
+  - '500'
+  - '140.0'
+  - '10.0'
+  - '12'
+  - '15'
+  - '10'
+records:
+- v(v)_out: '3.3'
+  f_(khz)_sw: '500'
+  r(kω)_top: '31.3'
+  r(kω)_down: '10.0'
+  typical_inductor_l_(μh): '4.7'
+  typical_effective_c_(μf)_out: '40'
+  minimum_effective_cout_(μf): '15'
+- f_(khz)_sw: '1200'
+  typical_inductor_l_(μh): '2.2'
+  typical_effective_c_(μf)_out: '30'
+  minimum_effective_cout_(μf): '10'
+- v(v)_out: '5'
+  f_(khz)_sw: '500'
+  r(kω)_top: '52.5'
+  r(kω)_down: '10.0'
+  typical_inductor_l_(μh): '6.8'
+  typical_effective_c_(μf)_out: '20'
+  minimum_effective_cout_(μf): '10'
+- f_(khz)_sw: '1200'
+  typical_inductor_l_(μh): '3.3'
+  typical_effective_c_(μf)_out: '20'
+  minimum_effective_cout_(μf): '10'
+- v(v)_out: '12'
+  f_(khz)_sw: '500'
+  r(kω)_top: '140.0'
+  r(kω)_down: '10.0'
+  typical_inductor_l_(μh): '12'
+  typical_effective_c_(μf)_out: '15'
+  minimum_effective_cout_(μf): '10'

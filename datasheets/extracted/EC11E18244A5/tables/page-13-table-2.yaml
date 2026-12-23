@@ -1,0 +1,96 @@
+source: EC11E18244A5.pdf
+page: 13
+title: Table 2
+header:
+- Series
+- A
+- B
+- C
+- D
+- E
+- F
+- G
+- H
+- No. of reflows
+rows:
+- - EC11J
+  - 260℃
+  - 230℃
+  - 180℃
+  - 150℃
+  - 2 min. max.
+  - 3s
+  - 40s
+  - 4 min. max.
+  - 2 times max.
+- - EC05E
+  - 250℃ min.
+  - 230℃ min.
+  - 180℃
+  - 150℃
+  - 60s to 120s
+  - ー
+  - 30s to 40s
+  - ー
+  - 2 times max.
+- - EC21C
+  - 230℃ to 245℃
+  - 220℃
+  - 200℃
+  - 150℃
+  - 60s to 120s
+  - ー
+  - 25s to 60s
+  - 300s max.
+  - 1 time max.
+- - EC28C, EC35CH
+  - 260℃
+  - 230℃
+  - 180℃
+  - 150℃
+  - 2 min. min.
+  - 3s
+  - 40s
+  - 230s max.
+  - 1 time max.
+records:
+- series: EC11J
+  a: 260℃
+  b: 230℃
+  c: 180℃
+  d: 150℃
+  e: 2 min. max.
+  f: 3s
+  g: 40s
+  h: 4 min. max.
+  no_of_reflows: 2 times max.
+- series: EC05E
+  a: 250℃ min.
+  b: 230℃ min.
+  c: 180℃
+  d: 150℃
+  e: 60s to 120s
+  f: ー
+  g: 30s to 40s
+  h: ー
+  no_of_reflows: 2 times max.
+- series: EC21C
+  a: 230℃ to 245℃
+  b: 220℃
+  c: 200℃
+  d: 150℃
+  e: 60s to 120s
+  f: ー
+  g: 25s to 60s
+  h: 300s max.
+  no_of_reflows: 1 time max.
+- series: EC28C, EC35CH
+  a: 260℃
+  b: 230℃
+  c: 180℃
+  d: 150℃
+  e: 2 min. min.
+  f: 3s
+  g: 40s
+  h: 230s max.
+  no_of_reflows: 1 time max.

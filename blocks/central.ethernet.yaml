@@ -1,0 +1,44 @@
+id: central.ethernet
+board: central
+description: >
+  100 Mbit Ethernet on the module's RMII pins, copied from page 1 of the dev kit schematic
+  (datasheets/ESP32-P4-Module-DEV-KIT-Schematic.pdf, Ethernet block): IP101GRI PHY, 25 MHz crystal, magnetics RJ45, no PoE.
+status: consultation-complete   # parts at /component-select
+
+rails: [V3V3, GND]
+
+ics:
+  - refIntent: U_PHY
+    mpn: IP101GRI
+    role: 10/100 PHY, RMII
+    notes: 25 MHz crystal on X1/X2; PHY 3.3 V filtered from V3V3; strap resistors as the dev kit (PHY_AD0/AD3 5.1 kΩ, ISET 6.2 kΩ 1 %).
+
+electromechanical:
+  - refIntent: J_ETH
+    role: RJ45 with integrated 100M magnetics, no PoE, at the enclosure edge (q-rj45-part)
+
+rmii:   # module GPIO numbers, from the dev kit schematic
+  CRS_DV: 28
+  RXD0: 29
+  RXD1: 30
+  MDC: 31
+  TXD0: 34
+  TXD1: 35   # shared with the BOOT strap and button, as on the dev kit
+  TX_EN: 49
+  REF_CLK: 50   # PHY 50 MHz output into the P4
+  PHY_RESET: 51
+  MDIO: 52
+
+passives:
+  - refIntent: C_XTAL
+    value: 20pF
+    role: 25 MHz crystal load caps (dev kit 20 pF)
+    critical: true
+
+notes:
+  - Keep the RMII traces short and matched; 50 MHz REF_CLK is the sensitive net.
+  - Use a magjack without PoE; the dev kit's PoE variant is not needed.
+
+consultationComplete: 2026-12-20
+drawnAt: null
+reviewedAt: null

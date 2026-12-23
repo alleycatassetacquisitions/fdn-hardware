@@ -1,0 +1,57 @@
+source: TMP102AIDRLR.pdf
+page: 3
+title: Pin Functions
+header:
+- PIN
+- PIN
+- I/O
+- DESCRIPTION
+rows:
+- - NO.
+  - NAME
+  - ''
+  - ''
+- - '1'
+  - SCL
+  - I
+  - Serial clock. Open-drain output; requires a pullup resistor.
+- - '2'
+  - GND
+  - —
+  - Ground
+- - '3'
+  - ALERT
+  - O
+  - Overtemperature alert. Open-drain output; requires a pullup resistor.
+- - '4'
+  - ADD0
+  - I
+  - Address select. Connect to GND or V+
+- - '5'
+  - V+
+  - I
+  - Supply voltage, 1.4 V to 3.6 V
+- - '6'
+  - SDA
+  - I/O
+  - Serial data. Open-drain output; requires a pullup resistor.
+records:
+- pin: NAME
+- pin: SCL
+  i/o: I
+  description: Serial clock. Open-drain output; requires a pullup resistor.
+- pin: GND
+  i/o: —
+  description: Ground
+- pin: ALERT
+  i/o: O
+  description: Overtemperature alert. Open-drain output; requires a pullup resistor.
+- pin: ADD0
+  i/o: I
+  description: Address select. Connect to GND or V+
+- pin: V+
+  i/o: I
+  description: Supply voltage, 1.4 V to 3.6 V
+- pin: SDA
+  i/o: I/O
+  description: Serial data. Open-drain output; requires a pullup resistor.

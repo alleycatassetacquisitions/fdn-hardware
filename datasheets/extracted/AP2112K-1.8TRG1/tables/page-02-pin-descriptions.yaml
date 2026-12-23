@@ -1,0 +1,81 @@
+source: AP2112K-1.8TRG1.pdf
+page: 2
+title: Pin Descriptions
+header:
+- Pin Number
+- ''
+- ''
+- Pin Name
+- Function
+rows:
+- - SOT25
+  - SOT89-5
+  - SO-8
+  - ''
+  - ''
+- - '1'
+  - '4'
+  - '8'
+  - VIN
+  - Input Voltage
+- - '2'
+  - '2'
+  - 6, 7
+  - GND
+  - GND
+- - '3'
+  - 3 (R5)
+  - '5'
+  - EN
+  - Chip Enable, H – normal work, L – shutdown output
+- - ''
+  - 1 (R5A)
+  - ''
+  - ''
+  - ''
+- - —
+  - 1 (R5)
+  - 2, 3, 4
+  - NC
+  - No Connection
+- - ''
+  - 3 (R5A)
+  - ''
+  - ''
+  - ''
+- - '5'
+  - '5'
+  - '1'
+  - VOUT
+  - Output Voltage
+records:
+- pin_number: SOT25
+  col_1: SOT89-5
+  col_2: SO-8
+- pin_number: '1'
+  col_1: '4'
+  col_2: '8'
+  pin_name: VIN
+  function: Input Voltage
+- pin_number: '2'
+  col_1: '2'
+  col_2: 6, 7
+  pin_name: GND
+  function: GND
+- pin_number: '3'
+  col_1: 3 (R5)
+  col_2: '5'
+  pin_name: EN
+  function: Chip Enable, H – normal work, L – shutdown output
+- col_1: 1 (R5A)
+- pin_number: —
+  col_1: 1 (R5)
+  col_2: 2, 3, 4
+  pin_name: NC
+  function: No Connection
+- col_1: 3 (R5A)
+- pin_number: '5'
+  col_1: '5'
+  col_2: '1'
+  pin_name: VOUT
+  function: Output Voltage

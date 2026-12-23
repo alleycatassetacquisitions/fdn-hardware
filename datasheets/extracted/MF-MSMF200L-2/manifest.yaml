@@ -1,0 +1,37 @@
+source: MF-MSMF200L-2.pdf
+sourcePath: /Users/carbs/Development/alleycat/fdn-v2-hardware/datasheets/MF-MSMF200L-2.pdf
+sha256: abe261f9c2760c2c6fc27e33717dd32697549c639bd98a2507edeceb29d48359
+extractedAt: '2026-12-14T08:44:32.654343+00:00'
+pageCount: 4
+imageCount: 4
+tableCount: 3
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 2129
+- page: 2
+  file: pages/page-02.md
+  chars: 1472
+- page: 3
+  file: pages/page-03.md
+  chars: 1543
+- page: 4
+  file: pages/page-04.md
+  chars: 1077
+tables:
+- page: 1
+  title: Electrical Characteristics
+  file: tables/page-01-electrical-characteristics.yaml
+  rowCount: 7
+- page: 2
+  title: Product Dimensions
+  file: tables/page-02-product-dimensions.yaml
+  rowCount: 6
+- page: 3
+  title: Thermal Derating Chart - Ihold (Amps)
+  file: tables/page-03-thermal-derating-chart-ihold-amps.yaml
+  rowCount: 6
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

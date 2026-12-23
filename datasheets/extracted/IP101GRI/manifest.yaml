@@ -1,0 +1,509 @@
+source: IP101GRI.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/IP101GRI.pdf
+sha256: dfce430b651fa3a6c0b904d209a371a6a9dfdce73ef455878b1a58cbab9a4f88
+extractedAt: '2026-12-21T03:23:35.342189+00:00'
+pageCount: 66
+imageCount: 412
+tableCount: 73
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 3340
+- page: 2
+  file: pages/page-02.md
+  chars: 7065
+- page: 3
+  file: pages/page-03.md
+  chars: 2008
+- page: 4
+  file: pages/page-04.md
+  chars: 3722
+- page: 5
+  file: pages/page-05.md
+  chars: 3645
+- page: 6
+  file: pages/page-06.md
+  chars: 3298
+- page: 7
+  file: pages/page-07.md
+  chars: 888
+- page: 8
+  file: pages/page-08.md
+  chars: 2141
+- page: 9
+  file: pages/page-09.md
+  chars: 1124
+- page: 10
+  file: pages/page-10.md
+  chars: 1668
+- page: 11
+  file: pages/page-11.md
+  chars: 1100
+- page: 12
+  file: pages/page-12.md
+  chars: 1949
+- page: 13
+  file: pages/page-13.md
+  chars: 126
+- page: 14
+  file: pages/page-14.md
+  chars: 126
+- page: 15
+  file: pages/page-15.md
+  chars: 414
+- page: 16
+  file: pages/page-16.md
+  chars: 156
+- page: 17
+  file: pages/page-17.md
+  chars: 126
+- page: 18
+  file: pages/page-18.md
+  chars: 126
+- page: 19
+  file: pages/page-19.md
+  chars: 273
+- page: 20
+  file: pages/page-20.md
+  chars: 902
+- page: 21
+  file: pages/page-21.md
+  chars: 272
+- page: 22
+  file: pages/page-22.md
+  chars: 920
+- page: 23
+  file: pages/page-23.md
+  chars: 725
+- page: 24
+  file: pages/page-24.md
+  chars: 1707
+- page: 25
+  file: pages/page-25.md
+  chars: 667
+- page: 26
+  file: pages/page-26.md
+  chars: 1979
+- page: 27
+  file: pages/page-27.md
+  chars: 557
+- page: 28
+  file: pages/page-28.md
+  chars: 778
+- page: 29
+  file: pages/page-29.md
+  chars: 711
+- page: 30
+  file: pages/page-30.md
+  chars: 1017
+- page: 31
+  file: pages/page-31.md
+  chars: 453
+- page: 32
+  file: pages/page-32.md
+  chars: 473
+- page: 33
+  file: pages/page-33.md
+  chars: 493
+- page: 34
+  file: pages/page-34.md
+  chars: 651
+- page: 35
+  file: pages/page-35.md
+  chars: 895
+- page: 36
+  file: pages/page-36.md
+  chars: 251
+- page: 37
+  file: pages/page-37.md
+  chars: 428
+- page: 38
+  file: pages/page-38.md
+  chars: 1092
+- page: 39
+  file: pages/page-39.md
+  chars: 869
+- page: 40
+  file: pages/page-40.md
+  chars: 584
+- page: 41
+  file: pages/page-41.md
+  chars: 3599
+- page: 42
+  file: pages/page-42.md
+  chars: 3781
+- page: 43
+  file: pages/page-43.md
+  chars: 1169
+- page: 44
+  file: pages/page-44.md
+  chars: 2649
+- page: 45
+  file: pages/page-45.md
+  chars: 2353
+- page: 46
+  file: pages/page-46.md
+  chars: 2539
+- page: 47
+  file: pages/page-47.md
+  chars: 1500
+- page: 48
+  file: pages/page-48.md
+  chars: 1147
+- page: 49
+  file: pages/page-49.md
+  chars: 3595
+- page: 50
+  file: pages/page-50.md
+  chars: 1430
+- page: 51
+  file: pages/page-51.md
+  chars: 1433
+- page: 52
+  file: pages/page-52.md
+  chars: 1411
+- page: 53
+  file: pages/page-53.md
+  chars: 1735
+- page: 54
+  file: pages/page-54.md
+  chars: 854
+- page: 55
+  file: pages/page-55.md
+  chars: 1158
+- page: 56
+  file: pages/page-56.md
+  chars: 2472
+- page: 57
+  file: pages/page-57.md
+  chars: 1512
+- page: 58
+  file: pages/page-58.md
+  chars: 845
+- page: 59
+  file: pages/page-59.md
+  chars: 785
+- page: 60
+  file: pages/page-60.md
+  chars: 1640
+- page: 61
+  file: pages/page-61.md
+  chars: 1061
+- page: 62
+  file: pages/page-62.md
+  chars: 509
+- page: 63
+  file: pages/page-63.md
+  chars: 767
+- page: 64
+  file: pages/page-64.md
+  chars: 1769
+- page: 65
+  file: pages/page-65.md
+  chars: 1191
+- page: 66
+  file: pages/page-66.md
+  chars: 912
+tables:
+- page: 7
+  title: Features comparison between IP101G and IP101A/IP101AH Table 1Features comparison
+    between IP101G and IP101A/IP101AH
+  file: tables/page-07-features-comparison-between-ip101g-and-ip101a-ip101ah-table-1features-comparison.yaml
+  rowCount: 22
+- page: 12
+  title: 3 Pin description
+  file: tables/page-12-3-pin-description.yaml
+  rowCount: 5
+- page: 13
+  title: IP101GData Sheet
+  file: tables/page-13-ip101gdata-sheet.yaml
+  rowCount: 11
+- page: 14
+  title: IP101GData Sheet
+  file: tables/page-14-ip101gdata-sheet.yaml
+  rowCount: 15
+- page: 15
+  title: IP101GData Sheet
+  file: tables/page-15-ip101gdata-sheet.yaml
+  rowCount: 11
+- page: 16
+  title: 3.2 IP101GR/GRI pin description
+  file: tables/page-16-3-2-ip101gr-gri-pin-description.yaml
+  rowCount: 11
+- page: 17
+  title: IP101GData Sheet
+  file: tables/page-17-ip101gdata-sheet.yaml
+  rowCount: 12
+- page: 18
+  title: IP101GData Sheet
+  file: tables/page-18-ip101gdata-sheet.yaml
+  rowCount: 14
+- page: 19
+  title: Table 2Register Map
+  file: tables/page-19-table-2register-map.yaml
+  rowCount: 36
+- page: 20
+  title: IP101GData Sheet
+  file: tables/page-20-ip101gdata-sheet.yaml
+  rowCount: 2
+- page: 20
+  title: MII register 20
+  file: tables/page-20-mii-register-20.yaml
+  rowCount: 2
+- page: 20
+  title: 4.2 MII Registers
+  file: tables/page-20-4-2-mii-registers.yaml
+  rowCount: 9
+- page: 21
+  title: IP101GData Sheet
+  file: tables/page-21-ip101gdata-sheet.yaml
+  rowCount: 9
+- page: 21
+  title: 6:0Reserved0, RO
+  file: tables/page-21-6-0reserved0-ro.yaml
+  rowCount: 17
+- page: 22
+  title: Register 4 lists the advertised abilities during auto-negotiation for what
+    will be transmitted to IP101G’sLink Partner.
+  file: tables/page-22-register-4-lists-the-advertised-abilities-during-auto-negotiation-for-what-will.yaml
+  rowCount: 16
+- page: 23
+  title: This register contains the advertised abilities of the Link Partner as received
+    during Auto-negotiation. Thecontent changes after the successful Auto-negotiation
+    if Next-pages are supported.
+  file: tables/page-23-this-register-contains-the-advertised-abilities-of-the-link-partner-as-received.yaml
+  rowCount: 16
+- page: 25
+  title: Register 8 defines more auto-negotiation registers to meet the requirement.
+  file: tables/page-25-register-8-defines-more-auto-negotiation-registers-to-meet-the-requirement.yaml
+  rowCount: 9
+- page: 25
+  title: MII page16 register16
+  file: tables/page-25-mii-page16-register16.yaml
+  rowCount: 14
+- page: 27
+  title: MII page16 register17
+  file: tables/page-27-mii-page16-register17.yaml
+  rowCount: 2
+- page: 27
+  title: MII page16 register18
+  file: tables/page-27-mii-page16-register18.yaml
+  rowCount: 11
+- page: 28
+  title: MII page16 register18
+  file: tables/page-28-mii-page16-register18.yaml
+  rowCount: 1
+- page: 28
+  title: MII page16 register29
+  file: tables/page-28-mii-page16-register29.yaml
+  rowCount: 7
+- page: 28
+  title: MII page16 register30
+  file: tables/page-28-mii-page16-register30.yaml
+  rowCount: 2
+- page: 29
+  title: MII page16 register30
+  file: tables/page-29-mii-page16-register30.yaml
+  rowCount: 4
+- page: 29
+  title: MII page1 register17
+  file: tables/page-29-mii-page1-register17.yaml
+  rowCount: 5
+- page: 30
+  title: MII register 13
+  file: tables/page-30-mii-register-13.yaml
+  rowCount: 5
+- page: 30
+  title: MII register 14
+  file: tables/page-30-mii-register-14.yaml
+  rowCount: 3
+- page: 31
+  title: MMD register 3.0
+  file: tables/page-31-mmd-register-3-0.yaml
+  rowCount: 4
+- page: 31
+  title: MMD register 3.1
+  file: tables/page-31-mmd-register-3-1.yaml
+  rowCount: 9
+- page: 31
+  title: MMD register 3.20
+  file: tables/page-31-mmd-register-3-20.yaml
+  rowCount: 2
+- page: 32
+  title: MMD register 3.20
+  file: tables/page-32-mmd-register-3-20.yaml
+  rowCount: 7
+- page: 32
+  title: MMD register 3.22
+  file: tables/page-32-mmd-register-3-22.yaml
+  rowCount: 2
+- page: 32
+  title: MMD register 7.60
+  file: tables/page-32-mmd-register-7-60.yaml
+  rowCount: 5
+- page: 33
+  title: MMD register 7.60
+  file: tables/page-33-mmd-register-7-60.yaml
+  rowCount: 4
+- page: 33
+  title: MMD register 7.61
+  file: tables/page-33-mmd-register-7-61.yaml
+  rowCount: 9
+- page: 34
+  title: MII page1 register17
+  file: tables/page-34-mii-page1-register17.yaml
+  rowCount: 2
+- page: 34
+  title: MII page8 register17
+  file: tables/page-34-mii-page8-register17.yaml
+  rowCount: 5
+- page: 34
+  title: MII page11 register18
+  file: tables/page-34-mii-page11-register18.yaml
+  rowCount: 1
+- page: 35
+  title: MII page11 register18
+  file: tables/page-35-mii-page11-register18.yaml
+  rowCount: 1
+- page: 35
+  title: MII page18 register17
+  file: tables/page-35-mii-page18-register17.yaml
+  rowCount: 5
+- page: 35
+  title: MII page16 Register28
+  file: tables/page-35-mii-page16-register28.yaml
+  rowCount: 2
+- page: 36
+  title: MII page4 register16
+  file: tables/page-36-mii-page4-register16.yaml
+  rowCount: 9
+- page: 37
+  title: MII page4 register16
+  file: tables/page-37-mii-page4-register16.yaml
+  rowCount: 2
+- page: 37
+  title: MII page5 register16
+  file: tables/page-37-mii-page5-register16.yaml
+  rowCount: 2
+- page: 37
+  title: MII page17 register17
+  file: tables/page-37-mii-page17-register17.yaml
+  rowCount: 13
+- page: 38
+  title: MII page17 register17
+  file: tables/page-38-mii-page17-register17.yaml
+  rowCount: 2
+- page: 38
+  title: MII page1 register22
+  file: tables/page-38-mii-page1-register22.yaml
+  rowCount: 3
+- page: 38
+  title: MII page1 register23
+  file: tables/page-38-mii-page1-register23.yaml
+  rowCount: 2
+- page: 39
+  title: MII page1 register23
+  file: tables/page-39-mii-page1-register23.yaml
+  rowCount: 6
+- page: 39
+  title: MII page4 Register22
+  file: tables/page-39-mii-page4-register22.yaml
+  rowCount: 4
+- page: 39
+  title: MII page16 Register26~27
+  file: tables/page-39-mii-page16-register26-27.yaml
+  rowCount: 2
+- page: 40
+  title: MII page16 Register26~27
+  file: tables/page-40-mii-page16-register26-27.yaml
+  rowCount: 11
+- page: 45
+  title: Table 3Flexible Clock Source Setting
+  file: tables/page-45-table-3flexible-clock-source-setting.yaml
+  rowCount: 8
+- page: 47
+  title: Data SheetTable 4PHY Address Configuration
+  file: tables/page-47-data-sheettable-4phy-address-configuration.yaml
+  rowCount: 18
+- page: 47
+  title: Table 5PHY Address Configuration by register
+  file: tables/page-47-table-5phy-address-configuration-by-register.yaml
+  rowCount: 11
+- page: 50
+  title: Table 6WOL+ operation mode
+  file: tables/page-50-table-6wol-operation-mode.yaml
+  rowCount: 8
+- page: 53
+  title: 'LED Mode 1 (default): Table 7LED Mode 1 Function'
+  file: tables/page-53-led-mode-1-default-table-7led-mode-1-function.yaml
+  rowCount: 4
+- page: 53
+  title: 'LED Mode 2 (could be set by pulling up pin CRS/LEDMOD with a 4.7K resistor):
+    Table 8LED Mode 2 Function'
+  file: tables/page-53-led-mode-2-could-be-set-by-pulling-up-pin-crs-ledmod-with-a-4-7k-resistor-table.yaml
+  rowCount: 4
+- page: 53
+  title: 5.5 LED Blink Timing Table 9LED Blink Timing
+  file: tables/page-53-5-5-led-blink-timing-table-9led-blink-timing.yaml
+  rowCount: 2
+- page: 54
+  title: Table 10SMI Format
+  file: tables/page-54-table-10smi-format.yaml
+  rowCount: 2
+- page: 57
+  title: 7.2 DC Characteristics Table 11DC Characteristics
+  file: tables/page-57-7-2-dc-characteristics-table-11dc-characteristics.yaml
+  rowCount: 5
+- page: 57
+  title: Table 12I/O Electrical Characteristics
+  file: tables/page-57-table-12i-o-electrical-characteristics.yaml
+  rowCount: 12
+- page: 58
+  title: IP101GData Sheet
+  file: tables/page-58-ip101gdata-sheet.yaml
+  rowCount: 1
+- page: 58
+  title: Table 13Pin Latched-in Configuration Resistor
+  file: tables/page-58-table-13pin-latched-in-configuration-resistor.yaml
+  rowCount: 1
+- page: 58
+  title: 7.3 Crystal Specifications Table 14Crystal Specifications
+  file: tables/page-58-7-3-crystal-specifications-table-14crystal-specifications.yaml
+  rowCount: 11
+- page: 59
+  title: 7.4.1 Reset, Pin Latched-in, Clock and Power Source Table 15Reset, Pin Latched-in,
+    Clock and Power Source Timing Requirements
+  file: tables/page-59-7-4-1-reset-pin-latched-in-clock-and-power-source-table-15reset-pin-latched-in-c.yaml
+  rowCount: 9
+- page: 60
+  title: a.Transmit Timing RequirementsTable 16MII Transmit Timing Requirements
+  file: tables/page-60-a-transmit-timing-requirementstable-16mii-transmit-timing-requirements.yaml
+  rowCount: 6
+- page: 60
+  title: b.Receive TimingTable 17MII Receive Timing Specifications
+  file: tables/page-60-b-receive-timingtable-17mii-receive-timing-specifications.yaml
+  rowCount: 6
+- page: 61
+  title: a.Transmit Timing RequirementsTable 18RMII Transmit Timing Requirements
+  file: tables/page-61-a-transmit-timing-requirementstable-18rmii-transmit-timing-requirements.yaml
+  rowCount: 5
+- page: 62
+  title: 7.4.5 MDI to MII latency delay time Table 21MDI to MII latency delay time
+  file: tables/page-62-7-4-5-mdi-to-mii-latency-delay-time-table-21mdi-to-mii-latency-delay-time.yaml
+  rowCount: 9
+- page: 63
+  title: IP101GData Sheet
+  file: tables/page-63-ip101gdata-sheet.yaml
+  rowCount: 11
+- page: 63
+  title: 7.5 Thermal Data Table 22Thermal Data
+  file: tables/page-63-7-5-thermal-data-table-22thermal-data.yaml
+  rowCount: 4
+- page: 63
+  title: Order Information Table 23Part Number and Package
+  file: tables/page-63-order-information-table-23part-number-and-package.yaml
+  rowCount: 4
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

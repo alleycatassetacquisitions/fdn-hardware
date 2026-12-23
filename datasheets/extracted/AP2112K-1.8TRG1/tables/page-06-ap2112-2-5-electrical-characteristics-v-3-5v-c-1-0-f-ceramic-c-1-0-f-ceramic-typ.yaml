@@ -1,0 +1,349 @@
+source: AP2112K-1.8TRG1.pdf
+page: 6
+title: AP2112-2.5 Electrical Characteristics (@V= 3.5V, C= 1.0µF (Ceramic), C= 1.0µF
+  (Ceramic), Typical T= +25°C, IN IN OUT A unless otherwise specified (Note 6))
+header:
+- Symbol
+- Parameter
+- Conditions
+- ''
+- Min
+- Typ
+- Max
+- Unit
+rows:
+- - V OUT
+  - Output Voltage
+  - V= 3.5V, 1mA ≤ I≤ 30mA IN OUT
+  - ''
+  - VOUT *98.5%
+  - '2.5'
+  - V OUT *101.5%
+  - V
+- - I OUT(MAX)
+  - Maximum Output Current
+  - V= 3.5V, IN V= 2.463V to 2.537V OUT
+  - ''
+  - '600'
+  - —
+  - —
+  - mA
+- - (∆V/V)/∆I OUTOUTOUT
+  - Load Regulation
+  - V= 2.5V, V= V+1V, OUT IN OUT1mA ≤ I≤ 600mA OUT
+  - ''
+  - '-1'
+  - '0.2'
+  - '1'
+  - '%/A'
+- - (∆V/V)/∆V OUTOUTIN
+  - Line Regulation
+  - 3.5V ≤ V≤ 6V, I= 30mA IN OUT
+  - ''
+  - '-0.1'
+  - '0.02'
+  - '0.1'
+  - '%/V'
+- - V DROP
+  - Dropout Voltage
+  - I= 10mA OUT
+  - ''
+  - —
+  - '5'
+  - '8'
+  - mV
+- - ''
+  - ''
+  - I= 300mA OUT
+  - ''
+  - —
+  - '125'
+  - '200'
+  - ''
+- - ''
+  - ''
+  - I= 600mA OUT
+  - ''
+  - —
+  - '250'
+  - '400'
+  - ''
+- - I Q
+  - Quiescent Current
+  - V= 3.5V, I= 0mA IN OUT
+  - ''
+  - —
+  - '55'
+  - '80'
+  - µA
+- - I STD
+  - Standby Current
+  - V= 3.5V, V in OFF mode IN EN
+  - ''
+  - —
+  - '0.01'
+  - '1.0'
+  - µA
+- - PSRR
+  - Power Supply Rejection Ratio
+  - Ripple 0.5Vp-p V= 3.5V, IN I= 100mA OUT
+  - f = 100Hz
+  - —
+  - '65'
+  - —
+  - dB
+- - ''
+  - ''
+  - ''
+  - f = 1KHz
+  - —
+  - '65'
+  - —
+  - ''
+- - (∆V/V)/∆T OUTOUT
+  - Output Voltage Temperature Coefficient
+  - I= 30mA OUT T = -40°C to +85°C A
+  - ''
+  - —
+  - ±100
+  - —
+  - ppm/°C
+- - I SHORT
+  - Short Current Limit
+  - V= 0V OUT
+  - ''
+  - —
+  - '50'
+  - —
+  - mA
+- - V NOISE
+  - RMS Output Noise
+  - No Load, 10Hz ≤ f ≤ 100kHz
+  - ''
+  - —
+  - '50'
+  - —
+  - µV RMS
+- - V IH
+  - V High Voltage EN
+  - Enable logic high, regulator on
+  - ''
+  - '1.5'
+  - —
+  - '6.0'
+  - V
+- - V IL
+  - V Low Voltage EN
+  - Enable logic low, regulator off
+  - ''
+  - '0'
+  - —
+  - '0.4'
+  - ''
+- - t S
+  - Start-up Time
+  - No Load
+  - ''
+  - —
+  - '20'
+  - —
+  - µs
+- - R PD
+  - EN Pull Down Resistor
+  - —
+  - ''
+  - —
+  - '3.0'
+  - —
+  - MΩ
+- - R DCHG
+  - V Discharge Resistor OUT
+  - Set EN pin at Low
+  - ''
+  - —
+  - '60'
+  - —
+  - Ω
+- - T OTSD
+  - Thermal Shutdown Temperature
+  - —
+  - ''
+  - —
+  - '+160'
+  - —
+  - °C
+- - T HYOTSD
+  - Thermal Shutdown Hysteresis
+  - —
+  - ''
+  - —
+  - '+25'
+  - —
+  - ''
+- - θ JC
+  - Thermal Resistance (Junction to Case)
+  - SOT25
+  - ''
+  - —
+  - '96'
+  - —
+  - °C/W
+- - ''
+  - ''
+  - SO-8
+  - ''
+  - —
+  - '75'
+  - —
+  - ''
+- - ''
+  - ''
+  - SOT89-5
+  - ''
+  - —
+  - '47'
+  - —
+  - ''
+records:
+- symbol: V OUT
+  parameter: Output Voltage
+  conditions: V= 3.5V, 1mA ≤ I≤ 30mA IN OUT
+  min: VOUT *98.5%
+  typ: '2.5'
+  max: V OUT *101.5%
+  unit: V
+- symbol: I OUT(MAX)
+  parameter: Maximum Output Current
+  conditions: V= 3.5V, IN V= 2.463V to 2.537V OUT
+  min: '600'
+  typ: —
+  max: —
+  unit: mA
+- symbol: (∆V/V)/∆I OUTOUTOUT
+  parameter: Load Regulation
+  conditions: V= 2.5V, V= V+1V, OUT IN OUT1mA ≤ I≤ 600mA OUT
+  min: '-1'
+  typ: '0.2'
+  max: '1'
+  unit: '%/A'
+- symbol: (∆V/V)/∆V OUTOUTIN
+  parameter: Line Regulation
+  conditions: 3.5V ≤ V≤ 6V, I= 30mA IN OUT
+  min: '-0.1'
+  typ: '0.02'
+  max: '0.1'
+  unit: '%/V'
+- symbol: V DROP
+  parameter: Dropout Voltage
+  conditions: I= 10mA OUT; I= 300mA OUT; I= 600mA OUT
+  min: —
+  typ: '5'
+  max: '8'
+  unit: mV
+  min_2: —
+  typ_2: '250'
+  max_2: '400'
+- symbol: I Q
+  parameter: Quiescent Current
+  conditions: V= 3.5V, I= 0mA IN OUT
+  min: —
+  typ: '55'
+  max: '80'
+  unit: µA
+- symbol: I STD
+  parameter: Standby Current
+  conditions: V= 3.5V, V in OFF mode IN EN
+  min: —
+  typ: '0.01'
+  max: '1.0'
+  unit: µA
+- symbol: PSRR
+  parameter: Power Supply Rejection Ratio
+  conditions: Ripple 0.5Vp-p V= 3.5V, IN I= 100mA OUT
+  col_3: f = 100Hz
+  min: —
+  typ: '65'
+  max: —
+  unit: dB
+- col_3: f = 1KHz
+  min: —
+  typ: '65'
+  max: —
+- symbol: (∆V/V)/∆T OUTOUT
+  parameter: Output Voltage Temperature Coefficient
+  conditions: I= 30mA OUT T = -40°C to +85°C A
+  min: —
+  typ: ±100
+  max: —
+  unit: ppm/°C
+- symbol: I SHORT
+  parameter: Short Current Limit
+  conditions: V= 0V OUT
+  min: —
+  typ: '50'
+  max: —
+  unit: mA
+- symbol: V NOISE
+  parameter: RMS Output Noise
+  conditions: No Load, 10Hz ≤ f ≤ 100kHz
+  min: —
+  typ: '50'
+  max: —
+  unit: µV RMS
+- symbol: V IH
+  parameter: V High Voltage EN
+  conditions: Enable logic high, regulator on
+  min: '1.5'
+  typ: —
+  max: '6.0'
+  unit: V
+- symbol: V IL
+  parameter: V Low Voltage EN
+  conditions: Enable logic low, regulator off
+  min: '0'
+  typ: —
+  max: '0.4'
+- symbol: t S
+  parameter: Start-up Time
+  conditions: No Load
+  min: —
+  typ: '20'
+  max: —
+  unit: µs
+- symbol: R PD
+  parameter: EN Pull Down Resistor
+  conditions: —
+  min: —
+  typ: '3.0'
+  max: —
+  unit: MΩ
+- symbol: R DCHG
+  parameter: V Discharge Resistor OUT
+  conditions: Set EN pin at Low
+  min: —
+  typ: '60'
+  max: —
+  unit: Ω
+- symbol: T OTSD
+  parameter: Thermal Shutdown Temperature
+  conditions: —
+  min: —
+  typ: '+160'
+  max: —
+  unit: °C
+- symbol: T HYOTSD
+  parameter: Thermal Shutdown Hysteresis
+  conditions: —
+  min: —
+  typ: '+25'
+  max: —
+- symbol: θ JC
+  parameter: Thermal Resistance (Junction to Case)
+  conditions: SOT25; SO-8; SOT89-5
+  min: —
+  typ: '96'
+  max: —
+  unit: °C/W
+  min_2: —
+  typ_2: '47'
+  max_2: —

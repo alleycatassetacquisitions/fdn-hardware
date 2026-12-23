@@ -1,0 +1,130 @@
+source: PHR-5.pdf
+page: 2
+title: Table 3
+header:
+- No. ofcircuits
+- Model No.
+- ''
+- Dimensions (mm)
+- ''
+- Q'ty/box
+- ''
+rows:
+- - ''
+  - Top entry type
+  - Side entry type
+  - A
+  - B
+  - Top entry type
+  - Top entry typeSide entry type
+- - ''
+  - B2B-PH-K-S
+  - S2B-PH-K-S
+  - '2.0'
+  - '5.9'
+  - 1,000
+  - ''
+- - ''
+  - B3B-PH-K-S
+  - S3B-PH-K-S
+  - '4.0'
+  - '7.9'
+  - 1,000
+  - ''
+- - ''
+  - B4B-PH-K-S
+  - S4B-PH-K-S
+  - '6.0'
+  - '9.9'
+  - 1,000
+  - ''
+- - ''
+  - B5B-PH-K-S
+  - S5B-PH-K-S
+  - '8.0'
+  - '11.9'
+  - 1,000
+  - ''
+- - ''
+  - B6B-PH-K-S
+  - S6B-PH-K-S
+  - '10.0'
+  - '13.9'
+  - 1,000
+  - ''
+- - ''
+  - B7B-PH-K-S
+  - S7B-PH-K-S
+  - '12.0'
+  - '15.9'
+  - '500'
+  - ''
+- - ''
+  - B8B-PH-K-SB9B-PH-K-S
+  - S8B-PH-K-SS9B-PH-K-S
+  - 14.0 16.0
+  - 17.9 19.9
+  - 500 500
+  - ''
+- - ''
+  - B9B-PH-K-SB10B-PH-K-S B11B-PH-K-S
+  - S9B-PH-K-SS10B-PH-K-S S11B-PH-K-S
+  - 16.0 18.0 20.0
+  - 19.9 21.9 23.9
+  - 500 500 500
+  - ''
+- - ''
+  - B11B-PH-K-S
+  - S11B-PH-K-S
+  - '20.0'
+  - '23.9'
+  - '500'
+  - ''
+- - ''
+  - B12B-PH-K-S
+  - S12B-PH-K-S
+  - '22.0'
+  - '25.9'
+  - '400'
+  - ''
+- - ''
+  - B12B-PH-K-SB13B-PH-K-S
+  - S12B-PH-K-SS13B-PH-K-S
+  - '24.0'
+  - '27.9'
+  - '250'
+  - ''
+- - ''
+  - B14B-PH-K-SB15B-PH-K-S
+  - S14B-PH-K-S
+  - '26.0'
+  - '29.9'
+  - '250'
+  - ''
+- - ''
+  - B15B-PH-K-S
+  - S15B-PH-K-S
+  - '28.0'
+  - '31.9'
+  - '250'
+  - ''
+- - ''
+  - B16B-PH-K-S
+  - S16B-PH-K-S
+  - '30.0'
+  - '33.9'
+  - '250'
+  - ''
+records:
+- model_no: Top entry type
+  col_2: Side entry type; S2B-PH-K-S; S3B-PH-K-S; S4B-PH-K-S; S5B-PH-K-S; S6B-PH-K-S;
+    S7B-PH-K-S; S8B-PH-K-SS9B-PH-K-S; S9B-PH-K-SS10B-PH-K-S S11B-PH-K-S; S11B-PH-K-S;
+    S12B-PH-K-S; S12B-PH-K-SS13B-PH-K-S; S14B-PH-K-S; S15B-PH-K-S; S16B-PH-K-S
+  dimensions_(mm): A
+  col_4: B
+  q'ty/box: Top entry type
+  col_6: Top entry typeSide entry type
+  model_no_2: B16B-PH-K-S
+  dimensions_(mm)_2: '30.0'
+  col_4_2: '33.9'
+  q'ty/box_2: '250'

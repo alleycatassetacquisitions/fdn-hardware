@@ -1,0 +1,27 @@
+source: MFRC522_NXP.pdf
+page: 62
+title: Table 108. TPrescalerReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 0
+  - TPrescaler_Lo[7:0]
+  - 'defines the lower 8 bits of the TPrescaler valueThe following formula is used
+    to calculate the timer frequency if the DemodReg register’s TPrescalEven bit is
+    set to logic 0: f = 13.56 MHz / (2*TPreScaler+1). timerWhere TPreScaler = [TPrescaler_Hi:TPrescaler_Lo]
+    (TPrescaler value on 12 bits) (Default TPrescalEven bit is logic 0) The following
+    formula is used to calculate the timer frequency if the DemodReg register’s TPrescalEven
+    bit inDemoReg is set to logic 1: f = 13.56 MHz / (2*TPreScaler+2). timerSee Section
+    8.5 “Timer unit”.'
+records:
+- bit: 7 to 0
+  symbol: TPrescaler_Lo[7:0]
+  description: 'defines the lower 8 bits of the TPrescaler valueThe following formula
+    is used to calculate the timer frequency if the DemodReg register’s TPrescalEven
+    bit is set to logic 0: f = 13.56 MHz / (2*TPreScaler+1). timerWhere TPreScaler
+    = [TPrescaler_Hi:TPrescaler_Lo] (TPrescaler value on 12 bits) (Default TPrescalEven
+    bit is logic 0) The following formula is used to calculate the timer frequency
+    if the DemodReg register’s TPrescalEven bit inDemoReg is set to logic 1: f = 13.56
+    MHz / (2*TPreScaler+2). timerSee Section 8.5 “Timer unit”.'

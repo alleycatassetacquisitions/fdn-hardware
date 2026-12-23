@@ -1,0 +1,43 @@
+source: MFRC522_NXP.pdf
+page: 38
+title: 'Control bits to enable and disable the passing of interrupt requests. Table
+  25.ComIEnReg register (address 02h); reset value: 80h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - IRqInv
+  - TxIEn
+  - RxIEn
+  - IdleIEn
+  - HiAlertIEn
+  - LoAlertIEn
+  - ErrIEn
+  - TimerIEn
+- - Access
+  - R/W
+  - R/W
+  - R/W
+  - R/W
+  - R/W
+  - R/W
+  - R/W
+  - R/W
+records:
+- bit: Access
+  '7': R/W
+  '6': R/W
+  '5': R/W
+  '4': R/W
+  '3': R/W
+  '2': R/W
+  '1': R/W
+  '0': R/W

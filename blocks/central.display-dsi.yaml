@@ -1,0 +1,31 @@
+id: central.display-dsi
+board: central
+description: >
+  MIPI DSI from module pads 34-39 (2 data lanes + clock) to an FPC connector and a short flex to display-board
+  (interconnect ic-dsi). CSI is unused and left open.
+status: consultation-open   # blocked on q-display-bridge (control signals), q-dsi-connector
+
+rails: [V3V3, GND]
+
+signals:
+  - {net: DSI_D0_P/N, pads: [38, 39]}
+  - {net: DSI_D1_P/N, pads: [34, 35]}
+  - {net: DSI_CLK_P/N, pads: [37, 36]}
+  - {net: I2C_SCL, jpin: 11}
+  - {net: I2C_SDA, jpin: 12}
+  - {net: DSI83_RST, jpin: 14, gpio: 43}
+  - {net: BL_PWM, jpin: 15, gpio: 44}
+
+electromechanical:
+  - refIntent: J_DSI
+    role: FPC to display-board, 15-pin 1.0 mm assumed (q-dsi-connector)
+
+routing:
+  - 100 ohm differential pairs, length-matched within a pair and across the three pairs, GND reference plane unbroken, flex <= 100 mm.
+  - Keep DSI away from the RMII nets and the 12 V copper.
+
+reserved_gpio: [43, 44]   # 43 = DSI83_RST (J_DSI pin 14), 44 = BL_PWM (J_DSI pin 15); both VO4-domain outputs. GPIO45–48 spare
+
+consultationComplete: null
+drawnAt: null
+reviewedAt: null

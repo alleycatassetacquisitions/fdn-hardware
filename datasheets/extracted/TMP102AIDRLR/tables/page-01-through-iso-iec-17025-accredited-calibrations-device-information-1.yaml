@@ -1,0 +1,15 @@
+source: TMP102AIDRLR.pdf
+page: 1
+title: through ISO/IEC 17025 accredited calibrations. Device Information(1)
+header:
+- PART NUMBER
+- PACKAGE
+- BODY SIZE (NOM)
+rows:
+- - TMP102
+  - SOT563 (6)
+  - 1.60 mm × 1.20 mm
+records:
+- part_number: TMP102
+  package: SOT563 (6)
+  body_size_(nom): 1.60 mm × 1.20 mm

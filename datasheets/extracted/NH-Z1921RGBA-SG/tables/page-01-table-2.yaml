@@ -1,0 +1,78 @@
+source: NH-Z1921RGBA-SG.pdf
+page: 1
+title: Table 2
+header:
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- 客户加盖公章
+- ''
+rows:
+- - ''
+  - 研 发 中 心
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - CustomerStamp
+  - ''
+- - ''
+  - Research & Development Center
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - 制 定 DRAW
+  - ''
+  - 审 核 CHECK
+  - 批 准 APPROVE
+  - ''
+  - 确 认 CONFIRM
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - 发放日期 (Release Date)2020-04-24
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- col_1: 研 发 中 心
+- 客户加盖公章: CustomerStamp
+- col_1: Research & Development Center
+- col_0: 制 定 DRAW
+  col_2: 审 核 CHECK
+  col_3: 批 准 APPROVE
+  col_5: 确 认 CONFIRM
+- col_0: 发放日期 (Release Date)2020-04-24

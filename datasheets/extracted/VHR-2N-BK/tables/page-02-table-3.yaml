@@ -1,0 +1,66 @@
+source: VHR-2N-BK.pdf
+page: 2
+title: Table 3
+header:
+- No. ofcircuits
+- Model No.
+- ''
+- Dimensions (mm) AB
+- ''
+- Q'ty/ bag
+rows:
+- - ''
+  - N type
+  - Retainer mountable type
+  - A
+  - ''
+  - ''
+- - ''
+  - VHR-1N
+  - '-'
+  - '-'
+  - '-'
+  - ''
+- - ''
+  - VHR-2N
+  - '-'
+  - '3.96'
+  - '7.86'
+  - ''
+- - ''
+  - VHR-3N
+  - VHRR-3N
+  - '7.92'
+  - '*11.82'
+  - ''
+- - ''
+  - VHR-4N
+  - '-'
+  - '11.88'
+  - '* 15.78'
+  - ''
+- - ''
+  - VHR-5N
+  - VHRR-5N
+  - '15.84'
+  - 19.74 *
+  - ''
+- - ''
+  - VHR-5NVHR-6N
+  - VHRR-5N-
+  - 15.84 19.80
+  - 19.74 * 23.70
+  - ''
+- - ''
+  - VHR-7NVHR-8N
+  - VHRR-7NVHRR-8N
+  - 23.76 27.72
+  - 27.66 31.62
+  - ''
+records:
+- model_no: N type
+  col_2: Retainer mountable type; -; -; VHRR-3N; -; VHRR-5N; VHRR-5N-; VHRR-7NVHRR-8N
+  dimensions_(mm)_ab: A
+  model_no_2: VHR-7NVHR-8N
+  dimensions_(mm)_ab_2: 23.76 27.72
+  col_4_2: 27.66 31.62

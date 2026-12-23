@@ -1,0 +1,117 @@
+source: IP101GRI.pdf
+page: 57
+title: Table 12I/O Electrical Characteristics
+header:
+- Symbol Specific Name
+- Symbol Specific Name
+- Minimum
+- Typical
+- Maximum
+- Condition
+rows:
+- - VIH
+  - Input High Voltage
+  - 0.8*VDDIO
+  - ''
+  - 3.3V +0.5V
+  - ''
+- - VIL
+  - Input Low Voltage
+  - -0.5V
+  - ''
+  - 0.2*VDDIO
+  - ''
+- - VOH
+  - Output High Voltage
+  - 0.9* VDDIO
+  - ''
+  - VDDIO
+  - ''
+- - OHV OL
+  - Output Low Voltage
+  - ''
+  - ''
+  - 0.1*VDDIO
+  - ''
+- - OLV IH
+  - X1 Input High Voltage
+  - 0.8* AVDD33
+  - ''
+  - AVDD33 +0.5V
+  - ''
+- - VIL
+  - X1 Input Low Voltage
+  - -0.5V
+  - ''
+  - 0.2*AVDD33
+  - ''
+- - ILV RST
+  - RESETB Threshold Voltage
+  - 0.4*VDDIO
+  - ''
+  - 0.6*VDDIO
+  - ''
+- - RSTV FRC
+  - Fiber Rx common mode Voltage
+  - ''
+  - 1.8V
+  - ''
+  - ''
+- - VFRD
+  - Fiber Rx differential mode Voltage 0.4V
+  - Fiber Rx differential mode Voltage 0.4V
+  - ''
+  - ''
+  - ''
+- - FRDV FXSD
+  - Fiber signal detect on when plug
+  - 2.0V
+  - 2.2V
+  - 3.3V +0.5V
+  - ''
+- - FXSDV FXSD
+  - Fibersignaldetectonwhenunplug
+  - 1.3V
+  - ''
+  - 1.7V
+  - ''
+- - tjitter
+  - Fiber Jitter on TXOP, TXOM
+  - ''
+  - ''
+  - 800ps
+  - ''
+records:
+- symbol_specific_name: Input High Voltage
+  minimum: 0.8*VDDIO
+  maximum: 3.3V +0.5V
+- symbol_specific_name: Input Low Voltage
+  minimum: -0.5V
+  maximum: 0.2*VDDIO
+- symbol_specific_name: Output High Voltage
+  minimum: 0.9* VDDIO
+  maximum: VDDIO
+- symbol_specific_name: Output Low Voltage
+  maximum: 0.1*VDDIO
+- symbol_specific_name: X1 Input High Voltage
+  minimum: 0.8* AVDD33
+  maximum: AVDD33 +0.5V
+- symbol_specific_name: X1 Input Low Voltage
+  minimum: -0.5V
+  maximum: 0.2*AVDD33
+- symbol_specific_name: RESETB Threshold Voltage
+  minimum: 0.4*VDDIO
+  maximum: 0.6*VDDIO
+- symbol_specific_name: Fiber Rx common mode Voltage
+  typical: 1.8V
+- symbol_specific_name: Fiber Rx differential mode Voltage 0.4V
+  minimum: Fiber Rx differential mode Voltage 0.4V
+- symbol_specific_name: Fiber signal detect on when plug
+  minimum: 2.0V
+  typical: 2.2V
+  maximum: 3.3V +0.5V
+- symbol_specific_name: Fibersignaldetectonwhenunplug
+  minimum: 1.3V
+  maximum: 1.7V
+- symbol_specific_name: Fiber Jitter on TXOP, TXOM
+  maximum: 800ps

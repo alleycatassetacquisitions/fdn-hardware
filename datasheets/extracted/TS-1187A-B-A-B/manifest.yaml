@@ -1,0 +1,16 @@
+source: TS-1187A-B-A-B.pdf
+sourcePath: /Users/carbs/Development/alleycat/fdn-v2-hardware/datasheets/TS-1187A-B-A-B.pdf
+sha256: 64b75233cadaceb75ab3f3e33b532af8d04de98821c910ea13eb76c5fd1eed34
+extractedAt: '2026-12-15T08:32:29.485628+00:00'
+pageCount: 1
+imageCount: 0
+tableCount: 0
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 0
+tables: []
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

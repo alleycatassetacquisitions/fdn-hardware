@@ -1,0 +1,31 @@
+source: TMP102AIDRLR.pdf
+page: 19
+title: www.ti.comSBOS397F –AUGUST 2007–REVISED DECEMBER 2015 Table 16. Byte 2 Temperature
+  Register LOW
+header:
+- D7
+- D6
+- D5
+- D4
+- D3
+- D2
+- D1
+- D0
+rows:
+- - L3 (L4)
+  - L2 (L3)
+  - L1 (L2)
+  - L0 (L1)
+  - 0 (L0)
+  - 0 (0)
+  - 0 (0)
+  - 0 (0)
+records:
+- d7: L3 (L4)
+  d6: L2 (L3)
+  d5: L1 (L2)
+  d4: L0 (L1)
+  d3: 0 (L0)
+  d2: 0 (0)
+  d1: 0 (0)
+  d0: 0 (0)

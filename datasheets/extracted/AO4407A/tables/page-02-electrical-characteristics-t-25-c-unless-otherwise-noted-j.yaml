@@ -1,0 +1,368 @@
+source: AO4407A.pdf
+page: 2
+title: Electrical Characteristics (T=25°C unless otherwise noted) J
+header:
+- Symbol
+- Parameter
+- Conditions
+- ''
+- Min
+- Typ
+- Max
+- Units
+rows:
+- - STATIC PARAMETERS
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - BVDSS
+  - Drain-Source Breakdown Voltage
+  - I= -250µA, V= 0V D GS
+  - ''
+  - '-30'
+  - ''
+  - ''
+  - V
+- - IDSS
+  - Zero Gate Voltage Drain Current
+  - V= -30V, V= 0V DS GS T= 55°CJ
+  - ''
+  - ''
+  - ''
+  - '-10'
+  - µA
+- - ''
+  - ''
+  - ''
+  - T= 55°CJ
+  - ''
+  - ''
+  - '-50'
+  - ''
+- - IGSS
+  - Gate-Body leakage current
+  - V= 0V, V= ±25VDS GS
+  - ''
+  - ''
+  - ''
+  - ±100
+  - nA
+- - VGS(th)
+  - Gate Threshold Voltage
+  - V= VI= -250µADS GS D
+  - ''
+  - '-1.7'
+  - '-2.3'
+  - '-3'
+  - V
+- - ID(ON)
+  - On state drain current
+  - V= -10V, V= -5VGS DS
+  - ''
+  - '-60'
+  - ''
+  - ''
+  - A
+- - RDS(ON)
+  - Static Drain-Source On-Resistance
+  - V= -20V, I= -12A GS D T=125°CJ
+  - ''
+  - ''
+  - '8.5'
+  - '11'
+  - mΩ
+- - ''
+  - ''
+  - ''
+  - T=125°CJ
+  - ''
+  - '11.5'
+  - '15'
+  - ''
+- - ''
+  - ''
+  - V= -10V, I= -12A GS D
+  - ''
+  - ''
+  - '10'
+  - '13'
+  - ''
+- - ''
+  - ''
+  - V= -5V, I= -10A GS D
+  - ''
+  - ''
+  - '27'
+  - '38'
+  - ''
+- - gFS
+  - Forward Transconductance
+  - V= -5V, I= -10ADS D
+  - ''
+  - ''
+  - '21'
+  - ''
+  - S
+- - VSD
+  - Diode Forward Voltage
+  - I= -1A,V= 0VS GS
+  - ''
+  - ''
+  - '-0.7'
+  - '-1'
+  - V
+- - IS
+  - Maximum Body-Diode Continuous Current
+  - ''
+  - ''
+  - ''
+  - ''
+  - '-3'
+  - A
+- - DYNAMIC PARAMETERS
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Ciss
+  - Input Capacitance
+  - V=0V, V=-15V, f=1MHzGSDS
+  - ''
+  - ''
+  - '2060'
+  - '2600'
+  - pF
+- - Coss
+  - Output Capacitance
+  - ''
+  - ''
+  - ''
+  - '370'
+  - ''
+  - pF
+- - Crss
+  - Reverse Transfer Capacitance
+  - ''
+  - ''
+  - ''
+  - '295'
+  - ''
+  - pF
+- - Rg
+  - Gate resistance
+  - V=0V, V=0V, f=1MHzGSDS
+  - ''
+  - ''
+  - '2.4'
+  - '3.6'
+  - Ω
+- - SWITCHING PARAMETERS
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Qg
+  - Total Gate Charge
+  - V=-10V, V=-15V, I=-12AGSDSD
+  - ''
+  - ''
+  - '30'
+  - '39'
+  - nC
+- - Qgs
+  - Gate Source Charge
+  - ''
+  - ''
+  - ''
+  - '4.6'
+  - ''
+  - nC
+- - Qgd
+  - Gate Drain Charge
+  - ''
+  - ''
+  - ''
+  - '10'
+  - ''
+  - nC
+- - tD(on)
+  - Turn-On DelayTime
+  - V=-10V, V=-15V, R=1.25Ω, GSDSLR=3Ω GEN
+  - ''
+  - ''
+  - '11'
+  - ''
+  - ns
+- - tr
+  - Turn-On Rise Time
+  - ''
+  - ''
+  - ','
+  - '9.4'
+  - ''
+  - ns
+- - tD(off)
+  - Turn-Off DelayTime
+  - ''
+  - ''
+  - ''
+  - '24'
+  - ''
+  - ns
+- - tf
+  - Turn-Off Fall Time
+  - ''
+  - ''
+  - ''
+  - '12'
+  - ''
+  - ns
+- - trr
+  - Body Diode Reverse Recovery Time
+  - I=-12A, dI/dt=100A/µsF
+  - ''
+  - ''
+  - '30'
+  - '40'
+  - ns
+- - Qrr
+  - Body Diode Reverse Recovery Charge
+  - I=-12A, dI/dt=100A/µsF
+  - ''
+  - ''
+  - '22'
+  - ''
+  - nC
+records:
+- symbol: STATIC PARAMETERS
+- symbol: BVDSS
+  parameter: Drain-Source Breakdown Voltage
+  conditions: I= -250µA, V= 0V D GS
+  min: '-30'
+  units: V
+- symbol: IDSS
+  parameter: Zero Gate Voltage Drain Current
+  conditions: V= -30V, V= 0V DS GS T= 55°CJ
+  max: '-10'
+  units: µA
+- col_3: T= 55°CJ
+  max: '-50'
+- symbol: IGSS
+  parameter: Gate-Body leakage current
+  conditions: V= 0V, V= ±25VDS GS
+  max: ±100
+  units: nA
+- symbol: VGS(th)
+  parameter: Gate Threshold Voltage
+  conditions: V= VI= -250µADS GS D
+  min: '-1.7'
+  typ: '-2.3'
+  max: '-3'
+  units: V
+- symbol: ID(ON)
+  parameter: On state drain current
+  conditions: V= -10V, V= -5VGS DS
+  min: '-60'
+  units: A
+- symbol: RDS(ON)
+  parameter: Static Drain-Source On-Resistance
+  conditions: V= -20V, I= -12A GS D T=125°CJ
+  typ: '8.5'
+  max: '11'
+  units: mΩ
+- col_3: T=125°CJ
+  typ: '11.5'
+  max: '15'
+  conditions: V= -10V, I= -12A GS D; V= -5V, I= -10A GS D
+  typ_2: '27'
+  max_2: '38'
+- symbol: gFS
+  parameter: Forward Transconductance
+  conditions: V= -5V, I= -10ADS D
+  typ: '21'
+  units: S
+- symbol: VSD
+  parameter: Diode Forward Voltage
+  conditions: I= -1A,V= 0VS GS
+  typ: '-0.7'
+  max: '-1'
+  units: V
+- symbol: IS
+  parameter: Maximum Body-Diode Continuous Current
+  max: '-3'
+  units: A
+- symbol: DYNAMIC PARAMETERS
+- symbol: Ciss
+  parameter: Input Capacitance
+  conditions: V=0V, V=-15V, f=1MHzGSDS
+  typ: '2060'
+  max: '2600'
+  units: pF
+- symbol: Coss
+  parameter: Output Capacitance
+  typ: '370'
+  units: pF
+- symbol: Crss
+  parameter: Reverse Transfer Capacitance
+  typ: '295'
+  units: pF
+- symbol: Rg
+  parameter: Gate resistance
+  conditions: V=0V, V=0V, f=1MHzGSDS
+  typ: '2.4'
+  max: '3.6'
+  units: Ω
+- symbol: SWITCHING PARAMETERS
+- symbol: Qg
+  parameter: Total Gate Charge
+  conditions: V=-10V, V=-15V, I=-12AGSDSD
+  typ: '30'
+  max: '39'
+  units: nC
+- symbol: Qgs
+  parameter: Gate Source Charge
+  typ: '4.6'
+  units: nC
+- symbol: Qgd
+  parameter: Gate Drain Charge
+  typ: '10'
+  units: nC
+- symbol: tD(on)
+  parameter: Turn-On DelayTime
+  conditions: V=-10V, V=-15V, R=1.25Ω, GSDSLR=3Ω GEN
+  typ: '11'
+  units: ns
+- symbol: tr
+  parameter: Turn-On Rise Time
+  min: ','
+  typ: '9.4'
+  units: ns
+- symbol: tD(off)
+  parameter: Turn-Off DelayTime
+  typ: '24'
+  units: ns
+- symbol: tf
+  parameter: Turn-Off Fall Time
+  typ: '12'
+  units: ns
+- symbol: trr
+  parameter: Body Diode Reverse Recovery Time
+  conditions: I=-12A, dI/dt=100A/µsF
+  typ: '30'
+  max: '40'
+  units: ns
+- symbol: Qrr
+  parameter: Body Diode Reverse Recovery Charge
+  conditions: I=-12A, dI/dt=100A/µsF
+  typ: '22'
+  units: nC

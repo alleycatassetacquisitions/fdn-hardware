@@ -1,0 +1,60 @@
+source: IP101GRI.pdf
+page: 29
+title: MII page16 register30
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - ''
+  - 30[8]
+  - ''
+  - RO
+  - LINK_UPTo indicate the link status is OK or FAIL
+  - '0'
+- - ''
+  - 30[7:4]
+  - ''
+  - RO
+  - Reserved
+  - '0'
+- - ''
+  - 30[3]
+  - ''
+  - R/W
+  - 'FORCE_MDIXSet high to force the MDIX channel to be selected. 1: Force the MDIX
+    channel to be selected. 0: MDI channel is selected when auto-MDIX is turned off.
+    When IP101G operates in Force 10Mbps mode or APS mode, this bit is not able to
+    write.'
+  - '0'
+- - ''
+  - 30[2:0]
+  - ''
+  - RO
+  - OP_MODE_INDOperation Mode Idicator 000= Link off001= 10M Half010= 100M Half011=
+    Reserved100= Reserved101= 10M Full110= 100M Full111= Reserved
+  - 3’b000
+records:
+- mii: 30[8]
+  rom_r/w: RO
+  description: LINK_UPTo indicate the link status is OK or FAIL
+  default: '0'
+- mii: 30[7:4]
+  rom_r/w: RO
+  description: Reserved
+  default: '0'
+- mii: 30[3]
+  rom_r/w: R/W
+  description: 'FORCE_MDIXSet high to force the MDIX channel to be selected. 1: Force
+    the MDIX channel to be selected. 0: MDI channel is selected when auto-MDIX is
+    turned off. When IP101G operates in Force 10Mbps mode or APS mode, this bit is
+    not able to write.'
+  default: '0'
+- mii: 30[2:0]
+  rom_r/w: RO
+  description: OP_MODE_INDOperation Mode Idicator 000= Link off001= 10M Half010= 100M
+    Half011= Reserved100= Reserved101= 10M Full110= 100M Full111= Reserved
+  default: 3’b000

@@ -1,0 +1,29 @@
+source: IP101GRI.pdf
+page: 53
+title: 'LED Mode 2 (could be set by pulling up pin CRS/LEDMOD with a 4.7K resistor):
+  Table 8LED Mode 2 Function'
+header:
+- LED
+- Function
+rows:
+- - LED0
+  - 'Link/ACT: Active indicates the link has established, and blinking while TX/RX
+    eventsoccur.'
+- - LED1
+  - 'Duplex/COL: Active indicates full duplex, and blinking while collision events
+    occur.'
+- - LED2
+  - '10BT: Active indicates 10Mbps connection has established'
+- - LED3
+  - '100BT: Active indicates 100Mbps connection has established'
+records:
+- led: LED0
+  function: 'Link/ACT: Active indicates the link has established, and blinking while
+    TX/RX eventsoccur.'
+- led: LED1
+  function: 'Duplex/COL: Active indicates full duplex, and blinking while collision
+    events occur.'
+- led: LED2
+  function: '10BT: Active indicates 10Mbps connection has established'
+- led: LED3
+  function: '100BT: Active indicates 100Mbps connection has established'

@@ -1,0 +1,36 @@
+source: AO3400A.pdf
+sourcePath: /Users/carbs/Development/alleycat/fdn-v2-hardware/datasheets/AO3400A.pdf
+sha256: e5bfeef6cd3aa209f2e191ba42d5616259e8e7143ff01ed6c532b8ec3b13ab73
+extractedAt: '2026-12-14T08:44:49.022645+00:00'
+pageCount: 5
+imageCount: 4
+tableCount: 2
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 68
+- page: 2
+  file: pages/page-02.md
+  chars: 1573
+- page: 3
+  file: pages/page-03.md
+  chars: 1204
+- page: 4
+  file: pages/page-04.md
+  chars: 1196
+- page: 5
+  file: pages/page-05.md
+  chars: 649
+tables:
+- page: 1
+  title: Table 1
+  file: tables/page-01-table-1.yaml
+  rowCount: 14
+- page: 2
+  title: Electrical Characteristics (T=25°C unless otherwise noted) J
+  file: tables/page-02-electrical-characteristics-t-25-c-unless-otherwise-noted-j.yaml
+  rowCount: 29
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

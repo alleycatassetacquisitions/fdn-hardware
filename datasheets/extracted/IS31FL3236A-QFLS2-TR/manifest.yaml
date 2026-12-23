@@ -1,0 +1,119 @@
+source: IS31FL3236A-QFLS2-TR.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/IS31FL3236A-QFLS2-TR.pdf
+sha256: 855f834a6dcb7c2f99375638197666de87a1af71e33a28e1a05a206ec86b5282
+extractedAt: '2026-12-21T02:34:45.359931+00:00'
+pageCount: 18
+imageCount: 200
+tableCount: 13
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 2181
+- page: 2
+  file: pages/page-02.md
+  chars: 2706
+- page: 3
+  file: pages/page-03.md
+  chars: 185
+- page: 4
+  file: pages/page-04.md
+  chars: 1576
+- page: 5
+  file: pages/page-05.md
+  chars: 865
+- page: 6
+  file: pages/page-06.md
+  chars: 555
+- page: 7
+  file: pages/page-07.md
+  chars: 4857
+- page: 8
+  file: pages/page-08.md
+  chars: 4844
+- page: 9
+  file: pages/page-09.md
+  chars: 1958
+- page: 10
+  file: pages/page-10.md
+  chars: 1202
+- page: 11
+  file: pages/page-11.md
+  chars: 3806
+- page: 12
+  file: pages/page-12.md
+  chars: 2623
+- page: 13
+  file: pages/page-13.md
+  chars: 394
+- page: 14
+  file: pages/page-14.md
+  chars: 260
+- page: 15
+  file: pages/page-15.md
+  chars: 179
+- page: 16
+  file: pages/page-16.md
+  chars: 159
+- page: 17
+  file: pages/page-17.md
+  chars: 536
+- page: 18
+  file: pages/page-18.md
+  chars: 207
+tables:
+- page: 3
+  title: IS31FL3236A PIN DESCRIPTION
+  file: tables/page-03-is31fl3236a-pin-description.yaml
+  rowCount: 12
+- page: 5
+  title: IS31FL3236A ABSOLUTE MAXIMUM RATINGS
+  file: tables/page-05-is31fl3236a-absolute-maximum-ratings.yaml
+  rowCount: 6
+- page: 5
+  title: ELECTRICAL CHARACTERISTICS Typical values are T= 25°C, V= 3.6V. A CC
+  file: tables/page-05-electrical-characteristics-typical-values-are-t-25-c-v-3-6v-a-cc.yaml
+  rowCount: 17
+- page: 6
+  title: IS31FL3236A DIGITAL INPUT SWITCHING CHARACTERISTICS (NOTE 2)
+  file: tables/page-06-is31fl3236a-digital-input-switching-characteristics-note-2.yaml
+  rowCount: 11
+- page: 7
+  title: 'The complete slave address is: Table 1 Slave Address (Write Only):'
+  file: tables/page-07-the-complete-slave-address-is-table-1-slave-address-write-only.yaml
+  rowCount: 1
+- page: 8
+  title: REGISTERS DEFINITIONS Table 2 Register Function
+  file: tables/page-08-registers-definitions-table-2-register-function.yaml
+  rowCount: 7
+- page: 8
+  title: Table 3 00h Shutdown Register
+  file: tables/page-08-table-3-00h-shutdown-register.yaml
+  rowCount: 2
+- page: 8
+  title: Table 4 01h~24h PWM Register (OUT1~OUT36)
+  file: tables/page-08-table-4-01h-24h-pwm-register-out1-out36.yaml
+  rowCount: 2
+- page: 9
+  title: Table 6 4Ah Global Control Register
+  file: tables/page-09-table-6-4ah-global-control-register.yaml
+  rowCount: 2
+- page: 9
+  title: Table 7 4Bh Output Frequency Setting Register
+  file: tables/page-09-table-7-4bh-output-frequency-setting-register.yaml
+  rowCount: 2
+- page: 9
+  title: Table 5 26h~49h LED Control Register (OUT1~OUT36)
+  file: tables/page-09-table-5-26h-49h-led-control-register-out1-out36.yaml
+  rowCount: 2
+- page: 13
+  title: IS31FL3236A CLASSIFICATION REFLOW PROFILES
+  file: tables/page-13-is31fl3236a-classification-reflow-profiles.yaml
+  rowCount: 7
+- page: 18
+  title: IS31FL3236A REVISION HISTORY
+  file: tables/page-18-is31fl3236a-revision-history.yaml
+  rowCount: 10
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

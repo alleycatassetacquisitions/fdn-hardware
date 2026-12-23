@@ -1,0 +1,42 @@
+source: MFRC522_NXP.pdf
+page: 10
+title: The first byte sent defines both the mode and the address. Table 6.MOSI and
+  MISO byte order
+header:
+- Line
+- Byte 0
+- Byte 1
+- Byte 2
+- To
+- Byte n
+- Byte n + 1
+rows:
+- - MOSI
+  - address 0
+  - address 1
+  - address 2
+  - '...'
+  - address n
+  - '00'
+- - MISO
+  - X[1]
+  - data 0
+  - data 1
+  - '...'
+  - data n - 1
+  - data n
+records:
+- line: MOSI
+  byte_0: address 0
+  byte_1: address 1
+  byte_2: address 2
+  to: '...'
+  byte_n: address n
+  byte_n_+_1: '00'
+- line: MISO
+  byte_0: X[1]
+  byte_1: data 0
+  byte_2: data 1
+  to: '...'
+  byte_n: data n - 1
+  byte_n_+_1: data n

@@ -1,0 +1,299 @@
+source: MFRC522_NXP.pdf
+page: 77
+title: Table 153. Characteristics …continued
+header:
+- Symbol
+- Parameter
+- Conditions
+- ''
+- Min
+- Typ
+- Max
+- Unit
+rows:
+- - VOH
+  - HIGH-level output voltage
+  - V = 3 V; DD(TVDD) I = 32 mA; DD(TVDD) CWGsP[5:0] = 3Fh
+  - ''
+  - V - DD(TVDD) 0.15
+  - '-'
+  - '-'
+  - V
+- - ''
+  - ''
+  - V = 3 V; DD(TVDD) I = 80 mA; DD(TVDD) CWGsP[5:0] = 3Fh
+  - ''
+  - V - DD(TVDD) 0.4
+  - '-'
+  - '-'
+  - V
+- - ''
+  - ''
+  - V = 2.5 V; DD(TVDD) I = 32 mA; DD(TVDD) CWGsP[5:0] = 3Fh
+  - ''
+  - V - DD(TVDD) 0.24
+  - '-'
+  - '-'
+  - V
+- - ''
+  - ''
+  - V = 2.5 V; DD(TVDD) I = 80 mA; DD(TVDD) CWGsP[5:0] = 3Fh
+  - ''
+  - V - DD(TVDD) 0.64
+  - '-'
+  - '-'
+  - V
+- - VOL
+  - LOW-level output voltage
+  - V = 3 V; DD(TVDD) I = 32 mA; DD(TVDD) CWGsP[5:0] = 0Fh
+  - ''
+  - '-'
+  - '-'
+  - '0.15'
+  - V
+- - ''
+  - ''
+  - V = 3 V; DD(TVDD) I = 80 mA; DD(TVDD) CWGsP[5:0] = 0Fh
+  - ''
+  - '-'
+  - '-'
+  - '0.4'
+  - V
+- - ''
+  - ''
+  - V = 2.5 V; DD(TVDD) I = 32 mA; DD(TVDD) CWGsP[5:0] = 0Fh
+  - ''
+  - '-'
+  - '-'
+  - '0.24'
+  - V
+- - ''
+  - ''
+  - V = 2.5 V; DD(TVDD) I = 80 mA; DD(TVDD) CWGsP[5:0] = 0Fh
+  - ''
+  - '-'
+  - '-'
+  - '0.64'
+  - V
+- - Current consumption
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Ipd
+  - power-down current
+  - V = V = V = DDADDDDD(TVDD) V = 3 VDD(PVDD)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - hard power-down; pin NRSTPD set LOW
+  - '[2]'
+  - '-'
+  - '-'
+  - '5'
+  - μA
+- - ''
+  - ''
+  - soft power-down; RF level detector on
+  - '[2]'
+  - '-'
+  - '-'
+  - '10'
+  - μA
+- - IDDD
+  - digital supply current
+  - pin DVDD; V = 3 VDDD
+  - ''
+  - '-'
+  - '6.5'
+  - '9'
+  - mA
+- - IDDA
+  - analog supply current
+  - pin AVDD; V = 3 V; DDACommandReg register’s bit RcvOff = 0
+  - ''
+  - '-'
+  - '7'
+  - '10'
+  - mA
+- - ''
+  - ''
+  - pin AVDD; receiver switched off; V = 3 V; DDACommandReg register’s bit RcvOff
+    = 1
+  - ''
+  - '-'
+  - '3'
+  - '5'
+  - mA
+- - IDD(PVDD)
+  - PVDD supply current
+  - pin PVDD
+  - '[3]'
+  - '-'
+  - '-'
+  - '40'
+  - mA
+- - IDD(TVDD)
+  - TVDD supply current
+  - pin TVDD; continuous wave
+  - '[4][5][6]'
+  - '-'
+  - '60'
+  - '100'
+  - mA
+- - IDD(SVDD)
+  - SVDD supply current
+  - pin SVDD
+  - '[7]'
+  - '-'
+  - '-'
+  - '4'
+  - mA
+- - Clock frequency
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - fclk
+  - clock frequency
+  - ''
+  - ''
+  - '-'
+  - '27.12'
+  - '-'
+  - MHz
+- -  clk
+  - clock duty cycle
+  - ''
+  - ''
+  - '40'
+  - '50'
+  - '60'
+  - '%'
+- - tjit
+  - jitter time
+  - RMS
+  - ''
+  - '-'
+  - '-'
+  - '10'
+  - ps
+- - Crystal oscillator
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- symbol: VOH
+  parameter: HIGH-level output voltage
+  conditions: V = 3 V; DD(TVDD) I = 32 mA; DD(TVDD) CWGsP[5:0] = 3Fh; V = 3 V; DD(TVDD)
+    I = 80 mA; DD(TVDD) CWGsP[5:0] = 3Fh; V = 2.5 V; DD(TVDD) I = 32 mA; DD(TVDD)
+    CWGsP[5:0] = 3Fh; V = 2.5 V; DD(TVDD) I = 80 mA; DD(TVDD) CWGsP[5:0] = 3Fh
+  min: V - DD(TVDD) 0.15
+  typ: '-'
+  max: '-'
+  unit: V
+  min_2: V - DD(TVDD) 0.64
+  typ_2: '-'
+  max_2: '-'
+  unit_2: V
+- symbol: VOL
+  parameter: LOW-level output voltage
+  conditions: V = 3 V; DD(TVDD) I = 32 mA; DD(TVDD) CWGsP[5:0] = 0Fh; V = 3 V; DD(TVDD)
+    I = 80 mA; DD(TVDD) CWGsP[5:0] = 0Fh; V = 2.5 V; DD(TVDD) I = 32 mA; DD(TVDD)
+    CWGsP[5:0] = 0Fh; V = 2.5 V; DD(TVDD) I = 80 mA; DD(TVDD) CWGsP[5:0] = 0Fh
+  min: '-'
+  typ: '-'
+  max: '0.15'
+  unit: V
+  min_2: '-'
+  typ_2: '-'
+  max_2: '0.64'
+  unit_2: V
+- symbol: Current consumption
+- symbol: Ipd
+  parameter: power-down current
+  conditions: V = V = V = DDADDDDD(TVDD) V = 3 VDD(PVDD); hard power-down; pin NRSTPD
+    set LOW; soft power-down; RF level detector on
+  col_3_2: '[2]'
+  min_2: '-'
+  typ_2: '-'
+  max_2: '10'
+  unit_2: μA
+- symbol: IDDD
+  parameter: digital supply current
+  conditions: pin DVDD; V = 3 VDDD
+  min: '-'
+  typ: '6.5'
+  max: '9'
+  unit: mA
+- symbol: IDDA
+  parameter: analog supply current
+  conditions: pin AVDD; V = 3 V; DDACommandReg register’s bit RcvOff = 0; pin AVDD;
+    receiver switched off; V = 3 V; DDACommandReg register’s bit RcvOff = 1
+  min: '-'
+  typ: '7'
+  max: '10'
+  unit: mA
+  min_2: '-'
+  typ_2: '3'
+  max_2: '5'
+  unit_2: mA
+- symbol: IDD(PVDD)
+  parameter: PVDD supply current
+  conditions: pin PVDD
+  col_3: '[3]'
+  min: '-'
+  typ: '-'
+  max: '40'
+  unit: mA
+- symbol: IDD(TVDD)
+  parameter: TVDD supply current
+  conditions: pin TVDD; continuous wave
+  col_3: '[4][5][6]'
+  min: '-'
+  typ: '60'
+  max: '100'
+  unit: mA
+- symbol: IDD(SVDD)
+  parameter: SVDD supply current
+  conditions: pin SVDD
+  col_3: '[7]'
+  min: '-'
+  typ: '-'
+  max: '4'
+  unit: mA
+- symbol: Clock frequency
+- symbol: fclk
+  parameter: clock frequency
+  min: '-'
+  typ: '27.12'
+  max: '-'
+  unit: MHz
+- symbol:  clk
+  parameter: clock duty cycle
+  min: '40'
+  typ: '50'
+  max: '60'
+  unit: '%'
+- symbol: tjit
+  parameter: jitter time
+  conditions: RMS
+  min: '-'
+  typ: '-'
+  max: '10'
+  unit: ps
+- symbol: Crystal oscillator

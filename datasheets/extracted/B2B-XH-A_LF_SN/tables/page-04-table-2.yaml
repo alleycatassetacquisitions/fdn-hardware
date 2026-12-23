@@ -1,0 +1,82 @@
+source: B2B-XH-A_LF_SN.pdf
+page: 4
+title: Table 2
+header:
+- Circuits
+- Model No.
+- Dimensions (mm) AB
+- ''
+- Q'ty/ reel
+rows:
+- - ''
+  - ''
+  - A
+  - ''
+  - ''
+- - '3'
+  - S3B-XH-SM4-TB
+  - '5.0'
+  - '12.5'
+  - '500'
+- - '4'
+  - S4B-XH-SM4-TB
+  - '7.5'
+  - '15.0'
+  - '500'
+- - '6'
+  - S6B-XH-SM4-TB
+  - '12.5'
+  - '20.0'
+  - '500'
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Material and Finish
+  - ''
+  - ''
+  - ''
+  - ''
+- - 'Post: Copper alloy, copper-undercoated, tin-plated (reflow treatment) Wafer:
+    PA 6T, UL94V-0, natural (ivory) Solder tab: Brass, copper-undercoated, tin-plated
+    (reflow treatment)'
+  - ''
+  - ''
+  - ''
+  - ''
+- - 'RoHS complianceThis product displays (LF)(SN) on a label. Note: The products
+    listed above are supplied on embossed-tape. <For reference>As the color identification,
+    the following alphabet shall be put in the underlined part. For availability,
+    delivery and minimum order quantity, contact JST. ex.S3B-XH-SM4-oo-TB- (blank)…natural
+    (ivory) M…green R…red E…blue L…lemon yellow'
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- dimensions_(mm)_ab: A
+- circuits: '3'
+  model_no: S3B-XH-SM4-TB
+  dimensions_(mm)_ab: '5.0'
+  col_3: '12.5'
+  q'ty/_reel: '500'
+- circuits: '4'
+  model_no: S4B-XH-SM4-TB
+  dimensions_(mm)_ab: '7.5'
+  col_3: '15.0'
+  q'ty/_reel: '500'
+- circuits: '6'
+  model_no: S6B-XH-SM4-TB
+  dimensions_(mm)_ab: '12.5'
+  col_3: '20.0'
+  q'ty/_reel: '500'
+- circuits: Material and Finish
+- circuits: 'Post: Copper alloy, copper-undercoated, tin-plated (reflow treatment)
+    Wafer: PA 6T, UL94V-0, natural (ivory) Solder tab: Brass, copper-undercoated,
+    tin-plated (reflow treatment)'
+- circuits: 'RoHS complianceThis product displays (LF)(SN) on a label. Note: The products
+    listed above are supplied on embossed-tape. <For reference>As the color identification,
+    the following alphabet shall be put in the underlined part. For availability,
+    delivery and minimum order quantity, contact JST. ex.S3B-XH-SM4-oo-TB- (blank)…natural
+    (ivory) M…green R…red E…blue L…lemon yellow'

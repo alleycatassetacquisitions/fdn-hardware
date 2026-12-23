@@ -1,0 +1,54 @@
+source: XHP-7.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/XHP-7.pdf
+sha256: 198e3215c1843d8c7b56f6fd2289edf2ba335722af19f0591c2dc92381dc3ae7
+extractedAt: '2026-12-21T03:24:43.551981+00:00'
+pageCount: 5
+imageCount: 14
+tableCount: 6
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 2749
+- page: 2
+  file: pages/page-02.md
+  chars: 2288
+- page: 3
+  file: pages/page-03.md
+  chars: 3045
+- page: 4
+  file: pages/page-04.md
+  chars: 1227
+- page: 5
+  file: pages/page-05.md
+  chars: 2188
+tables:
+- page: 2
+  title: 3. SXH-001T-P0.6N is low-insertion force type contact, for easier insertion/
+    withdrawal, which would be less resistant to the vibration.
+  file: tables/page-02-3-sxh-001t-p0-6n-is-low-insertion-force-type-contact-for-easier-insertion-withdr.yaml
+  rowCount: 3
+- page: 2
+  title: Table 2
+  file: tables/page-02-table-2.yaml
+  rowCount: 20
+- page: 3
+  title: Table 1
+  file: tables/page-03-table-1.yaml
+  rowCount: 16
+- page: 4
+  title: The shrouded headers are interchangeable with those of the NR and NRD insulation
+    displacement connectors, and JQ board-to-board connectors.
+  file: tables/page-04-the-shrouded-headers-are-interchangeable-with-those-of-the-nr-and-nrd-insulation.yaml
+  rowCount: 14
+- page: 4
+  title: Table 2
+  file: tables/page-04-table-2.yaml
+  rowCount: 8
+- page: 5
+  title: Table 1
+  file: tables/page-05-table-1.yaml
+  rowCount: 8
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

@@ -1,0 +1,82 @@
+source: B2P-VH_LF_SN.pdf
+page: 4
+title: Table 1
+header:
+- Circuits
+- Model No.
+- Dimensions (mm)
+- ''
+- Q’ty/ box
+rows:
+- - ''
+  - ''
+  - A
+  - B
+  - ''
+- - ''
+  - B2P-VH-FB-B
+  - '3.96'
+  - '9.80'
+  - ''
+- - ''
+  - B2P-VH-FB-BB3P-VH-FB-B
+  - '7.92'
+  - '13.76'
+  - ''
+- - ''
+  - B4P-VH-FB-B
+  - '11.88'
+  - '17.72'
+  - ''
+- - ''
+  - B5P-VH-FB-B
+  - '15.84'
+  - '21.68'
+  - ''
+- - ''
+  - B6P-VH-FB-B
+  - '19.80'
+  - '25.64'
+  - ''
+- - ''
+  - B7P-VH-FB-BB8P-VH-FB-B
+  - 23.76 27.72
+  - 29.60 33.56
+  - ''
+- - ''
+  - B8P-VH-FB-BB9P-VH-FB-B
+  - 27.72 31.68
+  - 33.56 37.52
+  - ''
+- - ''
+  - B10P-VH-FB-B
+  - '35.64'
+  - '41.48'
+  - ''
+records:
+- dimensions_(mm): A
+  col_3: B
+- model_no: B2P-VH-FB-B
+  dimensions_(mm): '3.96'
+  col_3: '9.80'
+- model_no: B2P-VH-FB-BB3P-VH-FB-B
+  dimensions_(mm): '7.92'
+  col_3: '13.76'
+- model_no: B4P-VH-FB-B
+  dimensions_(mm): '11.88'
+  col_3: '17.72'
+- model_no: B5P-VH-FB-B
+  dimensions_(mm): '15.84'
+  col_3: '21.68'
+- model_no: B6P-VH-FB-B
+  dimensions_(mm): '19.80'
+  col_3: '25.64'
+- model_no: B7P-VH-FB-BB8P-VH-FB-B
+  dimensions_(mm): 23.76 27.72
+  col_3: 29.60 33.56
+- model_no: B8P-VH-FB-BB9P-VH-FB-B
+  dimensions_(mm): 27.72 31.68
+  col_3: 33.56 37.52
+- model_no: B10P-VH-FB-B
+  dimensions_(mm): '35.64'
+  col_3: '41.48'

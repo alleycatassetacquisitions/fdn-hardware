@@ -1,0 +1,131 @@
+source: IP101GRI.pdf
+page: 63
+title: 7.5 Thermal Data Table 22Thermal Data
+header:
+- ''
+- Package
+- ''
+- Theta JA
+- Theta JA
+- Theta JA
+- ''
+- Theta JC
+- Theta JC
+- ''
+- Psi JT
+- ''
+- Units
+- ''
+- ''
+- PCB Layers
+- ''
+- ''
+- Conditions
+- ''
+rows:
+- - 48-PIN LQFP
+  - ''
+  - ''
+  - '83.2'
+  - ''
+  - ''
+  - '42.8'
+  - ''
+  - ''
+  - '10.7'
+  - ''
+  - oC/Wo
+  - ''
+  - ''
+  - '2'
+  - ''
+  - ''
+  - 1) FR4 PCB size 113mm * 95.8mm, 2) 1oz Cu for each layer, 3) 1.6mm PCB thickness,
+    4) Air flow @ 0m/sec.
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - '75.3'
+  - ''
+  - ''
+  - '42.4'
+  - ''
+  - ''
+  - '10.5'
+  - ''
+  - oC/Wo
+  - ''
+  - ''
+  - '4'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - 32-PIN QFN
+  - ''
+  - ''
+  - '49.1'
+  - ''
+  - ''
+  - '30.6'
+  - ''
+  - ''
+  - '13.7'
+  - ''
+  - oC/Wo
+  - ''
+  - ''
+  - '2'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - '35.2'
+  - ''
+  - ''
+  - '26.3'
+  - ''
+  - ''
+  - '5.0'
+  - ''
+  - oC/W
+  - ''
+  - ''
+  - '4'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- col_0: 48-PIN LQFP
+  theta_ja: '83.2'
+  col_6: '42.8'
+  col_9: '10.7'
+  col_11: oC/Wo
+  col_14: '2'
+  col_17: 1) FR4 PCB size 113mm * 95.8mm, 2) 1oz Cu for each layer, 3) 1.6mm PCB thickness,
+    4) Air flow @ 0m/sec.
+- theta_ja: '75.3'
+  col_6: '42.4'
+  col_9: '10.5'
+  col_11: oC/Wo
+  col_14: '4'
+- col_0: 32-PIN QFN
+  theta_ja: '49.1'
+  col_6: '30.6'
+  col_9: '13.7'
+  col_11: oC/Wo
+  col_14: '2'
+- theta_ja: '35.2'
+  col_6: '26.3'
+  col_9: '5.0'
+  col_11: oC/W
+  col_14: '4'

@@ -1,0 +1,34 @@
+source: VHR-2N-BK.pdf
+page: 2
+title: '(AWG #16.) 2. When using retainer mountable type housing, applicable wire''s
+  insulation O. D. shall be 1.7 to 2.2 mm.'
+header:
+- Contact
+- Crimpingmachine
+- Applicator
+- ''
+- ''
+rows:
+- - ''
+  - ''
+  - Crimp applicator
+  - Dies
+  - Crimp applicator with dies
+- - ''
+  - AP-K2N
+  - MKS-L
+  - MK/SVH-21-11
+  - ''
+- - ''
+  - ''
+  - ''
+  - MK/SVH-41-11
+  - ''
+records:
+- applicator: Crimp applicator
+  col_3: Dies
+  col_4: Crimp applicator with dies
+- crimpingmachine: AP-K2N
+  applicator: MKS-L
+  col_3: MK/SVH-21-11
+- col_3: MK/SVH-41-11

@@ -1,0 +1,55 @@
+source: LTR-390UV-01.pdf
+page: 21
+title: Table 1
+header:
+- ''
+- '0x19'
+- '0x19'
+- ''
+- INT_CFG (default = 0x10)
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - ''
+  - ''
+  - Bit 7
+  - ''
+  - Bit 6
+  - Bit 5
+  - Bit 4
+  - Bit 3
+  - Bit 2
+  - Bit 1
+  - Bit 0
+- - ''
+  - ''
+  - ''
+  - Reserved
+  - ''
+  - ''
+  - LS_INT_SEL
+  - ''
+  - LS_VAR_MODE
+  - LS_INT_EN
+  - Reserved
+  - ''
+records:
+- col_3: Bit 7
+  col_5: Bit 6
+  col_6: Bit 5
+  col_7: Bit 4
+  col_8: Bit 3
+  col_9: Bit 2
+  col_10: Bit 1
+  col_11: Bit 0
+- col_3: Reserved
+  col_6: LS_INT_SEL
+  col_8: LS_VAR_MODE
+  col_9: LS_INT_EN
+  col_10: Reserved

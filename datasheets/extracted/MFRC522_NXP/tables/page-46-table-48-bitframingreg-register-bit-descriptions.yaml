@@ -1,0 +1,76 @@
+source: MFRC522_NXP.pdf
+page: 46
+title: Table 48.BitFramingReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - StartSend
+  - '1'
+  - starts the transmission of dataonly valid in combination with the Transceive command
+- - 6 to 4
+  - RxAlign[2:0]
+  - ''
+  - 'used for reception of bit-oriented frames: defines the bit position for the first
+    bit received to be stored in the FIFO bufferexample:'
+- - ''
+  - ''
+  - '0'
+  - LSB of the received bit is stored at bit position 0, the second received bit is
+    stored at bit position 1
+- - ''
+  - ''
+  - '1'
+  - LSB of the received bit is stored at bit position 1, the second received bit is
+    stored at bit position 2
+- - ''
+  - ''
+  - '7'
+  - LSB of the received bit is stored at bit position 7, the second received bit is
+    stored in the next byte that follows at bit position 0 These bits are only to
+    be used for bitwise anticollision at 106 kBd, for all other modes they are set
+    to 0
+- - '3'
+  - reserved
+  - '-'
+  - reserved for future use
+- - 2 to 0
+  - TxLastBits[2:0]
+  - '-'
+  - 'used for transmission of bit oriented frames: defines the number of bits of the
+    last byte that will be transmitted000b indicates that all bits of the last byte
+    will be transmitted'
+records:
+- bit: '7'
+  symbol: StartSend
+  value: '1'
+  description: starts the transmission of dataonly valid in combination with the Transceive
+    command
+- bit: 6 to 4
+  symbol: RxAlign[2:0]
+  description: 'used for reception of bit-oriented frames: defines the bit position
+    for the first bit received to be stored in the FIFO bufferexample:'
+- value: '0'
+  description: LSB of the received bit is stored at bit position 0, the second received
+    bit is stored at bit position 1
+- value: '1'
+  description: LSB of the received bit is stored at bit position 1, the second received
+    bit is stored at bit position 2
+- value: '7'
+  description: LSB of the received bit is stored at bit position 7, the second received
+    bit is stored in the next byte that follows at bit position 0 These bits are only
+    to be used for bitwise anticollision at 106 kBd, for all other modes they are
+    set to 0
+- bit: '3'
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: 2 to 0
+  symbol: TxLastBits[2:0]
+  value: '-'
+  description: 'used for transmission of bit oriented frames: defines the number of
+    bits of the last byte that will be transmitted000b indicates that all bits of
+    the last byte will be transmitted'

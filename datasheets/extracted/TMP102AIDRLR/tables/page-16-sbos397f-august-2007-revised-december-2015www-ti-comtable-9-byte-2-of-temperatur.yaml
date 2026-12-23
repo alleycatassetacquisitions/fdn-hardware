@@ -1,0 +1,31 @@
+source: TMP102AIDRLR.pdf
+page: 16
+title: SBOS397F –AUGUST 2007–REVISED DECEMBER 2015www.ti.comTable 9. Byte 2 of Temperature
+  Register(1)
+header:
+- D7
+- D6
+- D5
+- D4
+- D3
+- D2
+- D1
+- D0
+rows:
+- - T3 (T4)
+  - T2 (T3)
+  - T1 (T2)
+  - T0 (T1)
+  - 0 (T0)
+  - 0 (0)
+  - 0 (0)
+  - 0 (1)
+records:
+- d7: T3 (T4)
+  d6: T2 (T3)
+  d5: T1 (T2)
+  d4: T0 (T1)
+  d3: 0 (T0)
+  d2: 0 (0)
+  d1: 0 (0)
+  d0: 0 (1)

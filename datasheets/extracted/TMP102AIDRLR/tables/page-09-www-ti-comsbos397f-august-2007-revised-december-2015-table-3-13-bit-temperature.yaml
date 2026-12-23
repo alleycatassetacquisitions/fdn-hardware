@@ -1,0 +1,88 @@
+source: TMP102AIDRLR.pdf
+page: 9
+title: www.ti.comSBOS397F –AUGUST 2007–REVISED DECEMBER 2015 Table 3. 13-Bit Temperature
+  Data Format
+header:
+- TEMPERATURE (°C)
+- DIGITAL OUTPUT (BINARY)
+- HEX
+rows:
+- - '150'
+  - 0 1001 0110 0000
+  - 0960
+- - '128'
+  - 0 1000 0000 0000
+  - 0800
+- - '127.9375'
+  - 0 0111 1111 1111
+  - 07FF
+- - '100'
+  - 0 0110 0100 0000
+  - '0640'
+- - '80'
+  - 0 0101 0000 0000
+  - '0500'
+- - '75'
+  - 0 0100 1011 0000
+  - 04B0
+- - '50'
+  - 0 0011 0010 0000
+  - '0320'
+- - '25'
+  - 0 0001 1001 0000
+  - 0190
+- - '0.25'
+  - 0 0000 0000 0100
+  - '0004'
+- - '0'
+  - 0 0000 0000 0000
+  - '0000'
+- - –0.25
+  - 1 1111 1111 1100
+  - 1FFC
+- - –25
+  - 1 1110 0111 0000
+  - 1E70
+- - –55
+  - 1 1100 1001 0000
+  - 1C90
+records:
+- temperature_(°c): '150'
+  digital_output_(binary): 0 1001 0110 0000
+  hex: 0960
+- temperature_(°c): '128'
+  digital_output_(binary): 0 1000 0000 0000
+  hex: 0800
+- temperature_(°c): '127.9375'
+  digital_output_(binary): 0 0111 1111 1111
+  hex: 07FF
+- temperature_(°c): '100'
+  digital_output_(binary): 0 0110 0100 0000
+  hex: '0640'
+- temperature_(°c): '80'
+  digital_output_(binary): 0 0101 0000 0000
+  hex: '0500'
+- temperature_(°c): '75'
+  digital_output_(binary): 0 0100 1011 0000
+  hex: 04B0
+- temperature_(°c): '50'
+  digital_output_(binary): 0 0011 0010 0000
+  hex: '0320'
+- temperature_(°c): '25'
+  digital_output_(binary): 0 0001 1001 0000
+  hex: 0190
+- temperature_(°c): '0.25'
+  digital_output_(binary): 0 0000 0000 0100
+  hex: '0004'
+- temperature_(°c): '0'
+  digital_output_(binary): 0 0000 0000 0000
+  hex: '0000'
+- temperature_(°c): –0.25
+  digital_output_(binary): 1 1111 1111 1100
+  hex: 1FFC
+- temperature_(°c): –25
+  digital_output_(binary): 1 1110 0111 0000
+  hex: 1E70
+- temperature_(°c): –55
+  digital_output_(binary): 1 1100 1001 0000
+  hex: 1C90

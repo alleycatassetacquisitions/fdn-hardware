@@ -1,0 +1,37 @@
+source: SXH-001T-P0.6.pdf
+page: 2
+title: 3. SXH-001T-P0.6N is low-insertion force type contact, for easier insertion/
+  withdrawal, which would be less resistant to the vibration.
+header:
+- Contact
+- Crimpingmachine
+- Applicator
+- ''
+- ''
+rows:
+- - ''
+  - ''
+  - Crimp applicator
+  - Dies
+  - Crimp applicator with dies
+- - ''
+  - AP-K2N
+  - MKS-L
+  - MK/SXH-002-06
+  - APLMK SXH002-06
+- - ''
+  - ''
+  - '*MKS-SC'
+  - SC/SXH-002-06
+  - APLSC SXH002-06
+records:
+- applicator: Crimp applicator
+  col_3: Dies
+  col_4: Crimp applicator with dies
+- crimpingmachine: AP-K2N
+  applicator: MKS-L
+  col_3: MK/SXH-002-06
+  col_4: APLMK SXH002-06
+- applicator: '*MKS-SC'
+  col_3: SC/SXH-002-06
+  col_4: APLSC SXH002-06

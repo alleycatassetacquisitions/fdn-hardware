@@ -1,0 +1,144 @@
+source: SN74AHCT1G125DBVR.pdf
+page: 2
+title: electrical characteristics over recommended operating free-air temperature
+  range (unlessotherwise noted)
+header:
+- PARAMETERPARAMETER
+- TEST CONDITIONSTEST CONDITIONS
+- VVCC
+- TA = 25°C
+- MINMINMAXMAX
+- UNITUNIT
+rows:
+- - ''
+  - ''
+  - ''
+  - TA = 25 MINTYPMAX
+  - ''
+  - ''
+- - VVOH
+  - "IOH = −50 \x01A"
+  - 4 5 V4.5 V
+  - 4.44.5
+  - '4.4'
+  - VV
+- - ''
+  - IOH = −50 IOH = −8 mA
+  - ''
+  - '3.94'
+  - '3.8'
+  - ''
+- - VVOL
+  - "IOH = −8 mAIOL = 50 \x01A"
+  - 4 5 V4.5 V
+  - '0.1'
+  - '0.1'
+  - VV
+- - ''
+  - IOL = 50 IOL = 8 mA
+  - ''
+  - '0.36'
+  - '0.44'
+  - ''
+- - II
+  - IOL = 8 mAVI = 5.5 V or GND
+  - 0 V to 5.5 V
+  - ±0.1
+  - ±1
+  - "\x01A"
+- - IIIOZ
+  - VI = 5.5 V or GNDVO = VCC or GND
+  - 5.5 V
+  - ±0.25
+  - ±2.5
+  - "\x01A"
+- - IOZICC
+  - VO = VCC or GNDVI = VCC or GND,IO = 0
+  - 5.5 V
+  - '1'
+  - '10'
+  - "\x01A"
+- - ICCICC‡ ∆
+  - VI = VCC or GND,IO = 0 One input at 3.4 V,Other input at VCC or GND
+  - 5.5 V
+  - '1.35'
+  - '1.5'
+  - mA
+- - Ci
+  - VI = VCC or GND
+  - 5 V
+  - '410'
+  - '10'
+  - pF
+- - CiCo ‡ This is the increase in supply current for each input at one of the specified
+    TTL voltage levels, rather than 0 V or VCC.
+  - VI = VCC or GNDVO = VCC or GND ‡ This is the increase in supply current for each
+    input at one of the specified TTL voltage levels, rather than 0 V or VCC.
+  - 5 V ‡ This is the increase in supply current for each input at one of the specified
+    TTL voltage levels, rather than 0 V or VCC.
+  - 10 ‡ This is the increase in supply current for each input at one of the specified
+    TTL voltage levels, rather than 0 V or VCC.
+  - ‡ This is the increase in supply current for each input at one of the specified
+    TTL voltage levels, rather than 0 V or VCC.
+  - pF
+records:
+- ta_=_25°c: TA = 25 MINTYPMAX
+- parameterparameter: VVOH
+  test_conditionstest_conditions: "IOH = −50 \x01A; IOH = −50 IOH = −8 mA"
+  vvcc: 4 5 V4.5 V
+  ta_=_25°c: 4.44.5
+  minminmaxmax: '4.4'
+  unitunit: VV
+  ta_=_25°c_2: '3.94'
+  minminmaxmax_2: '3.8'
+- parameterparameter: VVOL
+  test_conditionstest_conditions: "IOH = −8 mAIOL = 50 \x01A; IOL = 50 IOL = 8 mA"
+  vvcc: 4 5 V4.5 V
+  ta_=_25°c: '0.1'
+  minminmaxmax: '0.1'
+  unitunit: VV
+  ta_=_25°c_2: '0.36'
+  minminmaxmax_2: '0.44'
+- parameterparameter: II
+  test_conditionstest_conditions: IOL = 8 mAVI = 5.5 V or GND
+  vvcc: 0 V to 5.5 V
+  ta_=_25°c: ±0.1
+  minminmaxmax: ±1
+  unitunit: "\x01A"
+- parameterparameter: IIIOZ
+  test_conditionstest_conditions: VI = 5.5 V or GNDVO = VCC or GND
+  vvcc: 5.5 V
+  ta_=_25°c: ±0.25
+  minminmaxmax: ±2.5
+  unitunit: "\x01A"
+- parameterparameter: IOZICC
+  test_conditionstest_conditions: VO = VCC or GNDVI = VCC or GND,IO = 0
+  vvcc: 5.5 V
+  ta_=_25°c: '1'
+  minminmaxmax: '10'
+  unitunit: "\x01A"
+- parameterparameter: ICCICC‡ ∆
+  test_conditionstest_conditions: VI = VCC or GND,IO = 0 One input at 3.4 V,Other
+    input at VCC or GND
+  vvcc: 5.5 V
+  ta_=_25°c: '1.35'
+  minminmaxmax: '1.5'
+  unitunit: mA
+- parameterparameter: Ci
+  test_conditionstest_conditions: VI = VCC or GND
+  vvcc: 5 V
+  ta_=_25°c: '410'
+  minminmaxmax: '10'
+  unitunit: pF
+- parameterparameter: CiCo ‡ This is the increase in supply current for each input
+    at one of the specified TTL voltage levels, rather than 0 V or VCC.
+  test_conditionstest_conditions: VI = VCC or GNDVO = VCC or GND ‡ This is the increase
+    in supply current for each input at one of the specified TTL voltage levels, rather
+    than 0 V or VCC.
+  vvcc: 5 V ‡ This is the increase in supply current for each input at one of the
+    specified TTL voltage levels, rather than 0 V or VCC.
+  ta_=_25°c: 10 ‡ This is the increase in supply current for each input at one of
+    the specified TTL voltage levels, rather than 0 V or VCC.
+  minminmaxmax: ‡ This is the increase in supply current for each input at one of
+    the specified TTL voltage levels, rather than 0 V or VCC.
+  unitunit: pF

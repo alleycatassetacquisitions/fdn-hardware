@@ -1,0 +1,25 @@
+# Merged 2026-12-18 from fdn-v2-hardware blocks/uv-sensor-io.yaml and the ambient connector of
+# blocks/cooling.yaml. /design-consultant reconfirms.
+id: central.sensors-io
+board: central
+description: >
+  Two 4P JST PH right-angle I²C ports on one bus (module GPIO12/13): J_AMBIENT to board ambient-temp
+  (TMP102, 0x48) and J_UV to board uv-sensor (LTR-390UV-01, 0x53). Sensors live on their satellites.
+status: carried-over
+rails: [V3V3, GND]
+interconnects: [ic-ambient, ic-uv]
+electromechanical:
+  - {refIntent: J_AMBIENT, mpn: S4B-PH-K-S(LF)(SN), lcsc: C157926, pins: [V3V3, GND, I2C_SDA, I2C_SCL]}
+  - {refIntent: J_UV, mpn: S4B-PH-K-S(LF)(SN), lcsc: C157926, pins: [V3V3, GND, I2C_SDA, I2C_SCL]}
+passives:
+  - {refIntent: R_SDA_PU, value: 4.7k, role: I2C_SDA pull-up to V3V3, once per bus, critical: true, note: q-i2c-pullups}
+  - {refIntent: R_SCL_PU, value: 4.7k, role: I2C_SCL pull-up to V3V3, once per bus, critical: true, note: q-i2c-pullups}
+  - {refIntent: R_SER_x, value: 100ohm, role: series on SDA/SCL at each connector (cable leaves the board), critical: false}
+protection: ESD at each connector (q-protection-scope; PDN standard SRV05-4-P-T7 or PRTR5V0U2X candidate)
+nets: [V3V3, GND, I2C_SDA, I2C_SCL]
+openQuestions:
+  - "q-i2c-pullups — closed 2026-12-20: the module has no I²C pull-ups, the central board owns the only set"
+  - "q-i2c-addresses — 0x48 / 0x53 vs the IS31FL3236A addresses; no host codec any more"
+  - "q-uv-location — LTR-390 INT stays unrouted unless needed"
+drawnAt: null
+reviewedAt: null

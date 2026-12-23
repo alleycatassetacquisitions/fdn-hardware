@@ -1,0 +1,6 @@
+
+![](../images/SMBJ15A.pdf-0006-01.png)
+
+<!-- Start of picture text -->
+Part Numbering System Part Marking System<br>SMBJ XXX C A<br>Manufacture Site/ COO Cathode Band<br>Blank : China + Ex-China (for uni-directional products only)<br>-E : Ex-China<br>Littelfuse Logo<br>5% VBR Voltage Tolerance<br>Bi-Directional XX Marking Code<br>VR Voltage YMXXX Trace Code Marking<br>Series   Y:Year Code<br>  M: Month Code<br>  XXX: Lot Code<br>Ordering and Packaging Optionsrdering and Packaging Options<br>Part number Component Package  Quantity Packaging Option Packaging Specification Manufacture Site/ COO<br>SMBJxxxXX DO-214AA 3000 Tape & Reel - 12mm tape/13” reel EIA STD RS-481 China + Ex-China<br>SMBJxxxXX-E (1)(2) DO-214AA 3000 Tape & Reel - 12mm tape/13” reel EIA STD RS-481 Ex-China<br>Footnote:<br>1. Uni-directional products voltage range from 5 V to 250 V.<br>2. Bi-directional products voltage range from 5 V to 250 V.<br>Tape and Reel Specification<br>0.157<br>(4.0)<br>0.47<br>(12.0) Cathode<br>0.315 0.059 DIA Cover tape<br>(8.0) (1.5)<br>13.0 (330)<br>Dimensions are in inches<br>0.80 (20.2)  (and millimeters).<br>Arbor Hole Dia.<br>Direction of Feed<br>0.49<br>(12.5)<br>Label<br>F<br><!-- End of picture text -->
+

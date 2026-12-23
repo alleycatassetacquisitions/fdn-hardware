@@ -1,0 +1,25 @@
+# Revised 2026-12-20: three 600 mm 12 V noodles on one board, one 7-pin cable, no converter.
+id: central.v12-out
+board: central
+status: consultation-open   # blocked on q-noodle-load (verify), q-v12-connector, q-fuse-ratings, q-noodle-connector
+revised: 2026-12-20
+inputs: [V12V (after F1 and bulk)]
+outputs: [V12V_OUT]
+satellite: noodles (three 600 mm 12 V LED noodles, one board)
+chain:
+  - V12V -> branch PPTC (>=16 V rated; hold >= 0.5 A, trips below F1)
+  - V12V_OUT net -> keyed 7-pin connector (V12V_OUT x2, GND x2, NOODLE_PWM1/2/3), not JST PH, not the J1 family
+  - local bulk ~10 uF, >=25 V rated, at the connector
+budget:
+  planning_peak_a: 0.31    # 3 x ~0.10 A, estimated (see below); size parts for >= 0.5 A
+  noodle_w_each: 1.22      # 600 mm x 2.03 W/m
+  basis: "user's bench test, 1200 mm noodle at 21 V / 0.116 A = 2.44 W = 2.03 W/m, same brightness per metre assumed"
+  cable_cm: "<30"
+protection:
+  tvs: none at connector (cable <30 cm). Add one if cable >30 cm or load is inductive/hot-swapped.
+  reverse_polarity: none on branch; keying prevents mis-mating.
+  fuse_coordination: branch PPTC trips well below F1.
+notes:
+  - MF-MSMF200L-2 (8 V) cannot be used here.
+  - Verify the noodle's rated power: if it is rated above 1.22 W at 12 V, firmware caps the duty to the tested brightness.
+  - Keep 12 V copper and this connector away from the module and signal connectors.

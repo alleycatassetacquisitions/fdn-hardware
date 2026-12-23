@@ -1,0 +1,63 @@
+source: SN74AHCT1G125DBVR.pdf
+page: 2
+title: recommended operating conditions (see Note 3)
+header:
+- ''
+- MINMAX
+- UNIT
+rows:
+- - VCCSupply voltage
+  - 4.55.5
+  - V
+- - VCCVIHHigh-level input voltage
+  - '2'
+  - V
+- - VIHVILLow-level input voltage
+  - '0.8'
+  - V
+- - VILVIInput voltage
+  - '05.5'
+  - V
+- - VIVOOutput voltage
+  - 0VCC
+  - V
+- - VOIOHHigh-level output current
+  - VCC −8
+  - mA
+- - IOHIOLLow-level output current
+  - '8'
+  - mA
+- - IOL ∆t/∆vInput transition rise or fall rate
+  - '20'
+  - ns/V
+- - TAOperating free-air temperature
+  - −4085
+  - °C
+records:
+- col_0: VCCSupply voltage
+  minmax: 4.55.5
+  unit: V
+- col_0: VCCVIHHigh-level input voltage
+  minmax: '2'
+  unit: V
+- col_0: VIHVILLow-level input voltage
+  minmax: '0.8'
+  unit: V
+- col_0: VILVIInput voltage
+  minmax: '05.5'
+  unit: V
+- col_0: VIVOOutput voltage
+  minmax: 0VCC
+  unit: V
+- col_0: VOIOHHigh-level output current
+  minmax: VCC −8
+  unit: mA
+- col_0: IOHIOLLow-level output current
+  minmax: '8'
+  unit: mA
+- col_0: IOL ∆t/∆vInput transition rise or fall rate
+  minmax: '20'
+  unit: ns/V
+- col_0: TAOperating free-air temperature
+  minmax: −4085
+  unit: °C

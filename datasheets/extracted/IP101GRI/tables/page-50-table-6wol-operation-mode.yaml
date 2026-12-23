@@ -1,0 +1,76 @@
+source: IP101GRI.pdf
+page: 50
+title: Table 6WOL+ operation mode
+header:
+- Register Page17
+- ''
+- ''
+- Description
+rows:
+- - Sleeping
+  - Sleep
+  - Wake
+  - ''
+- - (Reg17.2)
+  - (Reg17.1)
+  - (Reg17.0)
+  - ''
+- - '0'
+  - '0'
+  - '0'
+  - IP101G is in normal mode.
+- - '0'
+  - x
+  - '1'
+  - IP101G has been changed to normal mode.
+- - '0'
+  - '1'
+  - '0'
+  - IP101G is in normal mode and it’s ready for sleeping in WOL+ slave mode. CPU may
+    set Page4 Reg16[5] as 1 to force sleep.
+- - '1'
+  - x
+  - '0'
+  - IP101G is in WOL+ sleep mode.
+- - '1'
+  - '0'
+  - '1'
+  - IP101G is in WOL+ sleep mode and it’s ready for wake up inWOL+ slave mode. CPU
+    may set Page4 Reg16[5] as 1 to forcewake up.
+- - '1'
+  - '1'
+  - '1'
+  - IP101G is in WOL+ sleep mode.
+records:
+- register_page17: Sleeping
+  col_1: Sleep
+  col_2: Wake
+- register_page17: (Reg17.2)
+  col_1: (Reg17.1)
+  col_2: (Reg17.0)
+- register_page17: '0'
+  col_1: '0'
+  col_2: '0'
+  description: IP101G is in normal mode.
+- register_page17: '0'
+  col_1: x
+  col_2: '1'
+  description: IP101G has been changed to normal mode.
+- register_page17: '0'
+  col_1: '1'
+  col_2: '0'
+  description: IP101G is in normal mode and it’s ready for sleeping in WOL+ slave
+    mode. CPU may set Page4 Reg16[5] as 1 to force sleep.
+- register_page17: '1'
+  col_1: x
+  col_2: '0'
+  description: IP101G is in WOL+ sleep mode.
+- register_page17: '1'
+  col_1: '0'
+  col_2: '1'
+  description: IP101G is in WOL+ sleep mode and it’s ready for wake up inWOL+ slave
+    mode. CPU may set Page4 Reg16[5] as 1 to forcewake up.
+- register_page17: '1'
+  col_1: '1'
+  col_2: '1'
+  description: IP101G is in WOL+ sleep mode.

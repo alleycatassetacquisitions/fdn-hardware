@@ -1,0 +1,53 @@
+source: IP101GRI.pdf
+page: 31
+title: MMD register 3.0
+header:
+- Page
+- MII
+- ROM
+- R/W
+- Description
+- Default
+rows:
+- - PCS Control 1 Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - --
+  - 3.0[15:11]
+  - ''
+  - RO
+  - ReservedIgnore when read
+  - '0'
+- - --
+  - 3.0.10
+  - ''
+  - R/W
+  - Clock stop enable1 = IP101G may stop xMII Rx clock during LPI0 = Clock not stoppable
+  - '0'
+- - --
+  - 3.0[9:0]
+  - ''
+  - RO
+  - ReservedIgnore when read
+  - '0'
+records:
+- page: PCS Control 1 Register
+- page: --
+  mii: 3.0[15:11]
+  r/w: RO
+  description: ReservedIgnore when read
+  default: '0'
+- page: --
+  mii: 3.0.10
+  r/w: R/W
+  description: Clock stop enable1 = IP101G may stop xMII Rx clock during LPI0 = Clock
+    not stoppable
+  default: '0'
+- page: --
+  mii: 3.0[9:0]
+  r/w: RO
+  description: ReservedIgnore when read
+  default: '0'

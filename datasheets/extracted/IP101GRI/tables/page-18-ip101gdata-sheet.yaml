@@ -1,0 +1,165 @@
+source: IP101GRI.pdf
+page: 18
+title: IP101GData Sheet
+header:
+- IP101GR/GRI
+- ''
+- ''
+- ''
+- ''
+rows:
+- - Pin no.
+  - Label
+  - Type Reset
+  - Type Reset
+  - Description
+- - ''
+  - ''
+  - ''
+  - State
+  - ''
+- - '3'
+  - X2
+  - O
+  - O
+  - '25MHz Crystal Output: Connects to crystal to providethe 25MHz output. It must
+    be left open when X1 is drivenwith an external 25MHz oscillator.'
+- - '2'
+  - X1
+  - I
+  - I
+  - '25MHz Crystal Input: Connects to crystal to provide the25MHz crystal input. If
+    a 25MHz oscillator is used, connect X1 to the oscillator’s output. If a 50MHz
+    clock isappliedtopin10TXCLK/50M_CLKI,X1mustbeconnected to GND.'
+- - '32'
+  - RESET_N
+  - I
+  - I (PU)
+  - 'RESET_N: Enable a low status signal will reset the chip. For a complete reset
+    function. 25MHz clock (x1) must beactive for a minimum of 10 clock cycles before
+    the risingedge of RESET_N. Chip will be able to operate after2.5ms delay of the
+    rising edge of RESET_N. The 2.5msextension is to ensure the stability of system
+    power.'
+- - '25'
+  - ISET
+  - I
+  - I
+  - 'Bandgap Circuit Resistor: Thispinshouldbeconnected to GND via a 6.19KΩ(1%) resistor
+    to definethe standard current of the internal circuit.'
+- - '11'
+  - LED0/PHY_AD0
+  - O/LI
+  - Hi-Z
+  - LED 0 and PHY Address [0] LED 0 LED mode12 LED0LinkLink /ACT(blinking)
+- - '12'
+  - LED3/PHY_AD3
+  - O/LI (PD)
+  - Hi-Z
+  - LED 3 and PHY Address [3] LED3 LED mode12 LED3100M Link /ACT100M Link
+- - '24'
+  - TEST_ON
+  - I (PD)
+  - I (PD)
+  - 'Test Enable: Set this pin to high to enable Test mode. For normal operation,
+    this pin doesn’t need to beconnected.'
+- - Power and Ground
+  - ''
+  - ''
+  - ''
+  - ''
+- - '28'
+  - REGOUT
+  - P
+  - P
+  - 'Regulator Power Output: This is a regulator poweroutput. A 10uF and 0.1uF should
+    be connected to this pinto filter the power noise.'
+- - '13'
+  - VDDIO
+  - P
+  - P
+  - 'Digital Power input: IP101GR/GRI: Either 3.3V or 2.5V for I/O power supply.'
+- - '31'
+  - AVDD33
+  - P
+  - P
+  - '3.3V Analog power input: This is a 3.3V power supplyfor analog circuitry, and
+    it should be decoupled carefully.'
+- - BottomPAD
+  - GND
+  - P
+  - P
+  - Ground.
+records:
+- ip101gr/gri: Pin no.
+  col_1: Label
+  col_2: Type Reset
+  col_3: Type Reset
+  col_4: Description
+- col_3: State
+- ip101gr/gri: '3'
+  col_1: X2
+  col_2: O
+  col_3: O
+  col_4: '25MHz Crystal Output: Connects to crystal to providethe 25MHz output. It
+    must be left open when X1 is drivenwith an external 25MHz oscillator.'
+- ip101gr/gri: '2'
+  col_1: X1
+  col_2: I
+  col_3: I
+  col_4: '25MHz Crystal Input: Connects to crystal to provide the25MHz crystal input.
+    If a 25MHz oscillator is used, connect X1 to the oscillator’s output. If a 50MHz
+    clock isappliedtopin10TXCLK/50M_CLKI,X1mustbeconnected to GND.'
+- ip101gr/gri: '32'
+  col_1: RESET_N
+  col_2: I
+  col_3: I (PU)
+  col_4: 'RESET_N: Enable a low status signal will reset the chip. For a complete
+    reset function. 25MHz clock (x1) must beactive for a minimum of 10 clock cycles
+    before the risingedge of RESET_N. Chip will be able to operate after2.5ms delay
+    of the rising edge of RESET_N. The 2.5msextension is to ensure the stability of
+    system power.'
+- ip101gr/gri: '25'
+  col_1: ISET
+  col_2: I
+  col_3: I
+  col_4: 'Bandgap Circuit Resistor: Thispinshouldbeconnected to GND via a 6.19KΩ(1%)
+    resistor to definethe standard current of the internal circuit.'
+- ip101gr/gri: '11'
+  col_1: LED0/PHY_AD0
+  col_2: O/LI
+  col_3: Hi-Z
+  col_4: LED 0 and PHY Address [0] LED 0 LED mode12 LED0LinkLink /ACT(blinking)
+- ip101gr/gri: '12'
+  col_1: LED3/PHY_AD3
+  col_2: O/LI (PD)
+  col_3: Hi-Z
+  col_4: LED 3 and PHY Address [3] LED3 LED mode12 LED3100M Link /ACT100M Link
+- ip101gr/gri: '24'
+  col_1: TEST_ON
+  col_2: I (PD)
+  col_3: I (PD)
+  col_4: 'Test Enable: Set this pin to high to enable Test mode. For normal operation,
+    this pin doesn’t need to beconnected.'
+- ip101gr/gri: Power and Ground
+- ip101gr/gri: '28'
+  col_1: REGOUT
+  col_2: P
+  col_3: P
+  col_4: 'Regulator Power Output: This is a regulator poweroutput. A 10uF and 0.1uF
+    should be connected to this pinto filter the power noise.'
+- ip101gr/gri: '13'
+  col_1: VDDIO
+  col_2: P
+  col_3: P
+  col_4: 'Digital Power input: IP101GR/GRI: Either 3.3V or 2.5V for I/O power supply.'
+- ip101gr/gri: '31'
+  col_1: AVDD33
+  col_2: P
+  col_3: P
+  col_4: '3.3V Analog power input: This is a 3.3V power supplyfor analog circuitry,
+    and it should be decoupled carefully.'
+- ip101gr/gri: BottomPAD
+  col_1: GND
+  col_2: P
+  col_3: P
+  col_4: Ground.

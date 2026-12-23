@@ -1,0 +1,16 @@
+source: IP101GRI.pdf
+page: 53
+title: 5.5 LED Blink Timing Table 9LED Blink Timing
+header:
+- LED mode
+- Blinking speed
+rows:
+- - Active LED blink
+  - On 26ms -> Off 78ms -> On 26ms -> Off 78ms …
+- - Collision LED blink
+  - On 26ms -> Off 78ms -> On 26ms -> Off 78ms …
+records:
+- led_mode: Active LED blink
+  blinking_speed: On 26ms -> Off 78ms -> On 26ms -> Off 78ms …
+- led_mode: Collision LED blink
+  blinking_speed: On 26ms -> Off 78ms -> On 26ms -> Off 78ms …

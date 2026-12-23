@@ -1,0 +1,757 @@
+# Part identity registry: symbol → LCSC, with selection status.
+#
+# Status lifecycle (see docs/workflow-plan.md §1 in kicad-assistant):
+#   ic-locked      ICs / electromechanical parts, chosen at IC intake — LCSC required
+#   value-only     Passive drawn on the schematic with a value, LCSC not yet chosen
+#   passive-locked Passive with LCSC assigned, after schematic review signed off
+#
+# Rule: passives stay at value-only until review passes. Do not fill passive LCSC
+# numbers during IC intake or while the user is still drawing.
+#
+# Boards: one entry per distinct part, shared across boards. `boards:` lists every
+# board the part is used on (an id, or {board, qty}). Optional: `datasheet:`,
+# `research: false`, `interconnect:`.
+#
+# 2026-12-18: every entry below was carried over from fdn-v2-hardware, where it was
+# ic-locked with its symbol/footprint already in the global library, a datasheet in
+# datasheets/ and (for ICs) a research pack in research/. MPN and LCSC are unchanged;
+# only `boards:` was added. /design-consultant may still revise any of them.
+# Stock and price figures are from 2026-11-24 … 2026-12-15 — re-check on order day.
+#
+# Shared parts with the PDN handheld: when a need here matches a part already used in
+# pdn-core-hardware or pdn-interface-hardware, use that exact MPN/LCSC (constraints.md,
+# "Shared parts with PDN"). Those PDN parts are NOT in this machine's global library yet:
+# /component-select locks them here and runs fetch-part. Candidates are listed in
+# design-log/ic-selection.md.
+
+library: global
+path: ${GLOBAL}
+
+parts:
+  # ---------------------------------------------------------------- central: power
+  - symbol: TPS62933DRLR
+    mpn: TPS62933DRLR
+    lcsc: C3200405
+    role: 12 V → 5 V / 3 A synchronous buck (V5V satellite star) and a second instance as the 12 V → 3.3 V / 3 A buck (V3V3, central.power-3v3, FB divider for 3.3 V).
+    boards: [{board: central, qty: 2}]
+    block: central.power-input
+    datasheet: datasheets/TPS62933.pdf
+    status: ic-locked
+    notes: >
+      Footprint: global:SOT-583-8_L2.1-W1.2-P0.50-LS1.6-BR. VIN 3.8-30 V (abs max 32 V), 3 A, 0.8 V ref.
+      Plain TPS62933 = PFM light-load, SS on pin 7, no PG. Extended, stock ~10.7k @ ~$0.47.
+      Rejected: MP2315GJ-Z (24 V max, ~$2.29), MP2315 clone, TPS62933F/O/P. Margin: q-buck-margin.
+
+  - symbol: AO4407A
+    mpn: AO4407A
+    lcsc: C16072
+    role: reverse-polarity P-MOSFET on the input (Q1)
+    boards: [central]
+    block: central.power-input
+    status: ic-locked
+    notes: >
+      Footprint: global:SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL. Vds −30 V, Vgs ±25 V, Id −9.2 A steady.
+      Chosen over AO3401A (Vgs ±12 V = the rail). Only 0.6 V Vgs margin under the TVS clamp (q-pfet-vgs).
+      Extended, stock ~4.1k @ $0.34. Alt: UMW AO4407A C2841482 (clone risk).
+      Note: PDN uses AO3415A (C133233, SOT-23, −20 V) — not suitable for a 12 V input with gate at GND.
+
+  - symbol: SMBJ15A_C83846
+    mpn: SMBJ15A
+    lcsc: C83846
+    role: input TVS, unidirectional 600 W (D1)
+    boards: [central]
+    block: central.power-input
+    status: ic-locked
+    notes: >
+      Footprint: global:SMB_L4.6-W3.6-LS5.3-RD. Littelfuse. 15 V standoff, 16.7-18.5 V breakdown,
+      24.4 V clamp @ 24.6 A (< buck 32 V abs max). Needs a regulated <=15 V brick. Extended, ~30.6k @ $0.13.
+
+  - symbol: MF-MSMF200L-2
+    mpn: MF-MSMF200L-2
+    lcsc: C89650
+    role: V5V star resettable fuse (satellite 5 V loads only; not the host feed)
+    boards: [central]
+    block: central.power-input
+    status: ic-locked
+    notes: >
+      Footprint: global:F1812. Ihold 2 A / Itrip 4 A / 8 V / ~20 mΩ. 8 V: never on 12 V.
+      Hold is 1.6 A at 50 °C vs ~2.4–2.6 A satellite peak (q-pptc-hold, open). PDN uses JK-MSMD500L-6
+      (C5224418, same F1812 footprint) — evaluate as the replacement under q-pptc-hold.
+
+  # ---------------------------------------------------------------- central: I/O
+  - symbol: AO3400A
+    mpn: AO3400A
+    lcsc: C20917
+    role: low-side PWM switch for the 5 V fan pair (one FET, one PWM) and the LED noodles (3)
+    boards: [{board: central, qty: 1}, {board: noodles, qty: 3}]   # 2026-12-20: 1 fan FET + 3 noodle FETs on the noodles board, 12 V rail
+    block: central.cooling
+    status: ic-locked
+    notes: >
+      Footprint: global:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR. Logic-level (Vth ~1.45 V), 30 V / 5.7 A.
+      Rejected: 2N7002 (undersized), SI2302. JLC Basic, ~1.5M @ ~$0.08.
+
+  # ---------------------------------------------------------------- central: module, Ethernet, USB
+  - symbol: null
+    mpn: ESP32-P4-Module-32MB-U
+    lcsc: null
+    role: Waveshare ESP32-P4 module (ESP32-P4NRW32X + ESP32-C6FH8, 32 MB flash, IPEX antenna), soldered by its 88 castellated pads (U_MOD)
+    boards: [central]
+    block: central.module
+    kind: connector
+    research: false   # pack already exists in research/ESP32-P4-Module/ (pins.md, power.md)
+    datasheet: datasheets/ESP32-P4-Module-datasheet.pdf
+    status: ic-locked
+    notes: >
+      Off-JLC on purpose (2026-12-20): not sold by LCSC/JLC (only the bare ESP32-P4NRW32 chip, stock 0). Buy from
+      Waveshare and hand-solder or consign it to the assembler. No symbol or footprint in the global library yet:
+      both are built by hand from the module datasheet and Waveshare's land-pattern zip (25 × 25 mm, 88 pads, 1 mm
+      pitch); this step is still open. Variant (16 vs 32 MB, -U) per q-module-variant.
+
+  - symbol: IP101GRI
+    mpn: IP101GRI
+    lcsc: C703537
+    role: 10/100 Ethernet PHY, RMII to the module (as on the ESP32-P4-Module-DEV-KIT)
+    boards: [central]
+    block: central.ethernet
+    status: ic-locked
+    notes: >
+      Footprint: global:QFN-32_L4.0-W4.0-P0.40-BL-EP2.7. IC Plus, 3.3 V, MII/RMII, 150 mW, −40…85 °C.
+      Same part as the dev kit, so the RMII circuit lifts directly (lift-sources.md). Extended, stock 17.4k @ $1.03.
+      Rejected: WIZNET-branded IP101GRI C910373 (1.2k stock, $1.76). Datasheet PDF not yet in datasheets/: LCSC and
+      mirrors block scripted download; save the IP101G family datasheet (IP101G-DS, rev R03) as datasheets/IP101GRI.pdf.
+
+  - symbol: USBLC6-2SC6_C2827654
+    mpn: USBLC6-2SC6
+    lcsc: C2827654
+    role: USB-C D+/D− ESD (central.mcu-support), PDN part (core D1)
+    boards: [central]
+    block: central.mcu-support
+    datasheet: datasheets/USBLC6-2SC6.pdf
+    status: ic-locked
+    notes: >
+      Footprint: global:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL. TECH PUBLIC second source of ST USBLC6-2, the exact PDN
+      LCSC (shared-parts rule). 5 V working, 0.35 pF. Datasheet on file is ST's usblc6-2 (same pinout and ratings class);
+      the TECH PUBLIC PDF is on the LCSC page. Extended, stock 165k @ $0.045.
+
+  # ---------------------------------------------------------------- IC intake 2026-12-20 (second batch)
+  - symbol: MF-MSMF050-2
+    mpn: MF-MSMF050-2
+    lcsc: C17313
+    role: V12V_OUT branch PPTC (noodle cable), trips before F1
+    boards: [central]
+    block: central.v12-out
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:F1812 (same as the star PPTC). 0.5 A hold / 1 A trip, Bourns. JLC text lists 15 V (Vmax, Bourns spec is 60 V): either clears the 16 V rule.
+      Extended, stock ~91.7k @ $0.095.
+
+  - symbol: TLC-MSMD250_16
+    mpn: TLC-MSMD250/16
+    lcsc: C262033
+    role: F1 input PPTC (12 V), hold 2.5 A, 16 V
+    boards: [central]
+    block: central.power-input
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:F1812. 2.5 A hold / 5 A trip, 16 V, TLC Electronic. Chosen 2026-12-20 over Bourns MF-MSMF250/16X-2
+      (C210838, same ratings, JLC stock 14): clone brand, 918 in stock @ $0.10. Bourns remains the drop-in if buying outside JLC.
+      Verify hold derating at temperature (q-fuse-ratings). Extended.
+
+  - symbol: HR911105A_C12074
+    mpn: HR911105A
+    lcsc: C12074
+    role: RJ45 with integrated 100M magnetics and LEDs, no PoE
+    boards: [central]
+    block: central.ethernet
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:RJ45-TH_HR911105A. HANRUN, right-angle shielded, 0-70 C. Check LED and shield pinout against the datasheet when drawing.
+      Extended, stock ~110k @ $1.73.
+
+  - symbol: SRV05-4-P-T7
+    mpn: SRV05-4-P-T7
+    lcsc: C85364
+    role: 4-line ESD array (Ethernet side, jack-breakout T/R1/R2/R3)
+    boards: [central, jack-breakout]
+    block: central.ethernet, jack-breakout.jack
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR. Exact PDN part (interface TV2/TV3). ProTek, 5 V, 3.5 pF.
+      Preferred (basic-class) part, stock ~70.7k @ $0.21. Rejected clones (Leiditech, MSKSEMI, TECH PUBLIC).
+
+  - symbol: SS14
+    mpn: SS14
+    lcsc: C2480
+    role: fan flyback Schottky (one across the fan pair)
+    boards: [central]
+    block: central.cooling
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:SMA_L4.2-W2.6-LS5.0-RD_1. MDD, 1 A / 40 V, 0.55 V at 1 A. Basic, stock ~2.0M @ $0.019.
+      Fans total about 0.5 A at 5 V, so 1 A is enough.
+
+  - symbol: TYPEC-304-ACP16
+    mpn: TYPEC-304-ACP16
+    lcsc: C2982555
+    role: USB-C receptacle, data only (GPIO24/25), never VBUS onto a rail
+    boards: [central]
+    block: central.mcu-support
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:USB-C-SMD_TYPE-C-16P-1. Exact PDN part (core). XUNPU, 16P, right-angle SMD, 20 V / 3 A.
+      Extended, stock ~73.7k @ $0.14. CC1/CC2 5.1 k to GND.
+
+  - symbol: NH-Z1921RGBA-SG
+    mpn: NH-Z1921RGBA-SG
+    lcsc: C2874118
+    role: RGB common-anode LED (fins and PDN backlight)
+    boards: [{board: fin-leds, qty: 11}, {board: pdn-interface, qty: 4}]
+    block: fin-leds / pdn-interface.leds
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:LED-ARRAY-SMD_4P-L2.2-W2.1-BR-RD. Exact PDN part, NationStar 2.1x2.1 mm. Vf R 2.1 / G 2.9 / B 2.9 V,
+      so anodes on V3V3 leave about 0.4 V headroom on G/B (the PDN proves it at 3.3 V, q-led-mpn). Max R 15 / G 8 / B 5 mA:
+      the 10 mA firmware cap in design.yaml exceeds G and B ratings, cap per channel in firmware.
+      Extended, stock ~58.7k @ $0.012. Fallback FM-3510RGBA-SG C727903.
+
+  - symbol: PJ-603-6A
+    mpn: PJ-603-6A
+    lcsc: C145809
+    role: 3.5 mm 5-pole TRRRS jack to the handheld (T/R1/R2/R3/S)
+    boards: [jack-breakout]
+    block: jack-breakout.jack
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:AUDIO-TH_PJ-603-6A. Korean Hroparts, right-angle TRRRS. JLC text says "SMD" but the imported footprint is
+      through-hole (AUDIO-TH): check land pattern, pole-to-pin map and panel reach against the datasheet before layout (q-link-jack).
+      Extended, stock only 184 for 2 boards. Share with the PDN projects.
+
+  - symbol: SN65DSI83ZXHR
+    mpn: SN65DSI83ZXHR
+    lcsc: C2871688
+    role: MIPI DSI to single-channel LVDS bridge (display-board)
+    boards: [display-board]
+    block: display-board.bridge
+    status: ic-locked
+    notes: >
+      Footprint: global:BGA-64_L5.0-W5.0-P0.50-BL_SN65DSI84ZQER (named after the DSI84 but a 5x5 mm, 0.5 mm 64-ball BGA; verify the
+      ball map against the DSI83 datasheet). Changed from ZQER (C702002, 0.65 mm BGA, JLC stock 0) on 2026-12-20: ZXHR has 69 in stock
+      @ $6.45. 0.5 mm pitch BGA on a 2-layer board needs via-in-pad or more layers: check the fab rules. 1.8 V supply, I2C configured.
+      Extended.
+
+  - symbol: AP2112K-1.8TRG1
+    mpn: AP2112K-1.8TRG1
+    lcsc: C176944
+    role: 1.8 V / 600 mA LDO for the DSI83 bridge, off the display-board 3.3 V
+    boards: [display-board]
+    block: display-board.power
+    status: ic-locked
+    notes: >
+      Footprint: global:SOT-25_L3.0-W1.6-P0.95-LS2.8-BL. Diodes Inc, 600 mA, dropout 0.5 V at 600 mA, VIN max 6 V, EN positive.
+      3.3 V to 1.8 V leaves 1.5 V headroom. Extended, stock ~30.7k @ $0.18.
+
+  # ---------------------------------------------------------------- connectors (both ends of every cable)
+  - symbol: B2P-VH
+    mpn: B2P-VH(LF)(SN)
+    lcsc: C160315
+    role: 12 V input cable, JST VH 3.96 mm 2P top-entry, both ends (power-jack J1, central J1)
+    boards: [power-jack, central]
+    interconnect: ic-power-in
+    kind: connector
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:CONN-TH_B2P-VH-LF-SN. 10 A/pin, 250 V, positive lock, keyed. Cannot mate with JST PH
+      (2.0 mm) or the XH noodle cable (2.5 mm). Cable: 2× VHR-2N-BK (C595405) + 4× SVH-21T-P1.1 (C160349), 20 AWG.
+      Extended, stock 254k @ $0.055. Rejected: Molex Micro-Fit (dearer, mixes families with nothing else here).
+
+  - symbol: B7B-XH-A
+    mpn: B7B-XH-A(LF)(SN)
+    lcsc: C144398
+    role: noodle cable (V12V_OUT×2, GND×2, PWM×3), JST XH 2.5 mm 7P top-entry, both ends (central J_NOODLES, noodles J1)
+    boards: [central, noodles]
+    interconnect: ic-noodles
+    kind: connector
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:CONN-TH_7P-P2.50_B7B-XH-A-LF-SN. 3 A/pin for ≈ 0.18 A/pin, polarized with friction lock.
+      Different family from J1 (VH) and from every PH port, so no 12 V cable fits a 5 V/3.3 V header.
+      Cable: 2× XHP-7 (C144406) + 14× SXH-001T-P0.6 (C140573), 24 AWG. Extended, stock 15.7k @ $0.12.
+
+  - symbol: S14B-PH-K-S-
+    mpn: S14B-PH-K-S(LF)(SN)
+    lcsc: C157938
+    role: JST PH 14P RA, PDN cables, both ends (central J_PDN1/J_PDN2, pdn-interface J1)
+    boards: [{board: central, qty: 2}, pdn-interface]   # pdn-interface is built twice: 4 headers per kit
+    interconnect: ic-pdn-1   # and ic-pdn-2
+    kind: connector
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:CONN-TH_14P-P2.00_S14B-PH-K-S-LF-SN. Replaces S10B (C157947) and the planned S12B.
+      JLC stock only 361 (2026-12-20): enough for 4 per kit, re-check on order day. Cable: 2× PHR-14 (C157958, LCSC
+      stock 23, buy from a distributor) + 28× SPH-002T-P0.5S (C111515) per cable. Pin 1 (V5V) has no load since
+      2026-12-20 (q-pdn-v5v): 14P kept, pin use is a /design-consultant call. Extended, $0.29.
+
+  - symbol: S7B-PH-K-S-
+    mpn: S7B-PH-K-S(LF)(SN)
+    lcsc: C157917
+    role: JST PH 7P RA, screen-controls cable, both ends (central J_SCREEN, display-board J2)
+    boards: [central, display-board]
+    interconnect: ic-screen
+    kind: connector
+    research: false
+    status: ic-locked
+    notes: Footprint global:CONN-TH_7P-P2.00_S7B-PH-K-S-LF-SN. Cable 2× PHR-7 (C157951) + 14× SPH-002T-P0.5S.
+
+  - symbol: S6B-PH-K-S-
+    mpn: S6B-PH-K-S(LF)(SN)
+    lcsc: C157920
+    role: JST PH 6P RA, fin-leds cable, both ends (central J_FINLED, fin-leds J1)
+    boards: [central, fin-leds]
+    interconnect: ic-fin-leds
+    kind: connector
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:CONN-TH_6P-P2.00_S6B-PH-K-S-LF-SN. 2 A/pin for 0.4 A on pin 1. Cable 2× PHR-6 (C157952) +
+      12× SPH-002T-P0.5S. Extended, stock 64.7k @ $0.07.
+
+  - symbol: S5B-PH-K-S-
+    mpn: S5B-PH-K-S(LF)(SN)
+    lcsc: C157923
+    role: JST PH 5P RA, jack-breakout cable, both ends (pdn-interface J2, jack-breakout J1)
+    boards: [pdn-interface, jack-breakout]   # each built twice
+    interconnect: ic-jack-breakout
+    kind: connector
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:CONN-TH_S5B-PH-K-S-LF-SN. Chosen because jack-breakout stays its own board: no 5-pole
+      jack has been locked with the PDN yet (q-board-split). If that board is folded later, release this entry.
+      Cable 2× PHR-5 (C265394) + 10× SPH-002T-P0.5S. Extended, stock 51k @ $0.08.
+
+  - symbol: S4B-PH-K-S-
+    mpn: S4B-PH-K-S(LF)(SN)
+    lcsc: C157926
+    role: JST PH 4P RA, ambient-temp and uv-sensor I²C cables and the display 4P power cable (V5V, V3V3, GND×2), both ends
+    boards: [{board: central, qty: 3}, ambient-temp, uv-sensor, display-board]
+    interconnect: ic-ambient   # and ic-uv, ic-display-power (4P power, 2026-12-22)
+    kind: connector
+    research: false
+    status: ic-locked
+    notes: Footprint global:CONN-TH_4P-P2.00_S4B-PH-K-S-LF-SN. Cable 2× PHR-4 (C111514) + 8× SPH-002T-P0.5S each.
+
+  # PH-2AW (C16965) dropped from the display power cable 2026-12-22: ic-display-power is now 4P S4B-PH-K-S.
+
+  - symbol: AFA07-S15FCC-00
+    mpn: AFA07-S15FCC-00
+    lcsc: C262349
+    role: 15P 1.0 mm FPC, bottom contact, slide lock, DSI flex, both ends (central J_DSI, display-board J3)
+    boards: [central, display-board]
+    interconnect: ic-dsi
+    kind: connector
+    research: false
+    status: ic-locked
+    notes: >
+      Footprint: global:FPC-SMD_AFA07-S15FCC-00. JUSHUO, the Raspberry Pi 15-pin DSI/CSI form (1.0 mm, 0.3 mm FFC).
+      Cable: 15P 1.0 mm FFC, ≤ 100 mm, off-JLC. Pick the contact type at layout: with both connectors on the top
+      side facing each other, pin 1 → pin 1 needs an opposite-side (Type B) FFC; a same-side (Type A) FFC mirrors
+      pins 1↔15. Extended, stock 20.3k @ $0.11.
+
+  # ---------------------------------------------------------------- cable housings and crimps
+  # Hand-assembled cables: not on any schematic (no symbol), not placed by the assembler. Listed so the order is complete.
+  - symbol: null
+    mpn: VHR-2N-BK
+    lcsc: C595405
+    role: VH 2P housing, black
+    boards: []
+    interconnect: ic-power-in
+    kind: cable
+    research: false
+    status: ic-locked
+    notes: "Qty 2 per kit. JST (genuine), extended."
+
+  - symbol: null
+    mpn: SVH-21T-P1.1
+    lcsc: C160349
+    role: VH crimp, 18–22 AWG
+    boards: []
+    interconnect: ic-power-in
+    kind: cable
+    research: false
+    status: ic-locked
+    notes: "Qty 4 per kit. JST (genuine), extended."
+
+  - symbol: null
+    mpn: XHP-7
+    lcsc: C144406
+    role: XH 7P housing
+    boards: []
+    interconnect: ic-noodles
+    kind: cable
+    research: false
+    status: ic-locked
+    notes: "Qty 2 per kit. JST (genuine), extended."
+
+  - symbol: null
+    mpn: SXH-001T-P0.6
+    lcsc: C140573
+    role: XH crimp, 22–28 AWG
+    boards: []
+    interconnect: ic-noodles
+    kind: cable
+    research: false
+    status: ic-locked
+    notes: "Qty 14 per kit for ic-noodles + 6 for the three noodle leads (XHP-2), 20 total. JST (genuine), extended."
+
+  - symbol: null
+    mpn: PHR-14
+    lcsc: C157958
+    role: PH 14P housing
+    boards: []
+    interconnect: ic-pdn-1, ic-pdn-2
+    kind: cable
+    research: false
+    status: ic-locked
+    notes: "Qty 4 per kit. LCSC stock 23 (2026-12-20): buy from a distributor. JST (genuine), extended."
+
+  - symbol: null
+    mpn: PHR-7
+    lcsc: C157951
+    role: PH 7P housing
+    boards: []
+    interconnect: ic-screen
+    kind: cable
+    research: false
+    status: ic-locked
+    notes: "Qty 2 per kit. JST (genuine), extended."
+
+  - symbol: null
+    mpn: PHR-6
+    lcsc: C157952
+    role: PH 6P housing
+    boards: []
+    interconnect: ic-fin-leds
+    kind: cable
+    research: false
+    status: ic-locked
+    notes: "Qty 2 per kit. JST (genuine), extended."
+
+  - symbol: null
+    mpn: PHR-5
+    lcsc: C265394
+    role: PH 5P housing
+    boards: []
+    interconnect: ic-jack-breakout
+    kind: cable
+    research: false
+    status: ic-locked
+    notes: "Qty 4 per kit (two jack-breakout cables). JST (genuine), extended."
+
+  - symbol: null
+    mpn: PHR-4
+    lcsc: C111514
+    role: PH 4P housing
+    boards: []
+    interconnect: ic-ambient, ic-uv, ic-display-power
+    kind: cable
+    research: false
+    status: ic-locked
+    notes: "Qty 4 per kit. JST (genuine), extended."
+
+  # PHR-2 (C157955) dropped 2026-12-22 with the 2P display cable.
+
+  - symbol: null
+    mpn: SPH-002T-P0.5S
+    lcsc: C111515
+    role: PH crimp, 24–30 AWG
+    boards: []
+    interconnect: every PH cable
+    kind: cable
+    research: false
+    status: ic-locked
+    notes: "Qty 122 per kit (56 PDN, 20 jack-breakout, 14 screen, 12 fin-leds, 8+8 sensors, 4 display power) plus spares. JST (genuine), extended."
+
+  # Released 2026-12-20 at /component-select (no board uses them): SN74AHCT1G125DBVR C7484 (NeoPixel buffer),
+  # 2.54-2*20 C2977589 (dev-kit stack header), S10B-PH-K-S(LF)(SN) C157947 (PDN 10P, now 14P),
+  # S3B-PH-K-S(LF)(SN) C157929 (NeoPixel 3P, now 6P). Their symbols stay in the global library.
+  # S2B-PH-K-S(LF)(SN) / C173752 (display 2P) was dropped 2026-12-18 for PH-2AW.
+
+  # ---------------------------------------------------------------- satellites
+  - symbol: MFRC522B
+    mpn: MFRC522B
+    lcsc: C41361613
+    role: NFC/RFID reader (SPI mode since 2026-12-20, shared bus) with DIY PCB antenna
+    boards: [pdn-interface]   # one per board; pdn-interface qty 2
+    block: pdn-interface.nfc
+    status: ic-locked
+    notes: >
+      Footprint: global:VQFN-32_L5.0-W5.0-P0.50-BL-EP3.3. Extended, ~14k @ ~$0.77.
+      Datasheets in datasheets/ are image-only scans (q-mfrc522b-extract): research pack not written.
+      2026-12-20: NXP MFRC522 text datasheet added as datasheets/MFRC522_NXP.pdf (extracted) for research to cross-check.
+      Rejected: PN532 (~$13), NXP MFRC522 (~$4), WS1850S, ready modules.
+
+  - symbol: IS31FL3236A-QFLS2-TR
+    mpn: IS31FL3236A-QFLS2-TR
+    lcsc: C246443
+    role: 36-channel I²C LED driver for the RGB common-anode LEDs (PDN part, pdn-interface U5/U7)
+    boards: [pdn-interface, fin-leds]   # one per board; pdn-interface built twice: 3 per kit
+    block: pdn-interface.leds   # and fin-leds.leds
+    datasheet: datasheets/IS31FL3236A-QFLS2-TR.pdf
+    status: ic-locked
+    notes: >
+      Footprint: global:QFN-44_L5.0-W5.0-P0.40-BL-EP. VCC 2.7–5.5 V (runs on V3V3), 400 kHz I²C, REXT 3.3 kΩ as the
+      PDN. Exact PDN LCSC (shared-parts rule). Extended, stock 4.1k @ $0.71 (3 per kit).
+
+  - symbol: LTR-390UV-01
+    mpn: LTR-390UV-01
+    lcsc: C492374
+    role: UVA index + ALS sensor (I²C 0x53)
+    boards: [uv-sensor]
+    block: uv-sensor.sensor
+    status: ic-locked
+    notes: >
+      Footprint: global:SENSOR-SMD_LTR-390UV-01. Pins 1 VDD, 2 NC, 3 GND, 4 SCL, 5 INT, 6 SDA. VDD 1.7-3.6 V.
+      JLC stock 0 as of 2026-12-15 ($3.38): source off-JLC or consign. Rejected: AS7331, VEML6030/6035.
+
+  - symbol: TMP102AIDRLR
+    mpn: TMP102AIDRLR
+    lcsc: C99269
+    role: enclosure ambient temperature (I²C 0x48)
+    boards: [ambient-temp]
+    block: ambient-temp.sensor
+    status: ic-locked
+    notes: >
+      Footprint: global:SC-89-6_L1.6-W1.2-P0.50-LS1.6-BL. Rejected: MCP9808, TMP117, UMW clone.
+      Extended, ~30k @ ~$0.60.
+
+  # EC11E18244A5 (C255515, THT) released 2026-12-20: display-board controls moved to SMD (user). research/EC11E18244A5/ kept as
+  # history; its pull-up and series-resistor values carry over to the EC11J (same contacts, same rating class).
+  - symbol: EC11J1525402
+    mpn: EC11J1525402
+    lcsc: C209762
+    kind: encoder
+    role: rotary encoder with push switch (ENC_A/B/SW), SMD, shaft through the enclosure panel
+    boards: [display-board]
+    block: display-board.ui
+    datasheet: datasheets/EC11J1525402.pdf
+    research: false
+    status: part-locked
+    notes: >
+      Footprint: global:SW-SMD_EC11J1525402. Alps EC11J, reflow SMD, 15 × 18 mm, body 4.5 mm, ø8.975 collar 4.5–14.5 mm,
+      6 mm D-shaft (4.45 flat, 7 mm flat length) to 24.5 mm. 30 detents / 15 pulses, push switch 1.5 mm travel / 4 N,
+      10 mA / 1 mA at 5 V (same as EC11E), push-pull strength 100 N, 100k cycles. Pins A, C, B (common C), D/E switch,
+      6–11 mounting tabs (GND or float: q-enc-shaft). Panel hole ~9.2 mm around the collar carries the knob's side load.
+      Extended, stock 864 @ $3.05. Only stocked SMD option with a switch (EC11J152540Z stock 9, Bourns PEC11J stock 3/44).
+
+  - symbol: TS-1187A-B-A-B
+    mpn: TS-1187A-B-A-B
+    lcsc: C318884
+    role: tactile pushbutton, EN reset and BOOT on central (BTN1/BTN2 moved to TS-1102S on display-board 2026-12-20)
+    boards: [{board: central, qty: 2}]
+    block: central.mcu-support
+    status: ic-locked
+    notes: >
+      Footprint: global:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5. 5.1 mm SMD, 1.5 mm actuator, 12 V 50 mA.
+      Basic, ~306k @ ~$0.02. Pad pairing to confirm (q-tact-footprint). PDN buttons SW1/SW3/SW4/SW5 are still
+      generic symbols; if PDN locks a tact switch, consider standardizing both.
+
+  - symbol: TS-1102S-C-M-B
+    mpn: TS-1102S-C-M-B
+    lcsc: C381050
+    kind: button
+    role: tactile switch BTN1, BTN2 on display-board, plunger through the enclosure panel
+    boards: [{board: display-board, qty: 2}]
+    block: display-board.ui
+    datasheet: datasheets/TS-1102S-C-M-B.pdf
+    research: false
+    status: part-locked
+    notes: >
+      Footprint: global:KEY-SMD_4P-L6.0-W6.0-P4.50-LS8.6_TS-1102S-C-M-B. XKB 6×6 mm SMD, 2.6 N, 300k cycles, 12 V 50 mA.
+      HEIGHT IS A PLACEHOLDER (10 mm, code M): pick the TS-1102S-C-x-B height for the final panel depth (outer face + ~1–2 mm).
+      Same footprint across 4.3 mm (A, C381038) … 7 mm (G, C381044, 9.2k) … 10 mm (M). Codes I/K/L/H (8–9.5 mm) have low stock.
+      PDN buttons SW1/SW3/SW4/SW5 are still generic: propose this family there too. Extended, stock 5.6k @ $0.07.
+      Datasheet is a one-page image.
+
+  # ---------------------------------------------------------------- crystals (part intake 2026-12-20)
+  - symbol: 7U25000E20UCG
+    mpn: 7U25000E20UCG
+    lcsc: C251615
+    kind: crystal
+    role: 25 MHz crystal for the IP101GRI Ethernet PHY (X1/X2)
+    boards: [central]
+    block: central.ethernet
+    datasheet: datasheets/7U25000E20UCG.pdf
+    research: false
+    status: part-locked
+    notes: >
+      Footprint: global:CRYSTAL-SMD_4P-L3.2-W2.5-BL-1. SJK 3225, CL 20 pF, ±10 ppm / ±30 ppm, ESR 40 Ω max, C0 3 pF max,
+      drive 10 µW typ, −40…+125 °C (SJK datasheet). Meets IP101GRI Table 14 (25 MHz fundamental, ±50 ppm, ESR ≤ 40 Ω,
+      CL 20 pF, C0 ≤ 7 pF). Load caps for CL 20 pF are ~2×(20 − ~4 pF stray) ≈ 33 pF; datasheet-research sets the value.
+      Extended, stock 5.9k @ $0.097. Rejected: YXC X322525MOB4SI C9006 (Basic, 330k) because ESR 50 Ω > 40 Ω.
+
+  - symbol: 7U27120E10UCG
+    mpn: 7U27120E10UCG
+    lcsc: C251622
+    kind: crystal
+    role: 27.12 MHz crystal for the MFRC522B NFC reader (OSCIN/OSCOUT)
+    boards: [pdn-interface]   # one per board; pdn-interface qty 2
+    block: pdn-interface.nfc
+    datasheet: datasheets/7U27120E10UCG.pdf
+    research: false
+    status: part-locked
+    notes: >
+      Footprint: global:OSC-SMD_4P-L3.2-W2.5-BL_7U27120E10UCG. SJK 3225, CL 10 pF, ±10 ppm / ±30 ppm, ESR 40 Ω max,
+      C0 3 pF max. Meets NXP MFRC522 Table 153 (27.12 MHz, ESR ≤ 100 Ω, CL 10 pF; datasheets/MFRC522_NXP.pdf, the text
+      reference for the image-only MFRC522B scans). Same SJK 7U family as the 25 MHz crystal.
+      Extended, stock 3.3k @ $0.128 (2 per kit). Alt: 7U27120E12UCG C251623 (CL 12 pF, 5.5k) if research prefers 12 pF.
+
+  # ---------------------------------------------------------------- power-jack / noodles connectors (part intake 2026-12-20)
+  - symbol: DC-005-5A-2.0
+    mpn: DC-005-5A-2.0
+    lcsc: C381116
+    kind: connector
+    role: DC barrel jack, 12 V input at the enclosure edge
+    boards: [power-jack]
+    block: power-jack.input
+    research: false
+    status: part-locked
+    notes: >
+      Footprint: global:DC-IN-TH_DC-005-5A-2.0. XKB Connection, 5.5 mm barrel / 2.0 mm pin (mates 5.5/2.1 plugs), THT right-angle,
+      5 A / 24 V vs 1.85 A worst case. User chose it 2026-12-20 over Hroparts DC-005C-20A (C84007, 3 A) and BOOMELE DC-005 2.0
+      (C16214, 1 A). Extended, stock 45k @ $0.23. The brick plug must be 5.5/2.1 centre-positive. Datasheet: datasheets/DC-005-5A-2.0.pdf (one-page drawing, image only; check pin roles against it when drawing).
+
+  - symbol: B2B-XH-A
+    mpn: B2B-XH-A(LF)(SN)
+    lcsc: C158012
+    kind: connector
+    role: noodle connector, one per channel (V12V_OUT + drain of the channel FET)
+    boards: [{board: noodles, qty: 3}]
+    block: noodles.drive
+    research: false
+    status: part-locked
+    notes: >
+      Footprint: global:CONN-TH_B2B-XH-A-LF-SN. JST XH 2.5 mm 2P, 3 A/pin vs ~0.10 A per noodle. Cannot mate with JST PH (2.0 mm)
+      or the 7P XH noodle cable (pin count). Noodles have bare leads re-terminated with XHP-2 + SXH-001T-P0.6 (user 2026-12-20).
+      Extended, stock 326k @ $0.037.
+
+  - symbol: null
+    mpn: XHP-2
+    lcsc: C144401
+    kind: housing
+    role: XH 2P housing on each noodle's bare leads
+    boards: []
+    datasheet: datasheets/B2B-XH-A_LF_SN.pdf   # JST XH catalogue covers header, housing and crimp
+    offBoard: true
+    research: false
+    status: part-locked
+    notes: "Qty 3 per kit, crimped with SXH-001T-P0.6. JST (genuine), extended, stock 53k @ $0.024."
+
+# See what is still pending across every board:
+#   uv run python scripts/run_step.py worklist
+#
+# Import a missing library part:
+#   uv run python scripts/run_step.py fetch-part --lcsc-id <LCSC_ID>
+
+  - symbol: null
+    mpn: FC7258
+    lcsc: null
+    kind: mechanical
+    role: Knob for the display-board encoder EC11J1525402 (6 mm D-shaft)
+    boards: [display-board]
+    source: "Digi-Key 4654-FC7258-ND (Cliff Electronic Components, KMK10E)"
+    offBoard: true
+    datasheet: false
+    research: false
+    status: part-locked
+    notes: >
+      Knurled aluminium, silver, line on top, 6.00 mm D bore, 10.7 mm dia x 12.5 mm high. Not on JLC (off-board accessory).
+      Digi-Key stock ~220-300 (2026-12-21, regional), 6-week standard lead time, ~$2.72 at qty 1. Black variant: FC7259.
+      Verify the 4.5 mm flat / 10 mm bore depth against the Cliff drawing before ordering.
+
+  - symbol: null
+    mpn: GST36U12-P1J
+    lcsc: null
+    kind: electromech
+    role: 12 V wall supply for the power-jack board (externalPower)
+    boards: [system]
+    source: "Digi-Key, Mean Well GST36U12-P1J (US blade)"
+    offBoard: true
+    datasheet: false
+    research: false
+    status: part-locked
+    notes: >
+      12 V / 3 A / 36 W Class II wall-mount, 5.5x2.1 mm centre-positive plug, mates DC-005-5A-2.0. Covers the 30 W / 2.5 A need
+      (peak ~1.6 A). Digi-Key regional lead up to ~17 weeks (2026-12-21); GST36E12-P1J (EU plug) was in stock. Output tolerance vs the
+      13.2 V ceiling to be confirmed on the Mean Well datasheet; add the PDF if wanted.
+
+  - symbol: null
+    mpn: ANT-2.4-FPC-SF100UF
+    lcsc: null
+    kind: cable
+    role: 2.4 GHz antenna with 100 mm MHF1 (U.FL) pigtail for the ESP32-P4 module -U connector
+    boards: [system]
+    source: "Digi-Key, TE Connectivity Linx ANT-2.4-FPC-SF100UF"
+    offBoard: true
+    datasheet: false
+    research: false
+    status: part-locked
+    notes: >
+      Adhesive flex antenna, about 3.9 dBi, 100 mm cable. Needs a non-metal mounting surface inside the enclosure (q-antenna-part).
+      Stock about 1.4k on Digi-Key CA (2026-12-21).
+
+  - symbol: null
+    mpn: FC-1.0B-15P-100mm
+    lcsc: C5242919
+    kind: cable
+    role: 15-pin 1.0 mm Type B FFC, central J_DSI to display-board J3
+    boards: [central, display-board]
+    interconnect: ic-dsi
+    source: "LCSC C5242919 (DEALON)"
+    offBoard: true
+    datasheet: false
+    research: false
+    status: part-locked
+    notes: >
+      100 mm, 1.0 mm pitch, 15P; "B" = opposite-side contacts. Contact side not verified from the listing: check the LCSC datasheet
+      against AFA07-S15FCC-00 (bottom contact) before ordering. Alternative: Wurth 686715100001 (Digi-Key).
+
+
+  # ---------------------------------------------------------------- central mcu-support headers (part intake 2026-12-21)
+  - symbol: PZ254V-11-04P_C2691448
+    mpn: PZ254V-11-04P
+    lcsc: C2691448
+    kind: connector
+    role: JC6, C6 download header (C6_U0RXD, C6_U0TXD, C6_IO9, GND)
+    boards: [central]
+    block: central.mcu-support
+    research: false
+    datasheet: false
+    status: part-locked
+    notes: >
+      Footprint: global:HDR-TH_4P-P2.54-V-M. XFCN 1x4 2.54 mm straight THT header, 3 A/pin, extended, stock 860k @ $0.026.
+      Flash-only header, plugged with a dupont lead or a USB-UART adapter; not for the enclosure.
+
+  - symbol: PZ254V-11-03P_C2937625
+    mpn: PZ254V-11-03P
+    lcsc: C2937625
+    kind: connector
+    role: JUART, UART0 console header (UART0_TX, UART0_RX, GND)
+    boards: [central]
+    block: central.mcu-support
+    research: false
+    datasheet: false
+    status: part-locked
+    notes: >
+      Footprint: global:HDR-TH_3P-P2.54-V-M_PZ254V-11-03P. Same XFCN family as JC6, 3 A/pin, extended, stock 771k @ $0.019.
+      Console on GPIO37/38 (strap-class pins, nothing driven at reset), so keep the adapter unplugged during boot.

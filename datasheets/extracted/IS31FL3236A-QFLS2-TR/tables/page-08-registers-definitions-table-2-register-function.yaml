@@ -1,0 +1,79 @@
+source: IS31FL3236A-QFLS2-TR.pdf
+page: 8
+title: REGISTERS DEFINITIONS Table 2 Register Function
+header:
+- Address
+- Name
+- Function
+- Table
+- Default
+rows:
+- - 00h
+  - Shutdown Register
+  - Set software shutdown mode
+  - '3'
+  - 0000 0000
+- - 01h~24h
+  - PWM Register
+  - 36 channels PWM duty cycle data register
+  - '4'
+  - ''
+- - 25h
+  - PWM Update Register
+  - Load PWM Register and LED Control Register’s data
+  - '-'
+  - xxxx xxxx
+- - 26h~49h
+  - LED Control Register
+  - Channel 1 to 36 enable bit and current setting
+  - '5'
+  - 0000 0000
+- - 4Ah
+  - Global Control Register
+  - Set all channels enable
+  - '6'
+  - ''
+- - 4Bh
+  - Output Frequency Setting Register
+  - Set all channels operating frequency
+  - '7'
+  - 0000 0000
+- - 4Fh
+  - Reset Register
+  - Reset all registers into default value
+  - '-'
+  - xxxx xxxx
+records:
+- address: 00h
+  name: Shutdown Register
+  function: Set software shutdown mode
+  table: '3'
+  default: 0000 0000
+- address: 01h~24h
+  name: PWM Register
+  function: 36 channels PWM duty cycle data register
+  table: '4'
+- address: 25h
+  name: PWM Update Register
+  function: Load PWM Register and LED Control Register’s data
+  table: '-'
+  default: xxxx xxxx
+- address: 26h~49h
+  name: LED Control Register
+  function: Channel 1 to 36 enable bit and current setting
+  table: '5'
+  default: 0000 0000
+- address: 4Ah
+  name: Global Control Register
+  function: Set all channels enable
+  table: '6'
+- address: 4Bh
+  name: Output Frequency Setting Register
+  function: Set all channels operating frequency
+  table: '7'
+  default: 0000 0000
+- address: 4Fh
+  name: Reset Register
+  function: Reset all registers into default value
+  table: '-'
+  default: xxxx xxxx

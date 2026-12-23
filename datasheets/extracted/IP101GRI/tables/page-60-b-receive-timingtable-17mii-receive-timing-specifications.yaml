@@ -1,0 +1,69 @@
+source: IP101GRI.pdf
+page: 60
+title: b.Receive TimingTable 17MII Receive Timing Specifications
+header:
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - Symbol
+  - Description
+  - Min.
+  - Typ.
+  - Max.
+  - Unit
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - TRclk1
+  - Period of receive clock output in 100M mode
+  - '-'
+  - '40'
+  - '-'
+  - ns
+- - Rclk1 TRclk1 100Mbps1
+  - Period of receive clock output in 10M mode
+  - '-'
+  - '400'
+  - '-'
+  - ns
+- - Rclk1 100MbpsT1 d1 T 10Mbpsd1
+  - MII_RXCLK rising edge to RXDV, RXD outputdelay
+  - '20'
+  - '22'
+  - '26'
+  - ns
+- - ''
+  - ''
+  - '200'
+  - '202'
+  - '206'
+  - ns
+records:
+- col_0: TRclk1
+  col_1: Period of receive clock output in 100M mode
+  col_2: '-'
+  col_3: '40'
+  col_4: '-'
+  col_5: ns
+- col_0: Rclk1 TRclk1 100Mbps1
+  col_1: Period of receive clock output in 10M mode
+  col_2: '-'
+  col_3: '400'
+  col_4: '-'
+  col_5: ns
+- col_0: Rclk1 100MbpsT1 d1 T 10Mbpsd1
+  col_1: MII_RXCLK rising edge to RXDV, RXD outputdelay
+  col_2: 20; 200
+  col_3: '22'
+  col_4: '26'
+  col_5: ns
+  col_3_2: '202'
+  col_4_2: '206'
+  col_5_2: ns

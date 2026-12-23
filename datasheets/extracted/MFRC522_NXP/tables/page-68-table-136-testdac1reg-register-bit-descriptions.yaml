@@ -1,0 +1,29 @@
+source: MFRC522_NXP.pdf
+page: 68
+title: Table 136. TestDAC1Reg register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - '7'
+  - reserved
+  - reserved for production tests
+- - '6'
+  - reserved
+  - reserved for future use
+- - 5 to 0
+  - TestDAC1[5:0]
+  - defines the test value for TestDAC1 output of DAC1 can be routed to AUX1 by setting
+    value AnalogSelAux1[3:0] to 0001b in the AnalogTestReg register
+records:
+- bit: '7'
+  symbol: reserved
+  description: reserved for production tests
+- bit: '6'
+  symbol: reserved
+  description: reserved for future use
+- bit: 5 to 0
+  symbol: TestDAC1[5:0]
+  description: defines the test value for TestDAC1 output of DAC1 can be routed to
+    AUX1 by setting value AnalogSelAux1[3:0] to 0001b in the AnalogTestReg register

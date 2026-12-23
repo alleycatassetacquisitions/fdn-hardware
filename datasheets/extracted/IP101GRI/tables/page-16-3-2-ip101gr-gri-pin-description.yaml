@@ -1,0 +1,139 @@
+source: IP101GRI.pdf
+page: 16
+title: 3.2 IP101GR/GRI pin description
+header:
+- IP101GR/GRI
+- ''
+- ''
+- ''
+- ''
+rows:
+- - Pin no.
+  - Label
+  - Type Reset
+  - Type Reset
+  - Description
+- - ''
+  - ''
+  - ''
+  - State
+  - ''
+- - Serial Management Interface Pins
+  - ''
+  - ''
+  - ''
+  - ''
+- - '22'
+  - MDC
+  - I
+  - Hi-Z
+  - 'Management Data Interface Clock: This pin provides aclock reference to MDIO.
+    The clock period can be to300ns.'
+- - '23'
+  - MDIO
+  - I/O (PU)
+  - I (PU)
+  - Management Data interface Input/Output:Thefunction of this pin is to transfer
+    management informationbetween PHY and MAC.
+- - MII/RMII Pins
+  - ''
+  - ''
+  - ''
+  - ''
+- - '5'
+  - TXEN
+  - I (PD)
+  - I (PD)
+  - Transmit Enable or Signal Detect.
+- - '1'
+  - TXER/FXSD
+  - I (PD)
+  - I (PD)
+  - 'Transmit Error or FXSD: This is a dual-function pin which is determined by themedia
+    type selection. If RXDV/CRS_DV/FX_HEN islatched as “0 (default)” upon reset, the
+    TP interface isselected and its function as TXER. If the fiber interface isselected,
+    this pin’s function as FXSD. FXSD: 0: Fiber link down; 1: Fiber link upTransmit
+    Enable: TXENTXERDescription11Transmission errorpropagation. 01Combine TXD[3:0]
+    that equalto 0001 for request PHY toenter LPI mode. 10Normal operation00 This
+    pin TXER must be either floating or connecting toGND in RMII mode.'
+- - '10'
+  - TXCLK/50M_CLKI
+  - I/O
+  - Hi-Z
+  - 'Transmit Clock output or 50M clock input: In MII mode, this pin provides a continuous
+    25MHz clockat 100Base-TX and 2.5MHz at 10Base-T. In RMII mode, a 50Mhz clock should
+    input to this pin forthe timing reference of the internal circuit.'
+- - 6,7,8,9
+  - TXD[3:0]
+  - I
+  - Hi-Z
+  - 'Transmit Data Input: In MII mode, TXD[3:0] is synchronous to TXCLK. In RMII mode,
+    TXD[1:0] is synchronous to 50M_CLKI.'
+- - '19'
+  - RXDV/CRS_DV/ FX_HEN
+  - O/LI (PD)
+  - I (PD)
+  - 'Receive Data Valid or Media Type Selection: FX_HEN The input state is latched
+    upon reset to determinewhether TP or fiber interface is selected. If it is at
+    logic “0” (default) state upon reset, the TP interface isselected; otherwise the
+    fiber interface is selected. RXDV/CRS_DV In MII mode, this pin indicates the Receive
+    Data Valid'
+records:
+- ip101gr/gri: Pin no.
+  col_1: Label
+  col_2: Type Reset
+  col_3: Type Reset
+  col_4: Description
+- col_3: State
+- ip101gr/gri: Serial Management Interface Pins
+- ip101gr/gri: '22'
+  col_1: MDC
+  col_2: I
+  col_3: Hi-Z
+  col_4: 'Management Data Interface Clock: This pin provides aclock reference to MDIO.
+    The clock period can be to300ns.'
+- ip101gr/gri: '23'
+  col_1: MDIO
+  col_2: I/O (PU)
+  col_3: I (PU)
+  col_4: Management Data interface Input/Output:Thefunction of this pin is to transfer
+    management informationbetween PHY and MAC.
+- ip101gr/gri: MII/RMII Pins
+- ip101gr/gri: '5'
+  col_1: TXEN
+  col_2: I (PD)
+  col_3: I (PD)
+  col_4: Transmit Enable or Signal Detect.
+- ip101gr/gri: '1'
+  col_1: TXER/FXSD
+  col_2: I (PD)
+  col_3: I (PD)
+  col_4: 'Transmit Error or FXSD: This is a dual-function pin which is determined
+    by themedia type selection. If RXDV/CRS_DV/FX_HEN islatched as “0 (default)” upon
+    reset, the TP interface isselected and its function as TXER. If the fiber interface
+    isselected, this pin’s function as FXSD. FXSD: 0: Fiber link down; 1: Fiber link
+    upTransmit Enable: TXENTXERDescription11Transmission errorpropagation. 01Combine
+    TXD[3:0] that equalto 0001 for request PHY toenter LPI mode. 10Normal operation00
+    This pin TXER must be either floating or connecting toGND in RMII mode.'
+- ip101gr/gri: '10'
+  col_1: TXCLK/50M_CLKI
+  col_2: I/O
+  col_3: Hi-Z
+  col_4: 'Transmit Clock output or 50M clock input: In MII mode, this pin provides
+    a continuous 25MHz clockat 100Base-TX and 2.5MHz at 10Base-T. In RMII mode, a
+    50Mhz clock should input to this pin forthe timing reference of the internal circuit.'
+- ip101gr/gri: 6,7,8,9
+  col_1: TXD[3:0]
+  col_2: I
+  col_3: Hi-Z
+  col_4: 'Transmit Data Input: In MII mode, TXD[3:0] is synchronous to TXCLK. In RMII
+    mode, TXD[1:0] is synchronous to 50M_CLKI.'
+- ip101gr/gri: '19'
+  col_1: RXDV/CRS_DV/ FX_HEN
+  col_2: O/LI (PD)
+  col_3: I (PD)
+  col_4: 'Receive Data Valid or Media Type Selection: FX_HEN The input state is latched
+    upon reset to determinewhether TP or fiber interface is selected. If it is at
+    logic “0” (default) state upon reset, the TP interface isselected; otherwise the
+    fiber interface is selected. RXDV/CRS_DV In MII mode, this pin indicates the Receive
+    Data Valid'

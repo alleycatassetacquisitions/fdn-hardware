@@ -1,0 +1,34 @@
+source: IP101GRI.pdf
+page: 37
+title: MII page4 register16
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - ''
+  - 16[5]
+  - ''
+  - R/W (SC)
+  - WOL_PLUS_MANUAL_SETWOL+ Manual Set. CPU/MAC can set high to sleep mode or wake
+    up in slavemode. 1=Manual set sleep/wake in WOL+ slave mode. 0=Disable.
+  - '0'
+- - ''
+  - 16[4:0]
+  - ''
+  - RO
+  - Reserved
+  - '0x00'
+records:
+- mii: 16[5]
+  rom_r/w: R/W (SC)
+  description: WOL_PLUS_MANUAL_SETWOL+ Manual Set. CPU/MAC can set high to sleep mode
+    or wake up in slavemode. 1=Manual set sleep/wake in WOL+ slave mode. 0=Disable.
+  default: '0'
+- mii: 16[4:0]
+  rom_r/w: RO
+  description: Reserved
+  default: '0x00'

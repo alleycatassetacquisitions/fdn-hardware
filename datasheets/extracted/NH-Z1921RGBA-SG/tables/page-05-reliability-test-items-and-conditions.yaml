@@ -1,0 +1,192 @@
+source: NH-Z1921RGBA-SG.pdf
+page: 5
+title: 可靠性试验 Reliability Test Items And Conditions
+header:
+- ''
+- 实验项目 Test Items
+- ''
+- ''
+- 参考标准
+- ''
+- ''
+- 实验条件
+- ''
+- ''
+- 时间
+- ''
+- ''
+- 样品数
+- ''
+- ''
+- 合格判据
+- ''
+rows:
+- - ''
+  - Test Items
+  - ''
+  - ''
+  - Reference
+  - ''
+  - ''
+  - Test Conditions
+  - ''
+  - ''
+  - Time
+  - ''
+  - ''
+  - Quantity
+  - ''
+  - ''
+  - Criterion
+  - ''
+- - 冷热冲击 Thermal Shock
+  - ''
+  - ''
+  - MIL-STD-202G
+  - ''
+  - ''
+  - -65℃(15min)←→150℃(15min)
+  - ''
+  - ''
+  - 循环100 次 100 cycles
+  - ''
+  - ''
+  - 100 pcs
+  - ''
+  - ''
+  - 0/100
+  - ''
+  - ''
+- - 常温寿命试验 Room Temperature Operating Life
+  - ''
+  - ''
+  - JESD22-A108D
+  - ''
+  - ''
+  - Ta=25℃ I =15mA,I=15mA,I =15mA FRFGFB
+  - ''
+  - ''
+  - 1000h
+  - ''
+  - ''
+  - 20 pcs
+  - ''
+  - ''
+  - 见下表 See Table below
+  - ''
+  - ''
+- - 高温高湿寿命试验 Temperature & Humidity Operating Life
+  - ''
+  - ''
+  - JEITA ED-4701 100 103 JESD22-A108D
+  - ''
+  - ''
+  - Ta=85℃ RH=85% I =10mA,I=10mA,I =10mA FRFGFB
+  - ''
+  - ''
+  - 500h
+  - ''
+  - ''
+  - 20 pcs
+  - ''
+  - ''
+  - 见下表 See Table below
+  - ''
+  - ''
+- - 耐焊接热 Resistance to Soldering Heat
+  - ''
+  - ''
+  - JEITA ED-4701 300 301
+  - ''
+  - ''
+  - Tsol*=260℃ 10sec.
+  - ''
+  - ''
+  - 2 次 2 times
+  - ''
+  - ''
+  - 100 pcs
+  - ''
+  - ''
+  - 0/100
+  - ''
+  - ''
+- - 防水试验 Water Proof Test
+  - ''
+  - ''
+  - IEC 60529:2001
+  - ''
+  - ''
+  - Immersing in 1m water
+  - ''
+  - ''
+  - 24h
+  - ''
+  - ''
+  - 100 pcs
+  - ''
+  - ''
+  - 0/100
+  - ''
+  - ''
+- - 紫外老化 UV aging
+  - ''
+  - ''
+  - ASTM-G154
+  - ''
+  - ''
+  - (0.89±0.1W/m2@340nm60℃ 8h ←→50℃4h/ cycle
+  - ''
+  - ''
+  - 循环14 次 14 cycles
+  - ''
+  - ''
+  - 20 pcs
+  - ''
+  - ''
+  - 见下表 See Table below
+  - ''
+  - ''
+records:
+- 实验项目_test_items: Test Items
+  参考标准: Reference
+  实验条件: Test Conditions
+  时间: Time
+  样品数: Quantity
+  合格判据: Criterion
+- col_0: 冷热冲击 Thermal Shock
+  col_3: MIL-STD-202G
+  col_6: -65℃(15min)←→150℃(15min)
+  col_9: 循环100 次 100 cycles
+  col_12: 100 pcs
+  col_15: 0/100
+- col_0: 常温寿命试验 Room Temperature Operating Life
+  col_3: JESD22-A108D
+  col_6: Ta=25℃ I =15mA,I=15mA,I =15mA FRFGFB
+  col_9: 1000h
+  col_12: 20 pcs
+  col_15: 见下表 See Table below
+- col_0: 高温高湿寿命试验 Temperature & Humidity Operating Life
+  col_3: JEITA ED-4701 100 103 JESD22-A108D
+  col_6: Ta=85℃ RH=85% I =10mA,I=10mA,I =10mA FRFGFB
+  col_9: 500h
+  col_12: 20 pcs
+  col_15: 见下表 See Table below
+- col_0: 耐焊接热 Resistance to Soldering Heat
+  col_3: JEITA ED-4701 300 301
+  col_6: Tsol*=260℃ 10sec.
+  col_9: 2 次 2 times
+  col_12: 100 pcs
+  col_15: 0/100
+- col_0: 防水试验 Water Proof Test
+  col_3: IEC 60529:2001
+  col_6: Immersing in 1m water
+  col_9: 24h
+  col_12: 100 pcs
+  col_15: 0/100
+- col_0: 紫外老化 UV aging
+  col_3: ASTM-G154
+  col_6: (0.89±0.1W/m2@340nm60℃ 8h ←→50℃4h/ cycle
+  col_9: 循环14 次 14 cycles
+  col_12: 20 pcs
+  col_15: 见下表 See Table below

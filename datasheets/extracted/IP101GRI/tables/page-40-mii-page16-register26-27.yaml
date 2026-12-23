@@ -1,0 +1,122 @@
+source: IP101GRI.pdf
+page: 40
+title: MII page16 Register26~27
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - ''
+  - 26[14:12]
+  - ''
+  - R/W
+  - RXDV_DRIVERXDV PAD Driving Current is defined as same as RXC.
+  - 3’b001
+- - ''
+  - 26[11:9]
+  - ''
+  - R/W
+  - RXD3_DRIVERXD3 PAD Driving Current is defined as same as RXC.
+  - 3’b001
+- - ''
+  - 26[8:6]
+  - ''
+  - R/W
+  - RXD2_DRIVERXD2 PAD Driving Current is defined as same as RXC.
+  - 3’b001
+- - ''
+  - 26[5:3]
+  - ''
+  - R/W
+  - RXD1_DRIVERXD1 PAD Driving Current is defined as same as RXC.
+  - 3’b001
+- - ''
+  - 26[2:0]
+  - ''
+  - R/W
+  - RXD0_DRIVERXD0 PAD Driving Current is defined as same as RXC.
+  - 3’b001
+- - ''
+  - 27[15]
+  - ''
+  - RO
+  - Reserved
+  - '0'
+- - ''
+  - 27[14:12]
+  - ''
+  - R/W
+  - MDIO_DRIVEMDIO PAD Driving Current is defined as same as RXC.
+  - 3’b000
+- - ''
+  - 27[11:9]
+  - ''
+  - R/W
+  - COL_DRIVECOL PAD Driving Current is defined as same as RXC.
+  - 3’b000
+- - ''
+  - 27[8:6]
+  - ''
+  - R/W
+  - CRS_DRIVECRS PAD Driving Current is defined as same as RXC.
+  - 3’b000
+- - ''
+  - 27[5:3]
+  - ''
+  - R/W
+  - Reserved
+  - 3’b010
+- - ''
+  - 27[2:0]
+  - ''
+  - R/W
+  - TXC_DRIVETXC PAD Driving Current is defined as same as RXC.
+  - 3’b010
+records:
+- mii: 26[14:12]
+  rom_r/w: R/W
+  description: RXDV_DRIVERXDV PAD Driving Current is defined as same as RXC.
+  default: 3’b001
+- mii: 26[11:9]
+  rom_r/w: R/W
+  description: RXD3_DRIVERXD3 PAD Driving Current is defined as same as RXC.
+  default: 3’b001
+- mii: 26[8:6]
+  rom_r/w: R/W
+  description: RXD2_DRIVERXD2 PAD Driving Current is defined as same as RXC.
+  default: 3’b001
+- mii: 26[5:3]
+  rom_r/w: R/W
+  description: RXD1_DRIVERXD1 PAD Driving Current is defined as same as RXC.
+  default: 3’b001
+- mii: 26[2:0]
+  rom_r/w: R/W
+  description: RXD0_DRIVERXD0 PAD Driving Current is defined as same as RXC.
+  default: 3’b001
+- mii: 27[15]
+  rom_r/w: RO
+  description: Reserved
+  default: '0'
+- mii: 27[14:12]
+  rom_r/w: R/W
+  description: MDIO_DRIVEMDIO PAD Driving Current is defined as same as RXC.
+  default: 3’b000
+- mii: 27[11:9]
+  rom_r/w: R/W
+  description: COL_DRIVECOL PAD Driving Current is defined as same as RXC.
+  default: 3’b000
+- mii: 27[8:6]
+  rom_r/w: R/W
+  description: CRS_DRIVECRS PAD Driving Current is defined as same as RXC.
+  default: 3’b000
+- mii: 27[5:3]
+  rom_r/w: R/W
+  description: Reserved
+  default: 3’b010
+- mii: 27[2:0]
+  rom_r/w: R/W
+  description: TXC_DRIVETXC PAD Driving Current is defined as same as RXC.
+  default: 3’b010

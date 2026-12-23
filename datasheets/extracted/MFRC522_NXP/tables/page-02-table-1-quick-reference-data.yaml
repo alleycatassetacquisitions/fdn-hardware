@@ -1,0 +1,88 @@
+source: MFRC522_NXP.pdf
+page: 2
+title: Table 1.Quick reference data
+header:
+- Symbol
+- Parameter
+- Conditions
+- ''
+- Min
+- Typ
+- Max
+- Unit
+rows:
+- - VDDA
+  - analog supply voltage
+  - V V = V = V; DD(PVDD)DDADDDDD(TVDD) V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  - '[1][2]'
+  - '2.5'
+  - '3.3'
+  - '3.6'
+  - V
+- - VDDD
+  - digital supply voltage
+  - ''
+  - ''
+  - '2.5'
+  - '3.3'
+  - '3.6'
+  - V
+- - V DD(TVDD)
+  - TVDD supply voltage
+  - ''
+  - ''
+  - '2.5'
+  - '3.3'
+  - '3.6'
+  - V
+- - V DD(PVDD)
+  - PVDD supply voltage
+  - ''
+  - '[3]'
+  - '1.6'
+  - '1.8'
+  - '3.6'
+  - V
+- - V DD(SVDD)
+  - SVDD supply voltage
+  - V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  - ''
+  - '1.6'
+  - '-'
+  - '3.6'
+  - V
+records:
+- symbol: VDDA
+  parameter: analog supply voltage
+  conditions: V V = V = V; DD(PVDD)DDADDDDD(TVDD) V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  col_3: '[1][2]'
+  min: '2.5'
+  typ: '3.3'
+  max: '3.6'
+  unit: V
+- symbol: VDDD
+  parameter: digital supply voltage
+  min: '2.5'
+  typ: '3.3'
+  max: '3.6'
+  unit: V
+- symbol: V DD(TVDD)
+  parameter: TVDD supply voltage
+  min: '2.5'
+  typ: '3.3'
+  max: '3.6'
+  unit: V
+- symbol: V DD(PVDD)
+  parameter: PVDD supply voltage
+  col_3: '[3]'
+  min: '1.6'
+  typ: '1.8'
+  max: '3.6'
+  unit: V
+- symbol: V DD(SVDD)
+  parameter: SVDD supply voltage
+  conditions: V = V = V = V = 0 VSSASSDSS(PVSS)SS(TVSS)
+  min: '1.6'
+  typ: '-'
+  max: '3.6'
+  unit: V

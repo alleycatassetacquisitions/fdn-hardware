@@ -1,0 +1,38 @@
+source: B2B-XH-A_LF_SN.pdf
+page: 2
+title: Table 2
+header:
+- CrimpingContact machine
+- CrimpingApplicatormachineCrimp applicatorDiesCrimp applicator with dies
+- ''
+- ''
+rows:
+- - ''
+  - ''
+  - Crimp applicatorDies
+  - Crimp applicator with dies
+- - SXH-001T-P0.6NAP-K2N SXH-001T-P0.6
+  - MKS-L *MKS-SCAP-K2N MKS-L *MKS-SC
+  - MK/SXH-001-06N
+  - MK/SXH-001-06NAPLMK SXH001-06N
+- - ''
+  - ''
+  - SC/SXH-001-06N
+  - APLSC SXH001-06N
+- - ''
+  - ''
+  - MK/SXH-001-06
+  - APLMK SXH001-06
+- - ''
+  - ''
+  - SC/SXH-001-06
+  - APLSC SXH001-06
+records:
+- col_2: Crimp applicatorDies
+  col_3: Crimp applicator with dies
+- crimpingcontact_machine: SXH-001T-P0.6NAP-K2N SXH-001T-P0.6
+  crimpingapplicatormachinecrimp_applicatordiescrimp_applicator_with_dies: MKS-L *MKS-SCAP-K2N
+    MKS-L *MKS-SC
+  col_2: MK/SXH-001-06N; SC/SXH-001-06N; MK/SXH-001-06; SC/SXH-001-06
+  col_3: MK/SXH-001-06NAPLMK SXH001-06N
+  col_3_2: APLSC SXH001-06

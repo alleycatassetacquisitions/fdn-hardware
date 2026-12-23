@@ -1,0 +1,55 @@
+source: MFRC522_NXP.pdf
+page: 51
+title: Table 66.TxSelReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - 7 to 6
+  - reserved
+  - '-'
+  - reserved for future use
+- - 5 to 4
+  - DriverSel [1:0]
+  - '-'
+  - selects the input of drivers TX1 and TX2
+- - ''
+  - ''
+  - '00'
+  - 3-state; in soft power-down the drivers are only in 3-state mode if the DriverSel[1:0]
+    value is set to 3-state mode
+- - ''
+  - ''
+  - '01'
+  - modulation signal (envelope) from the internal encoder, Miller pulse encoded
+- - ''
+  - ''
+  - '10'
+  - modulation signal (envelope) from pin MFIN
+- - ''
+  - ''
+  - '11'
+  - HIGH; the HIGH level depends on the setting of bits InvTx1RFOn/InvTx1RFOff and
+    InvTx2RFOn/InvTx2RFOff
+records:
+- bit: 7 to 6
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: 5 to 4
+  symbol: DriverSel [1:0]
+  value: '-'
+  description: selects the input of drivers TX1 and TX2
+- value: '00'
+  description: 3-state; in soft power-down the drivers are only in 3-state mode if
+    the DriverSel[1:0] value is set to 3-state mode
+- value: '01'
+  description: modulation signal (envelope) from the internal encoder, Miller pulse
+    encoded
+- value: '10'
+  description: modulation signal (envelope) from pin MFIN
+- value: '11'
+  description: HIGH; the HIGH level depends on the setting of bits InvTx1RFOn/InvTx1RFOff
+    and InvTx2RFOn/InvTx2RFOff

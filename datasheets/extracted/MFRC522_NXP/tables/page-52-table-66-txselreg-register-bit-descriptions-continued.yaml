@@ -1,0 +1,73 @@
+source: MFRC522_NXP.pdf
+page: 52
+title: Table 66.TxSelReg register bit descriptions …continued
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - 3 to 0
+  - MFOutSel [3:0]
+  - ''
+  - selects the input for pin MFOUT
+- - ''
+  - ''
+  - '0000'
+  - 3-state
+- - ''
+  - ''
+  - '0001'
+  - LOW
+- - ''
+  - ''
+  - '0010'
+  - HIGH
+- - ''
+  - ''
+  - '0011'
+  - test bus signal as defined by the TestSel1Reg register’s TstBusBitSel[2:0] value
+- - ''
+  - ''
+  - '0100'
+  - modulation signal (envelope) from the internal encoder, Miller pulse encoded
+- - ''
+  - ''
+  - '0101'
+  - serial data stream to be transmitted, data stream before Miller encoder
+- - ''
+  - ''
+  - '0110'
+  - reserved
+- - ''
+  - ''
+  - '0111'
+  - serial data stream received, data stream after Manchester decoder
+- - ''
+  - ''
+  - 1000 to 1111
+  - reserved
+records:
+- bit: 3 to 0
+  symbol: MFOutSel [3:0]
+  description: selects the input for pin MFOUT
+- value: '0000'
+  description: 3-state
+- value: '0001'
+  description: LOW
+- value: '0010'
+  description: HIGH
+- value: '0011'
+  description: test bus signal as defined by the TestSel1Reg register’s TstBusBitSel[2:0]
+    value
+- value: '0100'
+  description: modulation signal (envelope) from the internal encoder, Miller pulse
+    encoded
+- value: '0101'
+  description: serial data stream to be transmitted, data stream before Miller encoder
+- value: '0110'
+  description: reserved
+- value: '0111'
+  description: serial data stream received, data stream after Manchester decoder
+- value: 1000 to 1111
+  description: reserved

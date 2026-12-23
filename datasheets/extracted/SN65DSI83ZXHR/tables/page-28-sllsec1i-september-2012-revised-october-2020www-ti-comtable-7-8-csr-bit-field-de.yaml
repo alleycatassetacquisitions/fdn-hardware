@@ -1,0 +1,108 @@
+source: SN65DSI83ZXHR.pdf
+page: 28
+title: SLLSEC1I – SEPTEMBER 2012 – REVISED OCTOBER 2020www.ti.comTable 7-8. CSR Bit
+  Field Definitions – Video Registers (continued)
+header:
+- ADDRESS
+- BIT
+- DESCRIPTION
+- DEFAULT
+- ACCESS (1)
+rows:
+- - '0x31'
+  - '1:0'
+  - CHA_VSYNC_PULSE_WIDTH_HIGHThis field controls the length in lines of the VSync
+    pulse duration for LVDSchannel A. The value in this field is the upper 2 bits
+    of the 10-bit value for theVSync pulse duration. The value in this field is used
+    for channel A test pattern generation when testpattern generation feature is enabled
+    by programming bit 4 at 0x3C.
+  - '0'
+  - R/W
+- - '0x34'
+  - '7:0'
+  - CHA_HORIZONTAL_BACK_PORCHThis field controls the time in pixel clocks between
+    the end of the HSyncpulse and the start of the active video data for LVDS channel
+    A. The value in this field is used for channel A test pattern generation when
+    testpattern generation feature is enabled by programming bit 4 at 0x3C.
+  - '0'
+  - R/W
+- - '0x36'
+  - '7:0'
+  - CHA_VERTICAL_BACK_PORCHTEST PATTERN GENERATION PURPOSE ONLY. This field controls
+    the number of lines between the end of the VSync pulseand the start of the active
+    video data for LVDS channel A. The value in thisfield is only used for channel
+    A test pattern generation.
+  - '0'
+  - R/W
+- - '0x38'
+  - '7:0'
+  - CHA_HORIZONTAL_FRONT_PORCHTEST PATTERN GENERATION PURPOSE ONLY. This field controls
+    the time in pixel clocks between the end of the active videodata and the start
+    of the HSync pulse for LVDS channel A. The value in thisfield is only used for
+    channel A test pattern generation.
+  - '0'
+  - R/W
+- - '0x3A'
+  - '7:0'
+  - CHA_VERTICAL_FRONT_PORCHTEST PATTERN GENERATION PURPOSE ONLY. This field controls
+    the number of lines between the end of the active videodata and the start of the
+    VSync pulse for LVDS channel A. The value in thisfield is only used for channel
+    A test pattern generation.
+  - '0'
+  - R/W
+- - '0x3C'
+  - '4'
+  - CHA_TEST_PATTERNTEST PATTERN GENERATION PURPOSE ONLY. When this bit is set, the
+    SN65DSI83 device will generate a video test patternfor LVDS channel A based on
+    the values programmed into the videoregisters for channel A.
+  - '0'
+  - R/W
+records:
+- address: '0x31'
+  bit: '1:0'
+  description: CHA_VSYNC_PULSE_WIDTH_HIGHThis field controls the length in lines of
+    the VSync pulse duration for LVDSchannel A. The value in this field is the upper
+    2 bits of the 10-bit value for theVSync pulse duration. The value in this field
+    is used for channel A test pattern generation when testpattern generation feature
+    is enabled by programming bit 4 at 0x3C.
+  default: '0'
+  access_(1): R/W
+- address: '0x34'
+  bit: '7:0'
+  description: CHA_HORIZONTAL_BACK_PORCHThis field controls the time in pixel clocks
+    between the end of the HSyncpulse and the start of the active video data for LVDS
+    channel A. The value in this field is used for channel A test pattern generation
+    when testpattern generation feature is enabled by programming bit 4 at 0x3C.
+  default: '0'
+  access_(1): R/W
+- address: '0x36'
+  bit: '7:0'
+  description: CHA_VERTICAL_BACK_PORCHTEST PATTERN GENERATION PURPOSE ONLY. This field
+    controls the number of lines between the end of the VSync pulseand the start of
+    the active video data for LVDS channel A. The value in thisfield is only used
+    for channel A test pattern generation.
+  default: '0'
+  access_(1): R/W
+- address: '0x38'
+  bit: '7:0'
+  description: CHA_HORIZONTAL_FRONT_PORCHTEST PATTERN GENERATION PURPOSE ONLY. This
+    field controls the time in pixel clocks between the end of the active videodata
+    and the start of the HSync pulse for LVDS channel A. The value in thisfield is
+    only used for channel A test pattern generation.
+  default: '0'
+  access_(1): R/W
+- address: '0x3A'
+  bit: '7:0'
+  description: CHA_VERTICAL_FRONT_PORCHTEST PATTERN GENERATION PURPOSE ONLY. This
+    field controls the number of lines between the end of the active videodata and
+    the start of the VSync pulse for LVDS channel A. The value in thisfield is only
+    used for channel A test pattern generation.
+  default: '0'
+  access_(1): R/W
+- address: '0x3C'
+  bit: '4'
+  description: CHA_TEST_PATTERNTEST PATTERN GENERATION PURPOSE ONLY. When this bit
+    is set, the SN65DSI83 device will generate a video test patternfor LVDS channel
+    A based on the values programmed into the videoregisters for channel A.
+  default: '0'
+  access_(1): R/W

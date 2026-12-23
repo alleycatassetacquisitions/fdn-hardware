@@ -1,0 +1,721 @@
+source: EC11E18244A5.pdf
+page: 11
+title: List of Varieties
+header:
+- Type
+- ''
+- ''
+- Metal shaft
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - ''
+  - ''
+  - 9mm size
+  - ''
+  - ''
+  - 11mm size
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Series
+  - ''
+  - ''
+  - EC09E
+  - ''
+  - ''
+  - EC11B
+  - ''
+  - EC11E
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - EC11G
+  - ''
+  - ''
+- - Photo
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Output
+  - ''
+  - ''
+  - Incremental （Two phase A and B ）
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Shaft types
+  - ''
+  - ''
+  - Single-shaft
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Dual-shaft
+  - ''
+  - Single-shaft
+  - ''
+  - ''
+- - Operating direction
+  - ''
+  - ''
+  - Vertical
+  - ''
+  - ''
+  - Horizontal
+  - ''
+  - Vertical
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Number of pulse / Number of detent
+  - ''
+  - ''
+  - 15 / 30
+  - ''
+  - ''
+  - ''
+  - ''
+  - 9 / 18 15 / 30 or without18 / 36 or without
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 15 / 30 or without
+  - ''
+  - ''
+- - Features
+  - ''
+  - ''
+  - —
+  - ''
+  - ''
+  - —
+  - ''
+  - Without detentPush-lock mechanism
+  - ''
+  - ''
+  - ''
+  - ''
+  - —
+  - ''
+  - Less shaft wobble
+  - ''
+  - ''
+- - Dimensions （mm）
+  - ''
+  - W
+  - '9.5'
+  - ''
+  - ''
+  - '11.7'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - D
+  - ''
+  - ''
+  - ''
+  - '13.75'
+  - ''
+  - '12'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - H
+  - '4.5'
+  - ''
+  - ''
+  - 5.5 / 6.7 / 7.75
+  - ''
+  - '4.5'
+  - ''
+  - ''
+  - ''
+  - ''
+  - 8 / 8.5
+  - ''
+  - '4.5'
+  - ''
+  - ''
+- - Operating temperature range
+  - ''
+  - ''
+  - −40℃ to ＋85℃
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Operating life
+  - ''
+  - ''
+  - 15,000 cycles
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Automotive use
+  - ''
+  - ''
+  - ●
+  - ''
+  - ''
+  - ●
+  - ''
+  - ●
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ●
+  - ''
+  - ''
+- - Life cycle (availability)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Electricalperformance
+  - Rating
+  - ''
+  - 10mA 5V DC
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - Max./min. operating current（Resistive load）
+  - ''
+  - 10mA / 1mA
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - Insulation resistance
+  - ''
+  - 100MΩ min. 250V DC
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - Voltage proof
+  - ''
+  - 300V AC for 1 minute or 360V AC for 1s
+  - ''
+  - ''
+  - 300V AC for 1 minute or 360V AC for 2s
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Mechanical performance
+  - Rotational torque （Without detent）
+  - ''
+  - —
+  - ''
+  - ''
+  - —
+  - ''
+  - 7 ＋ 3 mN・m − 4
+  - ''
+  - ''
+  - ''
+  - ''
+  - —
+  - ''
+  - 8.5±5mN・m
+  - ''
+  - ''
+- - ''
+  - Detent torque
+  - ''
+  - 8±5mN・m
+  - ''
+  - ''
+  - 12±7mN・m
+  - ''
+  - 10±7mN・m
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - 12±7mN・m
+  - ''
+  - ''
+- - ''
+  - Push-pull strength
+  - ''
+  - 100NInner-shaft ： Flat
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Shaft configuration
+  - ''
+  - ''
+  - Flat
+  - ''
+  - ''
+  - Flat, Slotted, Serrated
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Inner-shaft ： Flat Outer-shaft ： Slotted
+  - ''
+  - Serrated
+  - ''
+  - ''
+- - Terminal type
+  - ''
+  - ''
+  - Insertion
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Switch Specifications
+  - Switch type
+  - ''
+  - Push-on switch
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Push-lock mechanism switch ※
+  - ''
+  - ''
+  - Push-on switch
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - Contact arrangement
+  - ''
+  - Single pole and single throw （Push-on）
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - Travel （mm）
+  - ''
+  - 0.5±0.3
+  - 1.5±0.5
+  - ''
+  - 0.5 ＋ 0.41.5±0.5 − 0.3
+  - 1.5±0.5
+  - 0.5±0.3
+  - 1.5±0.5
+  - 8±0.8
+  - ''
+  - ''
+  - 0.5±0.3
+  - 1.5±0.5
+  - 1.5±0.35
+  - ''
+  - ''
+- - ''
+  - Operating force （N）
+  - ''
+  - Operating force （N） 6 ＋ 2.5 − 2
+  - 4±2
+  - ''
+  - 6±3
+  - 5±2
+  - 6 ＋ 2.5 − 2
+  - 4±2
+  - 8 max.
+  - ''
+  - ''
+  - 6 ＋ 2.5 − 2
+  - 4±2
+  - 5±2
+  - ''
+  - ''
+- - ''
+  - Rating
+  - ''
+  - 10mA 5V DC （1mA 5V DC min. ratings）
+  - ''
+  - ''
+  - 0.1A 5V DC （500μA 5V DC min. ratings）
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - Contact resistance
+  - ''
+  - 100mΩ max. for initial period; 200mΩ max. after operating life.
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - Operating life
+  - ''
+  - 10,000 times
+  - ''
+  - ''
+  - 25,000 times
+  - 20,000 times
+  - ''
+  - ''
+  - 10,000 times
+  - ''
+  - ''
+  - 20,000 times
+  - ''
+  - ''
+  - ''
+  - ''
+- - Page
+  - ''
+  - ''
+  - '274'
+  - ''
+  - ''
+  - '276'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- metal_shaft: 9mm size
+  col_6: 11mm size
+- type: Series
+  metal_shaft: EC09E
+  col_6: EC11B
+  col_8: EC11E
+  col_15: EC11G
+- type: Photo
+- type: Output
+  metal_shaft: Incremental （Two phase A and B ）
+- type: Shaft types
+  metal_shaft: Single-shaft
+  col_13: Dual-shaft
+  col_15: Single-shaft
+- type: Operating direction
+  metal_shaft: Vertical
+  col_6: Horizontal
+  col_8: Vertical
+- type: Number of pulse / Number of detent
+  metal_shaft: 15 / 30
+  col_8: 9 / 18 15 / 30 or without18 / 36 or without
+  col_15: 15 / 30 or without
+- type: Features
+  metal_shaft: —
+  col_6: —
+  col_8: Without detentPush-lock mechanism
+  col_13: —
+  col_15: Less shaft wobble
+- type: Dimensions （mm）
+  col_2: W; D; H
+  metal_shaft: '9.5'
+  col_6: '11.7'
+  col_6_2: 5.5 / 6.7 / 7.75
+  col_8_2: '4.5'
+  metal_shaft_2: '4.5'
+  col_13_2: 8 / 8.5
+  col_15_2: '4.5'
+- type: Operating temperature range
+  metal_shaft: −40℃ to ＋85℃
+- type: Operating life
+  metal_shaft: 15,000 cycles
+- type: Automotive use
+  metal_shaft: ●
+  col_6: ●
+  col_8: ●
+  col_15: ●
+- type: Life cycle (availability)
+- type: Electricalperformance
+  col_1: Rating
+  metal_shaft: 10mA 5V DC
+- col_1: Max./min. operating current（Resistive load）
+  metal_shaft: 10mA / 1mA
+- col_1: Insulation resistance
+  metal_shaft: 100MΩ min. 250V DC
+- col_1: Voltage proof
+  metal_shaft: 300V AC for 1 minute or 360V AC for 1s
+  col_6: 300V AC for 1 minute or 360V AC for 2s
+- type: Mechanical performance
+  col_1: Rotational torque （Without detent）
+  metal_shaft: —
+  col_6: —
+  col_8: 7 ＋ 3 mN・m − 4
+  col_13: —
+  col_15: 8.5±5mN・m
+- col_1: Detent torque
+  metal_shaft: 8±5mN・m
+  col_6: 12±7mN・m
+  col_8: 10±7mN・m
+  col_15: 12±7mN・m
+- col_1: Push-pull strength
+  metal_shaft: 100NInner-shaft ： Flat
+- type: Shaft configuration
+  metal_shaft: Flat
+  col_6: Flat, Slotted, Serrated
+  col_13: Inner-shaft ： Flat Outer-shaft ： Slotted
+  col_15: Serrated
+- type: Terminal type
+  metal_shaft: Insertion
+- type: Switch Specifications
+  col_1: Switch type
+  metal_shaft: Push-on switch
+  col_10: Push-lock mechanism switch ※
+  col_13: Push-on switch
+- col_1: Contact arrangement
+  metal_shaft: Single pole and single throw （Push-on）
+- col_1: Travel （mm）
+  metal_shaft: 0.5±0.3
+  col_4: 1.5±0.5
+  col_6: 0.5 ＋ 0.41.5±0.5 − 0.3
+  col_7: 1.5±0.5
+  col_8: 0.5±0.3
+  col_9: 1.5±0.5
+  col_10: 8±0.8
+  col_13: 0.5±0.3
+  col_14: 1.5±0.5
+  col_15: 1.5±0.35
+- col_1: Operating force （N）
+  metal_shaft: Operating force （N） 6 ＋ 2.5 − 2
+  col_4: 4±2
+  col_6: 6±3
+  col_7: 5±2
+  col_8: 6 ＋ 2.5 − 2
+  col_9: 4±2
+  col_10: 8 max.
+  col_13: 6 ＋ 2.5 − 2
+  col_14: 4±2
+  col_15: 5±2
+- col_1: Rating
+  metal_shaft: 10mA 5V DC （1mA 5V DC min. ratings）
+  col_6: 0.1A 5V DC （500μA 5V DC min. ratings）
+- col_1: Contact resistance
+  metal_shaft: 100mΩ max. for initial period; 200mΩ max. after operating life.
+- col_1: Operating life
+  metal_shaft: 10,000 times
+  col_6: 25,000 times
+  col_7: 20,000 times
+  col_10: 10,000 times
+  col_13: 20,000 times
+- type: Page
+  metal_shaft: '274'
+  col_6: '276'

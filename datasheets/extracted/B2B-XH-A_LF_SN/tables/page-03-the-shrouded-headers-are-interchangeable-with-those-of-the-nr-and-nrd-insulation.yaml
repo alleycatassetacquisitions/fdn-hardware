@@ -1,0 +1,289 @@
+source: B2B-XH-A_LF_SN.pdf
+page: 3
+title: The shrouded headers are interchangeable with those of the NR and NRD insulation
+  displacement connectors, and JQ board-to-board connectors.
+header:
+- Circuits2
+- Model No.
+- ''
+- ''
+- Dimensions (mm)
+- ''
+- Q'ty/box
+- ''
+rows:
+- - ''
+  - Top entry typeB2B-XH-A
+  - Side entry typeS2B-XH-A-1 S2B-XH-A
+  - ''
+  - A2.5
+  - B7.4
+  - Top entry type Side entry type1,000
+  - Top entry type Side entry type1,000
+- - '2'
+  - B2B-XH-A
+  - S2B-XH-A-1
+  - S2B-XH-A
+  - '2.5'
+  - '7.4'
+  - 1,000
+  - 1,000
+- - '2'
+  - B2(10.0)B-XH-A-U
+  - —
+  - —
+  - '10.0'
+  - '14.9'
+  - 1,000
+  - –
+- - 3 4
+  - B3B-XH-A B4B-XH-A
+  - S3B-XH-A-1 S4B-XH-A-1
+  - S3B-XH-A S4B-XH-A
+  - 5.0 7.5
+  - 9.9 12.4
+  - 1,000 500
+  - 1,000 500
+- - 4 5 6
+  - B4B-XH-A B5B-XH-A B6B-XH-A
+  - S4B-XH-A-1 S5B-XH-A-1 S6B-XH-A-1
+  - S4B-XH-A S5B-XH-A S6B-XH-A
+  - 7.5 10.0 12.5
+  - 12.4 14.9 17.4
+  - 500 500 500
+  - 500 500 500
+- - '6'
+  - B6B-XH-A
+  - S6B-XH-A-1
+  - S6B-XH-A
+  - '12.5'
+  - '17.4'
+  - '500'
+  - '500'
+- - '7'
+  - B7B-XH-A
+  - S7B-XH-A-1
+  - S7B-XH-A
+  - '15.0'
+  - '19.9'
+  - '500'
+  - '250'
+- - '8'
+  - B8B-XH-A
+  - S8B-XH-A-1
+  - S8B-XH-A
+  - '17.5'
+  - '22.4'
+  - '250'
+  - '250'
+- - '9'
+  - B9B-XH-A
+  - S9B-XH-A-1
+  - S9B-XH-A
+  - '20.0'
+  - '24.9'
+  - '250'
+  - '250'
+- - '10'
+  - B10B-XH-A
+  - S10B-XH-A-1
+  - S10B-XH-A
+  - '22.5'
+  - '27.4'
+  - '250'
+  - '250'
+- - '11'
+  - B11B-XH-A B12B-XH-A
+  - S11B-XH-A-1
+  - S11B-XH-A
+  - '25.0'
+  - '29.9'
+  - '250'
+  - '250'
+- - '12'
+  - B12B-XH-A
+  - S12B-XH-A-1
+  - S12B-XH-A
+  - '27.5'
+  - '32.4'
+  - '250'
+  - '200'
+- - '13'
+  - B13B-XH-A
+  - S13B-XH-A-1
+  - S13B-XH-A
+  - '30.0'
+  - '34.9'
+  - '250'
+  - '200'
+- - 14 15
+  - B14B-XH-A B15B-XH-A
+  - S14B-XH-A-1 S15B-XH-A-1
+  - S14B-XH-A S15B-XH-A
+  - 32.5 35.0
+  - 37.4 39.9
+  - 250 250
+  - 200 100
+- - '15'
+  - B15B-XH-A
+  - S15B-XH-A-1
+  - S15B-XH-A
+  - '35.0'
+  - '39.9'
+  - '250'
+  - '100'
+- - 16 20
+  - B16B-XH-A B20B-XH-A
+  - — —
+  - S16B-XH-A —
+  - 37.5 47.5
+  - 42.4 52.4
+  - 200 100
+  - 100 –
+- - B20B-XH-A —— Material and Finish
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - 'Post: Brass, copper-undercoated, tin-plated (reflow treatment) Wafer: PA 66,
+    UL94V-0, natural (white)'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- model_no: Top entry typeB2B-XH-A
+  col_2: Side entry typeS2B-XH-A-1 S2B-XH-A
+  dimensions_(mm): A2.5
+  col_5: B7.4
+  q'ty/box: Top entry type Side entry type1,000
+  col_7: Top entry type Side entry type1,000
+- circuits2: '2'
+  model_no: B2B-XH-A
+  col_2: S2B-XH-A-1
+  col_3: S2B-XH-A
+  dimensions_(mm): '2.5'
+  col_5: '7.4'
+  q'ty/box: 1,000
+  col_7: 1,000
+- circuits2: '2'
+  model_no: B2(10.0)B-XH-A-U
+  col_2: —
+  col_3: —
+  dimensions_(mm): '10.0'
+  col_5: '14.9'
+  q'ty/box: 1,000
+  col_7: –
+- circuits2: 3 4
+  model_no: B3B-XH-A B4B-XH-A
+  col_2: S3B-XH-A-1 S4B-XH-A-1
+  col_3: S3B-XH-A S4B-XH-A
+  dimensions_(mm): 5.0 7.5
+  col_5: 9.9 12.4
+  q'ty/box: 1,000 500
+  col_7: 1,000 500
+- circuits2: 4 5 6
+  model_no: B4B-XH-A B5B-XH-A B6B-XH-A
+  col_2: S4B-XH-A-1 S5B-XH-A-1 S6B-XH-A-1
+  col_3: S4B-XH-A S5B-XH-A S6B-XH-A
+  dimensions_(mm): 7.5 10.0 12.5
+  col_5: 12.4 14.9 17.4
+  q'ty/box: 500 500 500
+  col_7: 500 500 500
+- circuits2: '6'
+  model_no: B6B-XH-A
+  col_2: S6B-XH-A-1
+  col_3: S6B-XH-A
+  dimensions_(mm): '12.5'
+  col_5: '17.4'
+  q'ty/box: '500'
+  col_7: '500'
+- circuits2: '7'
+  model_no: B7B-XH-A
+  col_2: S7B-XH-A-1
+  col_3: S7B-XH-A
+  dimensions_(mm): '15.0'
+  col_5: '19.9'
+  q'ty/box: '500'
+  col_7: '250'
+- circuits2: '8'
+  model_no: B8B-XH-A
+  col_2: S8B-XH-A-1
+  col_3: S8B-XH-A
+  dimensions_(mm): '17.5'
+  col_5: '22.4'
+  q'ty/box: '250'
+  col_7: '250'
+- circuits2: '9'
+  model_no: B9B-XH-A
+  col_2: S9B-XH-A-1
+  col_3: S9B-XH-A
+  dimensions_(mm): '20.0'
+  col_5: '24.9'
+  q'ty/box: '250'
+  col_7: '250'
+- circuits2: '10'
+  model_no: B10B-XH-A
+  col_2: S10B-XH-A-1
+  col_3: S10B-XH-A
+  dimensions_(mm): '22.5'
+  col_5: '27.4'
+  q'ty/box: '250'
+  col_7: '250'
+- circuits2: '11'
+  model_no: B11B-XH-A B12B-XH-A
+  col_2: S11B-XH-A-1
+  col_3: S11B-XH-A
+  dimensions_(mm): '25.0'
+  col_5: '29.9'
+  q'ty/box: '250'
+  col_7: '250'
+- circuits2: '12'
+  model_no: B12B-XH-A
+  col_2: S12B-XH-A-1
+  col_3: S12B-XH-A
+  dimensions_(mm): '27.5'
+  col_5: '32.4'
+  q'ty/box: '250'
+  col_7: '200'
+- circuits2: '13'
+  model_no: B13B-XH-A
+  col_2: S13B-XH-A-1
+  col_3: S13B-XH-A
+  dimensions_(mm): '30.0'
+  col_5: '34.9'
+  q'ty/box: '250'
+  col_7: '200'
+- circuits2: 14 15
+  model_no: B14B-XH-A B15B-XH-A
+  col_2: S14B-XH-A-1 S15B-XH-A-1
+  col_3: S14B-XH-A S15B-XH-A
+  dimensions_(mm): 32.5 35.0
+  col_5: 37.4 39.9
+  q'ty/box: 250 250
+  col_7: 200 100
+- circuits2: '15'
+  model_no: B15B-XH-A
+  col_2: S15B-XH-A-1
+  col_3: S15B-XH-A
+  dimensions_(mm): '35.0'
+  col_5: '39.9'
+  q'ty/box: '250'
+  col_7: '100'
+- circuits2: 16 20
+  model_no: B16B-XH-A B20B-XH-A
+  col_2: — —
+  col_3: S16B-XH-A —
+  dimensions_(mm): 37.5 47.5
+  col_5: 42.4 52.4
+  q'ty/box: 200 100
+  col_7: 100 –
+- circuits2: B20B-XH-A —— Material and Finish
+- circuits2: 'Post: Brass, copper-undercoated, tin-plated (reflow treatment) Wafer:
+    PA 66, UL94V-0, natural (white)'

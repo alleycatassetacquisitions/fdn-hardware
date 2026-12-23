@@ -1,0 +1,109 @@
+source: PHR-5.pdf
+page: 3
+title: Table 1
+header:
+- No. ofcircuits
+- Model No.
+- ''
+- Dimensions (mm)
+- ''
+- Q'ty/box
+- ''
+rows:
+- - ''
+  - Top entry type
+  - Side entry type
+  - A
+  - B
+  - Top entry typeSide entry type
+  - Side entry type
+- - ''
+  - B2B-PH-KL
+  - S2B-PH-KL
+  - '2.0'
+  - '5.9'
+  - 1,000
+  - ''
+- - ''
+  - B3B-PH-KL
+  - S3B-PH-KL
+  - '4.0'
+  - '7.9'
+  - 1,000
+  - ''
+- - ''
+  - B4B-PH-KLB5B-PH-KL
+  - S4B-PH-KLS5B-PH-KL
+  - 6.0 8.0
+  - 9.9 11.9
+  - 1,000 1,000
+  - ''
+- - ''
+  - B5B-PH-KLB6B-PH-KL
+  - S5B-PH-KLS6B-PH-KL
+  - 8.0 10.0
+  - 11.9 13.9
+  - 1,000 1,000
+  - ''
+- - ''
+  - B6B-PH-KLB7B-PH-KL B8B-PH-KLB9B-PH-KL
+  - S6B-PH-KLS7B-PH-KL S8B-PH-KLS9B-PH-KL
+  - 10.0 12.0 14.0 16.0
+  - 13.9 15.9 17.9 19.9
+  - 1,000 500 500 500
+  - ''
+- - ''
+  - B9B-PH-KLB10B-PH-KL B11B-PH-KLB12B-PH-KL
+  - S9B-PH-KLS10B-PH-KL S11B-PH-KLS12B-PH-KL
+  - 16.0 18.0 20.0 22.0
+  - 19.9 21.9 23.9 25.9
+  - 500 500 500 400
+  - ''
+- - ''
+  - B12B-PH-KL
+  - S12B-PH-KL
+  - '22.0'
+  - '25.9'
+  - '400'
+  - ''
+- - ''
+  - B13B-PH-KL
+  - S13B-PH-KL
+  - '24.0'
+  - '27.9'
+  - '250'
+  - ''
+- - ''
+  - B14B-PH-KL
+  - S14B-PH-KL
+  - '26.0'
+  - '29.9'
+  - '250'
+  - ''
+- - ''
+  - B15B-PH-KL
+  - S15B-PH-KL
+  - '28.0'
+  - '31.9'
+  - '250'
+  - ''
+- - ''
+  - B16B-PH-KL
+  - S16B-PH-KL
+  - '30.0'
+  - '33.9'
+  - '250'
+  - ''
+records:
+- model_no: Top entry type
+  col_2: Side entry type; S2B-PH-KL; S3B-PH-KL; S4B-PH-KLS5B-PH-KL; S5B-PH-KLS6B-PH-KL;
+    S6B-PH-KLS7B-PH-KL S8B-PH-KLS9B-PH-KL; S9B-PH-KLS10B-PH-KL S11B-PH-KLS12B-PH-KL;
+    S12B-PH-KL; S13B-PH-KL; S14B-PH-KL; S15B-PH-KL; S16B-PH-KL
+  dimensions_(mm): A
+  col_4: B
+  q'ty/box: Top entry typeSide entry type
+  col_6: Side entry type
+  model_no_2: B16B-PH-KL
+  dimensions_(mm)_2: '30.0'
+  col_4_2: '33.9'
+  q'ty/box_2: '250'

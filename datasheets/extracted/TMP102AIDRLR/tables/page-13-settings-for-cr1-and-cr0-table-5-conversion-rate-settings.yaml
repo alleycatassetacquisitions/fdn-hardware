@@ -1,0 +1,33 @@
+source: TMP102AIDRLR.pdf
+page: 13
+title: settings for CR1 and CR0. Table 5. Conversion Rate Settings
+header:
+- CR1
+- CR0
+- CONVERSION RATE
+rows:
+- - '0'
+  - '0'
+  - 0.25 Hz
+- - '0'
+  - '1'
+  - 1 Hz
+- - '1'
+  - '0'
+  - 4 Hz (default)
+- - '1'
+  - '1'
+  - 8 Hz
+records:
+- cr1: '0'
+  cr0: '0'
+  conversion_rate: 0.25 Hz
+- cr1: '0'
+  cr0: '1'
+  conversion_rate: 1 Hz
+- cr1: '1'
+  cr0: '0'
+  conversion_rate: 4 Hz (default)
+- cr1: '1'
+  cr0: '1'
+  conversion_rate: 8 Hz

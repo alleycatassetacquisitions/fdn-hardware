@@ -1,0 +1,129 @@
+source: MFRC522_NXP.pdf
+page: 67
+title: Table 134. AnalogTestReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - 7 to 4
+  - AnalogSelAux1 [3:0]
+  - ''
+  - controls pin AUX1
+- - ''
+  - ''
+  - '0000'
+  - 3-state
+- - ''
+  - ''
+  - '0001'
+  - output of TestDAC1 (AUX1), output of TestDAC2 (AUX2)[1]
+- - ''
+  - ''
+  - '0010'
+  - test signal Corr1[1]
+- - ''
+  - ''
+  - '0011'
+  - reserved
+- - ''
+  - ''
+  - '0100'
+  - 'DAC: test signal MinLevel[1]'
+- - ''
+  - ''
+  - '0101'
+  - 'DAC: test signal ADC_I[1]'
+- - ''
+  - ''
+  - '0110'
+  - 'DAC: test signal ADC_Q[1]'
+- - ''
+  - ''
+  - '0111'
+  - reserved
+- - ''
+  - ''
+  - '1000'
+  - reserved, test signal for production test[1]
+- - ''
+  - ''
+  - '1001'
+  - reserved
+- - ''
+  - ''
+  - '1010'
+  - HIGH
+- - ''
+  - ''
+  - '1011'
+  - LOW
+- - ''
+  - ''
+  - '1100'
+  - 'TxActive: at 106 kBd: HIGH during Start bit, Data bit, Parity and CRCat 212 kBd:
+    424 kBd and 848 kBd: HIGH during data and CRC'
+- - ''
+  - ''
+  - '1101'
+  - 'RxActive: at 106 kBd: HIGH during Data bit, Parity and CRCat 212 kBd: 424 kBd
+    and 848 kBd: HIGH during data and CRC'
+- - ''
+  - ''
+  - '1110'
+  - 'subcarrier detected: 106 kBd: not applicable212 kBd: 424 kBd and 848 kBd: HIGH
+    during last part of data and CRC'
+- - ''
+  - ''
+  - '1111'
+  - 'test bus bit as defined by the TestSel1Reg register’s TstBusBitSel[2:0] bits
+    Remark: all test signals are described in Section 16.1 on page 82'
+- - 3 to 0
+  - AnalogSelAux2 [3:0]
+  - '-'
+  - controls pin AUX2 (see bit descriptions for AUX1)
+records:
+- bit: 7 to 4
+  symbol: AnalogSelAux1 [3:0]
+  description: controls pin AUX1
+- value: '0000'
+  description: 3-state
+- value: '0001'
+  description: output of TestDAC1 (AUX1), output of TestDAC2 (AUX2)[1]
+- value: '0010'
+  description: test signal Corr1[1]
+- value: '0011'
+  description: reserved
+- value: '0100'
+  description: 'DAC: test signal MinLevel[1]'
+- value: '0101'
+  description: 'DAC: test signal ADC_I[1]'
+- value: '0110'
+  description: 'DAC: test signal ADC_Q[1]'
+- value: '0111'
+  description: reserved
+- value: '1000'
+  description: reserved, test signal for production test[1]
+- value: '1001'
+  description: reserved
+- value: '1010'
+  description: HIGH
+- value: '1011'
+  description: LOW
+- value: '1100'
+  description: 'TxActive: at 106 kBd: HIGH during Start bit, Data bit, Parity and
+    CRCat 212 kBd: 424 kBd and 848 kBd: HIGH during data and CRC'
+- value: '1101'
+  description: 'RxActive: at 106 kBd: HIGH during Data bit, Parity and CRCat 212 kBd:
+    424 kBd and 848 kBd: HIGH during data and CRC'
+- value: '1110'
+  description: 'subcarrier detected: 106 kBd: not applicable212 kBd: 424 kBd and 848
+    kBd: HIGH during last part of data and CRC'
+- value: '1111'
+  description: 'test bus bit as defined by the TestSel1Reg register’s TstBusBitSel[2:0]
+    bits Remark: all test signals are described in Section 16.1 on page 82'
+- bit: 3 to 0
+  symbol: AnalogSelAux2 [3:0]
+  value: '-'
+  description: controls pin AUX2 (see bit descriptions for AUX1)

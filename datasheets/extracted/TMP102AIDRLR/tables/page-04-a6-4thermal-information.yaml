@@ -1,0 +1,45 @@
+source: TMP102AIDRLR.pdf
+page: 4
+title: A6.4Thermal Information
+header:
+- ''
+- THERMAL METRIC(1)
+- TMP102 DRL (SOT563) 6 PINS
+- UNIT
+rows:
+- - RJunction-to-ambient thermal resistance θJA
+  - ''
+  - '200'
+  - °C/W
+- - RJunction-to-case (top) thermal resistance θJC(top)
+  - ''
+  - '73.7'
+  - °C/W
+- - RJunction-to-board thermal resistance θJB
+  - ''
+  - '34.4'
+  - °C/W
+- - ψJunction-to-top characterization parameterJT
+  - ''
+  - '3.1'
+  - °C/W
+- - ψJunction-to-board characterization parameterJB
+  - ''
+  - '34.2'
+  - °C/W
+records:
+- col_0: RJunction-to-ambient thermal resistance θJA
+  tmp102_drl_(sot563)_6_pins: '200'
+  unit: °C/W
+- col_0: RJunction-to-case (top) thermal resistance θJC(top)
+  tmp102_drl_(sot563)_6_pins: '73.7'
+  unit: °C/W
+- col_0: RJunction-to-board thermal resistance θJB
+  tmp102_drl_(sot563)_6_pins: '34.4'
+  unit: °C/W
+- col_0: ψJunction-to-top characterization parameterJT
+  tmp102_drl_(sot563)_6_pins: '3.1'
+  unit: °C/W
+- col_0: ψJunction-to-board characterization parameterJB
+  tmp102_drl_(sot563)_6_pins: '34.2'
+  unit: °C/W

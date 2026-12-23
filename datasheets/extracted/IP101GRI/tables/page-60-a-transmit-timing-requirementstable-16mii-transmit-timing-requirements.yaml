@@ -1,0 +1,72 @@
+source: IP101GRI.pdf
+page: 60
+title: a.Transmit Timing RequirementsTable 16MII Transmit Timing Requirements
+header:
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - Symbol
+  - Description
+  - Min.
+  - Typ.
+  - Max.
+  - Unit
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - TTclk1
+  - Period of transmit clock output in 100M mode
+  - '-'
+  - '40'
+  - '-'
+  - ns
+- - Tclk1 TTclk1
+  - Period of transmit clock output in 10M mode
+  - '-'
+  - '400'
+  - '-'
+  - ns
+- - Tclk1 Ts1
+  - TXEN, TXD to TX_CLK setup time
+  - '10'
+  - '-'
+  - '-'
+  - ns
+- - s1 Th1
+  - TXEN, TXD to TX_CLK hold time
+  - '0'
+  - '-'
+  - '-'
+  - ns
+records:
+- col_0: TTclk1
+  col_1: Period of transmit clock output in 100M mode
+  col_2: '-'
+  col_3: '40'
+  col_4: '-'
+  col_5: ns
+- col_0: Tclk1 TTclk1
+  col_1: Period of transmit clock output in 10M mode
+  col_2: '-'
+  col_3: '400'
+  col_4: '-'
+  col_5: ns
+- col_0: Tclk1 Ts1
+  col_1: TXEN, TXD to TX_CLK setup time
+  col_2: '10'
+  col_3: '-'
+  col_4: '-'
+  col_5: ns
+- col_0: s1 Th1
+  col_1: TXEN, TXD to TX_CLK hold time
+  col_2: '0'
+  col_3: '-'
+  col_4: '-'
+  col_5: ns

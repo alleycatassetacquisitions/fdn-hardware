@@ -1,0 +1,29 @@
+source: TPS62933.pdf
+page: 5
+title: (2)Operating at junction temperatures greater than 150°C, although possible,
+  degrades the lifetime of the device. 8.2 ESD Ratings
+header:
+- ''
+- ''
+- ''
+- VALUE
+- UNIT
+rows:
+- - VElectrostatic discharge (ESD)
+  - Electrostatic discharge
+  - Human body model (HBM), per ANSI/ESDA/JEDEC JS-001, all pins(1)
+  - ±2000
+  - V
+- - ''
+  - ''
+  - Charged device model (CDM), per ANSI/ESDA/JEDEC JS-002, all pins(2)
+  - ±500
+  - ''
+records:
+- col_0: VElectrostatic discharge (ESD)
+  col_1: Electrostatic discharge
+  col_2: Human body model (HBM), per ANSI/ESDA/JEDEC JS-001, all pins(1); Charged
+    device model (CDM), per ANSI/ESDA/JEDEC JS-002, all pins(2)
+  value: ±2000
+  unit: V
+  value_2: ±500

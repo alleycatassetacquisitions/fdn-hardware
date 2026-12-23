@@ -1,0 +1,72 @@
+source: MFRC522_NXP.pdf
+page: 79
+title: Table 154. SPI timing characteristics …continued
+header:
+- Symbol
+- Parameter
+- Conditions
+- ''
+- Min
+- Typ
+- Max
+- Unit
+rows:
+- - tsu(D-SCKH)
+  - data input to SCK HIGH set-up time
+  - changing MOSI to SCK
+  - ''
+  - '25'
+  - '-'
+  - '-'
+  - ns
+- - th(SCKL-Q)
+  - SCK LOW to data output hold time
+  - SCK to changing MISO
+  - ''
+  - '-'
+  - '-'
+  - '25'
+  - ns
+- - t (SCKL-NSSH)
+  - SCK LOW to NSS HIGH time
+  - ''
+  - ''
+  - '0'
+  - '-'
+  - '-'
+  - ns
+- - tNHNL
+  - NSS high before communication
+  - ''
+  - ''
+  - '50'
+  - '-'
+  - '-'
+  - ns
+records:
+- symbol: tsu(D-SCKH)
+  parameter: data input to SCK HIGH set-up time
+  conditions: changing MOSI to SCK
+  min: '25'
+  typ: '-'
+  max: '-'
+  unit: ns
+- symbol: th(SCKL-Q)
+  parameter: SCK LOW to data output hold time
+  conditions: SCK to changing MISO
+  min: '-'
+  typ: '-'
+  max: '25'
+  unit: ns
+- symbol: t (SCKL-NSSH)
+  parameter: SCK LOW to NSS HIGH time
+  min: '0'
+  typ: '-'
+  max: '-'
+  unit: ns
+- symbol: tNHNL
+  parameter: NSS high before communication
+  min: '50'
+  typ: '-'
+  max: '-'
+  unit: ns

@@ -1,0 +1,54 @@
+source: IP101GRI.pdf
+page: 63
+title: Order Information Table 23Part Number and Package
+header:
+- ''
+- Part No.
+- ''
+- Package
+- ''
+- ''
+- Notice
+- ''
+rows:
+- - IP101G
+  - ''
+  - ''
+  - IP101G dice
+  - ''
+  - ''
+  - ''
+  - ''
+- - IP101GA
+  - ''
+  - ''
+  - 48-PIN LQFP
+  - ''
+  - ''
+  - ''
+  - ''
+- - IP101GR
+  - ''
+  - ''
+  - 32-PIN QFN
+  - ''
+  - ''
+  - ''
+  - ''
+- - IP101GRI
+  - ''
+  - ''
+  - 32-PIN QFN
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- col_0: IP101G
+  package: IP101G dice
+- col_0: IP101GA
+  package: 48-PIN LQFP
+- col_0: IP101GR
+  package: 32-PIN QFN
+- col_0: IP101GRI
+  package: 32-PIN QFN

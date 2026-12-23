@@ -1,0 +1,203 @@
+source: TMP102AIDRLR.pdf
+sourcePath: /Users/carbs/Development/alleycat/fdn-v2-hardware/datasheets/TMP102AIDRLR.pdf
+sha256: 313e41970bf945d8dd49eddc55c968b6c5d4dcb43073fa5d824751e5cf56333c
+extractedAt: '2026-12-14T08:44:27.978162+00:00'
+pageCount: 30
+imageCount: 28
+tableCount: 22
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 3300
+- page: 2
+  file: pages/page-02.md
+  chars: 5138
+- page: 3
+  file: pages/page-03.md
+  chars: 1663
+- page: 4
+  file: pages/page-04.md
+  chars: 836
+- page: 5
+  file: pages/page-05.md
+  chars: 631
+- page: 6
+  file: pages/page-06.md
+  chars: 1535
+- page: 7
+  file: pages/page-07.md
+  chars: 2724
+- page: 8
+  file: pages/page-08.md
+  chars: 2363
+- page: 9
+  file: pages/page-09.md
+  chars: 2427
+- page: 10
+  file: pages/page-10.md
+  chars: 4229
+- page: 11
+  file: pages/page-11.md
+  chars: 3495
+- page: 12
+  file: pages/page-12.md
+  chars: 1633
+- page: 13
+  file: pages/page-13.md
+  chars: 2466
+- page: 14
+  file: pages/page-14.md
+  chars: 2734
+- page: 15
+  file: pages/page-15.md
+  chars: 1520
+- page: 16
+  file: pages/page-16.md
+  chars: 2060
+- page: 17
+  file: pages/page-17.md
+  chars: 2357
+- page: 18
+  file: pages/page-18.md
+  chars: 3791
+- page: 19
+  file: pages/page-19.md
+  chars: 291
+- page: 20
+  file: pages/page-20.md
+  chars: 2209
+- page: 21
+  file: pages/page-21.md
+  chars: 1445
+- page: 22
+  file: pages/page-22.md
+  chars: 1415
+- page: 23
+  file: pages/page-23.md
+  chars: 1977
+- page: 24
+  file: pages/page-24.md
+  chars: 2214
+- page: 25
+  file: pages/page-25.md
+  chars: 1511
+- page: 26
+  file: pages/page-26.md
+  chars: 306
+- page: 27
+  file: pages/page-27.md
+  chars: 283
+- page: 28
+  file: pages/page-28.md
+  chars: 46
+- page: 29
+  file: pages/page-29.md
+  chars: 181
+- page: 30
+  file: pages/page-30.md
+  chars: 7545
+tables:
+- page: 1
+  title: through ISO/IEC 17025 accredited calibrations. Device Information(1)
+  file: tables/page-01-through-iso-iec-17025-accredited-calibrations-device-information-1.yaml
+  rowCount: 1
+- page: 3
+  title: Pin Functions
+  file: tables/page-03-pin-functions.yaml
+  rowCount: 7
+- page: 3
+  title: 6.1Absolute Maximum Ratingsover operating free-air temperature range (unless
+    otherwise noted)(1)
+  file: tables/page-03-6-1absolute-maximum-ratingsover-operating-free-air-temperature-range-unless-othe.yaml
+  rowCount: 6
+- page: 3
+  title: (2)Input voltage rating applies to all TMP102 input voltages. 6.2Handling
+    Ratings
+  file: tables/page-03-2-input-voltage-rating-applies-to-all-tmp102-input-voltages-6-2handling-ratings.yaml
+  rowCount: 3
+- page: 4
+  title: 6.3Recommended Operating Conditionsover operating free-air temperature range
+    (unless otherwise noted)
+  file: tables/page-04-6-3recommended-operating-conditionsover-operating-free-air-temperature-range-unl.yaml
+  rowCount: 2
+- page: 4
+  title: A6.4Thermal Information
+  file: tables/page-04-a6-4thermal-information.yaml
+  rowCount: 5
+- page: 4
+  title: 6.5Electrical CharacteristicsAt T = 25°C and V = 1.4 to 3.6 V, unless otherwise
+    noted. AS
+  file: tables/page-04-6-5electrical-characteristicsat-t-25-c-and-v-1-4-to-3-6-v-unless-otherwise-noted.yaml
+  rowCount: 22
+- page: 5
+  title: Electrical Characteristics (continued) At T = 25°C and V = 1.4 to 3.6 V,
+    unless otherwise noted. AS
+  file: tables/page-05-electrical-characteristics-continued-at-t-25-c-and-v-1-4-to-3-6-v-unless-otherwi.yaml
+  rowCount: 11
+- page: 5
+  title: 6.6Timing RequirementsSee the Timing Diagrams section for additional information.
+  file: tables/page-05-6-6timing-requirementssee-the-timing-diagrams-section-for-additional-information.yaml
+  rowCount: 15
+- page: 7
+  title: micro-package, and is pin-to-pin compatible. Table 1. Advantages of TMP112
+    versus TMP102
+  file: tables/page-07-micro-package-and-is-pin-to-pin-compatible-table-1-advantages-of-tmp112-versus-t.yaml
+  rowCount: 2
+- page: 8
+  title: Feature Description (continued) Table 2. 12-Bit Temperature Data Format(1)
+  file: tables/page-08-feature-description-continued-table-2-12-bit-temperature-data-format-1.yaml
+  rowCount: 12
+- page: 9
+  title: www.ti.comSBOS397F –AUGUST 2007–REVISED DECEMBER 2015 Table 3. 13-Bit Temperature
+    Data Format
+  file: tables/page-09-www-ti-comsbos397f-august-2007-revised-december-2015-table-3-13-bit-temperature.yaml
+  rowCount: 13
+- page: 10
+  title: SBOS397F –AUGUST 2007–REVISED DECEMBER 2015 Table 4. Address Pin and Slave
+    Addresses
+  file: tables/page-10-sbos397f-august-2007-revised-december-2015-table-4-address-pin-and-slave-address.yaml
+  rowCount: 4
+- page: 13
+  title: settings for CR1 and CR0. Table 5. Conversion Rate Settings
+  file: tables/page-13-settings-for-cr1-and-cr0-table-5-conversion-rate-settings.yaml
+  rowCount: 4
+- page: 15
+  title: 000000Register BitsTable 7. Pointer Addresses
+  file: tables/page-15-000000register-bitstable-7-pointer-addresses.yaml
+  rowCount: 4
+- page: 15
+  title: have to be read if that information is not needed. Table 8. Byte 1 of Temperature
+    Register(1)
+  file: tables/page-15-have-to-be-read-if-that-information-is-not-needed-table-8-byte-1-of-temperature.yaml
+  rowCount: 1
+- page: 16
+  title: SBOS397F –AUGUST 2007–REVISED DECEMBER 2015www.ti.comTable 9. Byte 2 of Temperature
+    Register(1)
+  file: tables/page-16-sbos397f-august-2007-revised-december-2015www-ti-comtable-9-byte-2-of-temperatur.yaml
+  rowCount: 1
+- page: 17
+  title: T register format and byte order, see the High- and Low-Limit Registers section.
+    LOWTable 12. TMP102 Fault Settings
+  file: tables/page-17-t-register-format-and-byte-order-see-the-high-and-low-limit-registers-section-lo.yaml
+  rowCount: 4
+- page: 19
+  title: www.ti.comSBOS397F –AUGUST 2007–REVISED DECEMBER 2015 Table 16. Byte 2 Temperature
+    Register LOW
+  file: tables/page-19-www-ti-comsbos397f-august-2007-revised-december-2015-table-16-byte-2-temperature.yaml
+  rowCount: 1
+- page: 24
+  title: PACKAGING INFORMATION
+  file: tables/page-24-packaging-information.yaml
+  rowCount: 6
+- page: 26
+  title: '*All dimensions are nominal'
+  file: tables/page-26-all-dimensions-are-nominal.yaml
+  rowCount: 1
+- page: 27
+  title: '*All dimensions are nominal'
+  file: tables/page-27-all-dimensions-are-nominal.yaml
+  rowCount: 1
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

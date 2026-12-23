@@ -1,0 +1,234 @@
+source: TMP102AIDRLR.pdf
+page: 5
+title: 6.6Timing RequirementsSee the Timing Diagrams section for additional information.
+header:
+- ''
+- ''
+- ''
+- FAST MODE
+- FAST MODE
+- ''
+- HIGH-SPEED
+- HIGH-SPEED MODE
+- MODE
+- UNIT
+rows:
+- - ''
+  - ''
+  - ''
+  - MIN
+  - TYP
+  - MAX
+  - MIN
+  - TYP
+  - MAX
+  - ''
+- - ƒSCL operating frequency (SCL)
+  - ''
+  - V+
+  - 0.0010.4
+  - ''
+  - ''
+  - 0.0012.85
+  - ''
+  - ''
+  - MHz
+- - Bus-free time between STOP andt (BUF)START condition
+  - ''
+  - See Figure 7
+  - '600'
+  - ''
+  - ''
+  - '160'
+  - ''
+  - ''
+  - ns
+- - Hold time after repeated STARTcondition. t (HDSTA)After this period, the first
+    clock isgenerated.
+  - ''
+  - ''
+  - '600'
+  - ''
+  - ''
+  - '160'
+  - ''
+  - ''
+  - ns
+- - trepeated start condition setup time (SUSTA)
+  - ''
+  - ''
+  - '600'
+  - ''
+  - ''
+  - '160'
+  - ''
+  - ''
+  - ns
+- - tSTOP condition setup time (SUSTO)
+  - ''
+  - ''
+  - '600'
+  - ''
+  - ''
+  - '160'
+  - ''
+  - ''
+  - ns
+- - tData hold time (HDDAT)
+  - ''
+  - ''
+  - '100900'
+  - ''
+  - ''
+  - '25105'
+  - ''
+  - ''
+  - ns
+- - tData setup time (SUDAT)
+  - ''
+  - ''
+  - '100'
+  - ''
+  - ''
+  - '25'
+  - ''
+  - ''
+  - ns
+- - tSCL-clock low period (LOW)
+  - ''
+  - V+ , see Figure 7
+  - '1300'
+  - ''
+  - ''
+  - '210'
+  - ''
+  - ''
+  - ns
+- - tSCL-clock high period (HIGH)
+  - ''
+  - See Figure 7
+  - '600'
+  - ''
+  - ''
+  - '60'
+  - ''
+  - ''
+  - ns
+- - tData fall timeFD
+  - ''
+  - See Figure 7
+  - '300'
+  - ''
+  - ''
+  - '80'
+  - ''
+  - ''
+  - ns
+- - tData rise timeRD
+  - ''
+  - See Figure 7
+  - '300'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ns
+- - ''
+  - ''
+  - SCLK ≤100 kHz, see Figure 7
+  - '1000'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ns
+- - tClock fall timeFC
+  - ''
+  - See Figure 7
+  - '300'
+  - ''
+  - ''
+  - '40'
+  - ''
+  - ''
+  - ns
+- - tClock rise timeRC
+  - ''
+  - See Figure 7
+  - '300'
+  - ''
+  - ''
+  - '40'
+  - ''
+  - ''
+  - ns
+records:
+- fast_mode: TYP
+  col_5: MAX
+  high-speed: MIN
+  high-speed_mode: TYP
+  mode: MAX
+- col_0: ƒSCL operating frequency (SCL)
+  col_2: V+
+  fast_mode: 0.0010.4
+  high-speed: 0.0012.85
+  unit: MHz
+- col_0: Bus-free time between STOP andt (BUF)START condition
+  col_2: See Figure 7
+  fast_mode: '600'
+  high-speed: '160'
+  unit: ns
+- col_0: Hold time after repeated STARTcondition. t (HDSTA)After this period, the
+    first clock isgenerated.
+  fast_mode: '600'
+  high-speed: '160'
+  unit: ns
+- col_0: trepeated start condition setup time (SUSTA)
+  fast_mode: '600'
+  high-speed: '160'
+  unit: ns
+- col_0: tSTOP condition setup time (SUSTO)
+  fast_mode: '600'
+  high-speed: '160'
+  unit: ns
+- col_0: tData hold time (HDDAT)
+  fast_mode: '100900'
+  high-speed: '25105'
+  unit: ns
+- col_0: tData setup time (SUDAT)
+  fast_mode: '100'
+  high-speed: '25'
+  unit: ns
+- col_0: tSCL-clock low period (LOW)
+  col_2: V+ , see Figure 7
+  fast_mode: '1300'
+  high-speed: '210'
+  unit: ns
+- col_0: tSCL-clock high period (HIGH)
+  col_2: See Figure 7
+  fast_mode: '600'
+  high-speed: '60'
+  unit: ns
+- col_0: tData fall timeFD
+  col_2: See Figure 7
+  fast_mode: '300'
+  high-speed: '80'
+  unit: ns
+- col_0: tData rise timeRD
+  col_2: See Figure 7; SCLK ≤100 kHz, see Figure 7
+  fast_mode: '300'
+  unit: ns
+  fast_mode_2: '1000'
+  unit_2: ns
+- col_0: tClock fall timeFC
+  col_2: See Figure 7
+  fast_mode: '300'
+  high-speed: '40'
+  unit: ns
+- col_0: tClock rise timeRC
+  col_2: See Figure 7
+  fast_mode: '300'
+  high-speed: '40'
+  unit: ns

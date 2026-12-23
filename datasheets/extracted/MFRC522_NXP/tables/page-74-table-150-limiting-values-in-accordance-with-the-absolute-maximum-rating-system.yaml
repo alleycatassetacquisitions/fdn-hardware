@@ -1,0 +1,168 @@
+source: MFRC522_NXP.pdf
+page: 74
+title: Table 150. Limiting values In accordance with the Absolute Maximum Rating System
+  (IEC 60134).
+header:
+- Symbol
+- Parameter
+- Conditions
+- ''
+- Min
+- Max
+- Unit
+rows:
+- - VDDA
+  - analog supply voltage
+  - ''
+  - ''
+  - '-0.5'
+  - '+4.0'
+  - V
+- - VDDD
+  - digital supply voltage
+  - ''
+  - ''
+  - '-0.5'
+  - '+4.0'
+  - V
+- - V DD(PVDD)
+  - PVDD supply voltage
+  - ''
+  - ''
+  - '-0.5'
+  - '+4.0'
+  - V
+- - V DD(TVDD)
+  - TVDD supply voltage
+  - ''
+  - ''
+  - '-0.5'
+  - '+4.0'
+  - V
+- - V DD(SVDD)
+  - SVDD supply voltage
+  - ''
+  - ''
+  - '-0.5'
+  - '+4.0'
+  - V
+- - VI
+  - input voltage
+  - all input pins except pins MFIN and RX
+  - ''
+  - V - 0.5 SS(PVSS)
+  - V + 0.5 DD(PVDD)
+  - V
+- - ''
+  - ''
+  - pin MFIN
+  - ''
+  - V - 0.5 SS(PVSS)
+  - V + 0.5 DD(SVDD)
+  - V
+- - Ptot
+  - total power dissipation
+  - per package; and V in shortcut DDDmode
+  - ''
+  - '-'
+  - '200'
+  - mW
+- - Tj
+  - junction temperature
+  - ''
+  - ''
+  - '-'
+  - '100'
+  - °C
+- - VESD
+  - electrostatic discharge voltage
+  - HBM; 1500 Ω, 100 pF; JESD22-A114-B
+  - ''
+  - '-'
+  - '2000'
+  - V
+- - ''
+  - ''
+  - MM; 0.75 μH, 200 pF; JESD22-A114-A
+  - ''
+  - '-'
+  - '200'
+  - V
+- - ''
+  - ''
+  - Charged device model; JESD22-C101-A
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - on all pins
+  - ''
+  - '-'
+  - '200'
+  - V
+- - ''
+  - ''
+  - on all pins except SVDD in TFBGA64 package
+  - ''
+  - '-'
+  - '500'
+  - V
+records:
+- symbol: VDDA
+  parameter: analog supply voltage
+  min: '-0.5'
+  max: '+4.0'
+  unit: V
+- symbol: VDDD
+  parameter: digital supply voltage
+  min: '-0.5'
+  max: '+4.0'
+  unit: V
+- symbol: V DD(PVDD)
+  parameter: PVDD supply voltage
+  min: '-0.5'
+  max: '+4.0'
+  unit: V
+- symbol: V DD(TVDD)
+  parameter: TVDD supply voltage
+  min: '-0.5'
+  max: '+4.0'
+  unit: V
+- symbol: V DD(SVDD)
+  parameter: SVDD supply voltage
+  min: '-0.5'
+  max: '+4.0'
+  unit: V
+- symbol: VI
+  parameter: input voltage
+  conditions: all input pins except pins MFIN and RX; pin MFIN
+  min: V - 0.5 SS(PVSS)
+  max: V + 0.5 DD(PVDD)
+  unit: V
+  min_2: V - 0.5 SS(PVSS)
+  max_2: V + 0.5 DD(SVDD)
+  unit_2: V
+- symbol: Ptot
+  parameter: total power dissipation
+  conditions: per package; and V in shortcut DDDmode
+  min: '-'
+  max: '200'
+  unit: mW
+- symbol: Tj
+  parameter: junction temperature
+  min: '-'
+  max: '100'
+  unit: °C
+- symbol: VESD
+  parameter: electrostatic discharge voltage
+  conditions: HBM; 1500 Ω, 100 pF; JESD22-A114-B; MM; 0.75 μH, 200 pF; JESD22-A114-A;
+    Charged device model; JESD22-C101-A; on all pins; on all pins except SVDD in TFBGA64
+    package
+  min: '-'
+  max: '2000'
+  unit: V
+  min_2: '-'
+  max_2: '500'
+  unit_2: V

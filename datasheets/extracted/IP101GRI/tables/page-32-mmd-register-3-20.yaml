@@ -1,0 +1,100 @@
+source: IP101GRI.pdf
+page: 32
+title: MMD register 3.20
+header:
+- page
+- MII
+- ROM
+- R/W
+- Description
+- Default
+rows:
+- - --
+  - 3.20.6
+  - ''
+  - RO
+  - 10GBASE-KR EEE1 = EEE is supported for 10GBASE-KR0 = EEE is not supported for
+    10GBASE-KR
+  - '0'
+- - --
+  - 3.20.5
+  - ''
+  - RO
+  - 10GBASE-KX4 EEE1 = EEE is supported for 10GBASE-KX4 0 = EEE is not supported for
+    10GBASE-KX4
+  - '0'
+- - --
+  - 3.20.4
+  - ''
+  - RO
+  - 1000BASE-KX EEE1 = EEE is supported for 1000BASE-KX0 = EEE is not supported for
+    1000BASE-KX
+  - '0'
+- - --
+  - 3.20.3
+  - ''
+  - RO
+  - 10GBASE-T EEE1 = EEE is supported for 10GBASE-T0 = EEE is not supported for 10GBASE-T
+  - '0'
+- - --
+  - 3.20.2
+  - ''
+  - RO
+  - 1000BASE-T EEE1 = EEE is supported for 1000BASE-T0 = EEE is not supported for
+    1000BASE-T
+  - '0'
+- - --
+  - 3.20.1
+  - ''
+  - RO
+  - 100BASE-TX EEE1 = EEE is supported for 100BASE-TX0 = EEE is not supported for
+    100BASE-TX
+  - '1'
+- - --
+  - 3.20.0
+  - ''
+  - RO
+  - ReservedIgnore when read
+  - '0'
+records:
+- page: --
+  mii: 3.20.6
+  r/w: RO
+  description: 10GBASE-KR EEE1 = EEE is supported for 10GBASE-KR0 = EEE is not supported
+    for 10GBASE-KR
+  default: '0'
+- page: --
+  mii: 3.20.5
+  r/w: RO
+  description: 10GBASE-KX4 EEE1 = EEE is supported for 10GBASE-KX4 0 = EEE is not
+    supported for 10GBASE-KX4
+  default: '0'
+- page: --
+  mii: 3.20.4
+  r/w: RO
+  description: 1000BASE-KX EEE1 = EEE is supported for 1000BASE-KX0 = EEE is not supported
+    for 1000BASE-KX
+  default: '0'
+- page: --
+  mii: 3.20.3
+  r/w: RO
+  description: 10GBASE-T EEE1 = EEE is supported for 10GBASE-T0 = EEE is not supported
+    for 10GBASE-T
+  default: '0'
+- page: --
+  mii: 3.20.2
+  r/w: RO
+  description: 1000BASE-T EEE1 = EEE is supported for 1000BASE-T0 = EEE is not supported
+    for 1000BASE-T
+  default: '0'
+- page: --
+  mii: 3.20.1
+  r/w: RO
+  description: 100BASE-TX EEE1 = EEE is supported for 100BASE-TX0 = EEE is not supported
+    for 100BASE-TX
+  default: '1'
+- page: --
+  mii: 3.20.0
+  r/w: RO
+  description: ReservedIgnore when read
+  default: '0'

@@ -1,0 +1,374 @@
+source: MFRC522_NXP.pdf
+page: 76
+title: Table 153. Characteristics …continued
+header:
+- Symbol
+- Parameter
+- Conditions
+- ''
+- Min
+- Typ
+- Max
+- Unit
+rows:
+- - Ci
+  - input capacitance
+  - V = 2.8 V; DC = 0.65 V; DDAAC = 1 V (p-p)
+  - ''
+  - '-'
+  - '2'
+  - '-'
+  - pF
+- - Input/output characteristics
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - pins D1, D2, D3, D4, D5, D6 and D7
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ILI
+  - input leakage current
+  - ''
+  - ''
+  - '-1'
+  - '-'
+  - '+1'
+  - μA
+- - VIH
+  - HIGH-level input voltage
+  - ''
+  - ''
+  - 0.7VDD(PVDD)
+  - '-'
+  - '-'
+  - V
+- - VIL
+  - LOW-level input voltage
+  - ''
+  - ''
+  - '-'
+  - '-'
+  - 0.3VDD(PVDD)
+  - V
+- - VOH
+  - HIGH-level output voltage
+  - V = 3 V; I = 4 mADD(PVDD)O
+  - ''
+  - V - DD(PVDD) 0.4
+  - '-'
+  - VDD(PVDD)
+  - V
+- - VOL
+  - LOW-level output voltage
+  - V = 3 V; I = 4 mADD(PVDD)O
+  - ''
+  - VSS(PVSS)
+  - '-'
+  - V + SS(PVSS) 0.4
+  - V
+- - IOH
+  - HIGH-level output current
+  - V = 3 VDD(PVDD)
+  - ''
+  - '-'
+  - '-'
+  - '4'
+  - mA
+- - IOL
+  - LOW-level output current
+  - V = 3 VDD(PVDD)
+  - ''
+  - '-'
+  - '-'
+  - '4'
+  - mA
+- - Output characteristics
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Pin MFOUT
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - VOH
+  - HIGH-level output voltage
+  - V = 3 V; I = 4 mADD(SVDD)O
+  - ''
+  - V - DD(SVDD) 0.4
+  - '-'
+  - VDD(SVDD)
+  - V
+- - VOL
+  - LOW-level output voltage
+  - V = 3 V; I = 4 mADD(SVDD)O
+  - ''
+  - VSS(PVSS)
+  - '-'
+  - V + SS(PVSS) 0.4
+  - V
+- - IOL
+  - LOW-level output current
+  - V = 3 VDD(SVDD)
+  - ''
+  - '-'
+  - '-'
+  - '4'
+  - mA
+- - IOH
+  - HIGH-level output current
+  - V = 3 VDD(SVDD)
+  - ''
+  - '-'
+  - '-'
+  - '4'
+  - mA
+- - Pin IRQ
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - VOH
+  - HIGH-level output voltage
+  - V = 3 V; I = 4 mADD(PVDD)O
+  - ''
+  - V - DD(PVDD) 0.4
+  - '-'
+  - VDD(PVDD)
+  - V
+- - VOL
+  - LOW-level output voltage
+  - V = 3 V; I = 4 mADD(PVDD)O
+  - ''
+  - VSS(PVSS)
+  - '-'
+  - V + SS(PVSS) 0.4
+  - V
+- - IOL
+  - LOW-level output current
+  - V = 3 VDD(PVDD)
+  - ''
+  - '-'
+  - '-'
+  - '4'
+  - mA
+- - IOH
+  - HIGH-level output current
+  - V = 3 VDD(PVDD)
+  - ''
+  - '-'
+  - '-'
+  - '4'
+  - mA
+- - Pins AUX1 and AUX2
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - VOH
+  - HIGH-level output voltage
+  - V = 3 V; I = 4 mADDDO
+  - ''
+  - V - 0.4 DDD
+  - '-'
+  - VDDD
+  - V
+- - VOL
+  - LOW-level output voltage
+  - V = 3 V; I = 4 mADDDO
+  - ''
+  - VSS(PVSS)
+  - '-'
+  - V + SS(PVSS) 0.4
+  - V
+- - IOL
+  - LOW-level output current
+  - V = 3 VDDD
+  - ''
+  - '-'
+  - '-'
+  - '4'
+  - mA
+- - IOH
+  - HIGH-level output current
+  - V = 3 VDDD
+  - ''
+  - '-'
+  - '-'
+  - '4'
+  - mA
+- - Pins TX1 and TX2
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- symbol: Ci
+  parameter: input capacitance
+  conditions: V = 2.8 V; DC = 0.65 V; DDAAC = 1 V (p-p)
+  min: '-'
+  typ: '2'
+  max: '-'
+  unit: pF
+- symbol: Input/output characteristics
+- symbol: pins D1, D2, D3, D4, D5, D6 and D7
+- symbol: ILI
+  parameter: input leakage current
+  min: '-1'
+  typ: '-'
+  max: '+1'
+  unit: μA
+- symbol: VIH
+  parameter: HIGH-level input voltage
+  min: 0.7VDD(PVDD)
+  typ: '-'
+  max: '-'
+  unit: V
+- symbol: VIL
+  parameter: LOW-level input voltage
+  min: '-'
+  typ: '-'
+  max: 0.3VDD(PVDD)
+  unit: V
+- symbol: VOH
+  parameter: HIGH-level output voltage
+  conditions: V = 3 V; I = 4 mADD(PVDD)O
+  min: V - DD(PVDD) 0.4
+  typ: '-'
+  max: VDD(PVDD)
+  unit: V
+- symbol: VOL
+  parameter: LOW-level output voltage
+  conditions: V = 3 V; I = 4 mADD(PVDD)O
+  min: VSS(PVSS)
+  typ: '-'
+  max: V + SS(PVSS) 0.4
+  unit: V
+- symbol: IOH
+  parameter: HIGH-level output current
+  conditions: V = 3 VDD(PVDD)
+  min: '-'
+  typ: '-'
+  max: '4'
+  unit: mA
+- symbol: IOL
+  parameter: LOW-level output current
+  conditions: V = 3 VDD(PVDD)
+  min: '-'
+  typ: '-'
+  max: '4'
+  unit: mA
+- symbol: Output characteristics
+- symbol: Pin MFOUT
+- symbol: VOH
+  parameter: HIGH-level output voltage
+  conditions: V = 3 V; I = 4 mADD(SVDD)O
+  min: V - DD(SVDD) 0.4
+  typ: '-'
+  max: VDD(SVDD)
+  unit: V
+- symbol: VOL
+  parameter: LOW-level output voltage
+  conditions: V = 3 V; I = 4 mADD(SVDD)O
+  min: VSS(PVSS)
+  typ: '-'
+  max: V + SS(PVSS) 0.4
+  unit: V
+- symbol: IOL
+  parameter: LOW-level output current
+  conditions: V = 3 VDD(SVDD)
+  min: '-'
+  typ: '-'
+  max: '4'
+  unit: mA
+- symbol: IOH
+  parameter: HIGH-level output current
+  conditions: V = 3 VDD(SVDD)
+  min: '-'
+  typ: '-'
+  max: '4'
+  unit: mA
+- symbol: Pin IRQ
+- symbol: VOH
+  parameter: HIGH-level output voltage
+  conditions: V = 3 V; I = 4 mADD(PVDD)O
+  min: V - DD(PVDD) 0.4
+  typ: '-'
+  max: VDD(PVDD)
+  unit: V
+- symbol: VOL
+  parameter: LOW-level output voltage
+  conditions: V = 3 V; I = 4 mADD(PVDD)O
+  min: VSS(PVSS)
+  typ: '-'
+  max: V + SS(PVSS) 0.4
+  unit: V
+- symbol: IOL
+  parameter: LOW-level output current
+  conditions: V = 3 VDD(PVDD)
+  min: '-'
+  typ: '-'
+  max: '4'
+  unit: mA
+- symbol: IOH
+  parameter: HIGH-level output current
+  conditions: V = 3 VDD(PVDD)
+  min: '-'
+  typ: '-'
+  max: '4'
+  unit: mA
+- symbol: Pins AUX1 and AUX2
+- symbol: VOH
+  parameter: HIGH-level output voltage
+  conditions: V = 3 V; I = 4 mADDDO
+  min: V - 0.4 DDD
+  typ: '-'
+  max: VDDD
+  unit: V
+- symbol: VOL
+  parameter: LOW-level output voltage
+  conditions: V = 3 V; I = 4 mADDDO
+  min: VSS(PVSS)
+  typ: '-'
+  max: V + SS(PVSS) 0.4
+  unit: V
+- symbol: IOL
+  parameter: LOW-level output current
+  conditions: V = 3 VDDD
+  min: '-'
+  typ: '-'
+  max: '4'
+  unit: mA
+- symbol: IOH
+  parameter: HIGH-level output current
+  conditions: V = 3 VDDD
+  min: '-'
+  typ: '-'
+  max: '4'
+  unit: mA
+- symbol: Pins TX1 and TX2

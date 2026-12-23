@@ -1,0 +1,39 @@
+source: MFRC522_NXP.pdf
+page: 83
+title: 'Table 157. Test bus signals: TestBusSel[4:0] = 0Dh'
+header:
+- Pins
+- Internal test signal name
+- Description
+rows:
+- - D6
+  - clkstable
+  - oscillator output signal
+- - D5
+  - clk27/8
+  - oscillator output signal divided by 8
+- - D4 to D3
+  - '-'
+  - reserved
+- - D2
+  - clk27
+  - oscillator output signal
+- - D1
+  - '-'
+  - reserved
+records:
+- pins: D6
+  internal_test_signal_name: clkstable
+  description: oscillator output signal
+- pins: D5
+  internal_test_signal_name: clk27/8
+  description: oscillator output signal divided by 8
+- pins: D4 to D3
+  internal_test_signal_name: '-'
+  description: reserved
+- pins: D2
+  internal_test_signal_name: clk27
+  description: oscillator output signal
+- pins: D1
+  internal_test_signal_name: '-'
+  description: reserved

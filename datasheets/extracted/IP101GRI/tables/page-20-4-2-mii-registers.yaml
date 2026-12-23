@@ -1,0 +1,89 @@
+source: IP101GRI.pdf
+page: 20
+title: 4.2 MII Registers
+header:
+- ''
+- ''
+- ''
+- 'Default value (h): 3100'
+rows:
+- - Bit
+  - Name
+  - Description/Usage
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+- - 'Register 0 : Control Register'
+  - ''
+  - ''
+  - ''
+- - '15'
+  - Reset
+  - When set, this action will bring both status and control registersof the PHY to
+    default state. This bit is self-clearing. 1 = Software reset0 = Normal operation
+  - 0, RW/SC
+- - '14'
+  - Loopback
+  - This bit enables loopback of transmit data to the receive datapath, i.e., TXD
+    to RXD. 1 = enable loopback0 = normal operation
+  - 0, RW
+- - '13'
+  - Speed Selection
+  - 'This bit sets the speed of transmission. 1 = 100Mbps0 = 10MbpsAfter completing
+    auto-negotiation, this bit will reflect the speedstatus.(1: 100Mbps, 0: 10Mbps)'
+  - 1, RW
+- - '12'
+  - Auto- NegotiationEnable
+  - This bit determines the auto-negotiation function. 1 = enable auto-negotiation;
+    bits 13 and 8 will be ignored. 0 = disable auto-negotiation; bits 13 and 8 will
+    determine the linkspeed and the data transfer mode, under this condition.
+  - 1, RW (TP) 0, RO (FX)
+- - '11'
+  - Power Down
+  - This bit will turn down the power of the PHY chip and the internalcrystal oscillator
+    circuit if this bit is enabled. The MDC and MDIOare still activated for accessing
+    to the MAC. 1 = power down0 = normal operation
+  - 0, RW
+- - '10'
+  - Isolate
+  - 1=electrically Isolate PHY from MII but not isolate MDC andMDIO
+  - 0,RW
+records:
+- col_0: Bit
+  col_1: Name
+  col_2: Description/Usage
+- col_0: 'Register 0 : Control Register'
+- col_0: '15'
+  col_1: Reset
+  col_2: When set, this action will bring both status and control registersof the
+    PHY to default state. This bit is self-clearing. 1 = Software reset0 = Normal
+    operation
+  default_value_(h):_3100: 0, RW/SC
+- col_0: '14'
+  col_1: Loopback
+  col_2: This bit enables loopback of transmit data to the receive datapath, i.e.,
+    TXD to RXD. 1 = enable loopback0 = normal operation
+  default_value_(h):_3100: 0, RW
+- col_0: '13'
+  col_1: Speed Selection
+  col_2: 'This bit sets the speed of transmission. 1 = 100Mbps0 = 10MbpsAfter completing
+    auto-negotiation, this bit will reflect the speedstatus.(1: 100Mbps, 0: 10Mbps)'
+  default_value_(h):_3100: 1, RW
+- col_0: '12'
+  col_1: Auto- NegotiationEnable
+  col_2: This bit determines the auto-negotiation function. 1 = enable auto-negotiation;
+    bits 13 and 8 will be ignored. 0 = disable auto-negotiation; bits 13 and 8 will
+    determine the linkspeed and the data transfer mode, under this condition.
+  default_value_(h):_3100: 1, RW (TP) 0, RO (FX)
+- col_0: '11'
+  col_1: Power Down
+  col_2: This bit will turn down the power of the PHY chip and the internalcrystal
+    oscillator circuit if this bit is enabled. The MDC and MDIOare still activated
+    for accessing to the MAC. 1 = power down0 = normal operation
+  default_value_(h):_3100: 0, RW
+- col_0: '10'
+  col_1: Isolate
+  col_2: 1=electrically Isolate PHY from MII but not isolate MDC andMDIO
+  default_value_(h):_3100: 0,RW

@@ -1,0 +1,187 @@
+source: LTR-390UV-01.pdf
+page: 20
+title: 0x07 to 0x18.
+header:
+- '0x16'
+- ''
+- ''
+- COMP_DATA_0 (default = 0x00)
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - ''
+  - Bit 7
+  - ''
+  - Bit 6
+  - Bit 5
+  - ''
+  - Bit 4
+  - ''
+  - Bit 3
+  - ''
+  - Bit 2
+  - ''
+  - Bit 1
+  - ''
+  - Bit 0
+  - ''
+- - ''
+  - ''
+  - ALS Comp Data , Low Byte Data
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '0x17'
+  - ''
+  - ''
+  - ALS_COMP_DATA_1 (default = 0x00)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - Bit 7
+  - ''
+  - Bit 6
+  - Bit 5
+  - Bit 4
+  - ''
+  - Bit 3
+  - ''
+  - Bit 2
+  - ''
+  - Bit 1
+  - ''
+  - Bit 0
+  - ''
+  - ''
+- - ''
+  - ''
+  - ALS Comp Data , Middle Byte Data
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '0x18'
+  - ''
+  - ''
+  - ALS_COMP_DATA_2 (default = 0x00)
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - Bit 7
+  - ''
+  - Bit 6
+  - Bit 5
+  - Bit 4
+  - ''
+  - Bit 3
+  - ''
+  - Bit 2
+  - ''
+  - Bit 1
+  - ''
+  - Bit 0
+  - ''
+  - ''
+- - ''
+  - ''
+  - Reserved
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ALS Comp Data , Higher Byte Data
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- col_2: Bit 7; ALS Comp Data , Low Byte Data
+  col_4: Bit 6
+  col_5: Bit 5
+  col_7: Bit 4
+  col_9: Bit 3
+  col_11: Bit 2
+  col_13: Bit 1
+  col_15: Bit 0
+- '0x16': '0x17'
+  comp_data_0_(default_=_0x00): ALS_COMP_DATA_1 (default = 0x00)
+  col_2: Bit 7; ALS Comp Data , Middle Byte Data
+  col_4_2: Bit 6
+  col_5_2: Bit 5
+  col_6_2: Bit 4
+  col_8_2: Bit 3
+  col_10_2: Bit 2
+  col_12_2: Bit 1
+  col_14_2: Bit 0
+- '0x16': '0x18'
+  comp_data_0_(default_=_0x00): ALS_COMP_DATA_2 (default = 0x00)
+  col_2: Bit 7; Reserved
+  col_4_2: Bit 6
+  col_5_2: Bit 5
+  col_6_2: Bit 4
+  col_8_2: ALS Comp Data , Higher Byte Data
+  col_10_2: Bit 2
+  col_12_2: Bit 1
+  col_14_2: Bit 0

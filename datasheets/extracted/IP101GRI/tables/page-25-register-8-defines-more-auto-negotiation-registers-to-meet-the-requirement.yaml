@@ -1,0 +1,76 @@
+source: IP101GRI.pdf
+page: 25
+title: Register 8 defines more auto-negotiation registers to meet the requirement.
+header:
+- ''
+- ''
+- ''
+- Default value
+rows:
+- - Bit
+  - Name
+  - Description/Usage
+  - '(h):'
+- - ''
+  - ''
+  - ''
+  - '0000'
+- - 'Register 8 : Auto-Negotiation Link Partner Next Page Register'
+  - ''
+  - ''
+  - ''
+- - 15Next Page
+  - Next Page
+  - Next PageReceived Code Word Bit 15
+  - 0, RO
+- - 14Reserved
+  - Reserved
+  - AcknowledgeReceived Code Word Bit 14
+  - 0, RO
+- - 13Message Page
+  - Message Page
+  - Message PageReceived Code Word Bit 13
+  - 0, RO
+- - 12Acknowledge 2
+  - Acknowledge 2
+  - Acknowledge 2 Received Code Word Bit 12
+  - 0, RO
+- - 11Toggle
+  - Toggle
+  - ToggleReceived Code Word Bit 11
+  - 0, RO
+- - '[10:0] Message/Unformatted Field'
+  - Message/Unformatted Field
+  - Message/Unformatted FieldReceived Code Word Bit 10:0
+  - 0, RO
+records:
+- col_0: Bit
+  col_1: Name
+  col_2: Description/Usage
+  default_value: '(h):'
+- default_value: '0000'
+- col_0: 'Register 8 : Auto-Negotiation Link Partner Next Page Register'
+- col_0: 15Next Page
+  col_1: Next Page
+  col_2: Next PageReceived Code Word Bit 15
+  default_value: 0, RO
+- col_0: 14Reserved
+  col_1: Reserved
+  col_2: AcknowledgeReceived Code Word Bit 14
+  default_value: 0, RO
+- col_0: 13Message Page
+  col_1: Message Page
+  col_2: Message PageReceived Code Word Bit 13
+  default_value: 0, RO
+- col_0: 12Acknowledge 2
+  col_1: Acknowledge 2
+  col_2: Acknowledge 2 Received Code Word Bit 12
+  default_value: 0, RO
+- col_0: 11Toggle
+  col_1: Toggle
+  col_2: ToggleReceived Code Word Bit 11
+  default_value: 0, RO
+- col_0: '[10:0] Message/Unformatted Field'
+  col_1: Message/Unformatted Field
+  col_2: Message/Unformatted FieldReceived Code Word Bit 10:0
+  default_value: 0, RO

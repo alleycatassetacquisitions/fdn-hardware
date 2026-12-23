@@ -1,0 +1,25 @@
+source: TMP102AIDRLR.pdf
+page: 10
+title: SBOS397F –AUGUST 2007–REVISED DECEMBER 2015 Table 4. Address Pin and Slave
+  Addresses
+header:
+- DEVICE TWO-WIRE ADDRESS
+- A0 PIN CONNECTION
+rows:
+- - '1001000'
+  - Ground
+- - '1001001'
+  - V+
+- - '1001010'
+  - SDA
+- - '1001011'
+  - SCL
+records:
+- device_two-wire_address: '1001000'
+  a0_pin_connection: Ground
+- device_two-wire_address: '1001001'
+  a0_pin_connection: V+
+- device_two-wire_address: '1001010'
+  a0_pin_connection: SDA
+- device_two-wire_address: '1001011'
+  a0_pin_connection: SCL

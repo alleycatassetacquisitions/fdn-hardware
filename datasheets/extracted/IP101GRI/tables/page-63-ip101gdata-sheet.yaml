@@ -1,0 +1,105 @@
+source: IP101GRI.pdf
+page: 63
+title: IP101GData Sheet
+header:
+- Sub-layer
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - ''
+  - Input timing
+  - ''
+  - ''
+  - ''
+  - ''
+- - measurement
+  - Event
+  - ''
+  - Min.
+  - Typ.
+  - Max.
+  - Unit
+- - ''
+  - ''
+  - reference
+  - ''
+  - ''
+  - ''
+  - ''
+- - points
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - 100BASE-FX TX_EN Sampled to MDI Outputassert
+  - TX_CLKrising
+  - ''
+  - '80'
+  - '100'
+  - ns
+- - ''
+  - 100BASE-FX MDI input to RX_DV assert
+  - 1st symbolof SSD
+  - ''
+  - '180'
+  - '220'
+  - ns
+- - ''
+  - 100BASE-FX TX_EN Sampled to MDI Outputdeassert
+  - TX_CLKrising
+  - ''
+  - '80'
+  - '100'
+  - ns
+- - ''
+  - 100BASE-FX MDI input to RX_DV deassert
+  - 1st symbolof SSD
+  - ''
+  - '180'
+  - '220'
+  - ns
+- - ''
+  - 10BASE-T TX_EN Sampled to MDI Outputassert
+  - TX_CLKrising
+  - ''
+  - '800'
+  - '1000'
+  - ns
+- - ''
+  - 10BASE-T MDI input to RX_DV assert
+  - 1st symbolof SSD
+  - ''
+  - '1300'
+  - '1900'
+  - ns
+records:
+- col_2: Input timing
+- sub-layer: measurement
+  col_1: Event
+  col_3: Min.
+  col_4: Typ.
+  col_5: Max.
+  col_6: Unit
+  col_2: reference
+- sub-layer: points
+  col_2: TX_CLKrising; 1st symbolof SSD; TX_CLKrising; 1st symbolof SSD; TX_CLKrising;
+    1st symbolof SSD
+  col_1_2: 10BASE-T MDI input to RX_DV assert
+  col_4_2: '1300'
+  col_5_2: '1900'
+  col_6_2: ns

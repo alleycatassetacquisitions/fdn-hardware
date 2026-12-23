@@ -1,0 +1,91 @@
+source: MFRC522_NXP.pdf
+page: 8
+title: The physical parameters are described in Table 4. Table 4.Communication overview
+  for ISO/IEC 14443 A/MIFARE reader/writer
+header:
+- Communication direction
+- Signal type
+- Transfer speed
+- ''
+- ''
+- ''
+rows:
+- - ''
+  - ''
+  - 106 kBd
+  - 212 kBd
+  - 424 kBd
+  - 848 kBd
+- - Reader to card (send data from the MFRC522 to a card)
+  - reader side modulation
+  - 100 % ASK
+  - 100 % ASK
+  - 100 % ASK
+  - 100 % ASK
+- - ''
+  - bit encoding
+  - modified Miller encoding
+  - modified Miller encoding
+  - modified Miller encoding
+  - modified Miller encoding
+- - ''
+  - bit length
+  - 128 (13.56 μs)
+  - 64 (13.56 μs)
+  - 32 (13.56 μs)
+  - 16 (13.56 μs)
+- - Card to reader (MFRC522 receives data from a card)
+  - card side modulation
+  - subcarrier load modulation
+  - subcarrier load modulation
+  - subcarrier load modulation
+  - subcarrier load modulation
+- - ''
+  - subcarrier frequency
+  - 13.56 MHz / 16
+  - 13.56 MHz / 16
+  - 13.56 MHz / 16
+  - 13.56 MHz / 16
+- - ''
+  - bit encoding
+  - Manchester encoding
+  - BPSK
+  - BPSK
+  - BPSK
+records:
+- transfer_speed: 106 kBd
+  col_3: 212 kBd
+  col_4: 424 kBd
+  col_5: 848 kBd
+- communication_direction: Reader to card (send data from the MFRC522 to a card)
+  signal_type: reader side modulation
+  transfer_speed: 100 % ASK
+  col_3: 100 % ASK
+  col_4: 100 % ASK
+  col_5: 100 % ASK
+- signal_type: bit encoding
+  transfer_speed: modified Miller encoding
+  col_3: modified Miller encoding
+  col_4: modified Miller encoding
+  col_5: modified Miller encoding
+- signal_type: bit length
+  transfer_speed: 128 (13.56 μs)
+  col_3: 64 (13.56 μs)
+  col_4: 32 (13.56 μs)
+  col_5: 16 (13.56 μs)
+- communication_direction: Card to reader (MFRC522 receives data from a card)
+  signal_type: card side modulation
+  transfer_speed: subcarrier load modulation
+  col_3: subcarrier load modulation
+  col_4: subcarrier load modulation
+  col_5: subcarrier load modulation
+- signal_type: subcarrier frequency
+  transfer_speed: 13.56 MHz / 16
+  col_3: 13.56 MHz / 16
+  col_4: 13.56 MHz / 16
+  col_5: 13.56 MHz / 16
+- signal_type: bit encoding
+  transfer_speed: Manchester encoding
+  col_3: BPSK
+  col_4: BPSK
+  col_5: BPSK

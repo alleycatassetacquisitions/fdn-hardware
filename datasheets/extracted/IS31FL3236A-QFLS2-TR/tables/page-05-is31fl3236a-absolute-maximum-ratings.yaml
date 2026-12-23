@@ -1,0 +1,34 @@
+source: IS31FL3236A-QFLS2-TR.pdf
+page: 5
+title: IS31FL3236A ABSOLUTE MAXIMUM RATINGS
+header:
+- Supply voltage, V CC
+- -0.3V ~ +6.0V
+rows:
+- - Voltage at SCL, SDA, SDB, AD, OUT1 to OUT36
+  - -0.3V ~ V+0.3VCC
+- - Maximum junction temperature, T JMAX
+  - +150°C
+- - Storage temperature range, T STG
+  - -65°C ~ +150°C
+- - Operating temperature range, T=T AJ
+  - -40°C ~ +85°C -40°C ~ +125°C
+- - Package thermal resistance, junction to ambient (4-layer standard test PCB based
+    on JEDEC standard), θ JA
+  - 32.65°C/W (QFN) 38.72°C/W (eTQFP)
+- - ESD (HBM) ESD (CDM)
+  - ±8kV ±1kV
+records:
+- supply_voltage,_v_cc: Voltage at SCL, SDA, SDB, AD, OUT1 to OUT36
+  -03v_~_+60v: -0.3V ~ V+0.3VCC
+- supply_voltage,_v_cc: Maximum junction temperature, T JMAX
+  -03v_~_+60v: +150°C
+- supply_voltage,_v_cc: Storage temperature range, T STG
+  -03v_~_+60v: -65°C ~ +150°C
+- supply_voltage,_v_cc: Operating temperature range, T=T AJ
+  -03v_~_+60v: -40°C ~ +85°C -40°C ~ +125°C
+- supply_voltage,_v_cc: Package thermal resistance, junction to ambient (4-layer standard
+    test PCB based on JEDEC standard), θ JA
+  -03v_~_+60v: 32.65°C/W (QFN) 38.72°C/W (eTQFP)
+- supply_voltage,_v_cc: ESD (HBM) ESD (CDM)
+  -03v_~_+60v: ±8kV ±1kV

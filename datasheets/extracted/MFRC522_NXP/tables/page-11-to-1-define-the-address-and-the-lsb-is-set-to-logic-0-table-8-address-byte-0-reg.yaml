@@ -1,0 +1,26 @@
+source: MFRC522_NXP.pdf
+page: 11
+title: to 1 define the address and the LSB is set to logic 0. Table 8.Address byte
+  0 register; address MOSI
+header:
+- 7 (MSB)
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- 0 (LSB)
+rows:
+- - 1 = read0 = write
+  - address
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '0'
+records:
+- 7_(msb): 1 = read0 = write
+  '6': address
+  0_(lsb): '0'

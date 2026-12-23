@@ -1,0 +1,28 @@
+source: SN65DSI83ZXHR.pdf
+page: 25
+title: www.ti.comSLLSEC1I – SEPTEMBER 2012 – REVISED OCTOBER 2020 Table 7-5. CSR Bit
+  Field Definitions – Reset and Clock Registers (continued)
+header:
+- ADDRESS
+- BIT
+- DESCRIPTION
+- DEFAULT
+- ACCESS (1)
+rows:
+- - '0x0D'
+  - '0'
+  - PLL_ENWhen this bit is set, the PLL is enabled with the settings programmed intoCSR
+    0x0A and CSR 0x0B. The PLL must be disabled before changing anyof the settings
+    in CSR 0x0A and CSR 0x0B. The input clock source must beactive and stable before
+    the PLL is enabled. 0 – PLL disabled (default) 1 – PLL enabled
+  - '0'
+  - R/W
+records:
+- address: '0x0D'
+  bit: '0'
+  description: PLL_ENWhen this bit is set, the PLL is enabled with the settings programmed
+    intoCSR 0x0A and CSR 0x0B. The PLL must be disabled before changing anyof the
+    settings in CSR 0x0A and CSR 0x0B. The input clock source must beactive and stable
+    before the PLL is enabled. 0 – PLL disabled (default) 1 – PLL enabled
+  default: '0'
+  access_(1): R/W

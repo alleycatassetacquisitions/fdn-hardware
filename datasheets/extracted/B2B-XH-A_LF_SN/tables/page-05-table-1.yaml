@@ -1,0 +1,109 @@
+source: B2B-XH-A_LF_SN.pdf
+page: 5
+title: Table 1
+header:
+- CircuitsTV4
+- Model No.Dimensions (mm)
+- Dimensions (mm) AB
+- ''
+- Q'ty/ box
+rows:
+- - ''
+  - TV42-TV4
+  - A
+  - ''
+  - ''
+- - 2―
+  - B2B-XH-2-TV4
+  - "― \0"
+  - "― \0"
+  - 1,000
+- - 3B3B-XH-TV4
+  - B3B-XH-TV4B3B-XH-2-TV4
+  - '5.0'
+  - '9.9'
+  - 1,000
+- - 4B4B-XH-TV4
+  - B4B-XH-TV4B4B-XH-2-TV4
+  - '7.5'
+  - '12.4'
+  - '500'
+- - "4 5―\0"
+  - "\0B5B-XH-2-TV4"
+  - '10.0'
+  - '14.9'
+  - '500'
+- - "6―\0"
+  - "―\0B6B-XH-2-TV4"
+  - '12.5'
+  - '17.4'
+  - '500'
+- - "7―\0"
+  - "―\0B7B-XH-2-TV4"
+  - '15.0'
+  - '19.9'
+  - '500'
+- - 8―
+  - B8B-XH-2-TV4
+  - '17.5'
+  - '22.4'
+  - '500'
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Material and Finish
+  - ''
+  - ''
+  - ''
+  - ''
+- - 'Post: Brass, copper-undercoated, tin-plated (reflow treatment) Wafer: TV4 type/
+    PA 66, UL94V-0, natural (white) 2-TV4 type/ Glass-filled PA 66, UL94V-0, natural
+    (ivory)'
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- model_nodimensions_(mm): TV42-TV4
+  dimensions_(mm)_ab: A
+- circuitstv4: 2―
+  model_nodimensions_(mm): B2B-XH-2-TV4
+  dimensions_(mm)_ab: "― \0"
+  col_3: "― \0"
+  q'ty/_box: 1,000
+- circuitstv4: 3B3B-XH-TV4
+  model_nodimensions_(mm): B3B-XH-TV4B3B-XH-2-TV4
+  dimensions_(mm)_ab: '5.0'
+  col_3: '9.9'
+  q'ty/_box: 1,000
+- circuitstv4: 4B4B-XH-TV4
+  model_nodimensions_(mm): B4B-XH-TV4B4B-XH-2-TV4
+  dimensions_(mm)_ab: '7.5'
+  col_3: '12.4'
+  q'ty/_box: '500'
+- circuitstv4: "4 5―\0"
+  model_nodimensions_(mm): "\0B5B-XH-2-TV4"
+  dimensions_(mm)_ab: '10.0'
+  col_3: '14.9'
+  q'ty/_box: '500'
+- circuitstv4: "6―\0"
+  model_nodimensions_(mm): "―\0B6B-XH-2-TV4"
+  dimensions_(mm)_ab: '12.5'
+  col_3: '17.4'
+  q'ty/_box: '500'
+- circuitstv4: "7―\0"
+  model_nodimensions_(mm): "―\0B7B-XH-2-TV4"
+  dimensions_(mm)_ab: '15.0'
+  col_3: '19.9'
+  q'ty/_box: '500'
+- circuitstv4: 8―
+  model_nodimensions_(mm): B8B-XH-2-TV4
+  dimensions_(mm)_ab: '17.5'
+  col_3: '22.4'
+  q'ty/_box: '500'
+- circuitstv4: Material and Finish
+- circuitstv4: 'Post: Brass, copper-undercoated, tin-plated (reflow treatment) Wafer:
+    TV4 type/ PA 66, UL94V-0, natural (white) 2-TV4 type/ Glass-filled PA 66, UL94V-0,
+    natural (ivory)'

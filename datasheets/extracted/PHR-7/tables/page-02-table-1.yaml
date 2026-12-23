@@ -1,0 +1,61 @@
+source: PHR-7.pdf
+page: 2
+title: Table 1
+header:
+- Model No.
+- Applicable wire
+- ''
+- ''
+- Q'ty / reel
+rows:
+- - ''
+  - mm2
+  - 'AWG #'
+  - Insulation O.D. (mm)
+  - ''
+- - SPH-002T-P0.5S
+  - 0.05  0.22
+  - 3024
+  - 0.91.5
+  - 8,000
+- - SPH-002T-P0.5L
+  - 0.08  0.22
+  - 2824
+  - 0.81.5
+  - ''
+- - SPH-002T-P0.5L0.08  0.22 2824 0.81.5 SPH-004T-P0.5S0.0320.0832280.50.910,000
+  - ''
+  - ''
+  - ''
+  - ''
+- - Material and Finish
+  - ''
+  - ''
+  - ''
+  - ''
+- - Phosphor bronze, tin-plated (reflow treatment)
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- applicable_wire: mm2
+  col_2: 'AWG #'
+  col_3: Insulation O.D. (mm)
+- model_no: SPH-002T-P0.5S
+  applicable_wire: 0.05  0.22
+  col_2: 3024
+  col_3: 0.91.5
+  q'ty_/_reel: 8,000
+- model_no: SPH-002T-P0.5L
+  applicable_wire: 0.08  0.22
+  col_2: 2824
+  col_3: 0.81.5
+- model_no: SPH-002T-P0.5L0.08  0.22 2824 0.81.5 SPH-004T-P0.5S0.0320.0832280.50.910,000
+- model_no: Material and Finish
+- model_no: Phosphor bronze, tin-plated (reflow treatment)

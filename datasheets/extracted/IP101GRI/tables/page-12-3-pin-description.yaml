@@ -1,0 +1,108 @@
+source: IP101GRI.pdf
+page: 12
+title: 3 Pin description
+header:
+- ''
+- Type
+- ''
+- ''
+- Description
+- ''
+- ''
+- ''
+- ''
+- Type
+- ''
+- ''
+- Description
+- ''
+rows:
+- - LI
+  - ''
+  - ''
+  - Latched Input in power up or reset
+  - ''
+  - ''
+  - ''
+  - ''
+  - PD
+  - ''
+  - ''
+  - Internal Pull-Down 104KΩ
+  - ''
+  - ''
+- - I/O
+  - ''
+  - ''
+  - Bi-directional input and output
+  - ''
+  - ''
+  - ''
+  - ''
+  - PU
+  - ''
+  - ''
+  - Internal Pull-Up 222KΩ
+  - ''
+  - ''
+- - I
+  - ''
+  - ''
+  - Input
+  - ''
+  - ''
+  - ''
+  - ''
+  - Hi-Z
+  - ''
+  - ''
+  - High impedance
+  - ''
+  - ''
+- - O
+  - ''
+  - ''
+  - Output
+  - ''
+  - ''
+  - ''
+  - ''
+  - P
+  - ''
+  - ''
+  - Power
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - OD
+  - ''
+  - ''
+  - Open Drain
+  - ''
+  - ''
+records:
+- col_0: LI
+  col_3: Latched Input in power up or reset
+  col_8: PD
+  col_11: Internal Pull-Down 104KΩ
+- col_0: I/O
+  col_3: Bi-directional input and output
+  col_8: PU
+  col_11: Internal Pull-Up 222KΩ
+- col_0: I
+  col_3: Input
+  col_8: Hi-Z
+  col_11: High impedance
+- col_0: O
+  col_3: Output
+  col_8: P
+  col_11: Power
+- col_8: OD
+  col_11: Open Drain

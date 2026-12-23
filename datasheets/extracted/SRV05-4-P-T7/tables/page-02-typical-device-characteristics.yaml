@@ -1,0 +1,67 @@
+source: SRV05-4-P-T7.pdf
+page: 2
+title: TYPICAL DEVICE CHARACTERISTICS
+header:
+- MAXIMUM RATINGS 25°C Unless Oherwise Specied
+- ''
+- ''
+- ''
+rows:
+- - PARAMETER
+  - SYMBOL
+  - VALUE
+  - UNITS
+- - Peak Pulse Power (p = 8/20µs) - See Figure 1
+  - PPP
+  - '500'
+  - Wats
+- - Operang Temperaure
+  - TL
+  - -55 o 150
+  - °C
+- - Sorage Temperaure
+  - TSTG
+  - -55 o 150
+  - °C
+- - Forward Surge Rang (5ms @ 25°C, I = 10mA) F
+  - VF
+  - 0.5 Min. - 1.2 Max.
+  - Volts
+- - Peak Pulse Curren(p = 8/20µs) - Noe 1
+  - IPP
+  - '30'
+  - Amps
+- - NOTES1. Across TVS only - pin 2 o pin 5.
+  - ''
+  - ''
+  - ''
+records:
+- maximum_ratings_25°c_unless_oherwise_specied: PARAMETER
+  col_1: SYMBOL
+  col_2: VALUE
+  col_3: UNITS
+- maximum_ratings_25°c_unless_oherwise_specied: Peak Pulse Power (p = 8/20µs)
+    - See Figure 1
+  col_1: PPP
+  col_2: '500'
+  col_3: Wats
+- maximum_ratings_25°c_unless_oherwise_specied: Operang Temperaure
+  col_1: TL
+  col_2: -55 o 150
+  col_3: °C
+- maximum_ratings_25°c_unless_oherwise_specied: Sorage Temperaure
+  col_1: TSTG
+  col_2: -55 o 150
+  col_3: °C
+- maximum_ratings_25°c_unless_oherwise_specied: Forward Surge Rang (5ms @ 25°C,
+    I = 10mA) F
+  col_1: VF
+  col_2: 0.5 Min. - 1.2 Max.
+  col_3: Volts
+- maximum_ratings_25°c_unless_oherwise_specied: Peak Pulse Curren(p = 8/20µs)
+    - Noe 1
+  col_1: IPP
+  col_2: '30'
+  col_3: Amps
+- maximum_ratings_25°c_unless_oherwise_specied: NOTES1. Across TVS only - pin 2
+    o pin 5.

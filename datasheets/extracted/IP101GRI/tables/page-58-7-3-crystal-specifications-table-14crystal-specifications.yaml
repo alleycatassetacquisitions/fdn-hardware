@@ -1,0 +1,99 @@
+source: IP101GRI.pdf
+page: 58
+title: 7.3 Crystal Specifications Table 14Crystal Specifications
+header:
+- Item
+- ''
+- Parameter
+- ''
+- Range
+rows:
+- - '1'
+  - Nominal Frequency
+  - ''
+  - ''
+  - 25.000 MHz
+- - '2'
+  - Oscillation Mode
+  - ''
+  - ''
+  - Fundamental Mode
+- - '3'
+  - Frequency Tolerance at 25℃
+  - ''
+  - ''
+  - +/- 50 ppm
+- - '4'
+  - Temperature Characteristics
+  - ''
+  - ''
+  - +/- 50 ppm
+- - '5'
+  - Operating Temperature Range
+  - ''
+  - ''
+  - -10℃~ +70℃or -40℃~ +85℃
+- - '6'
+  - Equivalent Series Resistance
+  - ''
+  - ''
+  - 40 ohm Max.
+- - '7'
+  - Drive Level
+  - ''
+  - ''
+  - 100μW typical
+- - '8'
+  - Load Capacitance
+  - ''
+  - ''
+  - 20 pF, or specify
+- - '9'
+  - Shunt Capacitance
+  - ''
+  - ''
+  - 7 pF Max
+- - '10'
+  - Insulation Resistance
+  - ''
+  - ''
+  - Mega ohm Min./DC 100V
+- - '11'
+  - Aging Rate A Year
+  - ''
+  - ''
+  - +/- 5 ppm/year
+records:
+- item: '1'
+  col_1: Nominal Frequency
+  range: 25.000 MHz
+- item: '2'
+  col_1: Oscillation Mode
+  range: Fundamental Mode
+- item: '3'
+  col_1: Frequency Tolerance at 25℃
+  range: +/- 50 ppm
+- item: '4'
+  col_1: Temperature Characteristics
+  range: +/- 50 ppm
+- item: '5'
+  col_1: Operating Temperature Range
+  range: -10℃~ +70℃or -40℃~ +85℃
+- item: '6'
+  col_1: Equivalent Series Resistance
+  range: 40 ohm Max.
+- item: '7'
+  col_1: Drive Level
+  range: 100μW typical
+- item: '8'
+  col_1: Load Capacitance
+  range: 20 pF, or specify
+- item: '9'
+  col_1: Shunt Capacitance
+  range: 7 pF Max
+- item: '10'
+  col_1: Insulation Resistance
+  range: Mega ohm Min./DC 100V
+- item: '11'
+  col_1: Aging Rate A Year
+  range: +/- 5 ppm/year

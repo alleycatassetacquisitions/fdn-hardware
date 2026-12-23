@@ -1,0 +1,43 @@
+source: MFRC522_NXP.pdf
+page: 39
+title: 'Interrupt request bits. Table 29.ComIrqReg register (address 04h); reset value:
+  14h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - Set1
+  - TxIRq
+  - RxIRq
+  - IdleIRq
+  - HiAlertIRq
+  - LoAlertIRq
+  - ErrIRq
+  - TimerIRq
+- - Access
+  - W
+  - D
+  - D
+  - D
+  - D
+  - D
+  - D
+  - D
+records:
+- bit: Access
+  '7': W
+  '6': D
+  '5': D
+  '4': D
+  '3': D
+  '2': D
+  '1': D
+  '0': D

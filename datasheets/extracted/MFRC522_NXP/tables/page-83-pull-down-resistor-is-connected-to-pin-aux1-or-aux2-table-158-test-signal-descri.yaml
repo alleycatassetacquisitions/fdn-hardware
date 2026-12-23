@@ -1,0 +1,53 @@
+source: MFRC522_NXP.pdf
+page: 83
+title: pull-down resistor is connected to pin AUX1 or AUX2. Table 158. Test signal
+  descriptions
+header:
+- AnalogSelAux1[3:0] or AnalogSelAux2[3:0] value
+- Signal on pin AUX1 or pin AUX2
+rows:
+- - '0000'
+  - 3-state
+- - '0001'
+  - 'DAC: register TestDAC1 or TestDAC2'
+- - '0010'
+  - 'DAC: test signal Corr1'
+- - '0011'
+  - reserved
+- - '0100'
+  - 'DAC: test signal MinLevel'
+- - '0101'
+  - 'DAC: test signal ADC_I'
+- - '0110'
+  - 'DAC: test signal ADC_Q'
+- - 0111 to 1001
+  - reserved
+- - '1010'
+  - HIGH
+- - '1011'
+  - LOW
+- - '1100'
+  - TxActive
+records:
+- analogselaux1[3:0]_or_analogselaux2[3:0]_value: '0000'
+  signal_on_pin_aux1_or_pin_aux2: 3-state
+- analogselaux1[3:0]_or_analogselaux2[3:0]_value: '0001'
+  signal_on_pin_aux1_or_pin_aux2: 'DAC: register TestDAC1 or TestDAC2'
+- analogselaux1[3:0]_or_analogselaux2[3:0]_value: '0010'
+  signal_on_pin_aux1_or_pin_aux2: 'DAC: test signal Corr1'
+- analogselaux1[3:0]_or_analogselaux2[3:0]_value: '0011'
+  signal_on_pin_aux1_or_pin_aux2: reserved
+- analogselaux1[3:0]_or_analogselaux2[3:0]_value: '0100'
+  signal_on_pin_aux1_or_pin_aux2: 'DAC: test signal MinLevel'
+- analogselaux1[3:0]_or_analogselaux2[3:0]_value: '0101'
+  signal_on_pin_aux1_or_pin_aux2: 'DAC: test signal ADC_I'
+- analogselaux1[3:0]_or_analogselaux2[3:0]_value: '0110'
+  signal_on_pin_aux1_or_pin_aux2: 'DAC: test signal ADC_Q'
+- analogselaux1[3:0]_or_analogselaux2[3:0]_value: 0111 to 1001
+  signal_on_pin_aux1_or_pin_aux2: reserved
+- analogselaux1[3:0]_or_analogselaux2[3:0]_value: '1010'
+  signal_on_pin_aux1_or_pin_aux2: HIGH
+- analogselaux1[3:0]_or_analogselaux2[3:0]_value: '1011'
+  signal_on_pin_aux1_or_pin_aux2: LOW
+- analogselaux1[3:0]_or_analogselaux2[3:0]_value: '1100'
+  signal_on_pin_aux1_or_pin_aux2: TxActive

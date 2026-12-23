@@ -1,0 +1,37 @@
+source: MFRC522_NXP.pdf
+page: 63
+title: 'General test signal configuration. Table 119. TestSel1Reg register (address
+  31h); reset value: 00h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - reserved
+  - ''
+  - ''
+  - ''
+  - ''
+  - TstBusBitSel[2:0]
+  - ''
+  - ''
+- - Access
+  - '-'
+  - ''
+  - ''
+  - ''
+  - ''
+  - R/W
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': '-'
+  '2': R/W

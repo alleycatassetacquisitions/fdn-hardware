@@ -1,0 +1,53 @@
+source: MFRC522_NXP.pdf
+page: 66
+title: Table 130. AutoTestReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - reserved
+  - '-'
+  - reserved for production tests
+- - '6'
+  - AmpRcv
+  - '1'
+  - 'internal signal processing in the receiver chain is performed non-linearly which
+    increases the operating distance in communication modes at 106 kBdRemark: due
+    to non-linearity, the effect of the RxThresholdReg register’s MinLevel[3:0] and
+    the CollLevel[2:0] values is also non-linear'
+- - 5 to 4
+  - RFT
+  - '-'
+  - reserved for production tests
+- - 3 to 0
+  - SelfTest[3:0]
+  - '-'
+  - 'enables the digital self testthe self test can also be started by the CalcCRC
+    command; see Section 10.3.1.4 on page 71 the self test is enabled by value 1001bRemark:
+    for default operation the self test must be disabled by value 0000b'
+records:
+- bit: '7'
+  symbol: reserved
+  value: '-'
+  description: reserved for production tests
+- bit: '6'
+  symbol: AmpRcv
+  value: '1'
+  description: 'internal signal processing in the receiver chain is performed non-linearly
+    which increases the operating distance in communication modes at 106 kBdRemark:
+    due to non-linearity, the effect of the RxThresholdReg register’s MinLevel[3:0]
+    and the CollLevel[2:0] values is also non-linear'
+- bit: 5 to 4
+  symbol: RFT
+  value: '-'
+  description: reserved for production tests
+- bit: 3 to 0
+  symbol: SelfTest[3:0]
+  value: '-'
+  description: 'enables the digital self testthe self test can also be started by
+    the CalcCRC command; see Section 10.3.1.4 on page 71 the self test is enabled
+    by value 1001bRemark: for default operation the self test must be disabled by
+    value 0000b'

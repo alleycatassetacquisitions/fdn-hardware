@@ -1,0 +1,42 @@
+source: 7U27120E10UCG.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/7U27120E10UCG.pdf
+sha256: 0e9d79fcfd2dbad4398bcc6fef8f4492beb5bd202eafdbae06b569f3ea4018ef
+extractedAt: '2026-12-21T04:17:17.559837+00:00'
+pageCount: 4
+imageCount: 8
+tableCount: 4
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 218
+- page: 2
+  file: pages/page-02.md
+  chars: 599
+- page: 3
+  file: pages/page-03.md
+  chars: 520
+- page: 4
+  file: pages/page-04.md
+  chars: 309
+tables:
+- page: 1
+  title: 样品承认书
+  file: tables/page-01-table-1.yaml
+  rowCount: 6
+- page: 1
+  title: Table 2
+  file: tables/page-01-table-2.yaml
+  rowCount: 7
+- page: 2
+  title: 2. ELECTRICAL SPECIFICATIONS/ 产品技术指标
+  file: tables/page-02-2-electrical-specifications.yaml
+  rowCount: 11
+- page: 4
+  title: SERIES 7U, SEAM SEALED CERAMIC3.2*2.5MM SURFACE MOUNT PACKAGE 6. RELIABILITY
+    TEST SPECIFICATION / 可靠性试验
+  file: tables/page-04-series-7u-seam-sealed-ceramic3-2-2-5mm-surface-mount-package-6-reliability-test.yaml
+  rowCount: 11
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

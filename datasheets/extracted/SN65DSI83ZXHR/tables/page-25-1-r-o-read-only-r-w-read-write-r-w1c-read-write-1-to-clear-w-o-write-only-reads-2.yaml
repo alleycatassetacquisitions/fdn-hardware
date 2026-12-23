@@ -1,0 +1,39 @@
+source: SN65DSI83ZXHR.pdf
+page: 25
+title: (1)R/O = Read only; R/W = Read/write; R/W1C = Read/write 1 to clear; W/O =
+  Write only (reads return undetermined values) Table 7-7. CSR Bit Field Definitions
+  – LVDS Registers
+header:
+- ADDRESS
+- BIT
+- DESCRIPTION
+- DEFAULT
+- ACCESS (1)
+rows:
+- - '0x18'
+  - '7'
+  - DE_NEG_POLARITY0 – DE is positive polarity driven 1 during active pixel transmission
+    on LVDS (default) 1 – DE is negative polarity driven 0 during active pixel transmission
+    on LVDS
+  - '0'
+  - R/W
+- - ''
+  - '6'
+  - HS_NEG_POLARITY0 – HS is positive polarity driven 1 during corresponding sync
+    conditions1 – HS is negative polarity driven 0 during corresponding sync (default)
+  - '1'
+  - R/W
+records:
+- address: '0x18'
+  bit: '7'
+  description: DE_NEG_POLARITY0 – DE is positive polarity driven 1 during active pixel
+    transmission on LVDS (default) 1 – DE is negative polarity driven 0 during active
+    pixel transmission on LVDS
+  default: '0'
+  access_(1): R/W
+- bit: '6'
+  description: HS_NEG_POLARITY0 – HS is positive polarity driven 1 during corresponding
+    sync conditions1 – HS is negative polarity driven 0 during corresponding sync
+    (default)
+  default: '1'
+  access_(1): R/W

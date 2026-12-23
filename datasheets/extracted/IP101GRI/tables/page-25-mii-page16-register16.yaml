@@ -1,0 +1,193 @@
+source: IP101GRI.pdf
+page: 25
+title: MII page16 register16
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- ''
+- ''
+- ''
+- Default
+rows:
+- - UTP PHY Specific Control Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '16'
+  - 16[15:14]
+  - ''
+  - RO
+  - Reserved
+  - ''
+  - ''
+  - ''
+  - 2’b00
+- - ''
+  - 16[13]
+  - ''
+  - R/W
+  - RMII_V10 This bit combines with RMII_V12 bit for RMII mode settings.
+  - ''
+  - ''
+  - ''
+  - '0'
+- - ''
+  - 16[12]
+  - ''
+  - R/W
+  - RMII_V12
+  - ''
+  - ''
+  - ''
+  - '0'
+- - ''
+  - ''
+  - ''
+  - ''
+  - RMII_V10
+  - RMII_V12
+  - REPEATER _MODE
+  - Mode
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - _MODE
+  - Mode
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - (P16R16[2])
+  - ''
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - '0'
+  - '0'
+  - X
+  - RMII back to back mode
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - X
+  - '1'
+  - '1'
+  - RMII v1.2 CRS_DV willtoggle at the end
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - '1'
+  - '0'
+  - '1'
+  - RMII v1.0 CRS_DV will nottoggle at the end
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - 'Note 1: “X” indicate don’t care (either 1 or 0). Note 2: When RMII_v10 or RMII_v12
+    is selected, page16 reg16 bit2 should be also set to 1 to enable repeater mode.
+    ThenCRS_DV will be asserted only when receive medium is nonidle.'
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - 16[11]
+  - ''
+  - R/W
+  - AUTO_MDIX_DISSet high to disable the automatic switch of MDI and MDI-Xmodes. For
+    details, please refer to section 4 Auto-MDIXfunction description.
+  - ''
+  - ''
+  - ''
+  - '0'
+- - ''
+  - 16[10]
+  - ''
+  - R/W
+  - Reserved
+  - ''
+  - ''
+  - ''
+  - '0'
+- - ''
+  - 16[9]
+  - ''
+  - R/W
+  - JABBER_ENABLEJabber function enable at 10Base-T
+  - ''
+  - ''
+  - ''
+  - '0'
+records:
+- page: UTP PHY Specific Control Register
+- page: '16'
+  mii: 16[15:14]
+  rom_r/w: RO
+  description: Reserved
+  default: 2’b00
+- mii: 16[13]
+  rom_r/w: R/W
+  description: RMII_V10 This bit combines with RMII_V12 bit for RMII mode settings.
+  default: '0'
+- mii: 16[12]
+  rom_r/w: R/W
+  description: RMII_V12
+  default: '0'
+- description: RMII_V10
+  col_5: RMII_V12
+  col_6: REPEATER _MODE
+  col_7: Mode
+- col_6: _MODE
+  col_7: Mode
+- col_6: (P16R16[2])
+- description: '0'
+  col_5: '0'
+  col_6: X
+  col_7: RMII back to back mode
+- description: X
+  col_5: '1'
+  col_6: '1'
+  col_7: RMII v1.2 CRS_DV willtoggle at the end
+- description: '1'
+  col_5: '0'
+  col_6: '1'
+  col_7: RMII v1.0 CRS_DV will nottoggle at the end
+- description: 'Note 1: “X” indicate don’t care (either 1 or 0). Note 2: When RMII_v10
+    or RMII_v12 is selected, page16 reg16 bit2 should be also set to 1 to enable repeater
+    mode. ThenCRS_DV will be asserted only when receive medium is nonidle.'
+- mii: 16[11]
+  rom_r/w: R/W
+  description: AUTO_MDIX_DISSet high to disable the automatic switch of MDI and MDI-Xmodes.
+    For details, please refer to section 4 Auto-MDIXfunction description.
+  default: '0'
+- mii: 16[10]
+  rom_r/w: R/W
+  description: Reserved
+  default: '0'
+- mii: 16[9]
+  rom_r/w: R/W
+  description: JABBER_ENABLEJabber function enable at 10Base-T
+  default: '0'

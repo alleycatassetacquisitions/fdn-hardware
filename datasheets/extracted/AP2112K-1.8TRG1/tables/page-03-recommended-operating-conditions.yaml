@@ -1,0 +1,31 @@
+source: AP2112K-1.8TRG1.pdf
+page: 3
+title: Recommended Operating Conditions
+header:
+- Symbol
+- Parameter
+- Min
+- Max
+- Unit
+rows:
+- - V IN
+  - Supply Voltage
+  - '2.5'
+  - '6.0'
+  - V
+- - T A
+  - Ambient Operation Temperature Range
+  - '-40'
+  - '+85'
+  - °C
+records:
+- symbol: V IN
+  parameter: Supply Voltage
+  min: '2.5'
+  max: '6.0'
+  unit: V
+- symbol: T A
+  parameter: Ambient Operation Temperature Range
+  min: '-40'
+  max: '+85'
+  unit: °C

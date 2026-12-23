@@ -1,0 +1,45 @@
+source: SN65DSI83ZXHR.pdf
+page: 6
+title: 6.4 Thermal Information
+header:
+- ''
+- SN65DSI83
+- ''
+rows:
+- - THERMAL METRIC(1)
+  - ZXH (nFBGA)
+  - UNIT
+- - ''
+  - 64 PINS
+  - ''
+- - RJunction-to-ambient thermal resistance θJA
+  - '55.1'
+  - °C/W
+- - RJunction-to-case (top) thermal resistance θJC(top)
+  - '30.6'
+  - ''
+- - RJunction-to-board thermal resistance θJB
+  - '31.0'
+  - ''
+- - ψJunction-to-top characterization parameterJT
+  - '0.8'
+  - ''
+- - ψJunction-to-board characterization parameterJB
+  - '30.8'
+  - ''
+records:
+- col_0: THERMAL METRIC(1)
+  sn65dsi83: ZXH (nFBGA)
+  col_2: UNIT
+- sn65dsi83: 64 PINS
+- col_0: RJunction-to-ambient thermal resistance θJA
+  sn65dsi83: '55.1'
+  col_2: °C/W
+- col_0: RJunction-to-case (top) thermal resistance θJC(top)
+  sn65dsi83: '30.6'
+- col_0: RJunction-to-board thermal resistance θJB
+  sn65dsi83: '31.0'
+- col_0: ψJunction-to-top characterization parameterJT
+  sn65dsi83: '0.8'
+- col_0: ψJunction-to-board characterization parameterJB
+  sn65dsi83: '30.8'

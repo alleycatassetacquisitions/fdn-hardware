@@ -1,0 +1,37 @@
+source: MFRC522_NXP.pdf
+page: 44
+title: 'Defines the level for FIFO under- and overflow warning. Table 43.WaterLevelReg
+  register (address 0Bh); reset value: 08h bit allocation'
+header:
+- Bit
+- '7'
+- '6'
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+rows:
+- - Symbol
+  - reserved
+  - ''
+  - WaterLevel[5:0]
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Access
+  - '-'
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- bit: Access
+  '7': '-'
+  '5': R/W

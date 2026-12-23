@@ -1,0 +1,63 @@
+source: SN65DSI83ZXHR.pdf
+page: 31
+title: 8.2.1 Design RequirementsTable 8-1. Design Parameters
+header:
+- DESIGN PARAMETERS
+- EXAMPLE VALUE
+rows:
+- - VCC
+  - 1.8 V (±5%)
+- - Clock Source (REFCLK or DSIA_CLK)
+  - DSIA_CLK
+- - REFCKL Frequency
+  - N/A
+- - DSIA Clock Frequency
+  - 500 MHz
+- - PANEL INFORMATION
+  - ''
+- - Pixel Clock (MHz)
+  - 83 MHz
+- - Horizontal Active (pixels)
+  - '1280'
+- - Horizontal Blanking (pixels)
+  - '384'
+- - Vertical Active (lines)
+  - '800'
+- - Vertical Blanking (lines)
+  - '30'
+- - Horizontal Sync Offset (pixels)
+  - '64'
+- - Horizontal Sync Pulse Width (pixels)
+  - '128'
+- - Vertical Sync Offset (lines)
+  - '3'
+- - Vertical Sync Pulse Width (lines)
+  - '7'
+records:
+- design_parameters: VCC
+  example_value: 1.8 V (±5%)
+- design_parameters: Clock Source (REFCLK or DSIA_CLK)
+  example_value: DSIA_CLK
+- design_parameters: REFCKL Frequency
+  example_value: N/A
+- design_parameters: DSIA Clock Frequency
+  example_value: 500 MHz
+- design_parameters: PANEL INFORMATION
+- design_parameters: Pixel Clock (MHz)
+  example_value: 83 MHz
+- design_parameters: Horizontal Active (pixels)
+  example_value: '1280'
+- design_parameters: Horizontal Blanking (pixels)
+  example_value: '384'
+- design_parameters: Vertical Active (lines)
+  example_value: '800'
+- design_parameters: Vertical Blanking (lines)
+  example_value: '30'
+- design_parameters: Horizontal Sync Offset (pixels)
+  example_value: '64'
+- design_parameters: Horizontal Sync Pulse Width (pixels)
+  example_value: '128'
+- design_parameters: Vertical Sync Offset (lines)
+  example_value: '3'
+- design_parameters: Vertical Sync Pulse Width (lines)
+  example_value: '7'

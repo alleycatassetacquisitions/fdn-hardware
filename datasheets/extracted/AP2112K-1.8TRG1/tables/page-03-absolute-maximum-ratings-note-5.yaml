@@ -1,0 +1,89 @@
+source: AP2112K-1.8TRG1.pdf
+page: 3
+title: Absolute Maximum Ratings (Note 5)
+header:
+- Symbol
+- Parameter
+- Rating
+- ''
+- Unit
+rows:
+- - V CC
+  - Power Supply Voltage
+  - '6.5'
+  - ''
+  - V
+- - T J
+  - Operating Junction Temperature Range
+  - '+150'
+  - ''
+  - °C
+- - T STG
+  - Storage Temperature Range
+  - -65 to +150
+  - ''
+  - °C
+- - T LEAD
+  - Lead Temperature (Soldering, 10 Seconds)
+  - '+260'
+  - ''
+  - °C
+- - θ JA
+  - Thermal Resistance (Junction to Ambient)(No Heatsink)
+  - SOT25
+  - '184'
+  - °C/W
+- - ''
+  - ''
+  - SO-8
+  - '114'
+  - ''
+- - ''
+  - ''
+  - SOT89-5
+  - '120'
+  - ''
+- - —
+  - ESD (Machine Model)
+  - '400'
+  - ''
+  - V
+- - —
+  - ESD (Human Body Model)
+  - '4000'
+  - ''
+  - V
+records:
+- symbol: V CC
+  parameter: Power Supply Voltage
+  rating: '6.5'
+  unit: V
+- symbol: T J
+  parameter: Operating Junction Temperature Range
+  rating: '+150'
+  unit: °C
+- symbol: T STG
+  parameter: Storage Temperature Range
+  rating: -65 to +150
+  unit: °C
+- symbol: T LEAD
+  parameter: Lead Temperature (Soldering, 10 Seconds)
+  rating: '+260'
+  unit: °C
+- symbol: θ JA
+  parameter: Thermal Resistance (Junction to Ambient)(No Heatsink)
+  rating: SOT25
+  col_3: '184'
+  unit: °C/W
+- rating: SO-8
+  col_3: '114'
+- rating: SOT89-5
+  col_3: '120'
+- symbol: —
+  parameter: ESD (Machine Model)
+  rating: '400'
+  unit: V
+- symbol: —
+  parameter: ESD (Human Body Model)
+  rating: '4000'
+  unit: V

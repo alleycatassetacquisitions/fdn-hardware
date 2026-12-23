@@ -1,0 +1,19 @@
+source: TYPEC-304-ACP16.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/TYPEC-304-ACP16.pdf
+sha256: 0ac1a5fe7e40536ed4663f4944987ae5a4bce0ffac322da58df86510b3b79434
+extractedAt: '2026-12-21T04:22:11.597029+00:00'
+pageCount: 2
+imageCount: 7
+tableCount: 0
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 145
+- page: 2
+  file: pages/page-02.md
+  chars: 193
+tables: []
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

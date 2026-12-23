@@ -1,0 +1,40 @@
+source: MFRC522_NXP.pdf
+page: 47
+title: Table 50.CollReg register bit descriptions …continued
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - 4 to 0
+  - CollPos[4:0]
+  - '-'
+  - 'shows the bit position of the first detected collision in a received frameonly
+    data bits are interpretedexample:'
+- - ''
+  - ''
+  - 00h
+  - indicates a bit-collision in the 32nd bit
+- - ''
+  - ''
+  - 01h
+  - st indicates a bit-collision in the 1bit
+- - ''
+  - ''
+  - 08h
+  - th indicates a bit-collision in the 8bitThese bits will only be interpreted if
+    the CollPosNotValid bit is set to logic 0
+records:
+- bit: 4 to 0
+  symbol: CollPos[4:0]
+  value: '-'
+  description: 'shows the bit position of the first detected collision in a received
+    frameonly data bits are interpretedexample:'
+- value: 00h
+  description: indicates a bit-collision in the 32nd bit
+- value: 01h
+  description: st indicates a bit-collision in the 1bit
+- value: 08h
+  description: th indicates a bit-collision in the 8bitThese bits will only be interpreted
+    if the CollPosNotValid bit is set to logic 0

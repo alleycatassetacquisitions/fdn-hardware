@@ -1,0 +1,59 @@
+source: SN65DSI83ZXHR.pdf
+page: 6
+title: 6.3 Recommended Operating Conditionsover operating free-air temperature range
+  (unless otherwise noted)
+header:
+- ''
+- MIN
+- NOM
+- MAX
+- UNIT
+rows:
+- - VVCC power supplyCC
+  - 1.651.81.95
+  - ''
+  - ''
+  - V
+- - VSupply noise on any V pinPSNCC
+  - f > 1 (noise)0.05 MHz
+  - ''
+  - ''
+  - V
+- - TOperating free-air temperatureA
+  - –4085
+  - ''
+  - ''
+  - °C
+- - TCase temperatureCASE
+  - '92.2'
+  - ''
+  - ''
+  - ''
+- - VDSI input pin voltage rangeDSI_PIN
+  - –501350
+  - ''
+  - ''
+  - mV
+- - ZLVDS output differential impedanceL
+  - '90132'
+  - ''
+  - ''
+  - Ω
+records:
+- col_0: VVCC power supplyCC
+  min: 1.651.81.95
+  unit: V
+- col_0: VSupply noise on any V pinPSNCC
+  min: f > 1 (noise)0.05 MHz
+  unit: V
+- col_0: TOperating free-air temperatureA
+  min: –4085
+  unit: °C
+- col_0: TCase temperatureCASE
+  min: '92.2'
+- col_0: VDSI input pin voltage rangeDSI_PIN
+  min: –501350
+  unit: mV
+- col_0: ZLVDS output differential impedanceL
+  min: '90132'
+  unit: Ω

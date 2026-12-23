@@ -1,0 +1,97 @@
+source: MFRC522_NXP.pdf
+page: 41
+title: Table 34. ErrorReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - WrErr
+  - '1'
+  - data is written into the FIFO buffer by the host during the MFAuthent command
+    or if data is written into the FIFO buffer by the host during the time between
+    sending the last bit on the RF interface and receiving the last bit on the RF
+    interface
+- - '6'
+  - TempErr[1]
+  - '1'
+  - internal temperature sensor detects overheating, in which case the antenna drivers
+    are automatically switched off
+- - '5'
+  - reserved
+  - '-'
+  - reserved for future use
+- - '4'
+  - BufferOvfl
+  - '1'
+  - the host or a MFRC522’s internal state machine (e.g. receiver) tries to write
+    data to the FIFO buffer even though it is already full
+- - '3'
+  - CollErr
+  - '1'
+  - a bit-collision is detectedcleared automatically at receiver start-up phaseonly
+    valid during the bitwise anticollision at 106 kBdalways set to logic 0 during
+    communication protocols at 212 kBd, 424 kBd and 848 kBd
+- - '2'
+  - CRCErr
+  - '1'
+  - the RxModeReg register’s RxCRCEn bit is set and the CRC calculation failsautomatically
+    cleared to logic 0 during receiver start-up phase
+- - '1'
+  - ParityErr
+  - '1'
+  - parity check failedautomatically cleared during receiver start-up phaseonly valid
+    for ISO/IEC 14443 A/MIFARE communication at 106 kBd
+- - '0'
+  - ProtocolErr
+  - '1'
+  - set to logic 1 if the SOF is incorrectautomatically cleared during receiver start-up
+    phasebit is only valid for 106 kBdduring the MFAuthent command, the ProtocolErr
+    bit is set to logic 1 if the number of bytes received in one data stream is incorrect
+records:
+- bit: '7'
+  symbol: WrErr
+  value: '1'
+  description: data is written into the FIFO buffer by the host during the MFAuthent
+    command or if data is written into the FIFO buffer by the host during the time
+    between sending the last bit on the RF interface and receiving the last bit on
+    the RF interface
+- bit: '6'
+  symbol: TempErr[1]
+  value: '1'
+  description: internal temperature sensor detects overheating, in which case the
+    antenna drivers are automatically switched off
+- bit: '5'
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: '4'
+  symbol: BufferOvfl
+  value: '1'
+  description: the host or a MFRC522’s internal state machine (e.g. receiver) tries
+    to write data to the FIFO buffer even though it is already full
+- bit: '3'
+  symbol: CollErr
+  value: '1'
+  description: a bit-collision is detectedcleared automatically at receiver start-up
+    phaseonly valid during the bitwise anticollision at 106 kBdalways set to logic
+    0 during communication protocols at 212 kBd, 424 kBd and 848 kBd
+- bit: '2'
+  symbol: CRCErr
+  value: '1'
+  description: the RxModeReg register’s RxCRCEn bit is set and the CRC calculation
+    failsautomatically cleared to logic 0 during receiver start-up phase
+- bit: '1'
+  symbol: ParityErr
+  value: '1'
+  description: parity check failedautomatically cleared during receiver start-up phaseonly
+    valid for ISO/IEC 14443 A/MIFARE communication at 106 kBd
+- bit: '0'
+  symbol: ProtocolErr
+  value: '1'
+  description: set to logic 1 if the SOF is incorrectautomatically cleared during
+    receiver start-up phasebit is only valid for 106 kBdduring the MFAuthent command,
+    the ProtocolErr bit is set to logic 1 if the number of bytes received in one data
+    stream is incorrect

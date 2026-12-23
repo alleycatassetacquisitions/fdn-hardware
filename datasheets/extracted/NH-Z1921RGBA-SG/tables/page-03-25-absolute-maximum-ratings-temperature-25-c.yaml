@@ -1,0 +1,159 @@
+source: NH-Z1921RGBA-SG.pdf
+page: 3
+title: 极限参数温度=25℃  Absolute Maximum Ratings (Temperature=25°C)
+header:
+- 参数名称
+- ''
+- ''
+- ''
+- 符号
+- ''
+- ''
+- 数值
+- ''
+- ''
+- 单位
+- ''
+rows:
+- - Parameter
+  - ''
+  - ''
+  - ''
+  - Symbol
+  - ''
+  - ''
+  - Rating
+  - ''
+  - ''
+  - Unit
+  - ''
+- - 正向电流 Forward Current
+  - ''
+  - ''
+  - I F
+  - ''
+  - ''
+  - '25'
+  - ''
+  - ''
+  - mA
+  - ''
+  - ''
+- - 正向脉冲电流* Pulse Forward Current*
+  - ''
+  - ''
+  - IFP
+  - ''
+  - ''
+  - '50'
+  - ''
+  - ''
+  - mA
+  - ''
+  - ''
+- - 反向电压 Reverse Voltage
+  - ''
+  - ''
+  - VR
+  - ''
+  - ''
+  - '5'
+  - ''
+  - ''
+  - V
+  - ''
+  - ''
+- - 工作温度 Operating Temperature
+  - ''
+  - ''
+  - TOPR
+  - ''
+  - ''
+  - -30 ~ +85
+  - ''
+  - ''
+  - ℃
+  - ''
+  - ''
+- - 贮存温度 Storage Temperature
+  - ''
+  - ''
+  - Tstg
+  - ''
+  - ''
+  - -40 ~ +100
+  - ''
+  - ''
+  - ℃
+  - ''
+  - ''
+- - 功耗 Power Dissipation
+  - 红Red
+  - ''
+  - PD
+  - ''
+  - ''
+  - '60'
+  - ''
+  - ''
+  - mW
+  - ''
+  - ''
+- - ''
+  - 绿Green
+  - ''
+  - ''
+  - ''
+  - ''
+  - '90'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - ''
+  - 蓝Blue
+  - ''
+  - ''
+  - ''
+  - ''
+  - '90'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+records:
+- 参数名称: Parameter
+  符号: Symbol
+  数值: Rating
+  单位: Unit
+- 参数名称: 正向电流 Forward Current
+  col_3: I F
+  col_6: '25'
+  col_9: mA
+- 参数名称: 正向脉冲电流* Pulse Forward Current*
+  col_3: IFP
+  col_6: '50'
+  col_9: mA
+- 参数名称: 反向电压 Reverse Voltage
+  col_3: VR
+  col_6: '5'
+  col_9: V
+- 参数名称: 工作温度 Operating Temperature
+  col_3: TOPR
+  col_6: -30 ~ +85
+  col_9: ℃
+- 参数名称: 贮存温度 Storage Temperature
+  col_3: Tstg
+  col_6: -40 ~ +100
+  col_9: ℃
+- 参数名称: 功耗 Power Dissipation
+  col_1: 红Red
+  col_3: PD
+  col_6: '60'
+  col_9: mW
+- col_1: 绿Green
+  col_6: '90'
+- col_1: 蓝Blue
+  col_6: '90'

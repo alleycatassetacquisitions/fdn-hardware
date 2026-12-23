@@ -1,0 +1,541 @@
+source: LTR-390UV-01.pdf
+page: 12
+title: Table 1
+header:
+- ''
+- Address
+- Address
+- ''
+- R / W
+- ''
+- ''
+- Register Name
+- ''
+- ''
+- Description
+- ''
+- ''
+- Reset Value
+- ''
+rows:
+- - '0x00'
+  - ''
+  - ''
+  - R/W
+  - ''
+  - ''
+  - MAIN_CTRL
+  - ''
+  - ''
+  - ALS/UVS operation mode control, SW reset
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x04'
+  - ''
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ALS_UVS_MEAS_RATE
+  - ''
+  - ''
+  - ALS/UVS measurement rate and resolution in Active Mode
+  - ''
+  - ''
+  - '0x22'
+  - ''
+  - ''
+- - '0x05'
+  - ''
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ALS_UVS_GAIN
+  - ''
+  - ''
+  - ALS/UVS analog Gain range
+  - ''
+  - ''
+  - '0x01'
+  - ''
+  - ''
+- - '0x06'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - PART_ID
+  - ''
+  - ''
+  - Part number ID and revision ID
+  - ''
+  - ''
+  - '0xB2'
+  - ''
+  - ''
+- - '0x07'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - MAIN_STATUS
+  - ''
+  - ''
+  - Power-On status, Interrupt status, Data status
+  - ''
+  - ''
+  - '0x20'
+  - ''
+  - ''
+- - '0x0D'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - ALS_DATA_0
+  - ''
+  - ''
+  - ALS ADC measurement data, LSB
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x0E'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - ALS_DATA_1
+  - ''
+  - ''
+  - ALS ADC measurement data
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x0F'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - ALS_DATA_2
+  - ''
+  - ''
+  - ALS ADC measurement data, MSB
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x10'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - UVS_DATA_0
+  - ''
+  - ''
+  - UVS ADC measurement data, LSB
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x11'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - UVS_DATA_1
+  - ''
+  - ''
+  - UVS ADC measurement data
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x12'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - UVS_DATA_2
+  - ''
+  - ''
+  - UVS ADC measurement data, MSB
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x13'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - UVS_COMP_DATA_0
+  - ''
+  - ''
+  - UVS ADC measurement data, LSB
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x14'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - UVS_COMP_DATA_1
+  - ''
+  - ''
+  - UVS ADC measurement data
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x15'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - UVS_COMP_DATA_2
+  - ''
+  - ''
+  - UVS ADC measurement data, MSB
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x16'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - COMP_DATA_0
+  - ''
+  - ''
+  - COMP ADC measurement data, LSB
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x17'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - COMP_DATA_1
+  - ''
+  - ''
+  - COMP ADC measurement data
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x18'
+  - ''
+  - ''
+  - R
+  - ''
+  - ''
+  - COMP_DATA_2
+  - ''
+  - ''
+  - COMP ADC measurement data, MSB
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x19'
+  - ''
+  - ''
+  - R/W
+  - ''
+  - ''
+  - INT_CFG
+  - ''
+  - ''
+  - Interrupt configuration
+  - ''
+  - ''
+  - '0x10'
+  - ''
+  - ''
+- - '0x1A'
+  - ''
+  - ''
+  - R/W
+  - ''
+  - ''
+  - INT_PST
+  - ''
+  - ''
+  - Interrupt persist setting
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x21'
+  - ''
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ALS_UVS_THRES_UP_0
+  - ''
+  - ''
+  - ALS/UVS interrupt upper threshold, LSB
+  - ''
+  - ''
+  - '0xFF'
+  - ''
+  - ''
+- - '0x22'
+  - ''
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ALS_UVS_THRES_UP_1
+  - ''
+  - ''
+  - ALS/UVS interrupt upper threshold, intervening bits
+  - ''
+  - ''
+  - '0xFF'
+  - ''
+  - ''
+- - '0x23'
+  - ''
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ALS_UVS_THRES_UP_2
+  - ''
+  - ''
+  - ALS/UVS interrupt upper threshold, MSB
+  - ''
+  - ''
+  - '0x0F'
+  - ''
+  - ''
+- - '0x24'
+  - ''
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ALS_UVS_THRES_LOW_0
+  - ''
+  - ''
+  - ALS/UVS interrupt lower threshold, LSB
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x25'
+  - ''
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ALS_UVS_THRES_LOW_1
+  - ''
+  - ''
+  - ALS/UVS interrupt lower threshold, intervening bits
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x26'
+  - ''
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ALS_UVS_THRES_LOW_2
+  - ''
+  - ''
+  - ALS/UVS interrupt lower threshold, MSB
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+- - '0x27'
+  - ''
+  - ''
+  - R/W
+  - ''
+  - ''
+  - ALS_UVS_THRES_VAR
+  - ''
+  - ''
+  - ALS/UVS interrupt variance threshold
+  - ''
+  - ''
+  - '0x00'
+  - ''
+  - ''
+records:
+- col_0: '0x00'
+  col_3: R/W
+  col_6: MAIN_CTRL
+  col_9: ALS/UVS operation mode control, SW reset
+  col_12: '0x00'
+- col_0: '0x04'
+  col_3: R/W
+  col_6: ALS_UVS_MEAS_RATE
+  col_9: ALS/UVS measurement rate and resolution in Active Mode
+  col_12: '0x22'
+- col_0: '0x05'
+  col_3: R/W
+  col_6: ALS_UVS_GAIN
+  col_9: ALS/UVS analog Gain range
+  col_12: '0x01'
+- col_0: '0x06'
+  col_3: R
+  col_6: PART_ID
+  col_9: Part number ID and revision ID
+  col_12: '0xB2'
+- col_0: '0x07'
+  col_3: R
+  col_6: MAIN_STATUS
+  col_9: Power-On status, Interrupt status, Data status
+  col_12: '0x20'
+- col_0: '0x0D'
+  col_3: R
+  col_6: ALS_DATA_0
+  col_9: ALS ADC measurement data, LSB
+  col_12: '0x00'
+- col_0: '0x0E'
+  col_3: R
+  col_6: ALS_DATA_1
+  col_9: ALS ADC measurement data
+  col_12: '0x00'
+- col_0: '0x0F'
+  col_3: R
+  col_6: ALS_DATA_2
+  col_9: ALS ADC measurement data, MSB
+  col_12: '0x00'
+- col_0: '0x10'
+  col_3: R
+  col_6: UVS_DATA_0
+  col_9: UVS ADC measurement data, LSB
+  col_12: '0x00'
+- col_0: '0x11'
+  col_3: R
+  col_6: UVS_DATA_1
+  col_9: UVS ADC measurement data
+  col_12: '0x00'
+- col_0: '0x12'
+  col_3: R
+  col_6: UVS_DATA_2
+  col_9: UVS ADC measurement data, MSB
+  col_12: '0x00'
+- col_0: '0x13'
+  col_3: R
+  col_6: UVS_COMP_DATA_0
+  col_9: UVS ADC measurement data, LSB
+  col_12: '0x00'
+- col_0: '0x14'
+  col_3: R
+  col_6: UVS_COMP_DATA_1
+  col_9: UVS ADC measurement data
+  col_12: '0x00'
+- col_0: '0x15'
+  col_3: R
+  col_6: UVS_COMP_DATA_2
+  col_9: UVS ADC measurement data, MSB
+  col_12: '0x00'
+- col_0: '0x16'
+  col_3: R
+  col_6: COMP_DATA_0
+  col_9: COMP ADC measurement data, LSB
+  col_12: '0x00'
+- col_0: '0x17'
+  col_3: R
+  col_6: COMP_DATA_1
+  col_9: COMP ADC measurement data
+  col_12: '0x00'
+- col_0: '0x18'
+  col_3: R
+  col_6: COMP_DATA_2
+  col_9: COMP ADC measurement data, MSB
+  col_12: '0x00'
+- col_0: '0x19'
+  col_3: R/W
+  col_6: INT_CFG
+  col_9: Interrupt configuration
+  col_12: '0x10'
+- col_0: '0x1A'
+  col_3: R/W
+  col_6: INT_PST
+  col_9: Interrupt persist setting
+  col_12: '0x00'
+- col_0: '0x21'
+  col_3: R/W
+  col_6: ALS_UVS_THRES_UP_0
+  col_9: ALS/UVS interrupt upper threshold, LSB
+  col_12: '0xFF'
+- col_0: '0x22'
+  col_3: R/W
+  col_6: ALS_UVS_THRES_UP_1
+  col_9: ALS/UVS interrupt upper threshold, intervening bits
+  col_12: '0xFF'
+- col_0: '0x23'
+  col_3: R/W
+  col_6: ALS_UVS_THRES_UP_2
+  col_9: ALS/UVS interrupt upper threshold, MSB
+  col_12: '0x0F'
+- col_0: '0x24'
+  col_3: R/W
+  col_6: ALS_UVS_THRES_LOW_0
+  col_9: ALS/UVS interrupt lower threshold, LSB
+  col_12: '0x00'
+- col_0: '0x25'
+  col_3: R/W
+  col_6: ALS_UVS_THRES_LOW_1
+  col_9: ALS/UVS interrupt lower threshold, intervening bits
+  col_12: '0x00'
+- col_0: '0x26'
+  col_3: R/W
+  col_6: ALS_UVS_THRES_LOW_2
+  col_9: ALS/UVS interrupt lower threshold, MSB
+  col_12: '0x00'
+- col_0: '0x27'
+  col_3: R/W
+  col_6: ALS_UVS_THRES_VAR
+  col_9: ALS/UVS interrupt variance threshold
+  col_12: '0x00'

@@ -1,0 +1,62 @@
+source: IP101GRI.pdf
+page: 33
+title: MMD register 7.60
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - --
+  - 7.60.3
+  - ''
+  - RO
+  - 10GBASE-T EEE1 = Advertise that the 10GBASE-T has EEE capability0 = Do not advertise
+    that the 10GBASE-T has EEE capability
+  - '0'
+- - --
+  - 7.60.2
+  - ''
+  - RO
+  - 1000BASE-T EEE1 = Advertise that the 1000BASE-T has EEE capability0 = Do not advertise
+    that the 1000BASE-T has EEE capability
+  - '0'
+- - --
+  - 7.60.1
+  - ''
+  - R/W
+  - 100BASE-TX EEE1 = Advertise that the 100BASE-TX has EEE capability0 = Do not advertise
+    that the 100BASE-TX has EEE capability
+  - '1'
+- - --
+  - 7.60.0
+  - ''
+  - RO
+  - ReservedIgnore when read
+  - '0'
+records:
+- page: --
+  mii: 7.60.3
+  rom_r/w: RO
+  description: 10GBASE-T EEE1 = Advertise that the 10GBASE-T has EEE capability0 =
+    Do not advertise that the 10GBASE-T has EEE capability
+  default: '0'
+- page: --
+  mii: 7.60.2
+  rom_r/w: RO
+  description: 1000BASE-T EEE1 = Advertise that the 1000BASE-T has EEE capability0
+    = Do not advertise that the 1000BASE-T has EEE capability
+  default: '0'
+- page: --
+  mii: 7.60.1
+  rom_r/w: R/W
+  description: 100BASE-TX EEE1 = Advertise that the 100BASE-TX has EEE capability0
+    = Do not advertise that the 100BASE-TX has EEE capability
+  default: '1'
+- page: --
+  mii: 7.60.0
+  rom_r/w: RO
+  description: ReservedIgnore when read
+  default: '0'

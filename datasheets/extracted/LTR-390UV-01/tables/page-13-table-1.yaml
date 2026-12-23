@@ -1,0 +1,178 @@
+source: LTR-390UV-01.pdf
+page: 13
+title: Table 1
+header:
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+rows:
+- - Field
+  - ''
+  - ''
+  - Bits
+  - ''
+  - ''
+  - Default
+  - ''
+  - ''
+  - Description
+  - ''
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - Reserved
+  - ''
+  - '7:5'
+  - ''
+  - ''
+  - '000'
+  - ''
+  - ''
+  - --
+  - ''
+  - --
+- - SW Reset
+  - ''
+  - '4'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - Software reset is NOT triggered (default)
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '1'
+  - ''
+  - Software reset is triggered
+- - UVS_Mode
+  - ''
+  - '3'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - ALS Mode
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '1'
+  - ''
+  - 'UVS Mode: UVS+UVS Comp channels activated, ALS and Comp channels deactivated.'
+- - Reserved
+  - ''
+  - '2'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - ''
+  - --
+  - ''
+  - Reserved
+- - ALS/UVS Enable
+  - ''
+  - '1'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - Light sensor (ALS/ or UVS) standby
+- - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '1'
+  - ''
+  - Light sensor (ALS/ or UVS) active
+- - Reserved
+  - ''
+  - '0'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - ''
+  - '0'
+  - ''
+  - Write as ‘0’
+records:
+- col_0: Field
+  col_3: Bits
+  col_6: Default
+  col_9: Description
+- col_0: Reserved
+  col_2: '7:5'
+  col_5: '000'
+  col_8: --
+  col_10: --
+- col_0: SW Reset
+  col_2: '4'
+  col_5: '0'
+  col_8: '0'
+  col_10: Software reset is NOT triggered (default)
+- col_8: '1'
+  col_10: Software reset is triggered
+- col_0: UVS_Mode
+  col_2: '3'
+  col_5: '0'
+  col_8: '0'
+  col_10: ALS Mode
+- col_8: '1'
+  col_10: 'UVS Mode: UVS+UVS Comp channels activated, ALS and Comp channels deactivated.'
+- col_0: Reserved
+  col_2: '2'
+  col_5: '0'
+  col_8: --
+  col_10: Reserved
+- col_0: ALS/UVS Enable
+  col_2: '1'
+  col_5: '0'
+  col_8: '0'
+  col_10: Light sensor (ALS/ or UVS) standby
+- col_8: '1'
+  col_10: Light sensor (ALS/ or UVS) active
+- col_0: Reserved
+  col_2: '0'
+  col_5: '0'
+  col_8: '0'
+  col_10: Write as ‘0’

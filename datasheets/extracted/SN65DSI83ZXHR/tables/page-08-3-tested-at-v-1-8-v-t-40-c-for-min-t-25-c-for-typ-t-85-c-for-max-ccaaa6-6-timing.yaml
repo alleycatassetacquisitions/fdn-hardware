@@ -1,0 +1,36 @@
+source: SN65DSI83ZXHR.pdf
+page: 8
+title: (3)Tested at V = 1.8 V , T = –40°C for MIN, T = 25°C for TYP, T = 85°C for
+  max. CCAAA6.6 Timing Requirements
+header:
+- ''
+- MIN
+- TYP
+- MAX
+- UNIT
+rows:
+- - fLocal I2C input frequency (I2C)
+  - '400'
+  - ''
+  - ''
+  - kHz
+- - fDSI HS clock input frequencyHS_CLK
+  - '40500'
+  - ''
+  - ''
+  - MHz
+- - tDSI HS data to clock setup timesetup
+  - '0.15'
+  - ''
+  - ''
+  - UI(1)
+records:
+- col_0: fLocal I2C input frequency (I2C)
+  min: '400'
+  unit: kHz
+- col_0: fDSI HS clock input frequencyHS_CLK
+  min: '40500'
+  unit: MHz
+- col_0: tDSI HS data to clock setup timesetup
+  min: '0.15'
+  unit: UI(1)

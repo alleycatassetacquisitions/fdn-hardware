@@ -1,0 +1,38 @@
+source: PHR-7.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/PHR-7.pdf
+sha256: 4099afe02b2f8ed96a152d57badba70cede83db59d3f46a9a749f7dbbebb27b2
+extractedAt: '2026-12-21T03:24:02.768144+00:00'
+pageCount: 3
+imageCount: 13
+tableCount: 4
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 2982
+- page: 2
+  file: pages/page-02.md
+  chars: 3632
+- page: 3
+  file: pages/page-03.md
+  chars: 1787
+tables:
+- page: 2
+  title: Table 1
+  file: tables/page-02-table-1.yaml
+  rowCount: 7
+- page: 2
+  title: Table 2
+  file: tables/page-02-table-2.yaml
+  rowCount: 18
+- page: 3
+  title: Low insertion force type〉
+  file: tables/page-03-low-insertion-force-type.yaml
+  rowCount: 16
+- page: 3
+  title: Table 2
+  file: tables/page-03-table-2.yaml
+  rowCount: 15
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

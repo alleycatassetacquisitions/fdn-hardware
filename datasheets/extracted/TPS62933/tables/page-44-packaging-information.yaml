@@ -1,0 +1,216 @@
+source: TPS62933.pdf
+page: 44
+title: PACKAGING INFORMATION
+header:
+- Orderable part number
+- Status (1)
+- Material type (2)
+- Package | Pins
+- Package qty | Carrier
+- RoHS (3)
+- Lead finish/ Ball material (4)
+- MSL rating/ Peak reflow (5)
+- Op temp (°C)
+- Part marking (6)
+rows:
+- - TPS62932DRLR
+  - Active
+  - Production
+  - SOT-5X3 (DRL) | 8
+  - 4000 | LARGE T&R
+  - 'Yes'
+  - Call TI | Sn
+  - Level-1-260C-UNLIM
+  - -40 to 150
+  - '2932'
+- - TPS62932DRLR.A
+  - Active
+  - Production
+  - SOT-5X3 (DRL) | 8
+  - 4000 | LARGE T&R
+  - 'Yes'
+  - SN
+  - Level-1-260C-UNLIM
+  - -40 to 150
+  - '2932'
+- - TPS62933DRLR
+  - Active
+  - Production
+  - SOT-5X3 (DRL) | 8
+  - 4000 | LARGE T&R
+  - 'Yes'
+  - Call TI | Sn
+  - Level-1-260C-UNLIM
+  - -40 to 150
+  - '2933'
+- - TPS62933DRLR.A
+  - Active
+  - Production
+  - SOT-5X3 (DRL) | 8
+  - 4000 | LARGE T&R
+  - 'Yes'
+  - SN
+  - Level-1-260C-UNLIM
+  - -40 to 150
+  - '2933'
+- - TPS62933FDRLR
+  - Active
+  - Production
+  - SOT-5X3 (DRL) | 8
+  - 4000 | LARGE T&R
+  - 'Yes'
+  - Call TI | Sn
+  - Level-1-260C-UNLIM
+  - -40 to 150
+  - 933F
+- - TPS62933FDRLR.A
+  - Active
+  - Production
+  - SOT-5X3 (DRL) | 8
+  - 4000 | LARGE T&R
+  - 'Yes'
+  - SN
+  - Level-1-260C-UNLIM
+  - -40 to 150
+  - 933F
+- - TPS62933ODRLR
+  - Active
+  - Production
+  - SOT-5X3 (DRL) | 8
+  - 4000 | LARGE T&R
+  - 'Yes'
+  - Call TI | Sn
+  - Level-1-260C-UNLIM
+  - -40 to 150
+  - 933O
+- - TPS62933ODRLR.A
+  - Active
+  - Production
+  - SOT-5X3 (DRL) | 8
+  - 4000 | LARGE T&R
+  - 'Yes'
+  - SN
+  - Level-1-260C-UNLIM
+  - -40 to 150
+  - 933O
+- - TPS62933PDRLR
+  - Active
+  - Production
+  - SOT-5X3 (DRL) | 8
+  - 4000 | LARGE T&R
+  - 'Yes'
+  - Call TI | Sn
+  - Level-1-260C-UNLIM
+  - -40 to 150
+  - 933P
+- - TPS62933PDRLR.A
+  - Active
+  - Production
+  - SOT-5X3 (DRL) | 8
+  - 4000 | LARGE T&R
+  - 'Yes'
+  - SN
+  - Level-1-260C-UNLIM
+  - -40 to 150
+  - 933P
+records:
+- orderable_part_number: TPS62932DRLR
+  status_(1): Active
+  material_type_(2): Production
+  package_|_pins: SOT-5X3 (DRL) | 8
+  package_qty_|_carrier: 4000 | LARGE T&R
+  rohs_(3): 'Yes'
+  lead_finish/_ball_material_(4): Call TI | Sn
+  msl_rating/_peak_reflow_(5): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 150
+  part_marking_(6): '2932'
+- orderable_part_number: TPS62932DRLR.A
+  status_(1): Active
+  material_type_(2): Production
+  package_|_pins: SOT-5X3 (DRL) | 8
+  package_qty_|_carrier: 4000 | LARGE T&R
+  rohs_(3): 'Yes'
+  lead_finish/_ball_material_(4): SN
+  msl_rating/_peak_reflow_(5): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 150
+  part_marking_(6): '2932'
+- orderable_part_number: TPS62933DRLR
+  status_(1): Active
+  material_type_(2): Production
+  package_|_pins: SOT-5X3 (DRL) | 8
+  package_qty_|_carrier: 4000 | LARGE T&R
+  rohs_(3): 'Yes'
+  lead_finish/_ball_material_(4): Call TI | Sn
+  msl_rating/_peak_reflow_(5): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 150
+  part_marking_(6): '2933'
+- orderable_part_number: TPS62933DRLR.A
+  status_(1): Active
+  material_type_(2): Production
+  package_|_pins: SOT-5X3 (DRL) | 8
+  package_qty_|_carrier: 4000 | LARGE T&R
+  rohs_(3): 'Yes'
+  lead_finish/_ball_material_(4): SN
+  msl_rating/_peak_reflow_(5): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 150
+  part_marking_(6): '2933'
+- orderable_part_number: TPS62933FDRLR
+  status_(1): Active
+  material_type_(2): Production
+  package_|_pins: SOT-5X3 (DRL) | 8
+  package_qty_|_carrier: 4000 | LARGE T&R
+  rohs_(3): 'Yes'
+  lead_finish/_ball_material_(4): Call TI | Sn
+  msl_rating/_peak_reflow_(5): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 150
+  part_marking_(6): 933F
+- orderable_part_number: TPS62933FDRLR.A
+  status_(1): Active
+  material_type_(2): Production
+  package_|_pins: SOT-5X3 (DRL) | 8
+  package_qty_|_carrier: 4000 | LARGE T&R
+  rohs_(3): 'Yes'
+  lead_finish/_ball_material_(4): SN
+  msl_rating/_peak_reflow_(5): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 150
+  part_marking_(6): 933F
+- orderable_part_number: TPS62933ODRLR
+  status_(1): Active
+  material_type_(2): Production
+  package_|_pins: SOT-5X3 (DRL) | 8
+  package_qty_|_carrier: 4000 | LARGE T&R
+  rohs_(3): 'Yes'
+  lead_finish/_ball_material_(4): Call TI | Sn
+  msl_rating/_peak_reflow_(5): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 150
+  part_marking_(6): 933O
+- orderable_part_number: TPS62933ODRLR.A
+  status_(1): Active
+  material_type_(2): Production
+  package_|_pins: SOT-5X3 (DRL) | 8
+  package_qty_|_carrier: 4000 | LARGE T&R
+  rohs_(3): 'Yes'
+  lead_finish/_ball_material_(4): SN
+  msl_rating/_peak_reflow_(5): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 150
+  part_marking_(6): 933O
+- orderable_part_number: TPS62933PDRLR
+  status_(1): Active
+  material_type_(2): Production
+  package_|_pins: SOT-5X3 (DRL) | 8
+  package_qty_|_carrier: 4000 | LARGE T&R
+  rohs_(3): 'Yes'
+  lead_finish/_ball_material_(4): Call TI | Sn
+  msl_rating/_peak_reflow_(5): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 150
+  part_marking_(6): 933P
+- orderable_part_number: TPS62933PDRLR.A
+  status_(1): Active
+  material_type_(2): Production
+  package_|_pins: SOT-5X3 (DRL) | 8
+  package_qty_|_carrier: 4000 | LARGE T&R
+  rohs_(3): 'Yes'
+  lead_finish/_ball_material_(4): SN
+  msl_rating/_peak_reflow_(5): Level-1-260C-UNLIM
+  op_temp_(°c): -40 to 150
+  part_marking_(6): 933P

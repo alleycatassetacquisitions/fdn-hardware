@@ -1,0 +1,29 @@
+source: IP101GRI.pdf
+page: 20
+title: IP101GData Sheet
+header:
+- Page
+- Register
+- Description
+- Default
+- Note
+rows:
+- - '17'
+  - '17'
+  - PHY WOL+ Status Register
+  - '0x0000'
+  - ''
+- - '18'
+  - '17'
+  - RX Counter Interrupt Control/Status Register
+  - '0x0000'
+  - ''
+records:
+- page: '17'
+  register: '17'
+  description: PHY WOL+ Status Register
+  default: '0x0000'
+- page: '18'
+  register: '17'
+  description: RX Counter Interrupt Control/Status Register
+  default: '0x0000'

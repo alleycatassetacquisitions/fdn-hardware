@@ -1,0 +1,86 @@
+source: MFRC522_NXP.pdf
+page: 50
+title: Table 62.TxControlReg register bit descriptions
+header:
+- Bit
+- Symbol
+- Value
+- Description
+rows:
+- - '7'
+  - InvTx2RFOn
+  - '1'
+  - output signal on pin TX2 inverted when driver TX2 is enabled
+- - '6'
+  - InvTx1RFOn
+  - '1'
+  - output signal on pin TX1 inverted when driver TX1 is enabled
+- - '5'
+  - InvTx2RFOff
+  - '1'
+  - output signal on pin TX2 inverted when driver TX2 is disabled
+- - '4'
+  - InvTx1RFOff
+  - '1'
+  - output signal on pin TX1 inverted when driver TX1 is disabled
+- - '3'
+  - Tx2CW
+  - '1'
+  - output signal on pin TX2 continuously delivers the unmodulated 13.56 MHz energy
+    carrier
+- - ''
+  - ''
+  - '0'
+  - Tx2CW bit is enabled to modulate the 13.56 MHz energy carrier
+- - '2'
+  - reserved
+  - '-'
+  - reserved for future use
+- - '1'
+  - Tx2RFEn
+  - '1'
+  - output signal on pin TX2 delivers the 13.56 MHz energy carrier modulated by the
+    transmission data
+- - '0'
+  - Tx1RFEn
+  - '1'
+  - output signal on pin TX1 delivers the 13.56 MHz energy carrier modulated by the
+    transmission data
+records:
+- bit: '7'
+  symbol: InvTx2RFOn
+  value: '1'
+  description: output signal on pin TX2 inverted when driver TX2 is enabled
+- bit: '6'
+  symbol: InvTx1RFOn
+  value: '1'
+  description: output signal on pin TX1 inverted when driver TX1 is enabled
+- bit: '5'
+  symbol: InvTx2RFOff
+  value: '1'
+  description: output signal on pin TX2 inverted when driver TX2 is disabled
+- bit: '4'
+  symbol: InvTx1RFOff
+  value: '1'
+  description: output signal on pin TX1 inverted when driver TX1 is disabled
+- bit: '3'
+  symbol: Tx2CW
+  value: '1'
+  description: output signal on pin TX2 continuously delivers the unmodulated 13.56
+    MHz energy carrier
+- value: '0'
+  description: Tx2CW bit is enabled to modulate the 13.56 MHz energy carrier
+- bit: '2'
+  symbol: reserved
+  value: '-'
+  description: reserved for future use
+- bit: '1'
+  symbol: Tx2RFEn
+  value: '1'
+  description: output signal on pin TX2 delivers the 13.56 MHz energy carrier modulated
+    by the transmission data
+- bit: '0'
+  symbol: Tx1RFEn
+  value: '1'
+  description: output signal on pin TX1 delivers the 13.56 MHz energy carrier modulated
+    by the transmission data

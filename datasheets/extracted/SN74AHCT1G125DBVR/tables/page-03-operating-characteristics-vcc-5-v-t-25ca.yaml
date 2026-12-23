@@ -1,0 +1,18 @@
+source: SN74AHCT1G125DBVR.pdf
+page: 3
+title: operating characteristics, VCC = 5 V, T = 25CA°
+header:
+- PARAMETER
+- TEST CONDITIONS
+- TYP
+- UNIT
+rows:
+- - CpdPower dissipation capacitance
+  - No load,f = 1 MHz
+  - '14'
+  - pF
+records:
+- parameter: CpdPower dissipation capacitance
+  test_conditions: No load,f = 1 MHz
+  typ: '14'
+  unit: pF

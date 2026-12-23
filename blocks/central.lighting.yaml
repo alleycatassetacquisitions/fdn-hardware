@@ -1,0 +1,39 @@
+# Rewritten 2026-12-19: NeoPixel DIN path replaced by the PDN's IS31FL3236A I²C driver on the fin-leds board.
+id: central.lighting
+board: central
+description: >
+  6P JST PH to the fin-leds board: V3V3 (LED anodes and driver VCC, 2026-12-20), shared I²C (SDA, SCL), GND×2.
+  No level shifter and no GPIO: the IS31FL3236A is addressed over the shared bus (module GPIO12/13).
+status: consultation-complete
+
+rails: [V3V3, GND]   # V5V no longer used (LED anodes on V3V3, 2026-12-20)
+
+electromechanical:
+  - refIntent: J_FINLED
+    mpn: S6B-PH-K-S(LF)(SN)
+    role: JST PH 6P RA to fin-leds
+    pins: [V3V3, V3V3, GND, I2C_SDA, I2C_SCL, GND]   # pin 1 anodes + VCC
+
+passives:
+  - refIntent: C_LED_BULK
+    value: 47uF
+    role: bulk on V3V3 at the connector (0.4 A peak, finalize at draw)
+    critical: false
+  - refIntent: R_I2C_SER
+    value: 100ohm
+    role: series R + ESD on SDA/SCL at the connector (shared with q-protection-scope)
+    critical: false
+
+satellite:
+  id: fin-leds
+  ledCount: 11
+  class: RGB common-anode on IS31FL3236A (33 of 36 channels)
+  peakPowerW: 1.65
+  cableLengthCm: [10, 20]
+
+openQuestions:
+  - "q-led-address, q-led-sdb, q-led-mpn, q-i2c-bus-load (see design-log/open-questions.md)"
+
+consultationComplete: 2026-12-19
+drawnAt: null
+reviewedAt: null

@@ -1,0 +1,14 @@
+source: IP101GRI.pdf
+page: 58
+title: Table 13Pin Latched-in Configuration Resistor
+header:
+- I/O Voltage
+- Pull-up/ Pull-down Resistor
+- Condition
+rows:
+- - VDDIO
+  - 5.1KΩ
+  - ''
+records:
+- i/o_voltage: VDDIO
+  pull-up/_pull-down_resistor: 5.1KΩ

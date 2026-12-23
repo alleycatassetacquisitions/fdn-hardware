@@ -1,0 +1,119 @@
+source: IP101GRI.pdf
+page: 33
+title: MMD register 7.61
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - EEE Link Partner Ability Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - --
+  - 7.61[15:7]
+  - ''
+  - RO
+  - ReservedIgnore when read
+  - '0'
+- - --
+  - 7.61.6
+  - ''
+  - RO
+  - 10GBASE-KR EEE1 = Link partner is advertising EEE capability for 10GBASE-KR0 =
+    Link partner is not advertising EEE capability for10GBASE-KR
+  - '0'
+- - --
+  - 7.61.5
+  - ''
+  - RO
+  - 10GBASE-KX4 EEE1 = Link partner is advertising EEE capability for 10GBASE-KX4
+    0 = Link partner is not advertising EEE capability for10GBASE-KX4
+  - '0'
+- - --
+  - 7.61.4
+  - ''
+  - RO
+  - 1000BASE-KX EEE1 = Link partner is advertising EEE capability for 1000BASE-KX0
+    = Link partner is not advertising EEE capability for1000BASE-KX
+  - '0'
+- - --
+  - 7.61.3
+  - ''
+  - RO
+  - 10GBASE-T EEE1 = Link partner is advertising EEE capability for 10GBASE-T0 = Link
+    partner is not advertising EEE capability for10GBASE-T
+  - '0'
+- - --
+  - 7.61.2
+  - ''
+  - RO
+  - 1000BASE-T EEE1 = Link partner is advertising EEE capability for 1000BASE-T0 =
+    Link partner is not advertising EEE capability for1000BASE-T
+  - '0'
+- - --
+  - 7.61.1
+  - ''
+  - RO
+  - 100BASE-TX EEE1 = Link partner is advertising EEE capability for 100BASE-TX0 =
+    Link partner is not advertising EEE capability for100BASE-TX
+  - '0'
+- - --
+  - 7.61.0
+  - ''
+  - RO
+  - ReservedIgnore when read
+  - '0'
+records:
+- page: EEE Link Partner Ability Register
+- page: --
+  mii: 7.61[15:7]
+  rom_r/w: RO
+  description: ReservedIgnore when read
+  default: '0'
+- page: --
+  mii: 7.61.6
+  rom_r/w: RO
+  description: 10GBASE-KR EEE1 = Link partner is advertising EEE capability for 10GBASE-KR0
+    = Link partner is not advertising EEE capability for10GBASE-KR
+  default: '0'
+- page: --
+  mii: 7.61.5
+  rom_r/w: RO
+  description: 10GBASE-KX4 EEE1 = Link partner is advertising EEE capability for 10GBASE-KX4
+    0 = Link partner is not advertising EEE capability for10GBASE-KX4
+  default: '0'
+- page: --
+  mii: 7.61.4
+  rom_r/w: RO
+  description: 1000BASE-KX EEE1 = Link partner is advertising EEE capability for 1000BASE-KX0
+    = Link partner is not advertising EEE capability for1000BASE-KX
+  default: '0'
+- page: --
+  mii: 7.61.3
+  rom_r/w: RO
+  description: 10GBASE-T EEE1 = Link partner is advertising EEE capability for 10GBASE-T0
+    = Link partner is not advertising EEE capability for10GBASE-T
+  default: '0'
+- page: --
+  mii: 7.61.2
+  rom_r/w: RO
+  description: 1000BASE-T EEE1 = Link partner is advertising EEE capability for 1000BASE-T0
+    = Link partner is not advertising EEE capability for1000BASE-T
+  default: '0'
+- page: --
+  mii: 7.61.1
+  rom_r/w: RO
+  description: 100BASE-TX EEE1 = Link partner is advertising EEE capability for 100BASE-TX0
+    = Link partner is not advertising EEE capability for100BASE-TX
+  default: '0'
+- page: --
+  mii: 7.61.0
+  rom_r/w: RO
+  description: ReservedIgnore when read
+  default: '0'

@@ -1,0 +1,25 @@
+source: MFRC522_NXP.pdf
+page: 64
+title: Table 120. TestSel1Reg register bit descriptions
+header:
+- Bit
+- Symbol
+- Description
+rows:
+- - 7 to 3
+  - reserved
+  - reserved for future use
+- - 2 to 0
+  - TstBusBitSel [2:0]
+  - selects a test bus signal which is output at pin MFOUTif AnalogSelAux2[3:0] =
+    FFh in AnalogTestReg register, test bus signal is also output at pins AUX1 or
+    AUX2
+records:
+- bit: 7 to 3
+  symbol: reserved
+  description: reserved for future use
+- bit: 2 to 0
+  symbol: TstBusBitSel [2:0]
+  description: selects a test bus signal which is output at pin MFOUTif AnalogSelAux2[3:0]
+    = FFh in AnalogTestReg register, test bus signal is also output at pins AUX1 or
+    AUX2

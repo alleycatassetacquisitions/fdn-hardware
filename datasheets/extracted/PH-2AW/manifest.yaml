@@ -1,0 +1,16 @@
+source: PH-2AW.pdf
+sourcePath: /Users/carbs/Development/alleycat/hardware/fdn-core-hardware/datasheets/PH-2AW.pdf
+sha256: f00f2fdd2e2001a4acfe464bffd2b22eaa7193aed2209f61ec5312697aa9046a
+extractedAt: '2026-12-21T03:23:35.716004+00:00'
+pageCount: 1
+imageCount: 1
+tableCount: 0
+pages:
+- page: 1
+  file: pages/page-01.md
+  chars: 40
+tables: []
+notes:
+- Tables are stored as YAML with span-aware symbol normalization.
+- Electrical symbols merge typographic subscripts (e.g. Ci/o-GND, ΔCi/o-GND).
+- Prefer tables/*.yaml over markdown pipe tables for specs.

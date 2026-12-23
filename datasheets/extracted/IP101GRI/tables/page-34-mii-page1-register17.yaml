@@ -1,0 +1,32 @@
+source: IP101GRI.pdf
+page: 34
+title: MII page1 register17
+header:
+- page
+- MII
+- ROM R/W
+- ROM R/W
+- Description
+- Default
+rows:
+- - RX Counter Control Register
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+- - '1'
+  - 17[13]
+  - ''
+  - R/W
+  - RX Counter Enable0= RX Counter Disable1= RX Counter Enable for CRC_ERR_CNT(P1R18[15:0]),
+    PKT_STS_CNT(P2R18[15:0]) andSYMB_ERR_CNT(P11R18[15:0]).
+  - '0'
+records:
+- page: RX Counter Control Register
+- page: '1'
+  mii: 17[13]
+  rom_r/w: R/W
+  description: RX Counter Enable0= RX Counter Disable1= RX Counter Enable for CRC_ERR_CNT(P1R18[15:0]),
+    PKT_STS_CNT(P2R18[15:0]) andSYMB_ERR_CNT(P11R18[15:0]).
+  default: '0'
